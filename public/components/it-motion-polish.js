@@ -1,11 +1,8 @@
 /**
- * IT Nihongo Studio — Tactile Motion, SVG Iconography & Keyboard-First Engine
+ * IT Nihongo Studio — SVG Iconography & Keyboard-First Study Engine
  * Standalone module providing:
- *   1. Crisp 1.5px stroke Lucide-style SVG icons (zero emoji clutter)
- *   2. Linear-style mouse-tracking spotlight hover on cards
- *   3. Spring-physics sliding pill indicator for Nav, Chapter Pills, and Subtabs
- *   4. Lightweight micro-confetti canvas burst on correct answers
- *   5. Keyboard-first study shortcuts (1-4, Space, ArrowLeft/Right, Enter, S, Esc)
+ *   1. Crisp 2px-stroke Lucide-style SVG icons
+ *   2. Keyboard-first study shortcuts (1-4, Space, ArrowLeft/Right, Enter, S, Esc)
  */
 (function (global) {
   'use strict';
@@ -39,114 +36,6 @@
   function icon(name, cls = '') {
     const path = ICON_PATHS[name] || '';
     return `<svg class="it-svg ${cls}" viewBox="0 0 24 24" aria-hidden="true">${path}</svg>`;
-  }
-
-  function syncSlider(container) {
-    if (!container) return;
-    const active = container.querySelector('.active');
-    let bg = container.querySelector(':scope > .it-sliding-bg');
-    if (!active) {
-      if (bg) bg.style.opacity = '0';
-      return;
-    }
-    if (!bg) {
-      bg = document.createElement('span');
-      bg.className = 'it-sliding-bg';
-      bg.setAttribute('aria-hidden', 'true');
-      container.prepend(bg);
-    }
-    const left = active.offsetLeft;
-    const top = active.offsetTop;
-    const width = active.offsetWidth;
-    const height = active.offsetHeight;
-    if (width === 0 || height === 0) return;
-    bg.style.opacity = '1';
-    bg.style.width = `${width}px`;
-    bg.style.height = `${height}px`;
-    bg.style.transform = `translate3d(${left}px, ${top}px, 0)`;
-  }
-
-  function syncAllSliders() {
-    if (document.documentElement.getAttribute('data-workspace') !== 'it') return;
-    requestAnimationFrame(() => {
-      syncSlider(document.querySelector('nav.it-only'));
-      syncSlider(document.getElementById('it-chapter-pills'));
-    });
-  }
-
-  function initSpotlight() {
-    const view = document.getElementById('view-it');
-    if (!view || view._itSpotlightBound) return;
-    view._itSpotlightBound = true;
-    view.addEventListener('pointermove', (e) => {
-      const card = e.target.closest('.it-unit-card, .it-practice-mode-card, .it-vocab-item');
-      if (!card) return;
-      const rect = card.getBoundingClientRect();
-      card.style.setProperty('--mx', `${e.clientX - rect.left}px`);
-      card.style.setProperty('--my', `${e.clientY - rect.top}px`);
-    }, { passive: true });
-  }
-
-  function burstConfetti(originEl) {
-    if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-    const rect = originEl ? originEl.getBoundingClientRect() : { left: window.innerWidth / 2, top: window.innerHeight / 2, width: 0, height: 0 };
-    const cx = rect.left + rect.width * 0.5;
-    const cy = rect.top + rect.height * 0.5;
-
-    const canvas = document.createElement('canvas');
-    canvas.style.cssText = 'position:fixed;inset:0;width:100vw;height:100vh;pointer-events:none;z-index:9999;';
-    canvas.width = window.innerWidth;
-    canvas.height = window.innerHeight;
-    document.body.appendChild(canvas);
-    const ctx = canvas.getContext('2d');
-
-    const colors = ['#38BDF8', '#34D399', '#FBBF24', '#F2F0EA', '#818CF8'];
-    const particles = Array.from({ length: 22 }, () => {
-      const angle = Math.random() * Math.PI * 2;
-      const speed = 2.4 + Math.random() * 4.8;
-      return {
-        x: cx,
-        y: cy,
-        vx: Math.cos(angle) * speed,
-        vy: Math.sin(angle) * speed - 2.4,
-        size: 3 + Math.random() * 3.5,
-        rot: Math.random() * Math.PI,
-        vrot: (Math.random() - 0.5) * 0.28,
-        color: colors[Math.floor(Math.random() * colors.length)],
-        life: 1
-      };
-    });
-
-    const start = performance.now();
-    function frame(now) {
-      const elapsed = now - start;
-      ctx.clearRect(0, 0, canvas.width, canvas.height);
-      let alive = false;
-      for (const p of particles) {
-        p.x += p.vx;
-        p.y += p.vy;
-        p.vy += 0.16;
-        p.vx *= 0.985;
-        p.rot += p.vrot;
-        p.life = Math.max(0, 1 - elapsed / 620);
-        if (p.life > 0) {
-          alive = true;
-          ctx.save();
-          ctx.globalAlpha = p.life;
-          ctx.translate(p.x, p.y);
-          ctx.rotate(p.rot);
-          ctx.fillStyle = p.color;
-          ctx.fillRect(-p.size / 2, -p.size / 2, p.size, p.size * 0.65);
-          ctx.restore();
-        }
-      }
-      if (alive && elapsed < 660) {
-        requestAnimationFrame(frame);
-      } else {
-        canvas.remove();
-      }
-    }
-    requestAnimationFrame(frame);
   }
 
   function initKeyboard() {
@@ -207,14 +96,8 @@
     });
   }
 
-  window.addEventListener('resize', syncAllSliders);
-
   global.ITMotion = {
     icon,
-    syncSlider,
-    syncAllSliders,
-    initSpotlight,
-    burstConfetti,
     initKeyboard
   };
 })(window);

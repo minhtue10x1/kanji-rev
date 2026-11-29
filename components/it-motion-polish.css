@@ -129,8 +129,6 @@ html[data-workspace="it"][data-theme="dark"] nav.it-only .nav-btn.active {
   color: #0D0E13;
 }
 
-.it-sliding-bg { display: none !important; }
-
 html[data-workspace="it"] #it-chapter-pills {
   display: flex;
   flex-wrap: wrap;

@@ -333,9 +333,7 @@
       }
 
       if (global.ITMotion) {
-        global.ITMotion.initSpotlight();
         global.ITMotion.initKeyboard();
-        global.ITMotion.syncAllSliders();
       }
     }
 
@@ -345,7 +343,6 @@
         btn.classList.toggle('active', String(btn.dataset.ch) === String(ch));
       });
       this.renderOverview();
-      if (global.ITMotion) global.ITMotion.syncAllSliders();
     }
 
     getFilteredUnits(chapterOverride) {
