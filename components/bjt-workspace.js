@@ -750,17 +750,30 @@
       `;
     }
 
+    _findCleanMatchIndex(text, word) {
+      if (!text || !word) return -1;
+      const isKata = ch => ch >= '\u30A0' && ch <= '\u30FF';
+      const isAlnum = ch => /[A-Za-z0-9]/.test(ch);
+      let from = 0;
+      while (from <= text.length - word.length) {
+        const idx = text.indexOf(word, from);
+        if (idx === -1) return -1;
+        const prev = idx > 0 ? text[idx - 1] : '';
+        const next = idx + word.length < text.length ? text[idx + word.length] : '';
+        const badLeft = (isKata(word[0]) && isKata(prev)) || (isAlnum(word[0]) && isAlnum(prev));
+        const badRight = (isKata(word[word.length - 1]) && isKata(next)) || (isAlnum(word[word.length - 1]) && isAlnum(next));
+        if (!badLeft && !badRight) return idx;
+        from = idx + 1;
+      }
+      return -1;
+    }
+
     _makeClozeSentence(item) {
       const ex = item.exampleJa || '';
       const w = item.word || '';
-      if (!ex || !w) return null;
-      let target = null;
-      if (ex.includes(w)) target = w;
-      else if (w.length >= 3 && ex.includes(w.slice(0, -1))) target = w.slice(0, -1);
-      else if (w.length >= 4 && ex.includes(w.slice(0, -2))) target = w.slice(0, -2);
-      if (!target) return null;
-      const idx = ex.indexOf(target);
-      return escapeHtml(ex.slice(0, idx)) + '<span style="display:inline-block;padding:0.05rem 0.55rem;margin:0 0.15rem;border-radius:6px;background:var(--accent-soft);color:var(--accent);font-weight:700;border:1px dashed var(--accent);">＿＿＿</span>' + escapeHtml(ex.slice(idx + target.length));
+      const idx = this._findCleanMatchIndex(ex, w);
+      if (idx === -1) return null;
+      return escapeHtml(ex.slice(0, idx)) + '<span style="display:inline-block;padding:0.05rem 0.55rem;margin:0 0.15rem;border-radius:6px;background:var(--accent-soft);color:var(--accent);font-weight:700;border:1px dashed var(--accent);">＿＿＿</span>' + escapeHtml(ex.slice(idx + w.length));
     }
 
     startVocabStudy(mode, mistakesOnly = false) {
@@ -770,8 +783,14 @@
         ? this.data.businessVocab.filter(v => prog.wrongVocab.includes(v.id))
         : this.getFilteredVocab();
 
-      if (mode === 'cloze') {
-        pool = pool.filter(v => this._makeClozeSentence(v) !== null);
+      let effectiveMode = mode;
+      if (effectiveMode === 'cloze') {
+        const clozePool = pool.filter(v => this._makeClozeSentence(v) !== null);
+        if (mistakesOnly && clozePool.length === 0 && pool.length > 0) {
+          effectiveMode = 'quiz';
+        } else {
+          pool = clozePool;
+        }
       }
 
       if (pool.length === 0 || (!mistakesOnly && pool.length < 4)) {
@@ -779,11 +798,11 @@
         return;
       }
       const shuffled = [...pool].sort(() => Math.random() - 0.5);
-      const queue = (mode === 'quiz' || mode === 'cloze') && !mistakesOnly
+      const queue = (effectiveMode === 'quiz' || effectiveMode === 'cloze') && !mistakesOnly
         ? shuffled.slice(0, Math.min(25, shuffled.length))
         : shuffled;
       this.vocabStudy = {
-        mode,
+        mode: effectiveMode,
         queue,
         allPool: this.data.businessVocab,
         index: 0,

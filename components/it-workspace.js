@@ -246,7 +246,7 @@
             wrongVocab: Array.isArray(p.wrongVocab) ? p.wrongVocab : []
           };
         }
-      } catch (e) {}
+      } catch (e) { }
       return { completedUnits: [], masteredVocab: [], wrongVocab: [] };
     }
 
@@ -634,8 +634,8 @@
       const exprHtml = (u.expressions || []).length > 0 ? `
         <div style="font-size:0.85rem; font-weight:700; color:var(--text); margin:1.25rem 0 0.6rem; display:flex; align-items:center; gap:0.4rem;">${svgIcon('messageSquare', 'it-svg')} <span>Mẫu câu & Cách diễn đạt cốt lõi (表現の理解)</span></div>
         ${(u.expressions || []).map(ex => {
-          const jaSafe = escapeHtml(ex.ja).replace(/'/g, "\\'");
-          return `
+        const jaSafe = escapeHtml(ex.ja).replace(/'/g, "\\'");
+        return `
             <div class="it-dialogue-row">
               <div style="flex:1;">
                 <div class="it-ja-line">${escapeHtml(ex.ja)}</div>
@@ -645,7 +645,7 @@
               <button class="icon-btn" title="Nghe mẫu câu" onclick="app.speakText('${jaSafe}')" style="width:1.95rem;height:1.95rem;flex-shrink:0;">${svgIcon('volume', 'it-svg-sm')}</button>
             </div>
           `;
-        }).join('')}
+      }).join('')}
       ` : '';
 
       el.innerHTML = `
@@ -827,7 +827,23 @@
           let clozeSentence = null;
           if (mode === 'cloze') {
             if (!v.word || v.word.length < 2) return;
-            const match = unitSentences.find(s => s.ja && s.ja.includes(v.word));
+            const isKata = ch => ch >= '\u30A0' && ch <= '\u30FF';
+            const isAlnum = ch => /[A-Za-z0-9]/.test(ch);
+            const match = unitSentences.find(s => {
+              if (!s.ja) return false;
+              let from = 0;
+              while (from <= s.ja.length - v.word.length) {
+                const idx = s.ja.indexOf(v.word, from);
+                if (idx === -1) return false;
+                const prev = idx > 0 ? s.ja[idx - 1] : '';
+                const next = idx + v.word.length < s.ja.length ? s.ja[idx + v.word.length] : '';
+                const badLeft = (isKata(v.word[0]) && isKata(prev)) || (isAlnum(v.word[0]) && isAlnum(prev));
+                const badRight = (isKata(v.word[v.word.length - 1]) && isKata(next)) || (isAlnum(v.word[v.word.length - 1]) && isAlnum(next));
+                if (!badLeft && !badRight) return true;
+                from = idx + 1;
+              }
+              return false;
+            });
             if (!match) return;
             clozeSentence = match;
           }
