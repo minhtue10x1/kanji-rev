@@ -2159,10 +2159,15 @@
 
       <!-- 6E. BJT Listening & Listening-Reading CBT Panel (聴解・聴読解) -->
       <div id="bjt-choukai-panel" style="display:none;">
+        <div class="it-filter-pills" id="bjt-choukai-source-pills" style="margin-bottom:0.55rem;">
+          <button class="it-pill-btn active" data-csrc="all" onclick="app.bjtWorkspace.setChoukaiSource('all')">Tất cả đề (130)</button>
+          <button class="it-pill-btn" data-csrc="mcbooks" onclick="app.bjtWorkspace.setChoukaiSource('mcbooks')">Đề 1: MCBooks (65)</button>
+          <button class="it-pill-btn" data-csrc="redbook" onclick="app.bjtWorkspace.setChoukaiSource('redbook')">Đề 2: Quyển đỏ (65)</button>
+        </div>
         <div class="it-filter-pills" id="bjt-choukai-part-pills" style="margin-bottom:0.85rem;">
-          <button class="it-pill-btn active" data-cpart="all" onclick="app.bjtWorkspace.setChoukaiPart('all')">Tất cả (65)</button>
-          <button class="it-pill-btn" data-cpart="1" onclick="app.bjtWorkspace.setChoukaiPart('1')">第1部 · 聴解 (35)</button>
-          <button class="it-pill-btn" data-cpart="2" onclick="app.bjtWorkspace.setChoukaiPart('2')">第2部 · 聴読解 (30)</button>
+          <button class="it-pill-btn active" data-cpart="all" onclick="app.bjtWorkspace.setChoukaiPart('all')">Tất cả (130)</button>
+          <button class="it-pill-btn" data-cpart="1" onclick="app.bjtWorkspace.setChoukaiPart('1')">第1部 · 聴解 (70)</button>
+          <button class="it-pill-btn" data-cpart="2" onclick="app.bjtWorkspace.setChoukaiPart('2')">第2部 · 聴読解 (60)</button>
         </div>
         <div id="bjt-choukai-body"></div>
       </div>
@@ -2439,7 +2444,7 @@
   <script src="/components/it-motion-polish.js?v=2"></script>
   <script src="/components/it-workspace.js?v=12"></script>
   <script src="/components/bjt-manga-polish.js?v=2"></script>
-  <script src="/components/bjt-workspace.js?v=10"></script>
+  <script src="/components/bjt-workspace.js?v=11"></script>
 
   <!-- Main App Script -->
   <script>

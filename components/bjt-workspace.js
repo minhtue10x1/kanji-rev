@@ -41,6 +41,7 @@
       this.dokkaiSection = 'all';
       this.dokkaiSource = 'all';
       this.dokkaiRun = null;
+      this.choukaiSource = 'all';
       this.choukaiPart = 'all';
       this.choukaiRun = null;
       this._audioEl = null;
@@ -117,7 +118,7 @@
         target.innerHTML = '<div style="color:var(--text-muted); padding:2rem; text-align:center;">Đang tải dữ liệu Nghe hiểu BJT...</div>';
       }
       try {
-        const res = await fetch('/data/bjt-choukai.json?v=1');
+        const res = await fetch('/data/bjt-choukai.json?v=2');
         if (!res.ok) throw new Error('HTTP ' + res.status);
         this.choukaiData = await res.json();
         return true;
@@ -1602,6 +1603,14 @@
 
     // ==================== TAB 5: BJT CHOUKAI & CHOUDOKKAI ====================
 
+    setChoukaiSource(src) {
+      this.choukaiSource = src;
+      document.querySelectorAll('#bjt-choukai-source-pills .it-pill-btn').forEach(b => {
+        b.classList.toggle('active', b.dataset.csrc === String(src));
+      });
+      this.renderChoukaiHome();
+    }
+
     setChoukaiPart(part) {
       this.choukaiPart = part;
       document.querySelectorAll('#bjt-choukai-part-pills .it-pill-btn').forEach(b => {
@@ -1612,11 +1621,14 @@
 
     getFilteredChoukai(sectionOverride) {
       const allQ = (this.choukaiData && this.choukaiData.questions) || [];
+      const srcPool = this.choukaiSource === 'all'
+        ? allQ
+        : allQ.filter(q => (q.source || 'mcbooks') === this.choukaiSource);
       if (sectionOverride) {
-        return allQ.filter(q => q.section === sectionOverride);
+        return srcPool.filter(q => q.section === sectionOverride);
       }
-      if (this.choukaiPart === 'all') return allQ;
-      return allQ.filter(q => String(q.part) === String(this.choukaiPart));
+      if (this.choukaiPart === 'all') return srcPool;
+      return srcPool.filter(q => String(q.part) === String(this.choukaiPart));
     }
 
     renderChoukaiHome() {
@@ -1627,9 +1639,36 @@
       if (!body) return;
 
       const allQ = this.choukaiData.questions || [];
+      const sourcePool = this.choukaiSource === 'all'
+        ? allQ
+        : allQ.filter(q => (q.source || 'mcbooks') === this.choukaiSource);
       const filtered = this.getFilteredChoukai();
       const prog = this.getProgress();
-      const cnt = sec => allQ.filter(q => q.section === sec).length;
+      const cnt = sec => sourcePool.filter(q => q.section === sec).length;
+
+      const mcCount = allQ.filter(q => (q.source || 'mcbooks') === 'mcbooks').length;
+      const rbCount = allQ.filter(q => q.source === 'redbook').length;
+      const srcLabels = {
+        all: `Tất cả đề (${allQ.length})`,
+        mcbooks: `Đề 1: MCBooks (${mcCount})`,
+        redbook: `Đề 2: Quyển đỏ (${rbCount})`
+      };
+      document.querySelectorAll('#bjt-choukai-source-pills .it-pill-btn').forEach(b => {
+        const key = b.dataset.csrc;
+        if (srcLabels[key]) b.textContent = srcLabels[key];
+      });
+
+      const p1Count = sourcePool.filter(q => String(q.part) === '1').length;
+      const p2Count = sourcePool.filter(q => String(q.part) === '2').length;
+      const partLabels = {
+        all: `Tất cả (${sourcePool.length})`,
+        '1': `第1部 · 聴解 (${p1Count})`,
+        '2': `第2部 · 聴読解 (${p2Count})`
+      };
+      document.querySelectorAll('#bjt-choukai-part-pills .it-pill-btn').forEach(b => {
+        const key = b.dataset.cpart;
+        if (partLabels[key]) b.textContent = partLabels[key];
+      });
 
       const sectionCards = [
         {
@@ -1669,7 +1708,7 @@
           <span class="bjt-manga-ribbon" aria-hidden="true">聴解演習</span>
           <div>
             <div class="it-hero-title">Kho Nghe hiểu & Nghe đọc hiểu BJT — 聴解・聴読解</div>
-            <div class="it-hero-sub">65 câu chuẩn đề thi thật (Đề 1: MCBooks) kèm hình ảnh/biểu đồ sắc nét, Script & Giải thích tiếng Việt.</div>
+            <div class="it-hero-sub">${allQ.length} câu chuẩn đề thi thật (Đề 1: MCBooks · Đề 2: Quyển đỏ) kèm hình ảnh/biểu đồ sắc nét, Script & Giải thích tiếng Việt.</div>
             <div class="it-progress-pill">Đã làm đúng ${prog.solvedChoukai.length}/${allQ.length} câu · Đang lọc: ${filtered.length} câu${prog.wrongChoukai.length > 0 ? ` · ${prog.wrongChoukai.length} câu hay sai` : ''}</div>
           </div>
           <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
