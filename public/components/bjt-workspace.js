@@ -1330,6 +1330,10 @@
       document.querySelectorAll('#bjt-dokkai-source-pills .it-pill-btn').forEach(b => {
         b.classList.toggle('active', b.dataset.dsrc === src);
       });
+      this.dokkaiSection = 'all';
+      document.querySelectorAll('#bjt-dokkai-pills .it-pill-btn').forEach(b => {
+        b.classList.toggle('active', b.dataset.dsec === 'all');
+      });
       this.renderDokkaiHome();
     }
 
@@ -1607,6 +1611,10 @@
       this.choukaiSource = src;
       document.querySelectorAll('#bjt-choukai-source-pills .it-pill-btn').forEach(b => {
         b.classList.toggle('active', b.dataset.csrc === String(src));
+      });
+      this.choukaiPart = 'all';
+      document.querySelectorAll('#bjt-choukai-part-pills .it-pill-btn').forEach(b => {
+        b.classList.toggle('active', b.dataset.cpart === 'all');
       });
       this.renderChoukaiHome();
     }
