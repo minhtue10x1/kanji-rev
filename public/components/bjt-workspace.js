@@ -148,6 +148,7 @@
     }
 
     async navigateSubView(subView) {
+      const navId = (this._navSeq = (this._navSeq || 0) + 1);
       this.subView = subView;
       this._stopTimer();
       this._stopAudio();
@@ -174,13 +175,14 @@
       if (subView === 'choukai') {
         document.getElementById('bjt-choukai-panel').style.display = 'block';
         const okC = await this.ensureChoukaiLoaded();
+        if (this._navSeq !== navId || this.subView !== subView) return;
         if (okC) this.renderChoukaiHome();
         if (global.BJTManga) global.BJTManga.initKeyboard();
         return;
       }
 
       const ok = await this.ensureDataLoaded();
-      if (!ok) return;
+      if (!ok || this._navSeq !== navId || this.subView !== subView) return;
 
       if (subView === 'keigo') {
         document.getElementById('bjt-keigo-panel').style.display = 'block';

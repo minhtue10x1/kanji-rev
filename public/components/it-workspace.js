@@ -45,7 +45,7 @@
         const saved = localStorage.getItem('kanji_active_workspace');
         if (saved === 'it' || saved === 'kanji' || saved === 'bjt') initial = saved;
       }
-      this.switchTo(initial, { animate: false, updateHash: false });
+      this.switchTo(initial, { animate: false, updateHash: false, skipSubView: true });
       if (initial === 'it') {
         if (hash === '#it/dict') this.app.itWorkspace.navigateSubView('dict');
         else if (hash === '#it/practice') this.app.itWorkspace.navigateSubView('practice');
@@ -80,7 +80,7 @@
     }
 
     switchTo(workspace, opts = {}) {
-      const { animate = true, updateHash = true } = opts;
+      const { animate = true, updateHash = true, skipSubView = false } = opts;
       if (workspace !== 'kanji' && workspace !== 'it' && workspace !== 'bjt') return;
       const changed = this.current !== workspace;
       this.current = workspace;
@@ -144,10 +144,10 @@
 
       if (workspace === 'it') {
         this.app.navigate('it');
-        this.app.itWorkspace.navigateSubView('units');
+        if (!skipSubView) this.app.itWorkspace.navigateSubView('units');
       } else if (workspace === 'bjt') {
         this.app.navigate('bjt');
-        this.app.bjtWorkspace.navigateSubView('keigo');
+        if (!skipSubView) this.app.bjtWorkspace.navigateSubView('keigo');
       } else {
         this.app.navigate('home');
       }
