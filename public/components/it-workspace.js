@@ -54,6 +54,7 @@
         if (hash === '#bjt/vocab') this.app.bjtWorkspace.navigateSubView('vocab');
         else if (hash === '#bjt/email') this.app.bjtWorkspace.navigateSubView('email');
         else if (hash === '#bjt/dokkai') this.app.bjtWorkspace.navigateSubView('dokkai');
+        else if (hash === '#bjt/choukai') this.app.bjtWorkspace.navigateSubView('choukai');
         else this.app.bjtWorkspace.navigateSubView('keigo');
       }
     }

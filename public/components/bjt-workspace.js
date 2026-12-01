@@ -30,7 +30,8 @@
     constructor(app) {
       this.app = app;
       this.data = null;
-      this.subView = 'keigo'; // 'keigo' | 'vocab' | 'email' | 'dokkai'
+      this.choukaiData = null;
+      this.subView = 'keigo'; // 'keigo' | 'vocab' | 'email' | 'dokkai' | 'choukai'
       this.keigoMode = 'table'; // 'table' | 'situations' | 'flashcard' | 'roleplay'
       this.keigoRoleplay = null;
       this.vocabCategory = 'all';
@@ -40,6 +41,9 @@
       this.dokkaiSection = 'all';
       this.dokkaiSource = 'all';
       this.dokkaiRun = null;
+      this.choukaiPart = 'all';
+      this.choukaiRun = null;
+      this._audioEl = null;
       this.keigoFlash = null;
       this._timerInterval = null;
     }
@@ -51,15 +55,17 @@
           const p = JSON.parse(raw);
           return {
             solvedDokkai: Array.isArray(p.solvedDokkai) ? p.solvedDokkai : [],
+            solvedChoukai: Array.isArray(p.solvedChoukai) ? p.solvedChoukai : [],
             masteredKeigo: Array.isArray(p.masteredKeigo) ? p.masteredKeigo : [],
             masteredVocab: Array.isArray(p.masteredVocab) ? p.masteredVocab : [],
             wrongDokkai: Array.isArray(p.wrongDokkai) ? p.wrongDokkai : [],
+            wrongChoukai: Array.isArray(p.wrongChoukai) ? p.wrongChoukai : [],
             wrongVocab: Array.isArray(p.wrongVocab) ? p.wrongVocab : [],
             wrongKeigo: Array.isArray(p.wrongKeigo) ? p.wrongKeigo : []
           };
         }
       } catch (e) {}
-      return { solvedDokkai: [], masteredKeigo: [], masteredVocab: [], wrongDokkai: [], wrongVocab: [], wrongKeigo: [] };
+      return { solvedDokkai: [], solvedChoukai: [], masteredKeigo: [], masteredVocab: [], wrongDokkai: [], wrongChoukai: [], wrongVocab: [], wrongKeigo: [] };
     }
 
     saveProgress(prog) {
@@ -104,6 +110,25 @@
       }
     }
 
+    async ensureChoukaiLoaded() {
+      if (this.choukaiData) return true;
+      const target = document.getElementById('bjt-choukai-body');
+      if (target) {
+        target.innerHTML = '<div style="color:var(--text-muted); padding:2rem; text-align:center;">Đang tải dữ liệu Nghe hiểu BJT...</div>';
+      }
+      try {
+        const res = await fetch('/data/bjt-choukai.json?v=1');
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        this.choukaiData = await res.json();
+        return true;
+      } catch (e) {
+        if (target) {
+          target.innerHTML = '<div style="color:var(--danger); padding:2rem; text-align:center;">Không thể tải dữ liệu Nghe hiểu BJT. Vui lòng thử lại.</div>';
+        }
+        return false;
+      }
+    }
+
     _stopTimer() {
       if (this._timerInterval) {
         clearInterval(this._timerInterval);
@@ -111,9 +136,20 @@
       }
     }
 
+    _stopAudio() {
+      if (this._audioEl) {
+        try {
+          this._audioEl.pause();
+          this._audioEl.src = '';
+        } catch (e) {}
+        this._audioEl = null;
+      }
+    }
+
     async navigateSubView(subView) {
       this.subView = subView;
       this._stopTimer();
+      this._stopAudio();
       this.vocabStudy = null;
       this.emailSkim = null;
       if (this.app.currentView !== 'bjt') {
@@ -124,15 +160,23 @@
         btn.classList.toggle('active', btn.dataset.bjtsub === subView);
       });
 
-      const hashMap = { keigo: '#bjt', vocab: '#bjt/vocab', email: '#bjt/email', dokkai: '#bjt/dokkai' };
+      const hashMap = { keigo: '#bjt', vocab: '#bjt/vocab', email: '#bjt/email', dokkai: '#bjt/dokkai', choukai: '#bjt/choukai' };
       if (hashMap[subView] && window.location.hash !== hashMap[subView]) {
         history.replaceState(null, '', hashMap[subView]);
       }
 
-      ['bjt-keigo-panel', 'bjt-vocab-panel', 'bjt-email-panel', 'bjt-dokkai-panel'].forEach(id => {
+      ['bjt-keigo-panel', 'bjt-vocab-panel', 'bjt-email-panel', 'bjt-dokkai-panel', 'bjt-choukai-panel'].forEach(id => {
         const el = document.getElementById(id);
         if (el) el.style.display = 'none';
       });
+
+      if (subView === 'choukai') {
+        document.getElementById('bjt-choukai-panel').style.display = 'block';
+        const okC = await this.ensureChoukaiLoaded();
+        if (okC) this.renderChoukaiHome();
+        if (global.BJTManga) global.BJTManga.initKeyboard();
+        return;
+      }
 
       const ok = await this.ensureDataLoaded();
       if (!ok) return;
@@ -1554,6 +1598,364 @@
       if (!this.dokkaiRun) return;
       this.dokkaiRun.index++;
       this.renderDokkaiStep();
+    }
+
+    // ==================== TAB 5: BJT CHOUKAI & CHOUDOKKAI ====================
+
+    setChoukaiPart(part) {
+      this.choukaiPart = part;
+      document.querySelectorAll('#bjt-choukai-part-pills .it-pill-btn').forEach(b => {
+        b.classList.toggle('active', b.dataset.cpart === String(part));
+      });
+      this.renderChoukaiHome();
+    }
+
+    getFilteredChoukai(sectionOverride) {
+      const allQ = (this.choukaiData && this.choukaiData.questions) || [];
+      if (sectionOverride) {
+        return allQ.filter(q => q.section === sectionOverride);
+      }
+      if (this.choukaiPart === 'all') return allQ;
+      return allQ.filter(q => String(q.part) === String(this.choukaiPart));
+    }
+
+    renderChoukaiHome() {
+      this._stopAudio();
+      this.choukaiRun = null;
+      if (!this.choukaiData) return;
+      const body = document.getElementById('bjt-choukai-body');
+      if (!body) return;
+
+      const allQ = this.choukaiData.questions || [];
+      const filtered = this.getFilteredChoukai();
+      const prog = this.getProgress();
+      const cnt = sec => allQ.filter(q => q.section === sec).length;
+
+      body.innerHTML = `
+        <div class="it-hero" style="margin-bottom:1rem;">
+          <span class="bjt-manga-ribbon" aria-hidden="true">聴解演習</span>
+          <div>
+            <div class="it-hero-title">Kho Nghe hiểu & Nghe đọc hiểu BJT — 聴解・聴読解</div>
+            <div class="it-hero-sub">65 câu chuẩn đề thi thật (Đề 1: MCBooks) kèm hình ảnh/biểu đồ sắc nét, Script & Giải thích tiếng Việt.</div>
+            <div class="it-progress-pill">Đã làm đúng ${prog.solvedChoukai.length}/${allQ.length} câu · Đang lọc: ${filtered.length} câu${prog.wrongChoukai.length > 0 ? ` · ${prog.wrongChoukai.length} câu hay sai` : ''}</div>
+          </div>
+          <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
+            <button class="btn btn-primary" onclick="app.bjtWorkspace.startChoukai(false, 15)">Luyện nghe 15 câu</button>
+            <button class="btn" onclick="app.bjtWorkspace.startChoukai(false, null)">Làm hết (${filtered.length} câu)</button>
+            <button class="btn" onclick="app.bjtWorkspace.startChoukai(true, null)" style="border-color:var(--accent); color:var(--accent);">Thi thật CBT (1 lượt nghe)</button>
+            ${prog.wrongChoukai.length > 0 ? `<button class="btn" onclick="app.bjtWorkspace.startChoukai(false, null, true)" style="border-color:var(--danger); color:var(--danger);">Ôn ${prog.wrongChoukai.length} câu hay sai</button>` : ''}
+          </div>
+        </div>
+
+        <div class="it-practice-hub-grid">
+          <div class="it-practice-mode-card bjt-stagger" style="--i:0;" onclick="app.bjtWorkspace.startChoukai(false, null, false, 'p1_s1')">
+            <div style="font-weight:700; color:var(--text);">第1部 Sec.1 · 描写問題 (${cnt('p1_s1')} câu)</div>
+            <div style="font-size:0.82rem; color:var(--text-muted); margin-top:0.25rem;">Nhìn ảnh/tranh và nghe 4 mô tả 1–4 để chọn tình huống công sở khớp nhất.</div>
+          </div>
+          <div class="it-practice-mode-card bjt-stagger" style="--i:1;" onclick="app.bjtWorkspace.startChoukai(false, null, false, 'p1_s2')">
+            <div style="font-weight:700; color:var(--text);">第1部 Sec.2 · 表現力問題 (${cnt('p1_s2')} câu)</div>
+            <div style="font-size:0.82rem; color:var(--text-muted); margin-top:0.25rem;">Nghe bối cảnh và chọn câu nói đúng kính ngữ, đúng vai vế ウチ・ソト.</div>
+          </div>
+          <div class="it-practice-mode-card bjt-stagger" style="--i:2;" onclick="app.bjtWorkspace.startChoukai(false, null, false, 'p1_s3')">
+            <div style="font-weight:700; color:var(--text);">第1部 Sec.3 · 聴解問題 (${cnt('p1_s3')} câu)</div>
+            <div style="font-size:0.82rem; color:var(--text-muted); margin-top:0.25rem;">Nghe hội thoại dài nơi công sở và nắm chính xác yêu cầu/hành động tiếp theo.</div>
+          </div>
+          <div class="it-practice-mode-card bjt-stagger" style="--i:3;" onclick="app.bjtWorkspace.startChoukai(false, null, false, 'p2_s1')">
+            <div style="font-weight:700; color:var(--text);">第2部 Sec.1 · 描写・資料 (${cnt('p2_s1')} câu)</div>
+            <div style="font-size:0.82rem; color:var(--text-muted); margin-top:0.25rem;">Kết hợp nghe và đọc bảng số liệu, quảng cáo, tin nhắn, mẫu văn bản.</div>
+          </div>
+          <div class="it-practice-mode-card bjt-stagger" style="--i:4;" onclick="app.bjtWorkspace.startChoukai(false, null, false, 'p2_s2')">
+            <div style="font-weight:700; color:var(--text);">第2部 Sec.2 · 聴読解問題 (${cnt('p2_s2')} câu)</div>
+            <div style="font-size:0.82rem; color:var(--text-muted); margin-top:0.25rem;">Đối chiếu nhanh hội thoại với 4 biểu đồ / memo / fax ① ② ③ ④.</div>
+          </div>
+        </div>
+      `;
+    }
+
+    startChoukai(examMode = false, limit = null, mistakesOnly = false, sectionFilter = null) {
+      if (!this.choukaiData || !this.choukaiData.questions) return;
+      const prog = this.getProgress();
+      let pool = mistakesOnly
+        ? this.choukaiData.questions.filter(q => prog.wrongChoukai.includes(q.id))
+        : this.getFilteredChoukai(sectionFilter);
+
+      if (pool.length === 0) {
+        this.app.showToast(mistakesOnly ? 'Không còn câu Nghe hay sai nào!' : 'Không có câu hỏi trong mục này.');
+        return;
+      }
+
+      if (limit && limit < pool.length) {
+        const unsolved = pool.filter(q => !prog.solvedChoukai.includes(q.id)).sort(() => Math.random() - 0.5);
+        const solved = pool.filter(q => prog.solvedChoukai.includes(q.id)).sort(() => Math.random() - 0.5);
+        pool = [...unsolved, ...solved].slice(0, limit);
+      } else if (mistakesOnly) {
+        pool = [...pool].sort(() => Math.random() - 0.5);
+      }
+
+      this._stopAudio();
+      this.choukaiRun = {
+        queue: pool,
+        index: 0,
+        correct: 0,
+        combo: 0,
+        answered: false,
+        examMode: !!examMode,
+        audioFinished: false,
+        playbackRate: 1.0
+      };
+      this.renderChoukaiStep();
+    }
+
+    _attachChoukaiAudio(url) {
+      this._stopAudio();
+      const audio = new Audio(url);
+      audio.preload = 'auto';
+      audio.playbackRate = (this.choukaiRun && this.choukaiRun.playbackRate) || 1.0;
+      this._audioEl = audio;
+
+      const updateUI = () => {
+        const seek = document.getElementById('bjt-audio-seek');
+        const timeEl = document.getElementById('bjt-audio-time');
+        const playBtn = document.getElementById('bjt-audio-play');
+        const cur = audio.currentTime || 0;
+        const dur = Number.isFinite(audio.duration) ? audio.duration : 0;
+        if (seek && dur > 0) {
+          seek.value = String(Math.round((cur / dur) * 1000));
+        }
+        if (timeEl) {
+          timeEl.textContent = `${this._fmtTime(Math.floor(cur))} / ${this._fmtTime(Math.floor(dur))}`;
+        }
+        if (playBtn) {
+          const st = this.choukaiRun;
+          const locked = st && st.examMode && !st.answered && st.audioFinished;
+          playBtn.disabled = !!locked;
+          playBtn.textContent = locked ? 'Đã hết lượt nghe' : (audio.paused ? '▶ Nghe Audio' : '⏸ Tạm dừng');
+        }
+      };
+
+      audio.addEventListener('loadedmetadata', updateUI);
+      audio.addEventListener('timeupdate', updateUI);
+      audio.addEventListener('play', updateUI);
+      audio.addEventListener('pause', updateUI);
+      audio.addEventListener('ended', () => {
+        if (this.choukaiRun) {
+          this.choukaiRun.audioFinished = true;
+        }
+        updateUI();
+      });
+    }
+
+    toggleChoukaiAudio() {
+      const audio = this._audioEl;
+      const st = this.choukaiRun;
+      if (!audio || !st) return;
+      if (st.examMode && !st.answered && st.audioFinished) {
+        this.app.showToast('Chế độ Thi thật CBT chỉ cho phép nghe 1 lượt trước khi trả lời!');
+        return;
+      }
+      if (audio.paused) {
+        audio.play().catch(() => {});
+      } else {
+        if (st.examMode && !st.answered) {
+          this.app.showToast('Trong chế độ Thi thật CBT, không nên dừng giữa chừng.');
+        }
+        audio.pause();
+      }
+    }
+
+    jumpChoukaiAudio(deltaSec) {
+      const audio = this._audioEl;
+      const st = this.choukaiRun;
+      if (!audio || !st) return;
+      if (st.examMode && !st.answered) return;
+      const dur = Number.isFinite(audio.duration) ? audio.duration : 0;
+      audio.currentTime = Math.max(0, Math.min(dur || 999, (audio.currentTime || 0) + deltaSec));
+    }
+
+    seekChoukaiAudio(val) {
+      const audio = this._audioEl;
+      const st = this.choukaiRun;
+      if (!audio || !st || (st.examMode && !st.answered)) return;
+      if (Number.isFinite(audio.duration) && audio.duration > 0) {
+        audio.currentTime = (Number(val) / 1000) * audio.duration;
+      }
+    }
+
+    cycleChoukaiSpeed() {
+      const st = this.choukaiRun;
+      if (!st || (st.examMode && !st.answered)) return;
+      const speeds = [0.85, 1.0, 1.25];
+      const next = speeds[(speeds.indexOf(st.playbackRate) + 1) % speeds.length];
+      st.playbackRate = next;
+      if (this._audioEl) this._audioEl.playbackRate = next;
+      const btn = document.getElementById('bjt-audio-speed');
+      if (btn) btn.textContent = `${next}x`;
+    }
+
+    openImageZoom(src) {
+      const overlay = document.createElement('div');
+      overlay.className = 'bjt-img-zoom-overlay';
+      overlay.innerHTML = `<img src="${escapeHtml(src)}" alt="Phóng to hình BJT">`;
+      overlay.onclick = () => overlay.remove();
+      document.body.appendChild(overlay);
+    }
+
+    renderChoukaiStep() {
+      const st = this.choukaiRun;
+      const body = document.getElementById('bjt-choukai-body');
+      if (!st || !body) return;
+
+      if (st.index >= st.queue.length) {
+        this._stopAudio();
+        const pct = Math.round((st.correct / st.queue.length) * 100);
+        body.innerHTML = `
+          <div style="background:var(--surface); border:2px solid var(--manga-ink); border-radius:10px; box-shadow:5px 5px 0 var(--manga-shadow); padding:2rem 1.5rem; text-align:center; max-width:540px; margin:0 auto;">
+            <div style="font-size:1.3rem; font-weight:700; color:var(--text); margin-bottom:0.4rem;">Hoàn thành bài Nghe hiểu BJT!</div>
+            <div style="font-size:1rem; color:var(--text-muted); margin-bottom:1.25rem;">
+              Đúng <strong>${st.correct} / ${st.queue.length}</strong> câu (<strong>${pct}%</strong>)
+            </div>
+            <button class="btn btn-primary" onclick="app.bjtWorkspace.renderChoukaiHome()">Quay lại chọn phần nghe →</button>
+          </div>
+        `;
+        return;
+      }
+
+      const q = st.queue[st.index];
+      st.answered = false;
+      st.audioFinished = false;
+      const pct = Math.round((st.index / st.queue.length) * 100);
+
+      body.innerHTML = `
+        <div style="max-width:780px; margin:0 auto;">
+          <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.75rem;">
+            <button class="btn btn-sm" onclick="app.bjtWorkspace.renderChoukaiHome()">← Thoát bài</button>
+            <div style="display:flex; align-items:center; gap:0.6rem;">
+              <span class="it-badge" style="background:var(--accent-soft); color:var(--accent); font-weight:700;">${st.examMode ? 'Thi thật CBT (1 lượt)' : 'Chế độ Luyện nghe'}</span>
+              <span style="font-family:var(--font-mono); font-size:0.84rem; font-weight:700; color:var(--text-muted);">Câu ${st.index + 1} / ${st.queue.length}</span>
+            </div>
+          </div>
+
+          <div class="progress-bar" style="margin-bottom:1rem;">
+            <div class="progress-fill" style="width:${pct}%;"></div>
+          </div>
+
+          <div class="bjt-dokkai-card" id="bjt-choukai-card">
+            <div style="font-size:0.76rem; font-weight:700; color:var(--accent); margin-bottom:0.65rem;">${escapeHtml(q.sourceLabel || 'Đề 1: MCBooks')} · ${escapeHtml(q.sectionLabel || 'BJT 聴解')} · Câu ${q.number}</div>
+
+            <div class="bjt-audio-player">
+              <div class="bjt-audio-row">
+                <button class="btn btn-sm btn-primary" id="bjt-audio-play" onclick="app.bjtWorkspace.toggleChoukaiAudio()">▶ Nghe Audio</button>
+                <input type="range" class="bjt-audio-seek" id="bjt-audio-seek" min="0" max="1000" value="0" ${st.examMode ? 'disabled' : ''} oninput="app.bjtWorkspace.seekChoukaiAudio(this.value)">
+                <span class="bjt-audio-time" id="bjt-audio-time">00:00 / 00:00</span>
+              </div>
+              <div class="bjt-audio-row" id="bjt-audio-practice-controls" style="margin-top:0.5rem; ${st.examMode ? 'display:none;' : ''}">
+                <button class="btn btn-sm" onclick="app.bjtWorkspace.jumpChoukaiAudio(-5)">-5s</button>
+                <button class="btn btn-sm" onclick="app.bjtWorkspace.jumpChoukaiAudio(5)">+5s</button>
+                <button class="btn btn-sm" id="bjt-audio-speed" onclick="app.bjtWorkspace.cycleChoukaiSpeed()">${st.playbackRate}x</button>
+              </div>
+            </div>
+
+            ${q.imageUrl ? `
+              <div class="bjt-choukai-visual" onclick="app.bjtWorkspace.openImageZoom('${escapeHtml(q.imageUrl)}')">
+                <img src="${escapeHtml(q.imageUrl)}" loading="eager" alt="BJT Câu ${q.number}">
+                <div class="bjt-zoom-hint">Bấm vào hình để phóng to</div>
+              </div>
+            ` : ''}
+
+            <div class="it-ja-line" style="font-weight:700; margin-bottom:0.85rem;">${escapeHtml(q.questionJa || '音声を聴いて、正しい答えを1つ選んでください。')}</div>
+
+            <div>
+              ${(q.options || ['1', '2', '3', '4']).map((opt, oIdx) => {
+                const label = opt === String(oIdx + 1) ? `選択肢 ${opt}` : opt;
+                return `
+                  <button class="it-practice-opt" id="bjt-copt-${oIdx}" onclick="app.bjtWorkspace.selectChoukaiOption(${oIdx})">
+                    <span class="bjt-keycap">${oIdx + 1}</span>
+                    <span>${escapeHtml(label)}</span>
+                  </button>
+                `;
+              }).join('')}
+            </div>
+
+            <div id="bjt-cfb" style="display:none; margin-top:0.95rem; padding:0.95rem 1rem; border-radius:8px; background:var(--surface-elevated); border:2px solid var(--manga-ink);">
+              <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.5rem;">
+                <span id="bjt-cfb-title" style="font-weight:700;"></span>
+                <button class="btn btn-sm btn-primary" onclick="app.bjtWorkspace.nextChoukaiStep()">Câu tiếp theo →</button>
+              </div>
+              <div style="font-size:0.86rem; color:var(--text); line-height:1.6;">${escapeHtml(q.explanationVi || '')}</div>
+              ${q.scriptJa ? `
+                <div style="margin-top:0.65rem;">
+                  <div style="font-size:0.76rem; font-weight:700; color:var(--accent);">スクリプト (Nội dung băng nghe)</div>
+                  <div class="bjt-script-box">${escapeHtml(q.scriptJa)}</div>
+                </div>
+              ` : ''}
+            </div>
+          </div>
+        </div>
+      `;
+
+      this._attachChoukaiAudio(q.audioUrl);
+    }
+
+    selectChoukaiOption(oIdx) {
+      const st = this.choukaiRun;
+      if (!st || st.answered) return;
+      st.answered = true;
+      const q = st.queue[st.index];
+      const isCorrect = oIdx === q.answerIndex;
+      if (isCorrect) {
+        st.correct++;
+        st.combo = (st.combo || 0) + 1;
+        const prog = this.getProgress();
+        if (!prog.solvedChoukai.includes(q.id)) {
+          prog.solvedChoukai.push(q.id);
+          this.saveProgress(prog);
+        }
+      } else {
+        st.combo = 0;
+      }
+      this._recordMistake('wrongChoukai', q.id, isCorrect);
+
+      const opts = q.options || ['1', '2', '3', '4'];
+      opts.forEach((_, idx) => {
+        const btn = document.getElementById(`bjt-copt-${idx}`);
+        if (!btn) return;
+        if (idx === q.answerIndex) btn.classList.add('correct');
+        else if (idx === oIdx && !isCorrect) btn.classList.add('incorrect');
+        btn.disabled = true;
+      });
+
+      // Unlock replay/seek/speed controls after answering even in CBT mode!
+      const seek = document.getElementById('bjt-audio-seek');
+      if (seek) seek.disabled = false;
+      const pCtrl = document.getElementById('bjt-audio-practice-controls');
+      if (pCtrl) pCtrl.style.display = 'flex';
+      const playBtn = document.getElementById('bjt-audio-play');
+      if (playBtn && this._audioEl) {
+        playBtn.disabled = false;
+        playBtn.textContent = this._audioEl.paused ? '▶ Nghe lại' : '⏸ Tạm dừng';
+      }
+
+      if (global.BJTManga) {
+        global.BJTManga.spawnSFX(document.getElementById(`bjt-copt-${oIdx}`), isCorrect, st.combo);
+        if (isCorrect && st.combo >= 2) {
+          global.BJTManga.flashSpeedlines(document.getElementById('bjt-choukai-card'));
+        }
+      }
+
+      const fb = document.getElementById('bjt-cfb');
+      const title = document.getElementById('bjt-cfb-title');
+      if (title) {
+        title.textContent = isCorrect ? '✓ Chính xác!' : `✗ Chưa chính xác (Đáp án đúng: ${q.answerIndex + 1})`;
+        title.style.color = isCorrect ? 'var(--success)' : 'var(--danger)';
+      }
+      if (fb) fb.style.display = 'block';
+    }
+
+    nextChoukaiStep() {
+      if (!this.choukaiRun) return;
+      this._stopAudio();
+      this.choukaiRun.index++;
+      this.renderChoukaiStep();
     }
   }
 

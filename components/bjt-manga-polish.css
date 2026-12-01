@@ -598,3 +598,104 @@ html[data-workspace="bjt"] .it-practice-opt.incorrect {
     transition-duration: 0.01ms !important;
   }
 }
+
+/* --- 9. BJT CHOUKAI CBT PLAYER & VISUAL SHEET VIEWER --- */
+.bjt-audio-player {
+  background: var(--surface-elevated);
+  border: 2px solid var(--manga-ink);
+  border-radius: 8px;
+  box-shadow: 3px 3px 0 var(--manga-shadow);
+  padding: 0.75rem 0.9rem;
+  margin-bottom: 0.95rem;
+}
+
+.bjt-audio-row {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  flex-wrap: wrap;
+}
+
+.bjt-audio-seek {
+  flex: 1;
+  min-width: 140px;
+  accent-color: var(--accent);
+  cursor: pointer;
+}
+
+.bjt-audio-seek:disabled {
+  cursor: not-allowed;
+  opacity: 0.65;
+}
+
+.bjt-audio-time {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--text);
+  min-width: 82px;
+  text-align: right;
+}
+
+.bjt-choukai-visual {
+  position: relative;
+  background: #FFFFFF;
+  border: 2px solid var(--manga-ink);
+  border-radius: 8px;
+  box-shadow: 3px 3px 0 var(--manga-shadow);
+  padding: 0.5rem;
+  margin-bottom: 0.95rem;
+  text-align: center;
+  cursor: zoom-in;
+}
+
+.bjt-choukai-visual img {
+  max-width: 100%;
+  max-height: 440px;
+  width: auto;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+  border-radius: 4px;
+}
+
+.bjt-zoom-hint {
+  margin-top: 0.35rem;
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: #52525B;
+}
+
+.bjt-img-zoom-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 9000;
+  background: rgba(13, 14, 19, 0.86);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.25rem;
+  cursor: zoom-out;
+}
+
+.bjt-img-zoom-overlay img {
+  max-width: min(96vw, 960px);
+  max-height: 92vh;
+  background: #FFFFFF;
+  border: 2.5px solid #16161A;
+  border-radius: 8px;
+  box-shadow: 8px 8px 0 #040507;
+}
+
+.bjt-script-box {
+  margin-top: 0.65rem;
+  padding: 0.75rem 0.85rem;
+  background: var(--surface);
+  border: 1.5px solid var(--manga-ink);
+  border-radius: 6px;
+  font-family: var(--font-jp);
+  font-size: 0.84rem;
+  line-height: 1.7;
+  color: var(--text);
+  white-space: pre-wrap;
+}

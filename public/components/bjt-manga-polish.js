@@ -91,6 +91,23 @@
         return;
       }
 
+      // 1b. Choukai CBT runner
+      if (bjt.subView === 'choukai' && bjt.choukaiRun) {
+        const st = bjt.choukaiRun;
+        if (st.index >= st.queue.length) return;
+        if (e.code === 'Space') {
+          e.preventDefault();
+          bjt.toggleChoukaiAudio();
+        } else if (!st.answered && ['1', '2', '3', '4'].includes(e.key)) {
+          e.preventDefault();
+          bjt.selectChoukaiOption(Number(e.key) - 1);
+        } else if (st.answered && (e.key === 'Enter' || e.key === 'ArrowRight')) {
+          e.preventDefault();
+          bjt.nextChoukaiStep();
+        }
+        return;
+      }
+
       // 2. Keigo Role-play & Flashcard
       if (bjt.subView === 'keigo') {
         if (bjt.keigoMode === 'roleplay' && bjt.keigoRoleplay) {
