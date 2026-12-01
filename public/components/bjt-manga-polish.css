@@ -700,3 +700,54 @@ html[data-workspace="bjt"] .it-practice-opt.incorrect {
   color: var(--text);
   white-space: pre-wrap;
 }
+
+.bjt-ai-warn-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  padding: 0.14rem 0.5rem;
+  border-radius: 5px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  border: 1.5px solid #B45309;
+  background: #FEF3C7;
+  color: #92400E;
+}
+
+.bjt-ai-warn-badge.is-medium {
+  border-color: #DC2626;
+  background: #FEE2E2;
+  color: #991B1B;
+}
+
+[data-theme="dark"] .bjt-ai-warn-badge {
+  border-color: #F59E0B;
+  background: rgba(180, 83, 9, 0.25);
+  color: #FDE68A;
+}
+
+[data-theme="dark"] .bjt-ai-warn-badge.is-medium {
+  border-color: #F87171;
+  background: rgba(185, 28, 28, 0.28);
+  color: #FECACA;
+}
+
+.bjt-ai-notice-banner {
+  margin-bottom: 1rem;
+  padding: 0.65rem 0.9rem;
+  border-radius: 8px;
+  border: 2px solid #B45309;
+  background: #FFFBEB;
+  color: #78350F;
+  font-size: 0.82rem;
+  font-weight: 600;
+  line-height: 1.5;
+  box-shadow: 2px 2px 0 rgba(180, 83, 9, 0.28);
+}
+
+[data-theme="dark"] .bjt-ai-notice-banner {
+  border-color: #F59E0B;
+  background: rgba(120, 53, 15, 0.3);
+  color: #FDE68A;
+  box-shadow: 2px 2px 0 rgba(245, 158, 11, 0.2);
+}

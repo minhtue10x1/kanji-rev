@@ -118,7 +118,7 @@
         target.innerHTML = '<div style="color:var(--text-muted); padding:2rem; text-align:center;">Đang tải dữ liệu Nghe hiểu BJT...</div>';
       }
       try {
-        const res = await fetch('/data/bjt-choukai.json?v=2');
+        const res = await fetch('/data/bjt-choukai.json?v=3');
         if (!res.ok) throw new Error('HTTP ' + res.status);
         this.choukaiData = await res.json();
         return true;
@@ -1656,10 +1656,12 @@
 
       const mcCount = allQ.filter(q => (q.source || 'mcbooks') === 'mcbooks').length;
       const rbCount = allQ.filter(q => q.source === 'redbook').length;
+      const ybCount = allQ.filter(q => q.source === 'yellowbook').length;
       const srcLabels = {
         all: `Tất cả đề (${allQ.length})`,
         mcbooks: `Đề 1: MCBooks (${mcCount})`,
-        redbook: `Đề 2: Quyển đỏ (${rbCount})`
+        redbook: `Đề 2: Quyển đỏ (${rbCount})`,
+        yellowbook: `Đề 3: Quyển vàng (${ybCount})`
       };
       document.querySelectorAll('#bjt-choukai-source-pills .it-pill-btn').forEach(b => {
         const key = b.dataset.csrc;
@@ -1711,12 +1713,18 @@
         }
       ].filter(c => this.choukaiPart === 'all' || String(this.choukaiPart) === c.part);
 
+      const ybBanner = this.choukaiSource === 'yellowbook' ? `
+        <div class="bjt-ai-notice-banner">
+          Lưu ý: Bộ Đề 3 (Quyển vàng) bị thiếu phần đáp án & script gốc trong file PDF, nên Script & Đáp án do AI nghe băng giải trực tiếp — có rủi ro sai lệch nhỏ ở một số câu khó hoặc bẫy hội thoại BJT.
+        </div>
+      ` : '';
+
       body.innerHTML = `
         <div class="it-hero" style="margin-bottom:1rem;">
           <span class="bjt-manga-ribbon" aria-hidden="true">聴解演習</span>
           <div>
             <div class="it-hero-title">Kho Nghe hiểu & Nghe đọc hiểu BJT — 聴解・聴読解</div>
-            <div class="it-hero-sub">${allQ.length} câu chuẩn đề thi thật (Đề 1: MCBooks · Đề 2: Quyển đỏ) kèm hình ảnh/biểu đồ sắc nét, Script & Giải thích tiếng Việt.</div>
+            <div class="it-hero-sub">${allQ.length} câu chuẩn BJT (Đề 1: MCBooks · Đề 2: Quyển đỏ · Đề 3: Quyển vàng) kèm hình ảnh/biểu đồ sắc nét, Script & Giải thích tiếng Việt.</div>
             <div class="it-progress-pill">Đã làm đúng ${prog.solvedChoukai.length}/${allQ.length} câu · Đang lọc: ${filtered.length} câu${prog.wrongChoukai.length > 0 ? ` · ${prog.wrongChoukai.length} câu hay sai` : ''}</div>
           </div>
           <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
@@ -1726,6 +1734,7 @@
             ${prog.wrongChoukai.length > 0 ? `<button class="btn" onclick="app.bjtWorkspace.startChoukai(false, null, true)" style="border-color:var(--danger); color:var(--danger);">Ôn ${prog.wrongChoukai.length} câu hay sai</button>` : ''}
           </div>
         </div>
+        ${ybBanner}
 
         <div class="it-practice-hub-grid">
           ${sectionCards.map((c, idx) => `
@@ -1890,6 +1899,9 @@
       st.answered = false;
       st.audioFinished = false;
       const pct = Math.round((st.index / st.queue.length) * 100);
+      const aiBadgeHtml = q.aiSolved
+        ? `<span class="bjt-ai-warn-badge ${q.aiConfidence === 'medium' ? 'is-medium' : ''}">${q.aiConfidence === 'medium' ? 'AI giải · Rủi ro sai cao hơn' : 'AI giải · Có thể sai lệch'}</span>`
+        : '';
 
       body.innerHTML = `
         <div style="max-width:780px; margin:0 auto;">
@@ -1906,7 +1918,10 @@
           </div>
 
           <div class="bjt-dokkai-card" id="bjt-choukai-card">
-            <div style="font-size:0.76rem; font-weight:700; color:var(--accent); margin-bottom:0.65rem;">${escapeHtml(q.sourceLabel || 'Đề 1: MCBooks')} · ${escapeHtml(q.sectionLabel || 'BJT 聴解')} · Câu ${q.number}</div>
+            <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.4rem; margin-bottom:0.65rem;">
+              <span style="font-size:0.76rem; font-weight:700; color:var(--accent);">${escapeHtml(q.sourceLabel || 'Đề 1: MCBooks')} · ${escapeHtml(q.sectionLabel || 'BJT 聴解')} · Câu ${q.number}</span>
+              ${aiBadgeHtml}
+            </div>
 
             <div class="bjt-audio-player">
               <div class="bjt-audio-row">
@@ -1948,6 +1963,9 @@
                 <button class="btn btn-sm btn-primary" onclick="app.bjtWorkspace.nextChoukaiStep()">Câu tiếp theo →</button>
               </div>
               <div style="font-size:0.86rem; color:var(--text); line-height:1.6;">${escapeHtml(q.explanationVi || '')}</div>
+              ${q.aiSolved ? `
+                <div style="margin-top:0.55rem; font-size:0.78rem; color:#B45309; font-weight:600;">* Lưu ý: Câu này thuộc Quyển vàng (thiếu đáp án gốc trong PDF), Script &amp; Đáp án do AI nghe băng giải${q.aiConfidence === 'medium' ? ' — mức độ tự tin trung bình, có rủi ro sai lệch' : ' — có thể có sai lệch nhỏ'}.</div>
+              ` : ''}
               ${q.scriptJa ? `
                 <div style="margin-top:0.65rem;">
                   <div style="font-size:0.76rem; font-weight:700; color:var(--accent);">スクリプト (Nội dung băng nghe)</div>
