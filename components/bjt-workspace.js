@@ -1631,6 +1631,39 @@
       const prog = this.getProgress();
       const cnt = sec => allQ.filter(q => q.section === sec).length;
 
+      const sectionCards = [
+        {
+          part: '1',
+          sec: 'p1_s1',
+          title: `第1部 Sec.1 · Mô tả tranh/ảnh (描写問題 · ${cnt('p1_s1')} câu)`,
+          desc: 'Nhìn ảnh/tranh và nghe 4 lựa chọn 1–4 đọc hoàn toàn qua audio.'
+        },
+        {
+          part: '1',
+          sec: 'p1_s2',
+          title: `第1部 Sec.2 · Biểu đạt & Kính ngữ (表現力問題 · ${cnt('p1_s2')} câu)`,
+          desc: 'Nghe bối cảnh tình huống và chọn câu phát biểu đúng vai vế ウチ・ソト.'
+        },
+        {
+          part: '1',
+          sec: 'p1_s3',
+          title: `第1部 Sec.3 · Hội thoại công sở (聴解問題 · ${cnt('p1_s3')} câu)`,
+          desc: 'Nghe hội thoại dài nơi công sở và nắm chính xác yêu cầu/hành động tiếp theo.'
+        },
+        {
+          part: '2',
+          sec: 'p2_s1',
+          title: `第2部 Sec.1 · Nghe + Đọc tài liệu ngắn (描写問題 · ${cnt('p2_s1')} câu)`,
+          desc: 'Kết hợp nghe băng và đọc trực tiếp bảng số liệu, quảng cáo, memo in sẵn.'
+        },
+        {
+          part: '2',
+          sec: 'p2_s2',
+          title: `第2部 Sec.2 · Đối chiếu biểu đồ/email (聴読解問題 · ${cnt('p2_s2')} câu)`,
+          desc: 'Nghe hội thoại và đối chiếu nhanh 4 tài liệu / fax / biểu đồ ① ② ③ ④.'
+        }
+      ].filter(c => this.choukaiPart === 'all' || String(this.choukaiPart) === c.part);
+
       body.innerHTML = `
         <div class="it-hero" style="margin-bottom:1rem;">
           <span class="bjt-manga-ribbon" aria-hidden="true">聴解演習</span>
@@ -1648,26 +1681,12 @@
         </div>
 
         <div class="it-practice-hub-grid">
-          <div class="it-practice-mode-card bjt-stagger" style="--i:0;" onclick="app.bjtWorkspace.startChoukai(false, null, false, 'p1_s1')">
-            <div style="font-weight:700; color:var(--text);">第1部 Sec.1 · 描写問題 (${cnt('p1_s1')} câu)</div>
-            <div style="font-size:0.82rem; color:var(--text-muted); margin-top:0.25rem;">Nhìn ảnh/tranh và nghe 4 mô tả 1–4 để chọn tình huống công sở khớp nhất.</div>
-          </div>
-          <div class="it-practice-mode-card bjt-stagger" style="--i:1;" onclick="app.bjtWorkspace.startChoukai(false, null, false, 'p1_s2')">
-            <div style="font-weight:700; color:var(--text);">第1部 Sec.2 · 表現力問題 (${cnt('p1_s2')} câu)</div>
-            <div style="font-size:0.82rem; color:var(--text-muted); margin-top:0.25rem;">Nghe bối cảnh và chọn câu nói đúng kính ngữ, đúng vai vế ウチ・ソト.</div>
-          </div>
-          <div class="it-practice-mode-card bjt-stagger" style="--i:2;" onclick="app.bjtWorkspace.startChoukai(false, null, false, 'p1_s3')">
-            <div style="font-weight:700; color:var(--text);">第1部 Sec.3 · 聴解問題 (${cnt('p1_s3')} câu)</div>
-            <div style="font-size:0.82rem; color:var(--text-muted); margin-top:0.25rem;">Nghe hội thoại dài nơi công sở và nắm chính xác yêu cầu/hành động tiếp theo.</div>
-          </div>
-          <div class="it-practice-mode-card bjt-stagger" style="--i:3;" onclick="app.bjtWorkspace.startChoukai(false, null, false, 'p2_s1')">
-            <div style="font-weight:700; color:var(--text);">第2部 Sec.1 · 描写・資料 (${cnt('p2_s1')} câu)</div>
-            <div style="font-size:0.82rem; color:var(--text-muted); margin-top:0.25rem;">Kết hợp nghe và đọc bảng số liệu, quảng cáo, tin nhắn, mẫu văn bản.</div>
-          </div>
-          <div class="it-practice-mode-card bjt-stagger" style="--i:4;" onclick="app.bjtWorkspace.startChoukai(false, null, false, 'p2_s2')">
-            <div style="font-weight:700; color:var(--text);">第2部 Sec.2 · 聴読解問題 (${cnt('p2_s2')} câu)</div>
-            <div style="font-size:0.82rem; color:var(--text-muted); margin-top:0.25rem;">Đối chiếu nhanh hội thoại với 4 biểu đồ / memo / fax ① ② ③ ④.</div>
-          </div>
+          ${sectionCards.map((c, idx) => `
+            <div class="it-practice-mode-card bjt-stagger" style="--i:${idx};" onclick="app.bjtWorkspace.startChoukai(false, null, false, '${c.sec}')">
+              <div style="font-weight:700; color:var(--text);">${c.title}</div>
+              <div style="font-size:0.82rem; color:var(--text-muted); margin-top:0.25rem;">${c.desc}</div>
+            </div>
+          `).join('')}
         </div>
       `;
     }
