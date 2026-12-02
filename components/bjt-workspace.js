@@ -26,6 +26,33 @@
       : '';
   }
 
+  const BJT_BOOK_META = {
+    mcbooks: {
+      label: 'Đề 1: MCBooks',
+      title: 'BJT ビジネス日本語能力テスト 体験テストと解説 (Bản Việt – Nhật)',
+      sub: 'Kiyokata Kato · Biên dịch: Hồ Phương (MCBooks)',
+      coverUrl: 'https://pkqib94nvoadx4ax.public.blob.vercel-storage.com/bjt/covers/mcbooks.webp'
+    },
+    redbook: {
+      label: 'Đề 2: Quyển đỏ',
+      title: 'BJT ビジネス日本語能力テスト 模試と対策 (Quyển đỏ)',
+      sub: 'JALアカデミー著 · Bộ đề thi thử trọn vẹn có Script & Đáp án gốc',
+      coverUrl: 'https://pkqib94nvoadx4ax.public.blob.vercel-storage.com/bjt/covers/redbook.webp'
+    },
+    yellowbook: {
+      label: 'Đề 3: Quyển vàng',
+      title: 'BJT ビジネス日本語能力テスト 聴解・聴読解 実力養成問題集 (第2版)',
+      sub: 'スリーエーネットワーク · 3A Network (CD1 & CD2)',
+      coverUrl: 'https://pkqib94nvoadx4ax.public.blob.vercel-storage.com/bjt/covers/yellowbook.webp'
+    },
+    jitsuryoku: {
+      label: '実力養成 (Đọc hiểu)',
+      title: 'BJT ビジネス日本語能力テスト 読解 実力養成問題集',
+      sub: 'スリーエーネットワーク · 3A Network (Bộ đề đọc hiểu chuyên sâu)',
+      coverUrl: 'https://pkqib94nvoadx4ax.public.blob.vercel-storage.com/bjt/covers/jitsuryoku.webp'
+    }
+  };
+
   class BJTWorkspace {
     constructor(app) {
       this.app = app;
@@ -1358,6 +1385,27 @@
       });
     }
 
+    _renderBookBanner(sourceKey, count) {
+      const meta = BJT_BOOK_META[sourceKey];
+      if (!meta || !sourceKey || sourceKey === 'all') return '';
+      return `
+        <div class="bjt-book-banner">
+          <img
+            class="bjt-book-cover-thumb"
+            src="${escapeHtml(meta.coverUrl)}"
+            alt="Bìa sách ${escapeHtml(meta.label)}"
+            title="Bấm để phóng to bìa sách"
+            onclick="app.bjtWorkspace.openImageZoom('${escapeHtml(meta.coverUrl)}')"
+          >
+          <div class="bjt-book-meta">
+            <span class="bjt-book-tag">${escapeHtml(meta.label)} · Bấm bìa để phóng to</span>
+            <div class="bjt-book-title">${escapeHtml(meta.title)}</div>
+            <div class="bjt-book-sub">${escapeHtml(meta.sub)} · Đang hiển thị <strong>${count}</strong> câu</div>
+          </div>
+        </div>
+      `;
+    }
+
     renderDokkaiHome() {
       this._stopTimer();
       this.dokkaiRun = null;
@@ -1407,6 +1455,7 @@
             ${prog.wrongDokkai.length > 0 ? `<button class="btn" onclick="app.bjtWorkspace.startDokkaiMistakes()" style="border-color:var(--danger); color:var(--danger);">Ôn ${prog.wrongDokkai.length} câu hay sai</button>` : ''}
           </div>
         </div>
+        ${this._renderBookBanner(this.dokkaiSource, filtered.length)}
 
         <div class="it-practice-hub-grid">
           <div class="it-practice-mode-card" onclick="app.bjtWorkspace.setDokkaiSection('vocab'); app.bjtWorkspace.startDokkai(false, null)">
@@ -1736,6 +1785,7 @@
             ${prog.wrongChoukai.length > 0 ? `<button class="btn" onclick="app.bjtWorkspace.startChoukai(false, null, true)" style="border-color:var(--danger); color:var(--danger);">Ôn ${prog.wrongChoukai.length} câu hay sai</button>` : ''}
           </div>
         </div>
+        ${this._renderBookBanner(this.choukaiSource, filtered.length)}
         ${ybBanner}
 
         <div class="it-practice-hub-grid">
