@@ -61,7 +61,9 @@
       this.subView = 'keigo'; // 'keigo' | 'vocab' | 'email' | 'dokkai' | 'choukai'
       this.keigoMode = 'table'; // 'table' | 'situations' | 'flashcard' | 'roleplay'
       this.keigoRoleplay = null;
+      this.vocabSource = 'all';
       this.vocabCategory = 'all';
+      this.vocabLimit = 60;
       this.vocabStudy = null;
       this.emailCategory = 'all';
       this.emailSkim = null;
@@ -126,7 +128,7 @@
         target.innerHTML = '<div style="color:var(--text-muted); padding:2rem; text-align:center;">Đang tải dữ liệu BJT Prep...</div>';
       }
       try {
-        const res = await fetch('/data/bjt-prep.json?v=3');
+        const res = await fetch('/data/bjt-prep.json?v=4');
         if (!res.ok) throw new Error('HTTP ' + res.status);
         this.data = await res.json();
         return true;
@@ -694,8 +696,28 @@
 
     // ==================== TAB 4: BUSINESS VOCAB & PHRASES ====================
 
+    setVocabSource(src) {
+      this.vocabSource = src;
+      this.vocabLimit = 60;
+      this.vocabStudy = null;
+      document.querySelectorAll('#bjt-vocab-source-pills .it-pill-btn').forEach(b => {
+        b.classList.toggle('active', b.dataset.vsrc === src);
+      });
+      this.vocabCategory = 'all';
+      document.querySelectorAll('#bjt-vocab-cat-pills .it-pill-btn').forEach(b => {
+        b.classList.toggle('active', b.dataset.vcat === 'all');
+      });
+      this.renderVocab();
+    }
+
+    loadMoreVocab() {
+      this.vocabLimit += 60;
+      this.renderVocab();
+    }
+
     setVocabCategory(cat) {
       this.vocabCategory = cat;
+      this.vocabLimit = 60;
       this.vocabStudy = null;
       document.querySelectorAll('#bjt-vocab-cat-pills .it-pill-btn').forEach(b => {
         b.classList.toggle('active', b.dataset.vcat === cat);
@@ -707,6 +729,9 @@
       const allV = (this.data && this.data.businessVocab) || [];
       const q = ((document.getElementById('bjt-vocab-search') || {}).value || '').trim().toLowerCase();
       return allV.filter(v => {
+        const isComtor = v.sourceGroup === 'comtor';
+        if (this.vocabSource === 'core' && isComtor) return false;
+        if (this.vocabSource === 'comtor' && !isComtor) return false;
         if (this.vocabCategory !== 'all' && v.category !== this.vocabCategory) return false;
         if (q) {
           return `${v.word} ${v.reading || ''} ${v.vi || ''} ${v.source || ''} ${v.exampleJa || ''}`.toLowerCase().includes(q);
@@ -763,6 +788,22 @@
       if (!body) return;
 
       const allV = this.data.businessVocab || [];
+      const coreCnt = allV.filter(v => v.sourceGroup !== 'comtor').length;
+      const comtorCnt = allV.filter(v => v.sourceGroup === 'comtor').length;
+      const srcLabels = {
+        all: `Tất cả (${allV.length})`,
+        core: `Giáo trình (${coreCnt})`,
+        comtor: `Mở rộng Comtor-BrSE (${comtorCnt})`
+      };
+      document.querySelectorAll('#bjt-vocab-source-pills .it-pill-btn').forEach(b => {
+        const key = b.dataset.vsrc;
+        if (srcLabels[key]) b.textContent = srcLabels[key];
+      });
+      const catPills = document.getElementById('bjt-vocab-cat-pills');
+      if (catPills) {
+        catPills.style.display = this.vocabSource === 'comtor' ? 'none' : 'flex';
+      }
+
       const prog = this.getProgress();
       const statsEl = document.getElementById('bjt-vocab-stats');
       if (statsEl) {
@@ -789,10 +830,12 @@
         return;
       }
 
+      const slice = list.slice(0, this.vocabLimit || 60);
+
       body.innerHTML = `
-        <div style="font-size:0.82rem; color:var(--text-muted); margin-bottom:0.65rem;">Hiển thị <strong>${list.length}</strong> / ${allV.length} mục</div>
+        <div style="font-size:0.82rem; color:var(--text-muted); margin-bottom:0.65rem;">Hiển thị <strong>${slice.length}</strong> / ${list.length} mục (tổng ${allV.length})</div>
         <div class="it-vocab-list">
-          ${list.map((v, idx) => {
+          ${slice.map((v, idx) => {
             const isM = prog.masteredVocab.includes(v.id);
             const speakSafe = escapeHtml(v.word).replace(/'/g, "\\'");
             return `
@@ -821,6 +864,11 @@
             `;
           }).join('')}
         </div>
+        ${list.length > slice.length ? `
+          <div style="text-align:center; margin-top:1.1rem;">
+            <button class="btn" onclick="app.bjtWorkspace.loadMoreVocab()">Xem thêm ${Math.min(60, list.length - slice.length)} từ (còn ${list.length - slice.length})</button>
+          </div>
+        ` : ''}
       `;
     }
 

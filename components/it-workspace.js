@@ -39,11 +39,13 @@
         initial = 'it';
       } else if (hash.startsWith('#bjt')) {
         initial = 'bjt';
+      } else if (hash.startsWith('#brse')) {
+        initial = 'brse';
       } else if (hash.startsWith('#kanji')) {
         initial = 'kanji';
       } else {
         const saved = localStorage.getItem('kanji_active_workspace');
-        if (saved === 'it' || saved === 'kanji' || saved === 'bjt') initial = saved;
+        if (saved === 'it' || saved === 'kanji' || saved === 'bjt' || saved === 'brse') initial = saved;
       }
       this.switchTo(initial, { animate: false, updateHash: false, skipSubView: true });
       if (initial === 'it') {
@@ -56,6 +58,10 @@
         else if (hash === '#bjt/dokkai') this.app.bjtWorkspace.navigateSubView('dokkai');
         else if (hash === '#bjt/choukai') this.app.bjtWorkspace.navigateSubView('choukai');
         else this.app.bjtWorkspace.navigateSubView('keigo');
+      } else if (initial === 'brse' && this.app.brseWorkspace) {
+        if (hash === '#brse/dict') this.app.brseWorkspace.navigateSubView('dict');
+        else if (hash === '#brse/phrases') this.app.brseWorkspace.navigateSubView('phrases');
+        else this.app.brseWorkspace.navigateSubView('daily');
       }
     }
 
@@ -81,7 +87,7 @@
 
     switchTo(workspace, opts = {}) {
       const { animate = true, updateHash = true, skipSubView = false } = opts;
-      if (workspace !== 'kanji' && workspace !== 'it' && workspace !== 'bjt') return;
+      if (workspace !== 'kanji' && workspace !== 'it' && workspace !== 'bjt' && workspace !== 'brse') return;
       const changed = this.current !== workspace;
       this.current = workspace;
       this.closeMenu();
@@ -109,10 +115,18 @@
         bjt: {
           icon: 'BJT',
           title: 'BJT Prep',
-          sub: 'Kính ngữ · Từ vựng · Email · Đọc hiểu',
+          sub: 'Kính ngữ · 1.053 từ · Đọc · Nghe',
           docTitle: 'BJT Prep — ビジネス日本語能力テスト',
           toastTitle: 'BJT Business Prep',
-          toastSub: '50 Kính ngữ · 228 Từ vựng · 40 Email · 160 Đọc hiểu'
+          toastSub: '50 Kính ngữ · 1.053 Từ vựng · 160 Đọc · 257 Nghe'
+        },
+        brse: {
+          icon: 'BrSE',
+          title: 'Comtor / BrSE',
+          sub: '287 từ IT · 2.370 On-job · 534 Mẫu câu',
+          docTitle: 'Comtor / BrSE Handbook — IT 実務現場編',
+          toastTitle: 'Comtor / BrSE Handbook',
+          toastSub: '287 từ thực chiến · 2.370 Từ điển · 534 Mẫu câu & Mail'
         }
       }[workspace];
 
@@ -148,6 +162,9 @@
       } else if (workspace === 'bjt') {
         this.app.navigate('bjt');
         if (!skipSubView) this.app.bjtWorkspace.navigateSubView('keigo');
+      } else if (workspace === 'brse') {
+        this.app.navigate('brse');
+        if (!skipSubView && this.app.brseWorkspace) this.app.brseWorkspace.navigateSubView('daily');
       } else {
         this.app.navigate('home');
       }
@@ -186,7 +203,7 @@
       const sub = toast.querySelector('#ws-transition-sub');
       const jpTag = toast.querySelector('#ws-transition-jp-tag');
       const barFill = toast.querySelector('.ws-transition-bar-fill');
-      const jpMap = { kanji: '漢字道場', it: 'IT現場編', bjt: '商務検定' };
+      const jpMap = { kanji: '漢字道場', it: 'IT現場編', bjt: '商務検定', brse: '実務現場編' };
 
       if (icon) {
         icon.className = `ws-badge-icon ${workspace}`;

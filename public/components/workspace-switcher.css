@@ -29,6 +29,18 @@ html[data-workspace="bjt"][data-theme="dark"] {
   --accent-hover: #34D399;
 }
 
+html[data-workspace="brse"] {
+  --accent: #4F46E5;
+  --accent-soft: #EEF2FF;
+  --accent-hover: #4338CA;
+}
+
+html[data-workspace="brse"][data-theme="dark"] {
+  --accent: #818CF8;
+  --accent-soft: #1E1B4B;
+  --accent-hover: #A5B4FC;
+}
+
 /* Smooth color morphing when switching workspaces */
 header, .btn-primary, .nav-btn, .mobile-nav-item, .brand-mark, .progress-fill {
   transition: background-color 0.25s ease, border-color 0.25s ease, color 0.25s ease;
@@ -99,6 +111,15 @@ header, .btn-primary, .nav-btn, .mobile-nav-item, .brand-mark, .progress-fill {
   background: linear-gradient(135deg, #059669 0%, #0D9488 100%);
   color: #FFFFFF;
   box-shadow: 0 2px 8px rgba(5, 150, 105, 0.28);
+}
+
+.ws-badge-icon.brse {
+  font-family: var(--font-ui);
+  font-size: 0.66rem;
+  letter-spacing: -0.02em;
+  background: linear-gradient(135deg, #4F46E5 0%, #7C3AED 100%);
+  color: #FFFFFF;
+  box-shadow: 0 2px 8px rgba(79, 70, 229, 0.28);
 }
 
 .ws-trigger-text {
@@ -388,7 +409,8 @@ header, .btn-primary, .nav-btn, .mobile-nav-item, .brand-mark, .progress-fill {
 
 /* Workspace visibility guards */
 html[data-workspace="it"] .kanji-only,
-html[data-workspace="bjt"] .kanji-only {
+html[data-workspace="bjt"] .kanji-only,
+html[data-workspace="brse"] .kanji-only {
   display: none !important;
 }
 
@@ -397,6 +419,10 @@ html:not([data-workspace="it"]) .it-only {
 }
 
 html:not([data-workspace="bjt"]) .bjt-only {
+  display: none !important;
+}
+
+html:not([data-workspace="brse"]) .brse-only {
   display: none !important;
 }
 
