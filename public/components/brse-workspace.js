@@ -38,6 +38,43 @@
       this.phraseCat = 'all';
       this.phraseLimit = 40;
       this._navSeq = 0;
+      this._bindKeys();
+    }
+
+    _bindKeys() {
+      document.addEventListener('keydown', (e) => {
+        if (document.documentElement.getAttribute('data-workspace') !== 'brse') return;
+        if (this.subView !== 'daily' || !this.dailyStudy) return;
+        const tag = (e.target && e.target.tagName) ? e.target.tagName.toLowerCase() : '';
+        if (tag === 'input' || tag === 'textarea' || (e.target && e.target.isContentEditable)) return;
+
+        const st = this.dailyStudy;
+        if (st.index >= st.queue.length) return;
+
+        if (st.mode === 'quiz') {
+          if (!st.answered && e.key >= '1' && e.key <= '4') {
+            const idx = parseInt(e.key, 10) - 1;
+            if (st.currentOpts && idx < st.currentOpts.length) {
+              e.preventDefault();
+              this._selectDailyQuiz(idx);
+            }
+          } else if (st.answered && e.key === 'Enter') {
+            e.preventDefault();
+            this._nextDailyQuiz();
+          }
+        } else if (st.mode === 'flashcard') {
+          if (e.code === 'Space' || e.key === ' ') {
+            e.preventDefault();
+            this._flipDailyFlashcard();
+          } else if (e.key === 'ArrowLeft') {
+            e.preventDefault();
+            this._markDailyFlashcard(false);
+          } else if (e.key === 'ArrowRight') {
+            e.preventDefault();
+            this._markDailyFlashcard(true);
+          }
+        }
+      });
     }
 
     getProgress() {
@@ -238,6 +275,10 @@
         setPills.innerHTML = pillsHtml;
       }
 
+      const searchWrap = document.getElementById('brse-daily-search-wrap');
+      if (setPills) setPills.style.display = this.dailyStudy ? 'none' : '';
+      if (searchWrap) searchWrap.style.display = this.dailyStudy ? 'none' : '';
+
       if (this.dailyStudy) {
         if (this.dailyStudy.mode === 'flashcard') this._renderDailyFlashcard(body);
         else this._renderDailyQuiz(body);
@@ -344,29 +385,31 @@
       const st = this.dailyStudy;
       if (st.index >= st.queue.length) {
         body.innerHTML = `
-          <div class="brse-card" style="max-width:520px; margin:0 auto; text-align:center; padding:2rem;">
-            <div style="font-size:1.25rem; font-weight:700;">Hoàn thành Flashcard 5 từ IT!</div>
-            <div style="font-size:0.9rem; color:var(--text-muted);">Bạn đã ôn xong ${st.queue.length} thuật ngữ thực chiến.</div>
-            <button class="btn btn-primary" style="align-self:center; margin-top:0.5rem;" onclick="app.brseWorkspace._exitDailyStudy()">Quay lại danh sách →</button>
+          <div class="quiz-question-box" style="max-width:520px; margin:0 auto; text-align:center; padding:2rem;">
+            <div style="font-size:1.25rem; font-weight:800;">Hoàn thành Flashcard 5 từ IT!</div>
+            <div style="font-size:0.92rem; color:var(--text-muted); margin:0.5rem 0 1.1rem;">Bạn đã ôn xong <strong>${st.queue.length}</strong> thuật ngữ thực chiến.</div>
+            <button class="btn btn-primary" onclick="app.brseWorkspace._exitDailyStudy()">Quay lại danh sách →</button>
           </div>
         `;
         return;
       }
 
       const item = st.queue[st.index];
+      const pctProgress = st.queue.length ? Math.round(((st.index + 1) / st.queue.length) * 100) : 0;
       body.innerHTML = `
         <div style="max-width:620px; margin:0 auto;">
-          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.85rem;">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.65rem;">
             <button class="btn btn-sm" onclick="app.brseWorkspace._exitDailyStudy()">← Thoát Flashcard</button>
             <span style="font-family:var(--font-mono); font-size:0.84rem; font-weight:700; color:var(--text-muted);">Thẻ ${st.index + 1} / ${st.queue.length}</span>
           </div>
+          <div class="progress-bar" style="margin-bottom:1.1rem;"><div class="progress-fill" style="width:${pctProgress}%;"></div></div>
           <div class="brse-fc-scene">
             <div class="brse-fc-card ${st.flipped ? 'is-flipped' : ''}" id="brse-fc-card" onclick="app.brseWorkspace._flipDailyFlashcard()">
               <div class="brse-fc-face front">
                 <div class="brse-word-jp" style="font-size:1.85rem;">${escapeHtml(item.word)}</div>
                 ${item.reading ? `<div class="brse-reading" style="font-size:1rem; margin-top:0.3rem;">${escapeHtml(item.reading)}</div>` : ''}
                 ${item.en ? `<span class="brse-en-badge" style="margin-top:0.45rem;">${escapeHtml(item.en)}</span>` : ''}
-                <div style="margin-top:1.1rem; font-size:0.78rem; color:var(--text-muted);">Bấm vào thẻ để lật xem nghĩa &amp; cách dùng</div>
+                <div style="margin-top:1.1rem; font-size:0.78rem; color:var(--text-muted);">Bấm vào thẻ hoặc Space để lật xem nghĩa</div>
               </div>
               <div class="brse-fc-face back" style="gap:0.55rem;">
                 <div class="brse-meaning-vi" style="font-size:1.05rem;">${escapeHtml(item.vi)}</div>
@@ -376,11 +419,12 @@
               </div>
             </div>
           </div>
-          <div style="display:flex; justify-content:center; gap:0.7rem; margin-top:1rem; flex-wrap:wrap;">
+          <div style="display:flex; justify-content:center; gap:0.75rem; margin-top:1rem; flex-wrap:wrap;">
             <button class="btn" onclick="app.brseWorkspace.speakDailyById('${item.id}')">${ICONS.speak} Nghe</button>
-            <button class="btn" style="border-color:var(--danger); color:var(--danger);" onclick="app.brseWorkspace._markDailyFlashcard(false)">Chưa thuộc</button>
-            <button class="btn btn-primary" onclick="app.brseWorkspace._markDailyFlashcard(true)">Đã thuộc →</button>
+            <button class="btn brse-fc-btn-miss" onclick="app.brseWorkspace._markDailyFlashcard(false)">← Chưa nhớ</button>
+            <button class="btn btn-primary brse-fc-btn-know" onclick="app.brseWorkspace._markDailyFlashcard(true)">Đã thuộc 済 →</button>
           </div>
+          <div class="brse-kbd-hint">Phím tắt: <code>Space</code> Lật thẻ · <code>←</code> Chưa nhớ · <code>→</code> Đã thuộc</div>
         </div>
       `;
     }
@@ -390,10 +434,10 @@
       if (st.index >= st.queue.length) {
         const pct = Math.round((st.correct / st.queue.length) * 100);
         body.innerHTML = `
-          <div class="brse-card" style="max-width:520px; margin:0 auto; text-align:center; padding:2rem;">
-            <div style="font-size:1.25rem; font-weight:700;">Hoàn thành Trắc nghiệm IT!</div>
-            <div style="font-size:1rem; color:var(--text-muted);">Đúng <strong>${st.correct} / ${st.queue.length}</strong> câu (<strong>${pct}%</strong>)</div>
-            <button class="btn btn-primary" style="align-self:center; margin-top:0.5rem;" onclick="app.brseWorkspace._exitDailyStudy()">Quay lại danh sách →</button>
+          <div class="quiz-question-box" style="max-width:520px; margin:0 auto; text-align:center; padding:2rem;">
+            <div style="font-size:1.3rem; font-weight:800;">Hoàn thành Trắc nghiệm IT!</div>
+            <div style="font-size:1rem; color:var(--text-muted); margin:0.55rem 0 1.2rem;">Đúng <strong>${st.correct} / ${st.queue.length}</strong> câu (<strong>${pct}%</strong>)</div>
+            <button class="btn btn-primary" onclick="app.brseWorkspace._exitDailyStudy()">Quay lại danh sách →</button>
           </div>
         `;
         return;
@@ -408,36 +452,47 @@
       const opts = [item, ...distractors].sort(() => Math.random() - 0.5);
       st.currentOpts = opts;
       st.answered = false;
+      const pctProgress = st.queue.length ? Math.round(((st.index + 1) / st.queue.length) * 100) : 0;
 
       body.innerHTML = `
         <div style="max-width:680px; margin:0 auto;">
-          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.85rem;">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.65rem;">
             <button class="btn btn-sm" onclick="app.brseWorkspace._exitDailyStudy()">← Thoát bài</button>
             <span style="font-family:var(--font-mono); font-size:0.84rem; font-weight:700; color:var(--text-muted);">Câu ${st.index + 1} / ${st.queue.length}</span>
           </div>
-          <div class="brse-card" style="padding:1.25rem;">
-            <div style="display:flex; justify-content:space-between; align-items:center;">
+          <div class="progress-bar" style="margin-bottom:1.1rem;"><div class="progress-fill" style="width:${pctProgress}%;"></div></div>
+          <div class="quiz-question-box">
+            <div class="brse-quiz-kicker">
+              <span>Chọn nghĩa tiếng Việt đúng nhất</span>
+              ${item.setIndex ? `<span>Set ${item.setIndex}</span>` : ''}
+            </div>
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:0.75rem;">
               <div>
-                <div class="brse-word-jp" style="font-size:1.55rem;">${escapeHtml(item.word)}</div>
-                ${item.reading ? `<div class="brse-reading">${escapeHtml(item.reading)}</div>` : ''}
+                <div class="brse-word-jp" style="font-size:1.7rem;">${escapeHtml(item.word)}</div>
+                ${item.reading ? `<div class="brse-reading" style="margin-top:0.2rem;">${escapeHtml(item.reading)}</div>` : ''}
               </div>
-              <button class="brse-icon-btn" onclick="app.brseWorkspace.speakDailyById('${item.id}')">${ICONS.speak}</button>
-            </div>
-            <div style="display:flex; flex-direction:column; gap:0.5rem; margin-top:0.75rem;">
-              ${opts.map((o, idx) => `
-                <button class="it-practice-opt" id="brse-qopt-${idx}" onclick="app.brseWorkspace._selectDailyQuiz(${idx})" style="text-align:left;">
-                  <span class="bjt-keycap">${idx + 1}</span>
-                  <span>${escapeHtml(o.vi)}</span>
-                </button>
-              `).join('')}
-            </div>
-            <div id="brse-qfb" style="display:none; margin-top:0.75rem;">
-              <div id="brse-qfb-title" style="font-weight:700; margin-bottom:0.4rem;"></div>
-              ${item.whenToUse ? `<div class="brse-usage-box"><strong>Khi nào dùng:</strong> ${escapeHtml(item.whenToUse)}</div>` : ''}
-              ${item.example ? `<div class="brse-example-box" style="margin-top:0.4rem;">${escapeHtml(item.example)}</div>` : ''}
-              <button class="btn btn-sm btn-primary" style="margin-top:0.6rem;" onclick="app.brseWorkspace._nextDailyQuiz()">Câu tiếp theo →</button>
+              <button class="brse-icon-btn" onclick="app.brseWorkspace.speakDailyById('${item.id}')" title="Nghe phát âm">${ICONS.speak}</button>
             </div>
           </div>
+          <div style="display:flex; flex-direction:column; gap:0.55rem;">
+            ${opts.map((o, idx) => `
+              <button class="it-practice-opt" id="brse-qopt-${idx}" onclick="app.brseWorkspace._selectDailyQuiz(${idx})">
+                <span class="brse-keycap">${idx + 1}</span>
+                <span class="brse-opt-text">${escapeHtml(o.vi)}</span>
+              </button>
+            `).join('')}
+          </div>
+          <div id="brse-qfb" class="brse-quiz-feedback" style="display:none;">
+            <div class="brse-qfb-header">
+              <div id="brse-qfb-title" class="brse-qfb-title"></div>
+              <button class="btn btn-sm btn-primary" onclick="app.brseWorkspace._nextDailyQuiz()">Câu tiếp theo →</button>
+            </div>
+            ${item.en ? `<div style="margin-bottom:0.45rem;"><span class="brse-en-badge">${escapeHtml(item.en)}</span></div>` : ''}
+            ${item.whenToUse ? `<div class="brse-usage-box"><strong>Khi nào dùng:</strong> ${escapeHtml(item.whenToUse)}</div>` : ''}
+            ${item.example ? `<div class="brse-example-box" style="margin-top:0.45rem;">${escapeHtml(item.example)}</div>` : ''}
+            ${item.note ? `<div class="brse-note-box" style="margin-top:0.45rem;">${escapeHtml(item.note)}</div>` : ''}
+          </div>
+          <div class="brse-kbd-hint">Phím tắt: <code>1–4</code> Chọn đáp án · <code>Enter</code> Câu tiếp theo</div>
         </div>
       `;
     }
@@ -449,6 +504,7 @@
       const item = st.queue[st.index];
       const chosen = st.currentOpts[oIdx];
       const ok = chosen.id === item.id;
+      st.streak = ok ? (st.streak || 0) + 1 : 0;
       const prog = this.getProgress();
       const wIdx = prog.wrongDaily.indexOf(item.id);
 
@@ -468,14 +524,23 @@
         if (!el) return;
         el.disabled = true;
         if (o.id === item.id) el.classList.add('correct');
-        else if (i === oIdx && !ok) el.classList.add('wrong');
+        else if (i === oIdx && !ok) el.classList.add('incorrect');
       });
+
+      if (window.BJTManga && typeof window.BJTManga.popSfx === 'function') {
+        const chosenEl = document.getElementById(`brse-qopt-${oIdx}`);
+        if (chosenEl) window.BJTManga.popSfx(chosenEl, ok, st.streak);
+      }
 
       const fb = document.getElementById('brse-qfb');
       const ft = document.getElementById('brse-qfb-title');
-      if (fb) fb.style.display = 'block';
+      if (fb) {
+        fb.style.display = 'block';
+        fb.classList.remove('correct', 'incorrect');
+        fb.classList.add(ok ? 'correct' : 'incorrect');
+      }
       if (ft) {
-        ft.style.color = ok ? 'var(--success)' : 'var(--danger)';
+        ft.style.color = ok ? '#15803d' : '#b91c1c';
         ft.textContent = ok ? 'Chính xác!' : `Chưa đúng — Đáp án đúng: ${item.vi}`;
       }
     }
