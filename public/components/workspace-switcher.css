@@ -921,3 +921,109 @@ html:not([data-workspace="brse"]) .brse-only {
     grid-template-columns: 1fr !important;
   }
 }
+
+/* --- JitsumuJP Brand Lockup & Shared Footer --- */
+.jitsumu-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  text-decoration: none;
+  color: var(--text);
+  flex-shrink: 0;
+  transition: opacity 0.16s ease, transform 0.16s ease;
+}
+
+.jitsumu-brand:hover {
+  opacity: 0.85;
+  transform: translateY(-1px);
+}
+
+.jitsumu-brand-icon {
+  width: 26px;
+  height: 26px;
+  display: block;
+  flex-shrink: 0;
+}
+
+.jitsumu-brand-name {
+  font-weight: 800;
+  font-size: 0.96rem;
+  letter-spacing: -0.02em;
+  color: var(--text);
+  white-space: nowrap;
+}
+
+.jitsumu-brand-name span {
+  color: var(--accent);
+}
+
+.jitsumu-brand-sep {
+  color: var(--text-subtle);
+  font-size: 1.05rem;
+  font-weight: 300;
+  margin: 0 0.1rem;
+  user-select: none;
+  flex-shrink: 0;
+}
+
+.ws-menu-header {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.ws-menu-brand-icon {
+  width: 16px;
+  height: 16px;
+  display: block;
+  flex-shrink: 0;
+}
+
+.jitsumu-footer {
+  border-top: 1px solid var(--border);
+  margin-top: 2rem;
+  padding: 1.15rem 1.25rem 1.5rem;
+  color: var(--text-muted);
+  font-size: 0.82rem;
+}
+
+.jitsumu-footer-inner {
+  max-width: 1120px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  text-align: center;
+}
+
+.jitsumu-footer-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  color: var(--text);
+}
+
+.jitsumu-footer-brand img {
+  display: block;
+  flex-shrink: 0;
+}
+
+@media (max-width: 960px) {
+  .jitsumu-brand-name {
+    display: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .jitsumu-footer {
+    padding-bottom: 5.25rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .jitsumu-brand-sep {
+    display: none;
+  }
+}

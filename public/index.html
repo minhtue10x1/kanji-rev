@@ -17,7 +17,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Noto+Serif+JP:wght@400;600;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/components/workspace-switcher.css?v=6">
+  <link rel="stylesheet" href="/components/workspace-switcher.css?v=7">
   <link rel="stylesheet" href="/components/it-motion-polish.css?v=4">
   <link rel="stylesheet" href="/components/bjt-manga-polish.css?v=7">
   <link rel="stylesheet" href="/components/kanji-manga-polish.css?v=2">
@@ -1574,6 +1574,11 @@
   <header>
     <div class="header-inner">
       <div class="header-left">
+        <a class="jitsumu-brand" href="#kanji" onclick="app.workspace.switchTo('kanji'); return false;" title="JitsumuJP — 実務日本語">
+          <img src="/favicon.svg?v=2" alt="JitsumuJP" class="jitsumu-brand-icon" width="26" height="26">
+          <span class="jitsumu-brand-name">Jitsumu<span>JP</span></span>
+        </a>
+        <span class="jitsumu-brand-sep" aria-hidden="true">/</span>
         <!-- Notion/Linear-style Workspace Switcher -->
         <div class="ws-switcher" id="workspace-switcher">
           <button type="button" class="ws-trigger" onclick="app.workspace.toggleMenu(event)" title="Chuyển không gian học tập">
@@ -1586,7 +1591,10 @@
           </button>
 
           <div class="ws-menu" role="menu">
-            <div class="ws-menu-header">Chọn không gian học tập</div>
+            <div class="ws-menu-header">
+              <img src="/favicon.svg?v=2" alt="" class="ws-menu-brand-icon" width="16" height="16">
+              <span>JitsumuJP · Không gian học tập</span>
+            </div>
             <button type="button" class="ws-option active" data-ws="kanji" onclick="app.workspace.switchTo('kanji')">
               <span class="ws-badge-icon kanji">漢</span>
               <span class="ws-option-body">
@@ -2284,6 +2292,17 @@
 
   </main>
 
+  <footer class="jitsumu-footer">
+    <div class="jitsumu-footer-inner">
+      <span class="jitsumu-footer-brand">
+        <img src="/favicon.svg?v=2" alt="JitsumuJP" width="18" height="18">
+        <strong>JitsumuJP</strong>
+      </span>
+      <span class="jitsumu-footer-sep" aria-hidden="true">·</span>
+      <span class="jitsumu-footer-sub">実務日本語 — Kanji N5–N1 · IT Nihongo · BJT · Comtor / BrSE</span>
+    </div>
+  </footer>
+
   <!-- Cinematic Manga Eyecatch Workspace Switch Overlay -->
   <div class="ws-transition-backdrop" id="ws-transition-backdrop" aria-hidden="true">
     <svg class="ws-eyecatch-rays" id="ws-eyecatch-rays" viewBox="0 0 1200 700" preserveAspectRatio="xMidYMid slice"></svg>
@@ -2487,16 +2506,9 @@
       <button class="modal-close" onclick="app.closeLoginModal()">✕</button>
       
       <!-- Brand & Icon -->
-      <div style="width: 52px; height: 52px; margin: 0 auto 0.75rem auto; background: var(--surface-elevated); border: 1px solid var(--border); border-radius: 50%; display: flex; align-items: center; justify-content: center;">
-        <svg width="24" height="24" viewBox="0 0 24 24">
-          <path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/>
-          <path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/>
-          <path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.06H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.94l2.85-2.22.81-.63z"/>
-          <path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.06l3.66 2.84c.87-2.6 3.3-4.52 6.16-4.52z"/>
-        </svg>
-      </div>
+      <img src="/favicon.svg?v=2" alt="JitsumuJP" width="48" height="48" style="display:block; margin: 0 auto 0.75rem auto;">
 
-      <div style="font-size: 1.25rem; font-weight: 700; color: var(--text); margin-bottom: 0.35rem;">Đăng nhập tài khoản</div>
+      <div style="font-size: 1.25rem; font-weight: 700; color: var(--text); margin-bottom: 0.35rem;">Đăng nhập JitsumuJP</div>
       <div style="font-size: 0.85rem; color: var(--text-muted); line-height: 1.5; margin-bottom: 1.25rem;">
         Đồng bộ hóa dữ liệu học tập cá nhân, lưu từ vựng yêu thích (★) và tiếp tục buổi học trên mọi thiết bị.
       </div>
