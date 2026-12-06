@@ -100,7 +100,7 @@
           icon: '漢',
           title: '漢字マスター',
           sub: 'JLPT Kanji N5–N1',
-          docTitle: '漢字マスター (N5 - N1) — Kanji Study App',
+          docTitle: 'Kanji Master (N5–N1) — JitsumuJP',
           toastTitle: 'Kanji Master JLPT',
           toastSub: 'Luyện thi Kanji N5 – N1'
         },
@@ -108,7 +108,7 @@
           icon: 'IT',
           title: 'IT Nihongo',
           sub: 'しごとの日本語 · 23 bài',
-          docTitle: 'IT Nihongo — しごとの日本語 IT業務編',
+          docTitle: 'IT Nihongo — しごとの日本語 | JitsumuJP',
           toastTitle: 'IT Nihongo Studio',
           toastSub: '23 bài · 848 thuật ngữ IT thực chiến'
         },
@@ -116,7 +116,7 @@
           icon: 'BJT',
           title: 'BJT Prep',
           sub: 'Kính ngữ · 1.053 từ · Đọc · Nghe',
-          docTitle: 'BJT Prep — ビジネス日本語能力テスト',
+          docTitle: 'BJT Prep — ビジネス日本語 | JitsumuJP',
           toastTitle: 'BJT Business Prep',
           toastSub: '50 Kính ngữ · 1.053 Từ vựng · 160 Đọc · 257 Nghe'
         },
@@ -124,7 +124,7 @@
           icon: 'BrSE',
           title: 'Comtor / BrSE',
           sub: '287 từ IT · 2.370 On-job · 534 Mẫu câu',
-          docTitle: 'Comtor / BrSE Handbook — IT 実務現場編',
+          docTitle: 'Comtor / BrSE Handbook — JitsumuJP',
           toastTitle: 'Comtor / BrSE Handbook',
           toastSub: '287 từ thực chiến · 2.370 Từ điển · 534 Mẫu câu & Mail'
         }

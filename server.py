@@ -42,10 +42,11 @@ try:
 except Exception as e:
     print(f"Warning: Deferred database initialization on startup: {e}")
 
-app = FastAPI(title="Kanji Master Full Multi-Level API", version="2.1.0")
+app = FastAPI(title="JitsumuJP API", version="2.2.0")
 
 # Strict CORS whitelist
 allowed_origins = [
+    "https://jitsumu-jp.vercel.app",
     "https://kanji-rev.vercel.app",
     "http://localhost:8000",
     "http://127.0.0.1:8000",
@@ -91,7 +92,7 @@ async def vercel_path_rewrite_middleware(request: Request, call_next):
 def api_health():
     return {
         "status": "ok",
-        "message": "Kanji Master API operational",
+        "message": "JitsumuJP API operational",
     }
 
 
@@ -960,5 +961,5 @@ if __name__ == "__main__":
     import uvicorn
 
     port = int(os.environ.get("PORT", 8000))
-    print(f"Starting Kanji Master Production Server on http://0.0.0.0:{port}")
+    print(f"Starting JitsumuJP Production Server on http://0.0.0.0:{port}")
     uvicorn.run("server:app", host="0.0.0.0", port=port, reload=False)
