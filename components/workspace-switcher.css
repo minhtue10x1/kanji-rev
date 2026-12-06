@@ -1216,3 +1216,35 @@ html:not([data-workspace="brse"]) .brse-only {
     padding: 1.25rem 1.15rem;
   }
 }
+
+/* --- Compact Single-Row Header & No-Wrap Nav --- */
+html:not([data-workspace="portal"]) .jitsumu-brand-name {
+  display: none;
+}
+
+.ws-trigger-sub {
+  display: none;
+}
+
+header nav {
+  flex-wrap: nowrap;
+}
+
+header .nav-btn {
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.user-pill {
+  padding: 0.25rem 0.65rem;
+}
+
+@media (max-width: 1279px) {
+  .user-pill-name {
+    display: none;
+  }
+  .user-pill {
+    padding: 0.25rem !important;
+    gap: 0 !important;
+  }
+}

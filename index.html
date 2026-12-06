@@ -17,7 +17,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Noto+Serif+JP:wght@400;600;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/components/workspace-switcher.css?v=8">
+  <link rel="stylesheet" href="/components/workspace-switcher.css?v=9">
   <link rel="stylesheet" href="/components/it-motion-polish.css?v=4">
   <link rel="stylesheet" href="/components/bjt-manga-polish.css?v=7">
   <link rel="stylesheet" href="/components/kanji-manga-polish.css?v=2">
@@ -100,12 +100,13 @@
     }
 
     .header-inner {
-      max-width: 1080px;
+      max-width: 1240px;
       margin: 0 auto;
       padding: 0.85rem 1.25rem;
       display: flex;
       align-items: center;
       justify-content: space-between;
+      gap: 0.75rem;
     }
 
     .brand {
@@ -1633,11 +1634,11 @@
         <!-- Level Selector ComboBox (Visible ONLY in Kanji Workspace) -->
         <div class="level-select-wrapper kanji-only">
           <select id="level-combo-select" class="level-combo-select" onchange="app.handleLevelSelectChange(this.value)" title="Chọn trình độ JLPT">
-            <option value="N5">JLPT N5 (117 chữ)</option>
-            <option value="N4">JLPT N4 (207 chữ)</option>
-            <option value="N3" selected>JLPT N3 (376 chữ)</option>
-            <option value="N2">JLPT N2 (504 chữ)</option>
-            <option value="N1">JLPT N1 (942 chữ)</option>
+            <option value="N5">JLPT N5</option>
+            <option value="N4">JLPT N4</option>
+            <option value="N3" selected>JLPT N3</option>
+            <option value="N2">JLPT N2</option>
+            <option value="N1">JLPT N1</option>
           </select>
         </div>
       </div>
@@ -1645,8 +1646,8 @@
       <!-- Desktop Nav: Kanji Workspace -->
       <nav class="kanji-only">
         <button class="nav-btn active" data-view="home" onclick="app.navigate('home')">Trang chủ</button>
-        <button class="nav-btn" data-view="browse" onclick="app.navigate('browse')" id="nav-browse-btn">Danh sách chữ (376)</button>
-        <button class="nav-btn" data-view="special" onclick="app.navigate('special')">Cách đọc đặc biệt</button>
+        <button class="nav-btn" data-view="browse" onclick="app.navigate('browse')" id="nav-browse-btn">Danh sách (376)</button>
+        <button class="nav-btn" data-view="special" onclick="app.navigate('special')">Đọc đặc biệt</button>
       </nav>
 
       <!-- Desktop Nav: IT Nihongo Workspace -->
@@ -2840,7 +2841,7 @@
 
         // Update Nav browse button text with exact kanji count of this level
         const browseBtn = document.getElementById('nav-browse-btn');
-        if (browseBtn) browseBtn.textContent = `Danh sách chữ (${this.kanjiList.length})`;
+        if (browseBtn) browseBtn.textContent = `Danh sách (${this.kanjiList.length})`;
 
         // Update Stat counters
         const statTotal = document.getElementById('stat-total');
@@ -3134,8 +3135,8 @@
 
           const pill = document.createElement('div');
           pill.className = 'user-pill';
-          pill.title = 'Xem thông tin tài khoản';
-          pill.style.cssText = 'display:inline-flex; align-items:center; gap:0.45rem; padding:0.25rem 0.65rem; background:var(--surface-elevated); border:1px solid var(--border); border-radius:999px; cursor:pointer; font-size:0.8rem;';
+          pill.title = `${safeName} — Xem thông tin tài khoản`;
+          pill.style.cssText = 'display:inline-flex; align-items:center; gap:0.45rem; background:var(--surface-elevated); border:1px solid var(--border); border-radius:999px; cursor:pointer; font-size:0.8rem;';
           pill.onclick = () => this.showUserAccountModal();
 
           const img = document.createElement('img');
@@ -3144,6 +3145,7 @@
           img.onerror = function () { this.src = 'https://www.gravatar.com/avatar/?d=mp'; };
 
           const nameSpan = document.createElement('span');
+          nameSpan.className = 'user-pill-name';
           nameSpan.style.cssText = 'font-weight:600; max-width:110px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;';
           nameSpan.textContent = safeName;
 
