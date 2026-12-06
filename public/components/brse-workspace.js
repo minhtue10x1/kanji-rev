@@ -32,6 +32,8 @@
       this.data = null;
       this.subView = 'daily'; // 'daily' | 'dict' | 'phrases'
       this.dailySet = 'all';
+      this.dailyLimit = 30;
+      this._lastDailyQuery = '';
       this.dailyStudy = null; // { mode: 'flashcard' | 'quiz', queue, index, flipped, answered, correct }
       this.dictSource = 'all';
       this.dictLimit = 50;
@@ -145,6 +147,10 @@
         document.getElementById('brse-phrases-panel').style.display = 'block';
       }
 
+      // Let the workspace-switch eyecatch paint before fetching/parsing JSON and building DOM
+      await new Promise(r => requestAnimationFrame(() => requestAnimationFrame(r)));
+      if (this._navSeq !== navId || this.subView !== subView) return;
+
       const ok = await this.ensureDataLoaded();
       if (!ok || this._navSeq !== navId || this.subView !== subView) return;
 
@@ -201,7 +207,13 @@
 
     setDailySet(setVal) {
       this.dailySet = setVal;
+      this.dailyLimit = 30;
       this.dailyStudy = null;
+      this.renderDaily();
+    }
+
+    loadMoreDaily() {
+      this.dailyLimit += 30;
       this.renderDaily();
     }
 
@@ -266,10 +278,16 @@
       }
 
       if (setPills) {
-        const maxSet = all.reduce((m, x) => Math.max(m, x.setIndex || 1), 1);
+        let maxSet = 1;
+        const countsBySet = Object.create(null);
+        for (let i = 0; i < all.length; i++) {
+          const s = all[i].setIndex || 1;
+          if (s > maxSet) maxSet = s;
+          countsBySet[s] = (countsBySet[s] || 0) + 1;
+        }
         let pillsHtml = `<button class="it-pill-btn ${this.dailySet === 'all' ? 'active' : ''}" onclick="app.brseWorkspace.setDailySet('all')">Tất cả (${all.length})</button>`;
         for (let s = 1; s <= maxSet; s++) {
-          const cnt = all.filter(x => x.setIndex === s).length;
+          const cnt = countsBySet[s] || 0;
           pillsHtml += `<button class="it-pill-btn ${String(this.dailySet) === String(s) ? 'active' : ''}" onclick="app.brseWorkspace.setDailySet('${s}')">Set ${s} (${cnt})</button>`;
         }
         setPills.innerHTML = pillsHtml;
@@ -285,15 +303,22 @@
         return;
       }
 
+      const curQ = (document.getElementById('brse-daily-search')?.value || '').trim().toLowerCase();
+      if (curQ !== this._lastDailyQuery) {
+        this._lastDailyQuery = curQ;
+        this.dailyLimit = 30;
+      }
+
       const list = this.getFilteredDaily();
       if (list.length === 0) {
         body.innerHTML = '<div style="padding:2rem; text-align:center; color:var(--text-muted);">Không tìm thấy từ nào phù hợp.</div>';
         return;
       }
 
+      const shown = list.slice(0, this.dailyLimit);
       body.innerHTML = `
         <div class="brse-daily-grid">
-          ${list.map(item => {
+          ${shown.map(item => {
             const isDone = prog.masteredDaily.includes(item.id);
             return `
               <div class="brse-card ${isDone ? 'mastered' : ''}">
@@ -317,6 +342,11 @@
             `;
           }).join('')}
         </div>
+        ${list.length > this.dailyLimit ? `
+          <div style="text-align:center; margin-top:1.1rem;">
+            <button class="btn" onclick="app.brseWorkspace.loadMoreDaily()">Xem thêm (+30 / còn ${list.length - this.dailyLimit} từ)</button>
+          </div>
+        ` : ''}
       `;
     }
 
