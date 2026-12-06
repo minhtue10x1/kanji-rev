@@ -17,7 +17,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Noto+Serif+JP:wght@400;600;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/components/workspace-switcher.css?v=7">
+  <link rel="stylesheet" href="/components/workspace-switcher.css?v=8">
   <link rel="stylesheet" href="/components/it-motion-polish.css?v=4">
   <link rel="stylesheet" href="/components/bjt-manga-polish.css?v=7">
   <link rel="stylesheet" href="/components/kanji-manga-polish.css?v=2">
@@ -1574,7 +1574,7 @@
   <header>
     <div class="header-inner">
       <div class="header-left">
-        <a class="jitsumu-brand" href="#kanji" onclick="app.workspace.switchTo('kanji'); return false;" title="JitsumuJP — 実務日本語">
+        <a class="jitsumu-brand" href="#portal" onclick="app.workspace.openPortal(); return false;" title="Trang chủ JitsumuJP">
           <img src="/favicon.svg?v=2" alt="JitsumuJP" class="jitsumu-brand-icon" width="26" height="26">
           <span class="jitsumu-brand-name">Jitsumu<span>JP</span></span>
         </a>
@@ -1682,6 +1682,72 @@
 
   <!-- Main Content Area -->
   <main>
+
+    <!-- 0. JITSUMUJP LANDING PORTAL -->
+    <section id="view-portal" class="view">
+      <div class="jp-portal-wrap">
+        <div class="jp-portal-hero">
+          <div class="jp-portal-hero-head">
+            <img src="/favicon.svg?v=2" alt="JitsumuJP" width="56" height="56" class="jp-portal-logo">
+            <div>
+              <div class="jp-portal-kicker">実務日本語 · HỆ SINH THÁI HỌC TIẾNG NHẬT</div>
+              <h1 class="jp-portal-title">JitsumuJP</h1>
+            </div>
+          </div>
+          <p class="jp-portal-lead">
+            Nền tảng luyện tiếng Nhật từ nền tảng <strong>JLPT Kanji (N5–N1)</strong> đến môi trường làm việc thực chiến:
+            <strong>IT Nihongo</strong>, luyện thi <strong>BJT Business</strong> và sổ tay tác nghiệp <strong>Comtor / BrSE</strong>.
+            Chọn không gian học tập bạn muốn bắt đầu bên dưới.
+          </p>
+        </div>
+
+        <div class="jp-portal-grid">
+          <button type="button" class="jp-portal-card jp-portal-card--kanji" onclick="app.workspace.switchTo('kanji')">
+            <div class="jp-portal-card-top">
+              <span class="ws-badge-icon kanji">漢</span>
+              <span class="jp-portal-jp-tag">漢字道場</span>
+            </div>
+            <div class="jp-portal-card-title">Kanji Master (N5–N1)</div>
+            <div class="jp-portal-card-desc">Hệ thống học và ôn tập Kanji theo lộ trình JLPT N5 – N1 với Flashcard SRS, trắc nghiệm, từ vựng kèm âm Hán Việt và bảng cách đọc đặc biệt.</div>
+            <div class="jp-portal-card-meta">5 cấp độ JLPT · SRS thông minh · Đồng bộ Gmail</div>
+            <div class="jp-portal-card-cta">Vào học →</div>
+          </button>
+
+          <button type="button" class="jp-portal-card jp-portal-card--it" onclick="app.workspace.switchTo('it')">
+            <div class="jp-portal-card-top">
+              <span class="ws-badge-icon it">IT</span>
+              <span class="jp-portal-jp-tag">IT現場編</span>
+            </div>
+            <div class="jp-portal-card-title">IT Nihongo Studio</div>
+            <div class="jp-portal-card-desc">Giáo trình しごとの日本語 chuyên ngành IT: 23 bài học hội thoại hiện trường phát triển phần mềm kèm Audio, Quiz tình huống và từ điển IT.</div>
+            <div class="jp-portal-card-meta">23 bài học · 848 thuật ngữ IT · Quiz đọc/nghe</div>
+            <div class="jp-portal-card-cta">Vào học →</div>
+          </button>
+
+          <button type="button" class="jp-portal-card jp-portal-card--bjt" onclick="app.workspace.switchTo('bjt')">
+            <div class="jp-portal-card-top">
+              <span class="ws-badge-icon bjt">BJT</span>
+              <span class="jp-portal-jp-tag">商務検定</span>
+            </div>
+            <div class="jp-portal-card-title">BJT Business Prep</div>
+            <div class="jp-portal-card-desc">Luyện thi Năng lực Tiếng Nhật Thương mại BJT toàn diện: Kính ngữ đối ngoại, từ vựng kinh doanh, mẫu Email, Đọc hiểu và Nghe hiểu CBT.</div>
+            <div class="jp-portal-card-meta">50 Kính ngữ · 1.053 Từ vựng · 160 Đọc · 257 Nghe</div>
+            <div class="jp-portal-card-cta">Vào học →</div>
+          </button>
+
+          <button type="button" class="jp-portal-card jp-portal-card--brse" onclick="app.workspace.switchTo('brse')">
+            <div class="jp-portal-card-top">
+              <span class="ws-badge-icon brse">BrSE</span>
+              <span class="jp-portal-jp-tag">実務現場編</span>
+            </div>
+            <div class="jp-portal-card-title">Comtor / BrSE Handbook</div>
+            <div class="jp-portal-card-desc">Sổ tay thực chiến cho Comtor và Kỹ sư cầu nối: thuật ngữ IT mỗi ngày, từ điển On-job thực tế cùng bộ mẫu câu họp và Email khách Nhật.</div>
+            <div class="jp-portal-card-meta">287 từ IT · 2.370 Từ điển On-job · 534 Mẫu câu &amp; Mail</div>
+            <div class="jp-portal-card-cta">Vào học →</div>
+          </button>
+        </div>
+      </div>
+    </section>
 
     <!-- 1. DASHBOARD VIEW -->
     <section id="view-home" class="view active">
@@ -2579,7 +2645,7 @@
   <!-- Load Static Kanji Dataset & Standalone Workspace Components -->
   <script src="kanji-data.js"></script>
   <script src="/components/it-motion-polish.js?v=2"></script>
-  <script src="/components/it-workspace.js?v=15"></script>
+  <script src="/components/it-workspace.js?v=16"></script>
   <script src="/components/bjt-manga-polish.js?v=2"></script>
   <script src="/components/bjt-workspace.js?v=16"></script>
   <script src="/components/brse-workspace.js?v=3"></script>

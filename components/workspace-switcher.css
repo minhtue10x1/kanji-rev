@@ -122,6 +122,13 @@ header, .btn-primary, .nav-btn, .mobile-nav-item, .brand-mark, .progress-fill {
   box-shadow: 0 2px 8px rgba(79, 70, 229, 0.28);
 }
 
+.ws-badge-icon.portal {
+  font-family: 'Noto Serif JP', serif;
+  font-weight: 800;
+  background: #16161A;
+  color: #FAF6EC;
+}
+
 .ws-trigger-text {
   display: flex;
   flex-direction: column;
@@ -410,7 +417,8 @@ header, .btn-primary, .nav-btn, .mobile-nav-item, .brand-mark, .progress-fill {
 /* Workspace visibility guards */
 html[data-workspace="it"] .kanji-only,
 html[data-workspace="bjt"] .kanji-only,
-html[data-workspace="brse"] .kanji-only {
+html[data-workspace="brse"] .kanji-only,
+html[data-workspace="portal"] .kanji-only {
   display: none !important;
 }
 
@@ -1025,5 +1033,186 @@ html:not([data-workspace="brse"]) .brse-only {
 @media (max-width: 480px) {
   .jitsumu-brand-sep {
     display: none;
+  }
+}
+
+/* --- JitsumuJP Landing Portal (#view-portal) --- */
+.jp-portal-wrap {
+  max-width: 980px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.jp-portal-hero {
+  background: var(--surface);
+  border: 2px solid #16161A;
+  border-radius: 14px;
+  padding: 1.6rem 1.75rem;
+  box-shadow: 6px 6px 0 #16161A;
+}
+
+.jp-portal-hero-head {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 0.85rem;
+}
+
+.jp-portal-logo {
+  width: 56px;
+  height: 56px;
+  flex-shrink: 0;
+  display: block;
+}
+
+.jp-portal-kicker {
+  font-family: var(--font-mono, 'JetBrains Mono', monospace);
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--accent);
+  margin-bottom: 0.15rem;
+}
+
+.jp-portal-title {
+  margin: 0;
+  font-size: clamp(1.55rem, 2.5vw, 2.05rem);
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  color: var(--text);
+  line-height: 1.1;
+}
+
+.jp-portal-lead {
+  margin: 0;
+  font-size: 0.96rem;
+  line-height: 1.6;
+  color: var(--text-muted);
+  max-width: 72ch;
+}
+
+.jp-portal-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.1rem;
+}
+
+.jp-portal-card {
+  --card-accent: #C2410C;
+  appearance: none;
+  font-family: inherit;
+  text-align: left;
+  width: 100%;
+  background: var(--surface);
+  color: var(--text);
+  border: 2px solid #16161A;
+  border-top: 6px solid var(--card-accent);
+  border-radius: 14px;
+  padding: 1.35rem 1.4rem;
+  box-shadow: 5px 5px 0 #16161A;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  transition: transform 0.14s cubic-bezier(0.22, 1, 0.36, 1),
+              box-shadow 0.14s cubic-bezier(0.22, 1, 0.36, 1),
+              border-color 0.14s ease;
+}
+
+.jp-portal-card--kanji { --card-accent: #C2410C; }
+.jp-portal-card--it    { --card-accent: #2563EB; }
+.jp-portal-card--bjt   { --card-accent: #059669; }
+.jp-portal-card--brse  { --card-accent: #4F46E5; }
+
+.jp-portal-card:hover {
+  transform: translate(-3px, -3px);
+  box-shadow: 8px 8px 0 var(--card-accent);
+  border-color: var(--card-accent);
+}
+
+.jp-portal-card:active {
+  transform: translate(1px, 1px);
+  box-shadow: 3px 3px 0 #16161A;
+}
+
+.jp-portal-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.jp-portal-card-top .ws-badge-icon {
+  width: 2.65rem;
+  height: 2.65rem;
+  font-size: 0.98rem;
+  border: 2px solid #16161A;
+}
+
+.jp-portal-card-top .ws-badge-icon.kanji {
+  font-size: 1.35rem;
+}
+
+.jp-portal-jp-tag {
+  font-family: var(--font-jp, 'Noto Sans JP', sans-serif);
+  font-size: 0.76rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  color: var(--card-accent);
+  padding: 0.2rem 0.55rem;
+  border: 1.5px solid var(--card-accent);
+  border-radius: 999px;
+}
+
+.jp-portal-card-title {
+  font-size: 1.18rem;
+  font-weight: 800;
+  color: var(--text);
+  letter-spacing: -0.015em;
+  margin-top: 0.15rem;
+}
+
+.jp-portal-card-desc {
+  font-size: 0.89rem;
+  line-height: 1.55;
+  color: var(--text-muted);
+  flex: 1;
+}
+
+.jp-portal-card-meta {
+  font-family: var(--font-mono, 'JetBrains Mono', monospace);
+  font-size: 0.74rem;
+  font-weight: 600;
+  color: var(--text-subtle);
+  padding-top: 0.35rem;
+  border-top: 1px dashed var(--border-strong);
+}
+
+.jp-portal-card-cta {
+  font-size: 0.88rem;
+  font-weight: 800;
+  color: var(--card-accent);
+  margin-top: 0.15rem;
+}
+
+[data-theme="dark"] .jp-portal-hero,
+[data-theme="dark"] .jp-portal-card {
+  border-color: rgba(245, 242, 235, 0.28);
+  box-shadow: 5px 5px 0 rgba(0, 0, 0, 0.55);
+}
+
+[data-theme="dark"] .jp-portal-card:hover {
+  border-color: var(--card-accent);
+  box-shadow: 7px 7px 0 var(--card-accent);
+}
+
+@media (max-width: 720px) {
+  .jp-portal-grid {
+    grid-template-columns: 1fr;
+  }
+  .jp-portal-hero {
+    padding: 1.25rem 1.15rem;
   }
 }

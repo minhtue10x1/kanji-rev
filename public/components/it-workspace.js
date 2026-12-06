@@ -34,7 +34,11 @@
 
     initFromUrlOrStorage() {
       const hash = (window.location.hash || '').toLowerCase();
-      let initial = 'kanji';
+      if (hash === '#portal' || hash === '#home') {
+        this.openPortal({ updateHash: false });
+        return;
+      }
+      let initial = null;
       if (hash.startsWith('#it')) {
         initial = 'it';
       } else if (hash.startsWith('#bjt')) {
@@ -46,6 +50,10 @@
       } else {
         const saved = localStorage.getItem('kanji_active_workspace');
         if (saved === 'it' || saved === 'kanji' || saved === 'bjt' || saved === 'brse') initial = saved;
+      }
+      if (!initial) {
+        this.openPortal({ updateHash: false });
+        return;
       }
       this.switchTo(initial, { animate: false, updateHash: false, skipSubView: true });
       if (initial === 'it') {
@@ -83,6 +91,36 @@
           el.classList.remove('open');
         }
       });
+    }
+
+    openPortal(opts = {}) {
+      const { updateHash = true } = opts;
+      this.current = 'portal';
+      this.closeMenu();
+
+      document.documentElement.setAttribute('data-workspace', 'portal');
+
+      const iconEl = document.getElementById('ws-trigger-icon');
+      const titleEl = document.getElementById('ws-trigger-title');
+      const subEl = document.getElementById('ws-trigger-sub');
+      if (iconEl) {
+        iconEl.className = 'ws-badge-icon portal';
+        iconEl.textContent = '実';
+      }
+      if (titleEl) titleEl.textContent = 'JitsumuJP';
+      if (subEl) subEl.textContent = 'Chọn không gian học';
+      document.title = 'JitsumuJP — 漢字・IT・BJT・BrSE 実務日本語';
+
+      document.querySelectorAll('.ws-option').forEach(btn => {
+        btn.classList.remove('active');
+      });
+
+      if (updateHash && window.location.hash !== '#portal') {
+        history.replaceState(null, '', '#portal');
+      }
+
+      this.app.navigate('portal');
+      window.scrollTo({ top: 0, behavior: 'instant' });
     }
 
     switchTo(workspace, opts = {}) {
