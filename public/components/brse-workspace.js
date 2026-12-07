@@ -499,7 +499,6 @@
             <div style="display:flex; justify-content:space-between; align-items:center; gap:0.75rem;">
               <div>
                 <div class="brse-word-jp" style="font-size:1.7rem;">${escapeHtml(item.word)}</div>
-                ${item.reading ? `<div class="brse-reading" style="margin-top:0.2rem;">${escapeHtml(item.reading)}</div>` : ''}
               </div>
               <button class="brse-icon-btn" onclick="app.brseWorkspace.speakDailyById('${item.id}')" title="Nghe phát âm">${ICONS.speak}</button>
             </div>
@@ -517,7 +516,12 @@
               <div id="brse-qfb-title" class="brse-qfb-title"></div>
               <button class="btn btn-sm btn-primary" onclick="app.brseWorkspace._nextDailyQuiz()">Câu tiếp theo →</button>
             </div>
-            ${item.en ? `<div style="margin-bottom:0.45rem;"><span class="brse-en-badge">${escapeHtml(item.en)}</span></div>` : ''}
+            ${(item.reading || item.en) ? `
+              <div style="display:flex; gap:0.45rem; align-items:center; flex-wrap:wrap; margin-bottom:0.45rem;">
+                ${item.reading ? `<span class="brse-reading" style="margin:0;">${escapeHtml(item.reading)}</span>` : ''}
+                ${item.en ? `<span class="brse-en-badge" style="margin:0;">${escapeHtml(item.en)}</span>` : ''}
+              </div>
+            ` : ''}
             ${item.whenToUse ? `<div class="brse-usage-box"><strong>Khi nào dùng:</strong> ${escapeHtml(item.whenToUse)}</div>` : ''}
             ${item.example ? `<div class="brse-example-box" style="margin-top:0.45rem;">${escapeHtml(item.example)}</div>` : ''}
             ${item.note ? `<div class="brse-note-box" style="margin-top:0.45rem;">${escapeHtml(item.note)}</div>` : ''}
