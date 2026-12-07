@@ -26,6 +26,7 @@ kanji_users.db-wal
 *.mp3
 *.zip
 BJT/
+ITPP/
 scripts/mazii_cache.json
 
 # Operating System & Editor artifacts

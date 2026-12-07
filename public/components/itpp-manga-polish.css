@@ -1,0 +1,679 @@
+/* ==========================================================================
+   IT Passport (ITパスポート) Workspace — Modern Manga Editorial Styles
+   Accent: Crimson Rose (#E11D48 light / #FB7185 dark)
+   ========================================================================== */
+
+html[data-workspace="itpp"] {
+  --primary: #E11D48;
+  --primary-hover: #BE123C;
+  --primary-light: #FFF1F2;
+  --accent: #E11D48;
+  --accent-soft: #FFE4E6;
+  --accent-hover: #BE123C;
+  --border: #16161A;
+  --card-bg: #FFFFFF;
+}
+
+html[data-workspace="itpp"][data-theme="dark"] {
+  --primary: #FB7185;
+  --primary-hover: #F43F5E;
+  --primary-light: #4C0519;
+  --accent: #FB7185;
+  --accent-soft: #4C0519;
+  --accent-hover: #FDA4AF;
+  --border: rgba(245, 242, 235, 0.28);
+  --card-bg: #181920;
+}
+
+/* --- Sub-header & Stats Pill --- */
+html[data-workspace="itpp"] .itpp-sub-header {
+  background: var(--card-bg);
+  border: 2px solid var(--border);
+  border-radius: 14px;
+  padding: 1.15rem 1.35rem;
+  box-shadow: 5px 5px 0 var(--border);
+  margin-bottom: 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+html[data-workspace="itpp"] .itpp-sub-title {
+  font-size: 1.25rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--text);
+}
+
+html[data-workspace="itpp"] .itpp-sub-desc {
+  font-size: 0.86rem;
+  color: var(--text-muted);
+  margin-top: 0.2rem;
+}
+
+html[data-workspace="itpp"] .itpp-progress-pill {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 0.3rem 0.7rem;
+  border: 1.5px solid var(--border);
+  border-radius: 999px;
+  background: var(--surface-elevated);
+  color: var(--text);
+}
+
+/* --- Domain Badges (Strategy / Management / Technology) --- */
+html[data-workspace="itpp"] .itpp-domain-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  font-weight: 800;
+  padding: 0.16rem 0.52rem;
+  border-radius: 999px;
+  border: 1.5px solid currentColor;
+  letter-spacing: 0.03em;
+}
+
+html[data-workspace="itpp"] .itpp-domain-badge.strategy {
+  color: #B45309;
+  background: rgba(245, 158, 11, 0.12);
+}
+
+html[data-workspace="itpp"] .itpp-domain-badge.management {
+  color: #0369A1;
+  background: rgba(14, 165, 233, 0.12);
+}
+
+html[data-workspace="itpp"] .itpp-domain-badge.technology {
+  color: #BE123C;
+  background: rgba(225, 29, 72, 0.1);
+}
+
+html[data-workspace="itpp"][data-theme="dark"] .itpp-domain-badge.strategy {
+  color: #FCD34D;
+}
+
+html[data-workspace="itpp"][data-theme="dark"] .itpp-domain-badge.management {
+  color: #7DD3FC;
+}
+
+html[data-workspace="itpp"][data-theme="dark"] .itpp-domain-badge.technology {
+  color: #FDA4AF;
+}
+
+/* --- Filter Pills --- */
+html[data-workspace="itpp"] .it-filter-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin-bottom: 0.9rem;
+}
+
+html[data-workspace="itpp"] .it-pill-btn {
+  padding: 0.36rem 0.78rem;
+  border: 1.5px solid var(--border);
+  border-radius: 999px;
+  background: var(--card-bg);
+  color: var(--text-muted);
+  font-size: 0.8rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.12s ease, background 0.15s ease, color 0.15s ease;
+}
+
+html[data-workspace="itpp"] .it-pill-btn:hover {
+  transform: translateY(-1px);
+  color: var(--text);
+}
+
+html[data-workspace="itpp"] .it-pill-btn.active {
+  background: var(--primary);
+  color: #FFFFFF;
+  border-color: var(--border);
+  box-shadow: 2px 2px 0 var(--border);
+}
+
+/* --- Tab 1: 15 Chapters Grid & Detail --- */
+html[data-workspace="itpp"] .itpp-chapters-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(305px, 1fr));
+  gap: 0.95rem;
+}
+
+html[data-workspace="itpp"] .itpp-ch-card {
+  position: relative;
+  background: var(--card-bg);
+  border: 2px solid var(--border);
+  border-radius: 12px;
+  padding: 1.05rem 1.15rem;
+  box-shadow: 4px 4px 0 var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  cursor: pointer;
+  transition: transform 0.14s cubic-bezier(0.22, 1, 0.36, 1),
+              box-shadow 0.14s cubic-bezier(0.22, 1, 0.36, 1),
+              border-color 0.14s ease;
+}
+
+html[data-workspace="itpp"] .itpp-ch-card:hover {
+  transform: translate(-2px, -2px);
+  border-color: var(--primary);
+  box-shadow: 6px 6px 0 var(--primary);
+}
+
+html[data-workspace="itpp"] .itpp-ch-card.is-read {
+  border-color: #16A34A;
+}
+
+html[data-workspace="itpp"] .itpp-ch-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+html[data-workspace="itpp"] .itpp-ch-num {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  font-weight: 800;
+  color: var(--text-muted);
+}
+
+html[data-workspace="itpp"] .itpp-ch-title-jp {
+  font-family: var(--font-jp);
+  font-size: 1.08rem;
+  font-weight: 800;
+  color: var(--text);
+  line-height: 1.3;
+}
+
+html[data-workspace="itpp"] .itpp-ch-title-vi {
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--primary);
+}
+
+html[data-workspace="itpp"] .itpp-ch-summary {
+  font-size: 0.82rem;
+  line-height: 1.5;
+  color: var(--text-muted);
+  flex: 1;
+}
+
+html[data-workspace="itpp"] .itpp-ch-foot {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+  padding-top: 0.55rem;
+  border-top: 1px dashed var(--border-strong);
+  font-size: 0.76rem;
+  color: var(--text-muted);
+}
+
+html[data-workspace="itpp"] .itpp-detail-box {
+  background: var(--card-bg);
+  border: 2px solid var(--border);
+  border-radius: 14px;
+  padding: 1.35rem 1.45rem;
+  box-shadow: 5px 5px 0 var(--border);
+  margin-bottom: 1rem;
+}
+
+html[data-workspace="itpp"] .itpp-formula-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 0.75rem;
+  margin-top: 0.85rem;
+}
+
+html[data-workspace="itpp"] .itpp-formula-box {
+  background: var(--surface-elevated);
+  border: 1.5px solid var(--border);
+  border-left: 4px solid var(--primary);
+  border-radius: 10px;
+  padding: 0.75rem 0.9rem;
+}
+
+html[data-workspace="itpp"] .itpp-formula-name {
+  font-size: 0.82rem;
+  font-weight: 800;
+  color: var(--text);
+}
+
+html[data-workspace="itpp"] .itpp-formula-expr {
+  font-family: var(--font-mono);
+  font-size: 0.79rem;
+  font-weight: 700;
+  color: var(--primary);
+  margin: 0.28rem 0;
+  word-break: break-word;
+}
+
+html[data-workspace="itpp"] .itpp-formula-note {
+  font-size: 0.77rem;
+  color: var(--text-muted);
+  line-height: 1.4;
+}
+
+html[data-workspace="itpp"] .itpp-lesson-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  margin-top: 0.75rem;
+}
+
+html[data-workspace="itpp"] .itpp-lesson-item {
+  background: var(--card-bg);
+  border: 1.5px solid var(--border);
+  border-radius: 10px;
+  padding: 0.85rem 1rem;
+}
+
+html[data-workspace="itpp"] .itpp-lesson-head {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 0.35rem;
+}
+
+html[data-workspace="itpp"] .itpp-lesson-code {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  font-weight: 800;
+  padding: 0.12rem 0.45rem;
+  border-radius: 6px;
+  background: var(--accent-soft);
+  color: var(--primary);
+}
+
+/* --- Tab 2: Glossary & Flashcard --- */
+html[data-workspace="itpp"] .itpp-glossary-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(295px, 1fr));
+  gap: 0.85rem;
+}
+
+html[data-workspace="itpp"] .itpp-term-card {
+  position: relative;
+  background: var(--card-bg);
+  border: 2px solid var(--border);
+  border-radius: 12px;
+  padding: 0.95rem 1.05rem;
+  box-shadow: 3px 3px 0 rgba(22, 22, 26, 0.14);
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+html[data-workspace="itpp"] .itpp-term-card.mastered {
+  border-color: #16A34A;
+}
+
+html[data-workspace="itpp"] .itpp-icon-btn {
+  width: 30px;
+  height: 30px;
+  border-radius: 8px;
+  border: 1.5px solid var(--border);
+  background: var(--surface-elevated);
+  color: var(--text);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: transform 0.1s ease, background 0.15s ease;
+}
+
+html[data-workspace="itpp"] .itpp-icon-btn:hover {
+  transform: translateY(-1px);
+  border-color: var(--primary);
+}
+
+html[data-workspace="itpp"] .itpp-icon-btn.active {
+  background: #16A34A;
+  color: #FFFFFF;
+  border-color: #16A34A;
+}
+
+html[data-workspace="itpp"] .itpp-svg {
+  width: 15px;
+  height: 15px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+html[data-workspace="itpp"] .itpp-abbr-badge {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 0.1rem 0.45rem;
+  border-radius: 6px;
+  background: var(--surface-elevated);
+  border: 1px solid var(--border-strong);
+  color: var(--text);
+}
+
+/* 3D Flashcard */
+html[data-workspace="itpp"] .itpp-fc-scene {
+  perspective: 1100px;
+}
+
+html[data-workspace="itpp"] .itpp-fc-card {
+  position: relative;
+  min-height: 280px;
+  transform-style: preserve-3d;
+  transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+  cursor: pointer;
+}
+
+html[data-workspace="itpp"] .itpp-fc-card.is-flipped {
+  transform: rotateY(180deg);
+}
+
+html[data-workspace="itpp"] .itpp-fc-face {
+  position: absolute;
+  inset: 0;
+  backface-visibility: hidden;
+  background: var(--card-bg);
+  border: 2px solid var(--border);
+  border-radius: 14px;
+  padding: 1.5rem;
+  box-shadow: 6px 6px 0 var(--border);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+html[data-workspace="itpp"] .itpp-fc-face.back {
+  transform: rotateY(180deg);
+}
+
+html[data-workspace="itpp"] .itpp-fc-btn-miss {
+  border: 2px solid #DC2626;
+  color: #DC2626;
+  font-weight: 700;
+  box-shadow: 3px 3px 0 rgba(220, 38, 38, 0.25);
+}
+
+html[data-workspace="itpp"] .itpp-fc-btn-know {
+  border: 2px solid var(--border);
+  font-weight: 700;
+  box-shadow: 3px 3px 0 var(--border);
+}
+
+/* --- Tab 3: Exam Hub & Manga Quiz --- */
+html[data-workspace="itpp"] .itpp-exam-hub {
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+}
+
+html[data-workspace="itpp"] .itpp-domain-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.9rem;
+}
+
+html[data-workspace="itpp"] .itpp-domain-card {
+  background: var(--card-bg);
+  border: 2px solid var(--border);
+  border-radius: 12px;
+  padding: 1.1rem;
+  box-shadow: 4px 4px 0 var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  cursor: pointer;
+  text-align: left;
+  transition: transform 0.14s ease, box-shadow 0.14s ease, border-color 0.14s ease;
+}
+
+html[data-workspace="itpp"] .itpp-domain-card:hover {
+  transform: translate(-2px, -2px);
+  border-color: var(--primary);
+  box-shadow: 6px 6px 0 var(--primary);
+}
+
+html[data-workspace="itpp"] .progress-bar {
+  height: 8px;
+  border: 1.5px solid var(--border);
+  border-radius: 999px;
+  background: var(--surface-elevated);
+  overflow: hidden;
+  box-shadow: 2px 2px 0 rgba(17, 24, 39, 0.08);
+}
+
+html[data-workspace="itpp"] .progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--primary) 0%, #FB7185 100%);
+  transition: width 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+html[data-workspace="itpp"] .itpp-timer-badge {
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  font-weight: 800;
+  padding: 0.24rem 0.62rem;
+  border: 1.5px solid var(--border);
+  border-radius: 8px;
+  background: var(--card-bg);
+  color: var(--primary);
+}
+
+html[data-workspace="itpp"] .quiz-question-box {
+  background: var(--card-bg);
+  border: 2px solid var(--border);
+  border-radius: 12px;
+  padding: 1.3rem 1.4rem;
+  box-shadow: 5px 5px 0 var(--border);
+  margin-bottom: 1rem;
+}
+
+html[data-workspace="itpp"] .itpp-quiz-kicker {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  margin-bottom: 0.65rem;
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: var(--primary);
+}
+
+html[data-workspace="itpp"] .itpp-jp-q {
+  font-family: var(--font-jp);
+  font-size: 1.05rem;
+  font-weight: 600;
+  line-height: 1.65;
+  color: var(--text);
+}
+
+html[data-workspace="itpp"] .itpp-vi-q {
+  margin-top: 0.65rem;
+  padding: 0.65rem 0.85rem;
+  border-left: 3px solid var(--primary);
+  background: var(--surface-elevated);
+  border-radius: 0 8px 8px 0;
+  font-size: 0.88rem;
+  line-height: 1.55;
+  color: var(--text-muted);
+}
+
+html[data-workspace="itpp"] .it-practice-opt {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.8rem;
+  width: 100%;
+  padding: 0.85rem 1rem;
+  border: 2px solid var(--border);
+  border-radius: 10px;
+  background: var(--card-bg);
+  color: var(--text);
+  font-family: var(--font-sans);
+  font-size: 0.93rem;
+  font-weight: 600;
+  text-align: left;
+  cursor: pointer;
+  box-shadow: 3px 3px 0 rgba(17, 24, 39, 0.14);
+  transition: transform 0.12s cubic-bezier(0.22, 1, 0.36, 1),
+              box-shadow 0.12s cubic-bezier(0.22, 1, 0.36, 1),
+              border-color 0.15s,
+              background 0.15s;
+}
+
+html[data-workspace="itpp"] .it-practice-opt:hover:not(:disabled) {
+  transform: translate(-2px, -2px);
+  border-color: var(--primary);
+  box-shadow: 5px 5px 0 var(--primary);
+}
+
+html[data-workspace="itpp"] .it-practice-opt:active:not(:disabled) {
+  transform: translate(1px, 1px);
+  box-shadow: 2px 2px 0 var(--primary);
+}
+
+html[data-workspace="itpp"] .it-practice-opt:disabled {
+  cursor: default;
+}
+
+html[data-workspace="itpp"] .it-practice-opt.correct {
+  border-color: #16A34A;
+  background: rgba(22, 163, 74, 0.1);
+  color: #14532D;
+  box-shadow: 4px 4px 0 #16A34A;
+  animation: itppCorrectPop 0.36s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+html[data-workspace="itpp"] .it-practice-opt.incorrect {
+  border-color: #DC2626;
+  background: rgba(220, 38, 38, 0.08);
+  color: #7F1D1D;
+  box-shadow: 4px 4px 0 #DC2626;
+  animation: itppWrongShake 0.34s ease;
+}
+
+html[data-workspace="itpp"][data-theme="dark"] .it-practice-opt.correct {
+  color: #BBF7D0;
+  background: rgba(22, 163, 74, 0.18);
+}
+
+html[data-workspace="itpp"][data-theme="dark"] .it-practice-opt.incorrect {
+  color: #FECACA;
+  background: rgba(220, 38, 38, 0.18);
+}
+
+html[data-workspace="itpp"] .itpp-keycap {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 28px;
+  height: 28px;
+  padding: 0 0.3rem;
+  flex-shrink: 0;
+  border: 1.5px solid var(--border);
+  border-bottom-width: 3px;
+  border-radius: 7px;
+  background: var(--surface-elevated);
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  font-weight: 800;
+  color: var(--text);
+}
+
+html[data-workspace="itpp"] .it-practice-opt.correct .itpp-keycap {
+  border-color: #16A34A;
+  background: #16A34A;
+  color: #FFFFFF;
+}
+
+html[data-workspace="itpp"] .it-practice-opt.incorrect .itpp-keycap {
+  border-color: #DC2626;
+  background: #DC2626;
+  color: #FFFFFF;
+}
+
+html[data-workspace="itpp"] .itpp-quiz-feedback {
+  margin-top: 1rem;
+  padding: 1rem 1.15rem;
+  border: 2px solid var(--border);
+  border-left-width: 5px;
+  border-radius: 10px;
+  background: var(--card-bg);
+  box-shadow: 4px 4px 0 rgba(17, 24, 39, 0.12);
+}
+
+html[data-workspace="itpp"] .itpp-quiz-feedback.correct {
+  border-color: #16A34A;
+  background: rgba(22, 163, 74, 0.06);
+}
+
+html[data-workspace="itpp"] .itpp-quiz-feedback.incorrect {
+  border-color: #DC2626;
+  background: rgba(220, 38, 38, 0.05);
+}
+
+html[data-workspace="itpp"] .itpp-qfb-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  margin-bottom: 0.55rem;
+}
+
+html[data-workspace="itpp"] .itpp-kbd-hint {
+  margin-top: 0.85rem;
+  text-align: center;
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+html[data-workspace="itpp"] .itpp-kbd-hint code {
+  font-family: var(--font-mono);
+  padding: 0.08rem 0.35rem;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  background: var(--card-bg);
+  font-size: 0.72rem;
+  font-weight: 700;
+}
+
+@keyframes itppCorrectPop {
+  0% { transform: scale(1); }
+  45% { transform: scale(1.02) translate(-2px, -2px); }
+  100% { transform: scale(1); }
+}
+
+@keyframes itppWrongShake {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-5px); }
+  55% { transform: translateX(5px); }
+  80% { transform: translateX(-3px); }
+}
+
+@media (max-width: 760px) {
+  html[data-workspace="itpp"] .itpp-domain-grid {
+    grid-template-columns: 1fr;
+  }
+  html[data-workspace="itpp"] .itpp-chapters-grid,
+  html[data-workspace="itpp"] .itpp-glossary-grid {
+    grid-template-columns: 1fr;
+  }
+  html[data-workspace="itpp"] .bjt-hanko-stamp {
+    right: 4.4rem;
+  }
+}

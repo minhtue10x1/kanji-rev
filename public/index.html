@@ -17,11 +17,12 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Noto+Serif+JP:wght@400;600;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/components/workspace-switcher.css?v=9">
+  <link rel="stylesheet" href="/components/workspace-switcher.css?v=10">
   <link rel="stylesheet" href="/components/it-motion-polish.css?v=4">
   <link rel="stylesheet" href="/components/bjt-manga-polish.css?v=7">
   <link rel="stylesheet" href="/components/kanji-manga-polish.css?v=2">
   <link rel="stylesheet" href="/components/brse-manga-polish.css?v=2">
+  <link rel="stylesheet" href="/components/itpp-manga-polish.css?v=1">
   <style>
     :root {
       --bg: #FAFAF9;
@@ -1628,6 +1629,14 @@
               </span>
               <span class="ws-option-check">✓</span>
             </button>
+            <button type="button" class="ws-option" data-ws="itpp" onclick="app.workspace.switchTo('itpp')">
+              <span class="ws-badge-icon itpp">IP</span>
+              <span class="ws-option-body">
+                <span class="ws-option-title">IT Passport (ITパスポート)</span>
+                <span class="ws-option-desc">15 Chương · Thuật ngữ trọng tâm · Đề thi thật 過去問</span>
+              </span>
+              <span class="ws-option-check">✓</span>
+            </button>
           </div>
         </div>
 
@@ -1671,6 +1680,13 @@
         <button class="nav-btn brse-nav-btn active" data-brsesub="daily" onclick="app.brseWorkspace.navigateSubView('daily')"><svg class="brse-svg" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><span>5 từ IT mỗi ngày</span></button>
         <button class="nav-btn brse-nav-btn" data-brsesub="dict" onclick="app.brseWorkspace.navigateSubView('dict')"><svg class="brse-svg" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg><span>Từ điển On-job</span></button>
         <button class="nav-btn brse-nav-btn" data-brsesub="phrases" onclick="app.brseWorkspace.navigateSubView('phrases')"><svg class="brse-svg" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg><span>Mẫu câu &amp; Mail</span></button>
+      </nav>
+
+      <!-- Desktop Nav: IT Passport Workspace -->
+      <nav class="itpp-only" id="itpp-nav">
+        <button class="nav-btn itpp-nav-btn active" data-itppsub="chapters" onclick="app.itppWorkspace.navigateSubView('chapters')"><svg class="itpp-svg" viewBox="0 0 24 24"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg><span>15 Chương</span></button>
+        <button class="nav-btn itpp-nav-btn" data-itppsub="glossary" onclick="app.itppWorkspace.navigateSubView('glossary')"><svg class="itpp-svg" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg><span>Thuật ngữ</span></button>
+        <button class="nav-btn itpp-nav-btn" data-itppsub="exam" onclick="app.itppWorkspace.navigateSubView('exam')"><svg class="itpp-svg" viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg><span>Đề thi 過去問</span></button>
       </nav>
 
       <div class="header-actions">
@@ -1744,6 +1760,17 @@
             <div class="jp-portal-card-title">Comtor / BrSE Handbook</div>
             <div class="jp-portal-card-desc">Sổ tay thực chiến cho Comtor và Kỹ sư cầu nối: thuật ngữ IT mỗi ngày, từ điển On-job thực tế cùng bộ mẫu câu họp và Email khách Nhật.</div>
             <div class="jp-portal-card-meta">287 từ IT · 2.370 Từ điển On-job · 534 Mẫu câu &amp; Mail</div>
+            <div class="jp-portal-card-cta">Vào học →</div>
+          </button>
+
+          <button type="button" class="jp-portal-card jp-portal-card--itpp" onclick="app.workspace.switchTo('itpp')">
+            <div class="jp-portal-card-top">
+              <span class="ws-badge-icon itpp">IP</span>
+              <span class="jp-portal-jp-tag">国家試験 · MỚI</span>
+            </div>
+            <div class="jp-portal-card-title">IT Passport (ITパスポート 絶対合格)</div>
+            <div class="jp-portal-card-desc">Chứng chỉ quốc gia CNTT Nhật Bản toàn diện 3 mảng Strategy · Management · Technology: lý thuyết cô đọng 15 chương, công thức hay thi, kho thuật ngữ Flashcard và bộ đề thật 出る順！過去問 có giải thích tiếng Việt.</div>
+            <div class="jp-portal-card-meta">15 Chương · Công thức trọng tâm · Flashcard thuật ngữ · Thi thử CBT 過去問</div>
             <div class="jp-portal-card-cta">Vào học →</div>
           </button>
         </div>
@@ -2357,6 +2384,53 @@
       </div>
     </section>
 
+    <!-- 8. IT PASSPORT WORKSPACE -->
+    <section id="view-itpp" class="view">
+      <!-- 8A. 15 Chapters Roadmap -->
+      <div id="itpp-chapters-panel">
+        <div class="itpp-sub-header">
+          <div>
+            <div class="itpp-sub-title">ITパスポート 15 Chương — Strategy · Management · Technology</div>
+            <div class="itpp-sub-desc">Lộ trình chuẩn giáo trình いちばんやさしいITパスポート kèm công thức trọng tâm và bài tập thực chiến từng chương.</div>
+          </div>
+          <div class="itpp-progress-pill" id="itpp-chapters-progress">Đã học 0/15 chương</div>
+        </div>
+        <div class="it-filter-pills" id="itpp-chapter-domain-pills"></div>
+        <div id="itpp-chapters-body"></div>
+      </div>
+
+      <!-- 8B. Glossary & 3D Flashcard -->
+      <div id="itpp-glossary-panel" style="display:none;">
+        <div class="itpp-sub-header">
+          <div>
+            <div class="itpp-sub-title">Kho Thuật ngữ &amp; Viết tắt IT Passport — 索引用語</div>
+            <div class="itpp-sub-desc">Tra cứu nhanh thuật ngữ 3 mảng kèm ví dụ và lưu ý phân biệt khi làm bài thi.</div>
+          </div>
+          <div style="display:flex; gap:0.55rem; align-items:center; flex-wrap:wrap;">
+            <span class="itpp-progress-pill" id="itpp-glossary-progress">Đã thuộc 0 từ</span>
+            <button class="btn btn-primary" onclick="app.itppWorkspace.startGlossaryFlashcard()"><svg class="itpp-svg" viewBox="0 0 24 24"><rect width="14" height="18" x="7" y="4" rx="2"/><path d="M3 8v10a2 2 0 0 0 2 2h10"/></svg><span>Flashcard 3D</span></button>
+          </div>
+        </div>
+        <div class="it-filter-pills" id="itpp-glossary-domain-pills"></div>
+        <div id="itpp-glossary-search-wrap" style="margin-bottom:1rem;">
+          <input type="text" class="search-input" id="itpp-glossary-search" placeholder="Tìm thuật ngữ, từ viết tắt (VD: ROE, SWOT, PDCA, ERP, DMZ, RAID, SQL)..." oninput="app.itppWorkspace.renderGlossary()" style="width:100%;">
+        </div>
+        <div id="itpp-glossary-body"></div>
+      </div>
+
+      <!-- 8C. Past Exam Kakomon Hub & CBT -->
+      <div id="itpp-exam-panel" style="display:none;">
+        <div class="itpp-sub-header">
+          <div>
+            <div class="itpp-sub-title">Luyện đề thi thật IT Passport — 出る順！過去問</div>
+            <div class="itpp-sub-desc">Đề gốc trích từ 22 cụm bài tập trong sách, hỗ trợ dịch đề tiếng Việt và giải thích chi tiết từng phương án.</div>
+          </div>
+          <div class="itpp-progress-pill" id="itpp-exam-progress">Đã làm 0 câu</div>
+        </div>
+        <div id="itpp-exam-body"></div>
+      </div>
+    </section>
+
   </main>
 
   <footer class="jitsumu-footer">
@@ -2366,7 +2440,7 @@
         <strong>JitsumuJP</strong>
       </span>
       <span class="jitsumu-footer-sep" aria-hidden="true">·</span>
-      <span class="jitsumu-footer-sub">実務日本語 — Kanji N5–N1 · IT Nihongo · BJT · Comtor / BrSE</span>
+      <span class="jitsumu-footer-sub">実務日本語 — Kanji N5–N1 · IT Nihongo · BJT · Comtor / BrSE · IT Passport</span>
     </div>
   </footer>
 
@@ -2453,6 +2527,22 @@
     <button class="mobile-nav-item brse-mobile-nav-item" data-brsesub="phrases" onclick="app.brseWorkspace.navigateSubView('phrases')">
       <span class="mobile-nav-icon"><svg class="brse-svg" style="width:20px;height:20px;" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span>
       <span class="mobile-nav-label">Mẫu câu</span>
+    </button>
+  </nav>
+
+  <!-- Mobile Bottom Navigation Bar: IT Passport Workspace -->
+  <nav class="mobile-bottom-nav itpp-only" id="mobile-nav-itpp">
+    <button class="mobile-nav-item itpp-mobile-nav-item active" data-itppsub="chapters" onclick="app.itppWorkspace.navigateSubView('chapters')">
+      <span class="mobile-nav-icon"><svg class="itpp-svg" style="width:20px;height:20px;" viewBox="0 0 24 24"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg></span>
+      <span class="mobile-nav-label">15 Chương</span>
+    </button>
+    <button class="mobile-nav-item itpp-mobile-nav-item" data-itppsub="glossary" onclick="app.itppWorkspace.navigateSubView('glossary')">
+      <span class="mobile-nav-icon"><svg class="itpp-svg" style="width:20px;height:20px;" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg></span>
+      <span class="mobile-nav-label">Thuật ngữ</span>
+    </button>
+    <button class="mobile-nav-item itpp-mobile-nav-item" data-itppsub="exam" onclick="app.itppWorkspace.navigateSubView('exam')">
+      <span class="mobile-nav-icon"><svg class="itpp-svg" style="width:20px;height:20px;" viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></span>
+      <span class="mobile-nav-label">Đề thi</span>
     </button>
   </nav>
 
@@ -2646,10 +2736,11 @@
   <!-- Load Static Kanji Dataset & Standalone Workspace Components -->
   <script src="kanji-data.js"></script>
   <script src="/components/it-motion-polish.js?v=2"></script>
-  <script src="/components/it-workspace.js?v=16"></script>
+  <script src="/components/it-workspace.js?v=17"></script>
   <script src="/components/bjt-manga-polish.js?v=2"></script>
   <script src="/components/bjt-workspace.js?v=16"></script>
   <script src="/components/brse-workspace.js?v=3"></script>
+  <script src="/components/itpp-workspace.js?v=1"></script>
 
   <!-- Main App Script -->
   <script>
@@ -2676,6 +2767,7 @@
         this.itWorkspace = new window.ITWorkspace(this);
         this.bjtWorkspace = new window.BJTWorkspace(this);
         this.brseWorkspace = new window.BRSEWorkspace(this);
+        this.itppWorkspace = new window.ITPPWorkspace(this);
 
         this.init();
       }
@@ -3954,6 +4046,8 @@
           this.bjtWorkspace.ensureDataLoaded();
         } else if (viewName === 'brse' && this.brseWorkspace) {
           this.brseWorkspace.ensureDataLoaded();
+        } else if (viewName === 'itpp' && this.itppWorkspace) {
+          this.itppWorkspace.ensureDataLoaded();
         }
       }
 

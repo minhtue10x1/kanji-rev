@@ -45,11 +45,13 @@
         initial = 'bjt';
       } else if (hash.startsWith('#brse')) {
         initial = 'brse';
+      } else if (hash.startsWith('#itpp')) {
+        initial = 'itpp';
       } else if (hash.startsWith('#kanji')) {
         initial = 'kanji';
       } else {
         const saved = localStorage.getItem('kanji_active_workspace');
-        if (saved === 'it' || saved === 'kanji' || saved === 'bjt' || saved === 'brse') initial = saved;
+        if (saved === 'it' || saved === 'kanji' || saved === 'bjt' || saved === 'brse' || saved === 'itpp') initial = saved;
       }
       if (!initial) {
         this.openPortal({ updateHash: false });
@@ -70,6 +72,10 @@
         if (hash === '#brse/dict') this.app.brseWorkspace.navigateSubView('dict');
         else if (hash === '#brse/phrases') this.app.brseWorkspace.navigateSubView('phrases');
         else this.app.brseWorkspace.navigateSubView('daily');
+      } else if (initial === 'itpp' && this.app.itppWorkspace) {
+        if (hash === '#itpp/glossary') this.app.itppWorkspace.navigateSubView('glossary');
+        else if (hash === '#itpp/exam') this.app.itppWorkspace.navigateSubView('exam');
+        else this.app.itppWorkspace.navigateSubView('chapters');
       }
     }
 
@@ -125,7 +131,7 @@
 
     switchTo(workspace, opts = {}) {
       const { animate = true, updateHash = true, skipSubView = false } = opts;
-      if (workspace !== 'kanji' && workspace !== 'it' && workspace !== 'bjt' && workspace !== 'brse') return;
+      if (workspace !== 'kanji' && workspace !== 'it' && workspace !== 'bjt' && workspace !== 'brse' && workspace !== 'itpp') return;
       const changed = this.current !== workspace;
       this.current = workspace;
       this.closeMenu();
@@ -165,6 +171,14 @@
           docTitle: 'Comtor / BrSE Handbook — JitsumuJP',
           toastTitle: 'Comtor / BrSE Handbook',
           toastSub: '287 từ thực chiến · 2.370 Từ điển · 534 Mẫu câu & Mail'
+        },
+        itpp: {
+          icon: 'IP',
+          title: 'IT Passport',
+          sub: 'ITパスポート · 15 chương · 過去問',
+          docTitle: 'IT Passport (ITパスポート) — JitsumuJP',
+          toastTitle: 'IT Passport 国家試験',
+          toastSub: '15 Chương · Thuật ngữ · Luyện đề 過去問'
         }
       }[workspace];
 
@@ -203,6 +217,9 @@
       } else if (workspace === 'brse') {
         this.app.navigate('brse');
         if (!skipSubView && this.app.brseWorkspace) this.app.brseWorkspace.navigateSubView('daily');
+      } else if (workspace === 'itpp') {
+        this.app.navigate('itpp');
+        if (!skipSubView && this.app.itppWorkspace) this.app.itppWorkspace.navigateSubView('chapters');
       } else {
         this.app.navigate('home');
       }
@@ -241,7 +258,7 @@
       const sub = toast.querySelector('#ws-transition-sub');
       const jpTag = toast.querySelector('#ws-transition-jp-tag');
       const barFill = toast.querySelector('.ws-transition-bar-fill');
-      const jpMap = { kanji: '漢字道場', it: 'IT現場編', bjt: '商務検定', brse: '実務現場編' };
+      const jpMap = { kanji: '漢字道場', it: 'IT現場編', bjt: '商務検定', brse: '実務現場編', itpp: '国家試験' };
 
       if (icon) {
         icon.className = `ws-badge-icon ${workspace}`;
