@@ -264,8 +264,186 @@ html[data-workspace="itpp"] .itpp-formula-note {
 html[data-workspace="itpp"] .itpp-lesson-list {
   display: flex;
   flex-direction: column;
+  gap: 0.75rem;
+  margin-top: 0.85rem;
+}
+
+html[data-workspace="itpp"] .itpp-lesson-card {
+  background: var(--card-bg);
+  border: 2px solid var(--border);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 3px 3px 0 rgba(22, 22, 26, 0.14);
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+html[data-workspace="itpp"] .itpp-lesson-card.is-done {
+  border-color: #16A34A;
+}
+
+html[data-workspace="itpp"] .itpp-lesson-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
   gap: 0.65rem;
-  margin-top: 0.75rem;
+  padding: 0.85rem 1rem;
+  cursor: pointer;
+  background: var(--card-bg);
+  user-select: none;
+}
+
+html[data-workspace="itpp"] .itpp-lesson-card-head:hover {
+  background: var(--surface-elevated);
+}
+
+html[data-workspace="itpp"] .itpp-lesson-chevron {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  transition: transform 0.2s ease;
+  flex-shrink: 0;
+}
+
+html[data-workspace="itpp"] .itpp-lesson-card.is-open .itpp-lesson-chevron {
+  transform: rotate(180deg);
+}
+
+html[data-workspace="itpp"] .itpp-lesson-body {
+  display: none;
+  padding: 0.2rem 1.05rem 1.1rem;
+  border-top: 1px dashed var(--border-strong);
+}
+
+html[data-workspace="itpp"] .itpp-lesson-card.is-open .itpp-lesson-body {
+  display: block;
+}
+
+html[data-workspace="itpp"] .itpp-lesson-overview {
+  margin: 0.75rem 0;
+  padding: 0.75rem 0.9rem;
+  border-left: 4px solid var(--primary);
+  background: var(--surface-elevated);
+  border-radius: 0 8px 8px 0;
+  font-size: 0.9rem;
+  line-height: 1.65;
+  color: var(--text);
+}
+
+html[data-workspace="itpp"] .itpp-sec-block {
+  margin-top: 0.85rem;
+  padding-top: 0.65rem;
+  border-top: 1px solid var(--border-strong);
+}
+
+html[data-workspace="itpp"] .itpp-sec-heading {
+  font-size: 0.92rem;
+  font-weight: 800;
+  color: var(--text);
+  margin-bottom: 0.3rem;
+}
+
+html[data-workspace="itpp"] .itpp-sec-body {
+  font-size: 0.86rem;
+  line-height: 1.6;
+  color: var(--text-muted);
+}
+
+html[data-workspace="itpp"] .itpp-sec-bullets {
+  margin: 0.35rem 0 0 1.2rem;
+  padding: 0;
+  font-size: 0.85rem;
+  line-height: 1.6;
+  color: var(--text);
+}
+
+html[data-workspace="itpp"] .itpp-sec-bullets li + li {
+  margin-top: 0.22rem;
+}
+
+html[data-workspace="itpp"] .itpp-table-wrap {
+  margin-top: 0.9rem;
+  border: 1.5px solid var(--border);
+  border-radius: 10px;
+  overflow-x: auto;
+}
+
+html[data-workspace="itpp"] .itpp-table-title {
+  padding: 0.5rem 0.8rem;
+  font-size: 0.8rem;
+  font-weight: 800;
+  background: var(--surface-elevated);
+  border-bottom: 1.5px solid var(--border);
+}
+
+html[data-workspace="itpp"] .itpp-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.82rem;
+}
+
+html[data-workspace="itpp"] .itpp-table th,
+html[data-workspace="itpp"] .itpp-table td {
+  padding: 0.52rem 0.72rem;
+  border-bottom: 1px solid var(--border-strong);
+  text-align: left;
+  vertical-align: top;
+}
+
+html[data-workspace="itpp"] .itpp-table th {
+  font-weight: 800;
+  background: var(--surface-elevated);
+  color: var(--text);
+}
+
+html[data-workspace="itpp"] .itpp-table tr:last-child td {
+  border-bottom: none;
+}
+
+html[data-workspace="itpp"] .itpp-worked-box {
+  margin-top: 0.9rem;
+  padding: 0.85rem 0.95rem;
+  border: 1.5px solid var(--border);
+  border-left: 4px solid #0284C7;
+  border-radius: 10px;
+  background: rgba(2, 132, 199, 0.06);
+  font-size: 0.84rem;
+  line-height: 1.55;
+}
+
+html[data-workspace="itpp"] .itpp-tip-box {
+  margin-top: 0.9rem;
+  padding: 0.8rem 0.95rem;
+  border: 1.5px solid #D97706;
+  border-left: 4px solid #D97706;
+  border-radius: 10px;
+  background: rgba(245, 158, 11, 0.08);
+  font-size: 0.83rem;
+  line-height: 1.55;
+}
+
+html[data-workspace="itpp"] .itpp-term-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-top: 0.85rem;
+}
+
+html[data-workspace="itpp"] .itpp-term-chip {
+  font-family: var(--font-jp);
+  font-size: 0.77rem;
+  font-weight: 700;
+  padding: 0.22rem 0.58rem;
+  border: 1.5px solid var(--border);
+  border-radius: 999px;
+  background: var(--surface-elevated);
+  color: var(--text);
+  cursor: pointer;
+  transition: border-color 0.12s ease, transform 0.12s ease;
+}
+
+html[data-workspace="itpp"] .itpp-term-chip:hover {
+  border-color: var(--primary);
+  color: var(--primary);
+  transform: translateY(-1px);
 }
 
 html[data-workspace="itpp"] .itpp-lesson-item {

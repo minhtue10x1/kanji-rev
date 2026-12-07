@@ -106,11 +106,12 @@
             masteredGlossary: Array.isArray(parsed.masteredGlossary) ? parsed.masteredGlossary : [],
             doneQuestions: Array.isArray(parsed.doneQuestions) ? parsed.doneQuestions : [],
             wrongQuestions: Array.isArray(parsed.wrongQuestions) ? parsed.wrongQuestions : [],
-            readChapters: Array.isArray(parsed.readChapters) ? parsed.readChapters : []
+            readChapters: Array.isArray(parsed.readChapters) ? parsed.readChapters : [],
+            readLessons: Array.isArray(parsed.readLessons) ? parsed.readLessons : []
           };
         }
       } catch (e) {}
-      return { masteredGlossary: [], doneQuestions: [], wrongQuestions: [], readChapters: [] };
+      return { masteredGlossary: [], doneQuestions: [], wrongQuestions: [], readChapters: [], readLessons: [] };
     }
 
     saveProgress(prog) {
@@ -133,7 +134,7 @@
         target.innerHTML = '<div style="color:var(--text-muted); padding:2rem; text-align:center;">Đang tải giáo trình &amp; đề thi IT Passport...</div>';
       }
       try {
-        const res = await fetch('/data/it-passport.json?v=2');
+        const res = await fetch('/data/it-passport.json?v=3');
         if (!res.ok) throw new Error('HTTP ' + res.status);
         this.data = await res.json();
         return true;
@@ -239,6 +240,44 @@
       this.renderChapters();
     }
 
+    toggleLessonCard(code) {
+      const card = document.querySelector(`.itpp-lesson-card[data-code="${code}"]`);
+      if (card) card.classList.toggle('is-open');
+    }
+
+    toggleAllLessons(openAll) {
+      document.querySelectorAll('#itpp-lessons-wrap .itpp-lesson-card').forEach(el => {
+        el.classList.toggle('is-open', !!openAll);
+      });
+    }
+
+    toggleLessonRead(code, event) {
+      if (event) event.stopPropagation();
+      const prog = this.getProgress();
+      const idx = prog.readLessons.indexOf(code);
+      const isNow = idx === -1;
+      if (isNow) prog.readLessons.push(code);
+      else prog.readLessons.splice(idx, 1);
+      this.saveProgress(prog);
+
+      const card = document.querySelector(`.itpp-lesson-card[data-code="${code}"]`);
+      if (card) {
+        card.classList.toggle('is-done', isNow);
+        const btn = card.querySelector('.itpp-lesson-check-btn');
+        if (btn) {
+          btn.classList.toggle('active', isNow);
+          btn.title = isNow ? 'Đã học bài này' : 'Đánh dấu đã học';
+        }
+      }
+
+      const ch = (this.data && this.data.chapters || []).find(c => c.chapter === this.selectedChapter);
+      const stat = document.getElementById('itpp-ch-lesson-stat');
+      if (ch && stat) {
+        const doneInCh = (ch.lessons || []).filter(l => prog.readLessons.includes(l.code)).length;
+        stat.textContent = `Đã học ${doneInCh}/${(ch.lessons || []).length} bài`;
+      }
+    }
+
     renderChapters() {
       const body = document.getElementById('itpp-chapters-body');
       const pillsEl = document.getElementById('itpp-chapter-domain-pills');
@@ -286,6 +325,8 @@
             const dm = DOMAIN_META[ch.domain] || DOMAIN_META.strategy;
             const qCnt = qCountByCh[ch.chapter] || 0;
             const fCnt = (ch.formulas || []).length;
+            const lessons = ch.lessons || [];
+            const doneLessons = lessons.filter(l => prog.readLessons.includes(l.code)).length;
             return `
               <div class="itpp-ch-card ${isRead ? 'is-read' : ''}" onclick="app.itppWorkspace.openChapter(${ch.chapter})">
                 ${isRead ? '<span class="bjt-hanko-stamp" aria-hidden="true">済</span>' : ''}
@@ -297,7 +338,7 @@
                 <div class="itpp-ch-title-vi">${escapeHtml(ch.titleVi)}</div>
                 <div class="itpp-ch-summary">${escapeHtml(ch.summaryVi)}</div>
                 <div class="itpp-ch-foot">
-                  <span>${(ch.lessons || []).length} bài${fCnt ? ` · ${fCnt} công thức` : ''} · ${qCnt} câu 過去問</span>
+                  <span>${doneLessons}/${lessons.length} bài${fCnt ? ` · ${fCnt} công thức` : ''} · ${qCnt} câu 過去問</span>
                   <span style="font-weight:800; color:var(--primary);">Chi tiết →</span>
                 </div>
               </div>
@@ -360,22 +401,95 @@
         </div>
 
         <div class="itpp-detail-box">
-          <div style="font-size:0.95rem; font-weight:800; color:var(--text);">Nội dung các bài học (${(ch.lessons || []).length} bài)</div>
-          <div class="itpp-lesson-list">
-            ${(ch.lessons || []).map(l => `
-              <div class="itpp-lesson-item">
-                <div class="itpp-lesson-head">
-                  <span class="itpp-lesson-code">${escapeHtml(l.code)}</span>
-                  <span style="font-family:var(--font-jp); font-weight:700; font-size:0.96rem;">${escapeHtml(l.titleJp)}</span>
-                  <span style="font-size:0.84rem; color:var(--primary); font-weight:600;">— ${escapeHtml(l.titleVi)}</span>
-                </div>
-                ${(l.keyPoints && l.keyPoints.length) ? `
-                  <ul style="margin:0.3rem 0 0 1.15rem; padding:0; font-size:0.84rem; color:var(--text-muted); line-height:1.55;">
-                    ${l.keyPoints.map(kp => `<li>${escapeHtml(kp)}</li>`).join('')}
-                  </ul>
-                ` : ''}
-              </div>
-            `).join('')}
+          <div style="display:flex; justify-content:space-between; align-items:center; gap:0.65rem; flex-wrap:wrap;">
+            <div>
+              <span style="font-size:0.98rem; font-weight:800; color:var(--text);">Bài giảng chi tiết theo sách (${(ch.lessons || []).length} bài)</span>
+              <span id="itpp-ch-lesson-stat" class="itpp-progress-pill" style="margin-left:0.5rem;">Đã học ${(ch.lessons || []).filter(l => prog.readLessons.includes(l.code)).length}/${(ch.lessons || []).length} bài</span>
+            </div>
+            <div style="display:flex; gap:0.4rem;">
+              <button type="button" class="btn btn-sm" onclick="app.itppWorkspace.toggleAllLessons(true)">Mở tất cả</button>
+              <button type="button" class="btn btn-sm" onclick="app.itppWorkspace.toggleAllLessons(false)">Thu gọn</button>
+            </div>
+          </div>
+          <div class="itpp-lesson-list" id="itpp-lessons-wrap">
+            ${(() => {
+              const lessons = ch.lessons || [];
+              const firstUnread = lessons.findIndex(x => !prog.readLessons.includes(x.code));
+              const openIdx = firstUnread >= 0 ? firstUnread : 0;
+              return lessons.map((l, i) => {
+                const isDone = prog.readLessons.includes(l.code);
+                const isOpen = i === openIdx;
+                return `
+                  <div class="itpp-lesson-card ${isDone ? 'is-done' : ''} ${isOpen ? 'is-open' : ''}" data-code="${escapeHtml(l.code)}">
+                    <div class="itpp-lesson-card-head" onclick="app.itppWorkspace.toggleLessonCard('${escapeHtml(l.code)}')">
+                      <div class="itpp-lesson-head" style="margin-bottom:0;">
+                        <span class="itpp-lesson-code">${escapeHtml(l.code)}</span>
+                        <span style="font-family:var(--font-jp); font-weight:800; font-size:0.96rem;">${escapeHtml(l.titleJp)}</span>
+                        <span style="font-size:0.84rem; color:var(--primary); font-weight:700;">— ${escapeHtml(l.titleVi)}</span>
+                      </div>
+                      <div style="display:flex; align-items:center; gap:0.45rem; flex-shrink:0;">
+                        <button type="button" class="itpp-icon-btn itpp-lesson-check-btn ${isDone ? 'active' : ''}" title="${isDone ? 'Đã học bài này' : 'Đánh dấu đã học'}" onclick="app.itppWorkspace.toggleLessonRead('${escapeHtml(l.code)}', event)">${ICONS.check}</button>
+                        <span class="itpp-lesson-chevron">▾</span>
+                      </div>
+                    </div>
+                    <div class="itpp-lesson-body">
+                      ${l.overviewVi ? `<div class="itpp-lesson-overview">${escapeHtml(l.overviewVi)}</div>` : ''}
+                      ${(l.sections && l.sections.length) ? l.sections.map(sec => `
+                        <div class="itpp-sec-block">
+                          <div class="itpp-sec-heading">${escapeHtml(sec.heading)}</div>
+                          ${sec.bodyVi ? `<div class="itpp-sec-body">${escapeHtml(sec.bodyVi)}</div>` : ''}
+                          ${(sec.bullets && sec.bullets.length) ? `
+                            <ul class="itpp-sec-bullets">
+                              ${sec.bullets.map(b => `<li>${escapeHtml(b)}</li>`).join('')}
+                            </ul>
+                          ` : ''}
+                        </div>
+                      `).join('') : ((l.keyPoints && l.keyPoints.length) ? `
+                        <ul class="itpp-sec-bullets" style="margin-top:0.65rem;">
+                          ${l.keyPoints.map(kp => `<li>${escapeHtml(kp)}</li>`).join('')}
+                        </ul>
+                      ` : '')}
+                      ${(l.comparisonTable && l.comparisonTable.headers && l.comparisonTable.rows) ? `
+                        <div class="itpp-table-wrap">
+                          ${l.comparisonTable.title ? `<div class="itpp-table-title">${escapeHtml(l.comparisonTable.title)}</div>` : ''}
+                          <table class="itpp-table">
+                            <thead><tr>${l.comparisonTable.headers.map(h => `<th>${escapeHtml(h)}</th>`).join('')}</tr></thead>
+                            <tbody>
+                              ${l.comparisonTable.rows.map(r => `<tr>${r.map(c => `<td>${escapeHtml(c)}</td>`).join('')}</tr>`).join('')}
+                            </tbody>
+                          </table>
+                        </div>
+                      ` : ''}
+                      ${l.workedExample ? `
+                        <div class="itpp-worked-box">
+                          <div style="font-weight:800; color:#0369A1; margin-bottom:0.25rem;">📐 Ví dụ tính toán: ${escapeHtml(l.workedExample.title || '')}</div>
+                          ${l.workedExample.problem ? `<div style="margin-bottom:0.35rem;"><strong>Đề bài:</strong> ${escapeHtml(l.workedExample.problem)}</div>` : ''}
+                          ${(l.workedExample.steps && l.workedExample.steps.length) ? `
+                            <ol style="margin:0.25rem 0 0.35rem 1.2rem; padding:0;">
+                              ${l.workedExample.steps.map(st => `<li>${escapeHtml(st)}</li>`).join('')}
+                            </ol>
+                          ` : ''}
+                          ${l.workedExample.answer ? `<div style="font-weight:800; color:var(--text);">→ Đáp án: ${escapeHtml(l.workedExample.answer)}</div>` : ''}
+                        </div>
+                      ` : ''}
+                      ${(l.examTips && l.examTips.length) ? `
+                        <div class="itpp-tip-box">
+                          <div style="font-weight:800; color:#B45309; margin-bottom:0.25rem;">試験のツボ · Điểm hay bẫy khi thi</div>
+                          <ul style="margin:0.15rem 0 0 1.15rem; padding:0;">
+                            ${l.examTips.map(tp => `<li>${escapeHtml(tp)}</li>`).join('')}
+                          </ul>
+                        </div>
+                      ` : ''}
+                      ${(l.keyTerms && l.keyTerms.length) ? `
+                        <div class="itpp-term-chips">
+                          ${l.keyTerms.map(t => `<button type="button" class="itpp-term-chip" title="Bấm để nghe phát âm" onclick="app.itppWorkspace.speak(${JSON.stringify(t).replace(/"/g, '&quot;')})">${escapeHtml(t)}</button>`).join('')}
+                        </div>
+                      ` : ''}
+                    </div>
+                  </div>
+                `;
+              }).join('');
+            })()}
           </div>
         </div>
 
