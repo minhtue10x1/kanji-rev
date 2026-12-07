@@ -162,7 +162,7 @@
           sub: 'Kính ngữ · 1.053 từ · Đọc · Nghe',
           docTitle: 'BJT Prep — ビジネス日本語 | JitsumuJP',
           toastTitle: 'BJT Business Prep',
-          toastSub: '50 Kính ngữ · 1.053 Từ vựng · 160 Đọc · 257 Nghe'
+          toastSub: '80 Kính ngữ · 1.053 Từ vựng · 160 Đọc · 257 Nghe'
         },
         brse: {
           icon: 'BrSE',
@@ -357,7 +357,7 @@
         grid.innerHTML = '<div style="color:var(--text-muted); padding:2rem; text-align:center;">Đang tải 23 bài Tiếng Nhật IT...</div>';
       }
       try {
-        const res = await fetch('/data/it-japanese.json?v=2');
+        const res = await fetch('/data/it-japanese.json?v=3');
         if (!res.ok) throw new Error('HTTP ' + res.status);
         this.data = await res.json();
         return true;

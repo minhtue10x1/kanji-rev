@@ -128,7 +128,7 @@
         target.innerHTML = '<div style="color:var(--text-muted); padding:2rem; text-align:center;">Đang tải dữ liệu BJT Prep...</div>';
       }
       try {
-        const res = await fetch('/data/bjt-prep.json?v=4');
+        const res = await fetch('/data/bjt-prep.json?v=5');
         if (!res.ok) throw new Error('HTTP ' + res.status);
         this.data = await res.json();
         return true;
