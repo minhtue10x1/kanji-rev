@@ -580,16 +580,16 @@ html[data-workspace="itpp"] .itpp-keycap {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  min-width: 28px;
+  width: 28px;
   height: 28px;
-  padding: 0 0.3rem;
+  padding: 0;
   flex-shrink: 0;
   border: 1.5px solid var(--border);
   border-bottom-width: 3px;
   border-radius: 7px;
   background: var(--surface-elevated);
-  font-family: var(--font-mono);
-  font-size: 0.76rem;
+  font-family: var(--font-jp);
+  font-size: 0.8rem;
   font-weight: 800;
   color: var(--text);
 }

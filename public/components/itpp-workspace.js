@@ -133,7 +133,7 @@
         target.innerHTML = '<div style="color:var(--text-muted); padding:2rem; text-align:center;">Đang tải giáo trình &amp; đề thi IT Passport...</div>';
       }
       try {
-        const res = await fetch('/data/it-passport.json?v=1');
+        const res = await fetch('/data/it-passport.json?v=2');
         if (!res.ok) throw new Error('HTTP ' + res.status);
         this.data = await res.json();
         return true;
@@ -725,11 +725,13 @@
       this.renderExam();
     }
 
-    _toggleExamVi() {
-      if (!this.examState) return;
-      this.examState.showVi = !this.examState.showVi;
-      const el = document.getElementById('itpp-vi-q-box');
-      if (el) el.style.display = this.examState.showVi ? 'block' : 'none';
+    _toggleExamTrans() {
+      const box = document.getElementById('itpp-qfb-trans');
+      const btn = document.getElementById('itpp-qfb-trans-btn');
+      if (!box) return;
+      const open = box.style.display === 'none' || !box.style.display;
+      box.style.display = open ? 'block' : 'none';
+      if (btn) btn.textContent = open ? 'Ẩn bản dịch tiếng Việt' : 'Xem bản dịch tiếng Việt (Đề & 4 đáp án)';
     }
 
     _selectExamOpt(oIdx) {
@@ -766,9 +768,6 @@
         const chosenBtn = document.getElementById(`itpp-qopt-${oIdx}`);
         if (chosenBtn) global.BJTManga.popSfx(chosenBtn, ok, st.streak);
       }
-
-      const viBox = document.getElementById('itpp-vi-q-box');
-      if (viBox) viBox.style.display = 'block';
 
       const fb = document.getElementById('itpp-qfb');
       const ft = document.getElementById('itpp-qfb-title');
@@ -913,26 +912,17 @@
                 <span class="itpp-domain-badge ${q.domain}">${dm.jp}</span>
                 <span>Ch.${q.chapter} · ${escapeHtml(q.source)}</span>
               </div>
-              <div style="display:flex; gap:0.4rem; align-items:center;">
-                <button class="btn btn-sm" onclick="app.itppWorkspace._toggleExamVi()">Dịch đề VI</button>
-                <button class="itpp-icon-btn" title="Nghe đọc câu hỏi" onclick="app.itppWorkspace.speak(${JSON.stringify(q.questionJp).replace(/"/g, '&quot;')})">${ICONS.speak}</button>
-              </div>
+              <button class="itpp-icon-btn" title="Nghe đọc câu hỏi" onclick="app.itppWorkspace.speak(${JSON.stringify(q.questionJp).replace(/"/g, '&quot;')})">${ICONS.speak}</button>
             </div>
             <div class="itpp-jp-q">${escapeHtml(q.questionJp)}</div>
             ${q.diagram ? `<pre style="margin:0.75rem 0 0; padding:0.75rem 0.9rem; background:var(--surface-elevated); border:1.5px solid var(--border); border-radius:8px; font-family:var(--font-mono); font-size:0.8rem; line-height:1.5; overflow-x:auto; white-space:pre-wrap;">${escapeHtml(q.diagram)}</pre>` : ''}
-            <div id="itpp-vi-q-box" class="itpp-vi-q" style="display:${st.showVi ? 'block' : 'none'};">
-              <strong>Dịch đề:</strong> ${escapeHtml(q.questionVi)}
-            </div>
           </div>
 
           <div style="display:flex; flex-direction:column; gap:0.55rem;">
             ${(q.options || []).map((o, idx) => `
               <button class="it-practice-opt" id="itpp-qopt-${idx}" onclick="app.itppWorkspace._selectExamOpt(${idx})">
-                <span class="itpp-keycap">${idx + 1} · ${escapeHtml(o.label)}</span>
-                <div style="display:flex; flex-direction:column; gap:0.15rem;">
-                  <span style="font-family:var(--font-jp);">${escapeHtml(o.jp)}</span>
-                  ${o.vi && o.vi !== o.jp ? `<span style="font-size:0.78rem; font-weight:500; color:var(--text-muted);">${escapeHtml(o.vi)}</span>` : ''}
-                </div>
+                <span class="itpp-keycap">${escapeHtml(o.label)}</span>
+                <span style="font-family:var(--font-jp); line-height:1.5;">${escapeHtml(o.jp)}</span>
               </button>
             `).join('')}
           </div>
@@ -944,9 +934,18 @@
             </div>
             ${q.keyTerm ? `<div style="margin-bottom:0.45rem;"><span class="itpp-abbr-badge">Từ khóa: ${escapeHtml(q.keyTerm)}</span></div>` : ''}
             <div style="font-size:0.88rem; line-height:1.6; color:var(--text);">${escapeHtml(q.explanationVi)}</div>
+            <div style="margin-top:0.65rem; padding-top:0.55rem; border-top:1px dashed var(--border-strong);">
+              <button type="button" class="btn btn-sm" id="itpp-qfb-trans-btn" onclick="app.itppWorkspace._toggleExamTrans()">Xem bản dịch tiếng Việt (Đề &amp; 4 đáp án)</button>
+              <div id="itpp-qfb-trans" class="itpp-vi-q" style="display:none;">
+                <div style="margin-bottom:0.45rem;"><strong>Dịch đề:</strong> ${escapeHtml(q.questionVi)}</div>
+                <div style="display:flex; flex-direction:column; gap:0.25rem; font-size:0.84rem;">
+                  ${(q.options || []).map(o => `<div><strong>${escapeHtml(o.label)}.</strong> ${escapeHtml(o.vi && o.vi !== o.jp ? o.vi : o.jp)}</div>`).join('')}
+                </div>
+              </div>
+            </div>
           </div>
 
-          <div class="itpp-kbd-hint">Phím tắt: <code>1–4</code> Chọn đáp án · <code>Enter</code> Câu tiếp theo</div>
+          <div class="itpp-kbd-hint">Phím tắt: <code>1–4</code> Chọn nhanh ア/イ/ウ/エ · <code>Enter</code> Câu tiếp theo</div>
         </div>
       `;
     }
