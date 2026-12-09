@@ -1,0 +1,748 @@
+/* ==========================================================================
+   Mimikara & Shinkanzen (N2 & N1) Workspace — Modern Manga Editorial Styles
+   Accent: Ocean Teal-Cyan (#0891B2 light / #22D3EE dark)
+   ========================================================================== */
+
+html[data-workspace="mimi"] {
+  --primary: #0891B2;
+  --primary-hover: #0E7490;
+  --primary-light: #ECFEFF;
+  --accent: #0891B2;
+  --accent-soft: #CFFAFE;
+  --accent-hover: #0E7490;
+  --border: #16161A;
+  --card-bg: #FFFFFF;
+}
+
+html[data-workspace="mimi"][data-theme="dark"] {
+  --primary: #22D3EE;
+  --primary-hover: #06B6D4;
+  --primary-light: #083344;
+  --accent: #22D3EE;
+  --accent-soft: #164E63;
+  --accent-hover: #67E8F9;
+  --border: rgba(245, 242, 235, 0.28);
+  --card-bg: #181920;
+}
+
+/* --- Level Switcher Pill (N2 | N1) --- */
+html[data-workspace="mimi"] .mimi-level-switch {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px;
+  border: 2px solid var(--border);
+  border-radius: 10px;
+  background: var(--surface-elevated);
+  box-shadow: 2px 2px 0 var(--border);
+  gap: 3px;
+  flex-shrink: 0;
+}
+
+html[data-workspace="mimi"] .mimi-level-btn {
+  padding: 0.28rem 0.72rem;
+  border: none;
+  border-radius: 7px;
+  background: transparent;
+  color: var(--text-muted);
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 800;
+  cursor: pointer;
+  transition: background 0.14s ease, color 0.14s ease, transform 0.12s ease;
+}
+
+html[data-workspace="mimi"] .mimi-level-btn:hover {
+  color: var(--text);
+}
+
+html[data-workspace="mimi"] .mimi-level-btn.active {
+  background: var(--primary);
+  color: #FFFFFF;
+  box-shadow: 1px 1px 0 rgba(0, 0, 0, 0.25);
+}
+
+html[data-workspace="mimi"][data-theme="dark"] .mimi-level-btn.active {
+  color: #083344;
+}
+
+/* --- Sub-Header & Stats --- */
+html[data-workspace="mimi"] .mimi-sub-header {
+  background: var(--card-bg);
+  border: 2px solid var(--border);
+  border-radius: 14px;
+  padding: 1.15rem 1.35rem;
+  box-shadow: 5px 5px 0 var(--border);
+  margin-bottom: 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+html[data-workspace="mimi"] .mimi-sub-title {
+  font-size: 1.25rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--text);
+}
+
+html[data-workspace="mimi"] .mimi-sub-desc {
+  font-size: 0.86rem;
+  color: var(--text-muted);
+  margin-top: 0.2rem;
+}
+
+html[data-workspace="mimi"] .mimi-progress-pill {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 0.3rem 0.72rem;
+  border: 1.5px solid var(--border);
+  border-radius: 999px;
+  background: var(--surface-elevated);
+  color: var(--text);
+}
+
+/* --- Filter Pills --- */
+html[data-workspace="mimi"] .it-filter-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.42rem;
+  margin-bottom: 0.85rem;
+}
+
+html[data-workspace="mimi"] .it-pill-btn {
+  padding: 0.34rem 0.76rem;
+  border: 1.5px solid var(--border);
+  border-radius: 999px;
+  background: var(--card-bg);
+  color: var(--text-muted);
+  font-size: 0.79rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.12s ease, background 0.14s ease, color 0.14s ease;
+}
+
+html[data-workspace="mimi"] .it-pill-btn:hover {
+  transform: translateY(-1px);
+  color: var(--text);
+}
+
+html[data-workspace="mimi"] .it-pill-btn.active {
+  background: var(--primary);
+  color: #FFFFFF;
+  border-color: var(--border);
+  box-shadow: 2px 2px 0 var(--border);
+}
+
+html[data-workspace="mimi"][data-theme="dark"] .it-pill-btn.active {
+  color: #083344;
+}
+
+/* --- Icon Buttons & SVG --- */
+html[data-workspace="mimi"] .mimi-icon-btn {
+  width: 30px;
+  height: 30px;
+  border-radius: 8px;
+  border: 1.5px solid var(--border);
+  background: var(--surface-elevated);
+  color: var(--text);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: transform 0.1s ease, border-color 0.15s ease, background 0.15s ease;
+}
+
+html[data-workspace="mimi"] .mimi-icon-btn:hover {
+  transform: translateY(-1px);
+  border-color: var(--primary);
+}
+
+html[data-workspace="mimi"] .mimi-icon-btn.active {
+  background: #16A34A;
+  color: #FFFFFF;
+  border-color: #16A34A;
+}
+
+html[data-workspace="mimi"] .mimi-svg {
+  width: 15px;
+  height: 15px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* --- Tab 1: Vocab Cards (N1 Mimikara & N2 Enriched) --- */
+html[data-workspace="mimi"] .mimi-vocab-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 0.9rem;
+}
+
+html[data-workspace="mimi"] .mimi-vocab-card {
+  position: relative;
+  background: var(--card-bg);
+  border: 2px solid var(--border);
+  border-radius: 12px;
+  padding: 1rem 1.1rem;
+  box-shadow: 4px 4px 0 rgba(22, 22, 26, 0.14);
+  display: flex;
+  flex-direction: column;
+  gap: 0.48rem;
+}
+
+html[data-workspace="mimi"] .mimi-vocab-card.mastered {
+  border-color: #16A34A;
+}
+
+html[data-workspace="mimi"] .mimi-word-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 0.5rem;
+}
+
+html[data-workspace="mimi"] .mimi-num-badge {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  font-weight: 800;
+  padding: 0.1rem 0.42rem;
+  border-radius: 6px;
+  background: var(--accent-soft);
+  color: var(--primary);
+  border: 1px solid var(--primary);
+}
+
+html[data-workspace="mimi"] .mimi-hv-badge {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  font-weight: 700;
+  padding: 0.1rem 0.45rem;
+  border-radius: 6px;
+  background: var(--surface-elevated);
+  border: 1px solid var(--border-strong);
+  color: var(--text-muted);
+}
+
+html[data-workspace="mimi"] .mimi-pitch-badge {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  font-weight: 700;
+  padding: 0.08rem 0.38rem;
+  border-radius: 999px;
+  border: 1px dashed var(--primary);
+  color: var(--primary);
+}
+
+html[data-workspace="mimi"] .mimi-word-jp {
+  font-family: var(--font-jp);
+  font-size: 1.32rem;
+  font-weight: 800;
+  color: var(--text);
+  line-height: 1.25;
+}
+
+html[data-workspace="mimi"] .mimi-reading-jp {
+  font-family: var(--font-jp);
+  font-size: 0.82rem;
+  color: var(--text-muted);
+}
+
+html[data-workspace="mimi"] .mimi-particle-line {
+  font-family: var(--font-jp);
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: var(--primary);
+}
+
+html[data-workspace="mimi"] .mimi-meaning-vi {
+  font-size: 0.94rem;
+  font-weight: 700;
+  color: var(--text);
+}
+
+html[data-workspace="mimi"] .mimi-ex-box {
+  background: var(--surface-elevated);
+  border-left: 3px solid var(--primary);
+  border-radius: 0 8px 8px 0;
+  padding: 0.5rem 0.7rem;
+  font-size: 0.82rem;
+  line-height: 1.5;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+html[data-workspace="mimi"] .mimi-ex-ja {
+  font-family: var(--font-jp);
+  color: var(--text);
+}
+
+html[data-workspace="mimi"] .mimi-ex-vi {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
+
+/* Mimikara Tag Badges: 連 合 類 対 関 ※ */
+html[data-workspace="mimi"] .mimi-meta-rows {
+  display: flex;
+  flex-direction: column;
+  gap: 0.28rem;
+  padding-top: 0.4rem;
+  border-top: 1px dashed var(--border-strong);
+  font-size: 0.78rem;
+  line-height: 1.45;
+}
+
+html[data-workspace="mimi"] .mimi-tag-row {
+  display: flex;
+  align-items: baseline;
+  gap: 0.42rem;
+}
+
+html[data-workspace="mimi"] .mimi-mtag {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 20px;
+  height: 20px;
+  padding: 0 0.25rem;
+  border-radius: 5px;
+  font-family: var(--font-jp);
+  font-size: 0.68rem;
+  font-weight: 800;
+  color: #FFFFFF;
+  flex-shrink: 0;
+}
+
+html[data-workspace="mimi"] .mimi-mtag.col { background: #0891B2; }
+html[data-workspace="mimi"] .mimi-mtag.cmp { background: #2563EB; }
+html[data-workspace="mimi"] .mimi-mtag.syn { background: #059669; }
+html[data-workspace="mimi"] .mimi-mtag.ant { background: #DC2626; }
+html[data-workspace="mimi"] .mimi-mtag.rel { background: #7C3AED; }
+html[data-workspace="mimi"] .mimi-mtag.note { background: #D97706; }
+
+html[data-workspace="mimi"] .mimi-kanji-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  margin-top: 0.25rem;
+}
+
+html[data-workspace="mimi"] .mimi-kanji-chip {
+  font-size: 0.74rem;
+  padding: 0.16rem 0.5rem;
+  border-radius: 6px;
+  border: 1px solid var(--border-strong);
+  background: var(--surface-elevated);
+  color: var(--text);
+}
+
+/* Column Drawer Grid */
+html[data-workspace="mimi"] .mimi-col-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+  gap: 0.85rem;
+}
+
+html[data-workspace="mimi"] .mimi-col-card {
+  background: var(--card-bg);
+  border: 2px solid var(--border);
+  border-radius: 12px;
+  padding: 1rem 1.1rem;
+  box-shadow: 4px 4px 0 var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+/* --- 3D Flashcard --- */
+html[data-workspace="mimi"] .mimi-fc-scene {
+  perspective: 1100px;
+}
+
+html[data-workspace="mimi"] .mimi-fc-card {
+  position: relative;
+  min-height: 300px;
+  transform-style: preserve-3d;
+  transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+  cursor: pointer;
+}
+
+html[data-workspace="mimi"] .mimi-fc-card.is-flipped {
+  transform: rotateY(180deg);
+}
+
+html[data-workspace="mimi"] .mimi-fc-face {
+  position: absolute;
+  inset: 0;
+  backface-visibility: hidden;
+  background: var(--card-bg);
+  border: 2px solid var(--border);
+  border-radius: 14px;
+  padding: 1.5rem;
+  box-shadow: 6px 6px 0 var(--border);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  overflow-y: auto;
+}
+
+html[data-workspace="mimi"] .mimi-fc-face.back {
+  transform: rotateY(180deg);
+}
+
+html[data-workspace="mimi"] .mimi-fc-btn-miss {
+  border: 2px solid #DC2626;
+  color: #DC2626;
+  font-weight: 700;
+  box-shadow: 3px 3px 0 rgba(220, 38, 38, 0.25);
+}
+
+html[data-workspace="mimi"] .mimi-fc-btn-know {
+  border: 2px solid var(--border);
+  font-weight: 700;
+  box-shadow: 3px 3px 0 var(--border);
+}
+
+/* --- Tab 2: Shinkanzen Grammar Accordion --- */
+html[data-workspace="mimi"] .mimi-grammar-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+html[data-workspace="mimi"] .mimi-gr-card {
+  background: var(--card-bg);
+  border: 2px solid var(--border);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 4px 4px 0 rgba(22, 22, 26, 0.14);
+}
+
+html[data-workspace="mimi"] .mimi-gr-card.is-done {
+  border-color: #16A34A;
+}
+
+html[data-workspace="mimi"] .mimi-gr-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.9rem 1.1rem;
+  cursor: pointer;
+  user-select: none;
+}
+
+html[data-workspace="mimi"] .mimi-gr-head:hover {
+  background: var(--surface-elevated);
+}
+
+html[data-workspace="mimi"] .mimi-gr-chevron {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  transition: transform 0.2s ease;
+}
+
+html[data-workspace="mimi"] .mimi-gr-card.is-open .mimi-gr-chevron {
+  transform: rotate(180deg);
+}
+
+html[data-workspace="mimi"] .mimi-gr-body {
+  display: none;
+  padding: 0.25rem 1.15rem 1.15rem;
+  border-top: 1px dashed var(--border-strong);
+}
+
+html[data-workspace="mimi"] .mimi-gr-card.is-open .mimi-gr-body {
+  display: block;
+}
+
+html[data-workspace="mimi"] .mimi-formation-box {
+  margin: 0.7rem 0;
+  padding: 0.58rem 0.85rem;
+  border: 1.5px solid var(--border);
+  border-radius: 8px;
+  background: var(--surface-elevated);
+  font-family: var(--font-jp);
+  font-size: 0.86rem;
+  font-weight: 700;
+  color: var(--primary);
+}
+
+html[data-workspace="mimi"] .mimi-register-tag {
+  display: inline-block;
+  font-size: 0.7rem;
+  font-weight: 800;
+  padding: 0.14rem 0.5rem;
+  border-radius: 999px;
+  background: rgba(8, 145, 178, 0.12);
+  color: var(--primary);
+  border: 1px solid var(--primary);
+}
+
+html[data-workspace="mimi"] .mimi-nuance-box {
+  margin-top: 0.75rem;
+  padding: 0.75rem 0.9rem;
+  border: 1.5px solid #D97706;
+  border-left: 4px solid #D97706;
+  border-radius: 10px;
+  background: rgba(245, 158, 11, 0.08);
+  font-size: 0.85rem;
+  line-height: 1.6;
+  color: var(--text);
+}
+
+html[data-workspace="mimi"] .mimi-sibling-chips {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.38rem;
+  margin-top: 0.75rem;
+}
+
+html[data-workspace="mimi"] .mimi-sibling-chip {
+  font-family: var(--font-jp);
+  font-size: 0.76rem;
+  font-weight: 700;
+  padding: 0.2rem 0.55rem;
+  border: 1.5px solid var(--border);
+  border-radius: 999px;
+  background: var(--card-bg);
+  color: var(--text);
+  cursor: pointer;
+}
+
+html[data-workspace="mimi"] .mimi-sibling-chip:hover {
+  border-color: var(--primary);
+  color: var(--primary);
+}
+
+/* --- Tab 3: Exam Hub & Pure-JP Manga Quiz --- */
+html[data-workspace="mimi"] .mimi-exam-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 0.95rem;
+}
+
+html[data-workspace="mimi"] .mimi-exam-card {
+  background: var(--card-bg);
+  border: 2px solid var(--border);
+  border-radius: 12px;
+  padding: 1.15rem;
+  box-shadow: 4px 4px 0 var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 0.48rem;
+  text-align: left;
+  cursor: pointer;
+  transition: transform 0.14s ease, box-shadow 0.14s ease, border-color 0.14s ease;
+}
+
+html[data-workspace="mimi"] .mimi-exam-card:hover {
+  transform: translate(-2px, -2px);
+  border-color: var(--primary);
+  box-shadow: 6px 6px 0 var(--primary);
+}
+
+html[data-workspace="mimi"] .progress-bar {
+  height: 8px;
+  border: 1.5px solid var(--border);
+  border-radius: 999px;
+  background: var(--surface-elevated);
+  overflow: hidden;
+  box-shadow: 2px 2px 0 rgba(17, 24, 39, 0.08);
+}
+
+html[data-workspace="mimi"] .progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--primary) 0%, #06B6D4 100%);
+  transition: width 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+html[data-workspace="mimi"] .mimi-timer-badge {
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  font-weight: 800;
+  padding: 0.24rem 0.62rem;
+  border: 1.5px solid var(--border);
+  border-radius: 8px;
+  background: var(--card-bg);
+  color: var(--primary);
+}
+
+html[data-workspace="mimi"] .quiz-question-box {
+  background: var(--card-bg);
+  border: 2px solid var(--border);
+  border-radius: 12px;
+  padding: 1.35rem 1.45rem;
+  box-shadow: 5px 5px 0 var(--border);
+  margin-bottom: 1rem;
+}
+
+html[data-workspace="mimi"] .it-practice-opt {
+  display: flex;
+  align-items: center;
+  gap: 0.82rem;
+  width: 100%;
+  padding: 0.85rem 1rem;
+  border: 2px solid var(--border);
+  border-radius: 10px;
+  background: var(--card-bg);
+  color: var(--text);
+  font-family: var(--font-jp);
+  font-size: 0.96rem;
+  font-weight: 600;
+  text-align: left;
+  cursor: pointer;
+  box-shadow: 3px 3px 0 rgba(17, 24, 39, 0.14);
+  transition: transform 0.12s cubic-bezier(0.22, 1, 0.36, 1),
+              box-shadow 0.12s cubic-bezier(0.22, 1, 0.36, 1),
+              border-color 0.15s,
+              background 0.15s;
+}
+
+html[data-workspace="mimi"] .it-practice-opt:hover:not(:disabled) {
+  transform: translate(-2px, -2px);
+  border-color: var(--primary);
+  box-shadow: 5px 5px 0 var(--primary);
+}
+
+html[data-workspace="mimi"] .it-practice-opt:active:not(:disabled) {
+  transform: translate(1px, 1px);
+  box-shadow: 2px 2px 0 var(--primary);
+}
+
+html[data-workspace="mimi"] .it-practice-opt:disabled {
+  cursor: default;
+}
+
+html[data-workspace="mimi"] .it-practice-opt.correct {
+  border-color: #16A34A;
+  background: rgba(22, 163, 74, 0.1);
+  color: #14532D;
+  box-shadow: 4px 4px 0 #16A34A;
+  animation: mimiCorrectPop 0.36s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+html[data-workspace="mimi"] .it-practice-opt.incorrect {
+  border-color: #DC2626;
+  background: rgba(220, 38, 38, 0.08);
+  color: #7F1D1D;
+  box-shadow: 4px 4px 0 #DC2626;
+  animation: mimiWrongShake 0.34s ease;
+}
+
+html[data-workspace="mimi"][data-theme="dark"] .it-practice-opt.correct {
+  color: #BBF7D0;
+  background: rgba(22, 163, 74, 0.18);
+}
+
+html[data-workspace="mimi"][data-theme="dark"] .it-practice-opt.incorrect {
+  color: #FECACA;
+  background: rgba(220, 38, 38, 0.18);
+}
+
+html[data-workspace="mimi"] .mimi-keycap {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  flex-shrink: 0;
+  border: 1.5px solid var(--border);
+  border-bottom-width: 3px;
+  border-radius: 7px;
+  background: var(--surface-elevated);
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 800;
+  color: var(--text);
+}
+
+html[data-workspace="mimi"] .it-practice-opt.correct .mimi-keycap {
+  border-color: #16A34A;
+  background: #16A34A;
+  color: #FFFFFF;
+}
+
+html[data-workspace="mimi"] .it-practice-opt.incorrect .mimi-keycap {
+  border-color: #DC2626;
+  background: #DC2626;
+  color: #FFFFFF;
+}
+
+html[data-workspace="mimi"] .mimi-quiz-feedback {
+  margin-top: 1rem;
+  padding: 1rem 1.15rem;
+  border: 2px solid var(--border);
+  border-left-width: 5px;
+  border-radius: 10px;
+  background: var(--card-bg);
+  box-shadow: 4px 4px 0 rgba(17, 24, 39, 0.12);
+}
+
+html[data-workspace="mimi"] .mimi-quiz-feedback.correct {
+  border-color: #16A34A;
+  background: rgba(22, 163, 74, 0.06);
+}
+
+html[data-workspace="mimi"] .mimi-quiz-feedback.incorrect {
+  border-color: #DC2626;
+  background: rgba(220, 38, 38, 0.05);
+}
+
+html[data-workspace="mimi"] .mimi-qfb-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  margin-bottom: 0.55rem;
+}
+
+html[data-workspace="mimi"] .mimi-kbd-hint {
+  margin-top: 0.85rem;
+  text-align: center;
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+html[data-workspace="mimi"] .mimi-kbd-hint code {
+  font-family: var(--font-mono);
+  padding: 0.08rem 0.35rem;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  background: var(--card-bg);
+  font-size: 0.72rem;
+  font-weight: 700;
+}
+
+@keyframes mimiCorrectPop {
+  0% { transform: scale(1); }
+  45% { transform: scale(1.02) translate(-2px, -2px); }
+  100% { transform: scale(1); }
+}
+
+@keyframes mimiWrongShake {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-5px); }
+  55% { transform: translateX(5px); }
+  80% { transform: translateX(-3px); }
+}
+
+@media (max-width: 720px) {
+  html[data-workspace="mimi"] .mimi-vocab-grid,
+  html[data-workspace="mimi"] .mimi-col-grid {
+    grid-template-columns: 1fr;
+  }
+  html[data-workspace="mimi"] .bjt-hanko-stamp {
+    right: 4.4rem;
+  }
+}

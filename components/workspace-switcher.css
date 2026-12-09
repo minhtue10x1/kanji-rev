@@ -53,6 +53,18 @@ html[data-workspace="itpp"][data-theme="dark"] {
   --accent-hover: #FDA4AF;
 }
 
+html[data-workspace="mimi"] {
+  --accent: #0891B2;
+  --accent-soft: #CFFAFE;
+  --accent-hover: #0E7490;
+}
+
+html[data-workspace="mimi"][data-theme="dark"] {
+  --accent: #22D3EE;
+  --accent-soft: #164E63;
+  --accent-hover: #67E8F9;
+}
+
 /* Smooth color morphing when switching workspaces */
 header, .btn-primary, .nav-btn, .mobile-nav-item, .brand-mark, .progress-fill {
   transition: background-color 0.25s ease, border-color 0.25s ease, color 0.25s ease;
@@ -141,6 +153,15 @@ header, .btn-primary, .nav-btn, .mobile-nav-item, .brand-mark, .progress-fill {
   background: linear-gradient(135deg, #E11D48 0%, #F43F5E 100%);
   color: #FFFFFF;
   box-shadow: 0 2px 8px rgba(225, 29, 72, 0.28);
+}
+
+.ws-badge-icon.mimi {
+  font-family: 'Noto Serif JP', serif;
+  font-size: 0.92rem;
+  font-weight: 800;
+  background: linear-gradient(135deg, #0891B2 0%, #0284C7 100%);
+  color: #FFFFFF;
+  box-shadow: 0 2px 8px rgba(8, 145, 178, 0.28);
 }
 
 .ws-badge-icon.portal {
@@ -440,6 +461,7 @@ html[data-workspace="it"] .kanji-only,
 html[data-workspace="bjt"] .kanji-only,
 html[data-workspace="brse"] .kanji-only,
 html[data-workspace="itpp"] .kanji-only,
+html[data-workspace="mimi"] .kanji-only,
 html[data-workspace="portal"] .kanji-only {
   display: none !important;
 }
@@ -457,6 +479,10 @@ html:not([data-workspace="brse"]) .brse-only {
 }
 
 html:not([data-workspace="itpp"]) .itpp-only {
+  display: none !important;
+}
+
+html:not([data-workspace="mimi"]) .mimi-only {
   display: none !important;
 }
 
@@ -1151,7 +1177,8 @@ html:not([data-workspace="itpp"]) .itpp-only {
 .jp-portal-card--it    { --card-accent: #2563EB; }
 .jp-portal-card--bjt   { --card-accent: #059669; }
 .jp-portal-card--brse  { --card-accent: #4F46E5; }
-.jp-portal-card--itpp  { --card-accent: #E11D48; grid-column: 1 / -1; }
+.jp-portal-card--itpp  { --card-accent: #E11D48; }
+.jp-portal-card--mimi  { --card-accent: #0891B2; }
 
 .jp-portal-card:hover {
   transform: translate(-3px, -3px);

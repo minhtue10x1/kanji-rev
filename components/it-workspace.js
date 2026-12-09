@@ -47,11 +47,13 @@
         initial = 'brse';
       } else if (hash.startsWith('#itpp')) {
         initial = 'itpp';
+      } else if (hash.startsWith('#mimi')) {
+        initial = 'mimi';
       } else if (hash.startsWith('#kanji')) {
         initial = 'kanji';
       } else {
         const saved = localStorage.getItem('kanji_active_workspace');
-        if (saved === 'it' || saved === 'kanji' || saved === 'bjt' || saved === 'brse' || saved === 'itpp') initial = saved;
+        if (saved === 'it' || saved === 'kanji' || saved === 'bjt' || saved === 'brse' || saved === 'itpp' || saved === 'mimi') initial = saved;
       }
       if (!initial) {
         this.openPortal({ updateHash: false });
@@ -76,6 +78,10 @@
         if (hash === '#itpp/glossary') this.app.itppWorkspace.navigateSubView('glossary');
         else if (hash === '#itpp/exam') this.app.itppWorkspace.navigateSubView('exam');
         else this.app.itppWorkspace.navigateSubView('chapters');
+      } else if (initial === 'mimi' && this.app.mimiWorkspace) {
+        if (hash === '#mimi/grammar') this.app.mimiWorkspace.navigateSubView('grammar');
+        else if (hash === '#mimi/exam') this.app.mimiWorkspace.navigateSubView('exam');
+        else this.app.mimiWorkspace.navigateSubView('vocab');
       }
     }
 
@@ -131,7 +137,7 @@
 
     switchTo(workspace, opts = {}) {
       const { animate = true, updateHash = true, skipSubView = false } = opts;
-      if (workspace !== 'kanji' && workspace !== 'it' && workspace !== 'bjt' && workspace !== 'brse' && workspace !== 'itpp') return;
+      if (workspace !== 'kanji' && workspace !== 'it' && workspace !== 'bjt' && workspace !== 'brse' && workspace !== 'itpp' && workspace !== 'mimi') return;
       const changed = this.current !== workspace;
       this.current = workspace;
       this.closeMenu();
@@ -179,6 +185,14 @@
           docTitle: 'IT Passport (ITパスポート) — JitsumuJP',
           toastTitle: 'IT Passport 国家試験',
           toastSub: '15 Chương · Thuật ngữ · Luyện đề 過去問'
+        },
+        mimi: {
+          icon: '耳',
+          title: 'Mimikara & Shinkanzen',
+          sub: 'N2 & N1 · Từ vựng · Ngữ pháp · Đề thi',
+          docTitle: 'Mimikara & Shinkanzen (N2 & N1) — JitsumuJP',
+          toastTitle: 'Mimikara & Shinkanzen',
+          toastSub: 'N2 & N1 · 2.325 Từ vựng · 282 Ngữ pháp · Luyện đề JLPT'
         }
       }[workspace];
 
@@ -220,6 +234,9 @@
       } else if (workspace === 'itpp') {
         this.app.navigate('itpp');
         if (!skipSubView && this.app.itppWorkspace) this.app.itppWorkspace.navigateSubView('chapters');
+      } else if (workspace === 'mimi') {
+        this.app.navigate('mimi');
+        if (!skipSubView && this.app.mimiWorkspace) this.app.mimiWorkspace.navigateSubView('vocab');
       } else {
         this.app.navigate('home');
       }
@@ -258,7 +275,7 @@
       const sub = toast.querySelector('#ws-transition-sub');
       const jpTag = toast.querySelector('#ws-transition-jp-tag');
       const barFill = toast.querySelector('.ws-transition-bar-fill');
-      const jpMap = { kanji: '漢字道場', it: 'IT現場編', bjt: '商務検定', brse: '実務現場編', itpp: '国家試験' };
+      const jpMap = { kanji: '漢字道場', it: 'IT現場編', bjt: '商務検定', brse: '実務現場編', itpp: '国家試験', mimi: '耳から語彙' };
 
       if (icon) {
         icon.className = `ws-badge-icon ${workspace}`;
