@@ -495,7 +495,7 @@ html[data-workspace="mimi"] .mimi-fc-card.is-flipped.swipe-right {
 }
 
 html[data-workspace="mimi"] .mimi-fc-card.card-enter {
-  animation: mimiCardIn 0.24s cubic-bezier(0.22, 1, 0.36, 1) both;
+  animation: mimiCardIn 0.24s cubic-bezier(0.22, 1, 0.36, 1) backwards;
 }
 
 @keyframes mimiCardIn {
