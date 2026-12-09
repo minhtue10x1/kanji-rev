@@ -23,7 +23,7 @@
   <link rel="stylesheet" href="/components/kanji-manga-polish.css?v=2">
   <link rel="stylesheet" href="/components/brse-manga-polish.css?v=2">
   <link rel="stylesheet" href="/components/itpp-manga-polish.css?v=3">
-  <link rel="stylesheet" href="/components/mimi-manga-polish.css?v=2">
+  <link rel="stylesheet" href="/components/mimi-manga-polish.css?v=3">
   <style>
     :root {
       --bg: #FAFAF9;
@@ -2460,88 +2460,96 @@
 
     <!-- 9. MIMIKARA & SHINKANZEN (N2 & N1) WORKSPACE -->
     <section id="view-mimi" class="view">
-      <!-- 9A. Mimikara Oboeru Vocabulary -->
-      <div id="mimi-vocab-panel">
-        <div class="mimi-sub-header">
-          <div>
-            <div class="mimi-sub-title">Từ vựng Mimikara Oboeru — 耳から覚える語彙</div>
-            <div class="mimi-sub-desc" id="mimi-vocab-subtitle">Trọn bộ từ vựng N2 &amp; N1 kèm Hán Việt, trọng âm, liên ngữ (連), hợp thành (合), đồng/trái nghĩa &amp; 26 コラム.</div>
+      <div class="mimi-stage" id="mimi-stage">
+        <!-- Standalone JLPT Level Switcher Dock -->
+        <div class="mimi-level-dock" id="mimi-level-dock" role="region" aria-label="Chuyển cấp độ JLPT">
+          <div class="mimi-level-dock-meta">
+            <span class="mimi-level-dock-kicker">JLPT LEVEL</span>
+            <span class="mimi-level-dock-hint">Chuyển nhanh toàn bộ giáo trình N2 / N1</span>
           </div>
-          <div class="mimi-sub-actions">
-            <div class="mimi-level-bar">
-              <span class="mimi-level-label">Cấp độ</span>
-              <div class="mimi-level-switch" role="group" aria-label="Chọn cấp độ JLPT">
-                <button type="button" class="mimi-level-btn active" data-mlevel="N2" onclick="app.mimiWorkspace.setLevel('N2')">JLPT N2</button>
-                <button type="button" class="mimi-level-btn" data-mlevel="N1" onclick="app.mimiWorkspace.setLevel('N1')">JLPT N1</button>
-              </div>
+          <div class="mimi-level-switch" role="group" aria-label="Chọn cấp độ JLPT">
+            <button type="button" class="mimi-level-btn active" data-mlevel="N2" onclick="app.mimiWorkspace.setLevel('N2')">
+              <span class="mimi-lvl-code">JLPT N2</span>
+              <span class="mimi-lvl-sub">1.155 từ · 185 ngữ pháp</span>
+            </button>
+            <button type="button" class="mimi-level-btn" data-mlevel="N1" onclick="app.mimiWorkspace.setLevel('N1')">
+              <span class="mimi-lvl-code">JLPT N1</span>
+              <span class="mimi-lvl-sub">1.170 từ · 97 ngữ pháp</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- 9A. Mimikara Oboeru Vocabulary -->
+        <div id="mimi-vocab-panel">
+          <div class="mimi-sub-header">
+            <div>
+              <div class="mimi-sub-title">Từ vựng Mimikara Oboeru — 耳から覚える語彙</div>
+              <div class="mimi-sub-desc" id="mimi-vocab-subtitle">Trọn bộ từ vựng N2 &amp; N1 kèm Hán Việt, trọng âm, liên ngữ (連), hợp thành (合), đồng/trái nghĩa &amp; 26 コラム.</div>
             </div>
-            <div class="mimi-sub-actions-right">
+            <div class="mimi-sub-actions">
               <span class="mimi-progress-pill" id="mimi-vocab-progress">Đã thuộc 0 từ</span>
-              <button class="btn btn-primary" onclick="app.mimiWorkspace.startVocabFlashcard()"><svg class="mimi-svg" viewBox="0 0 24 24"><rect width="14" height="18" x="7" y="4" rx="2"/><path d="M3 8v10a2 2 0 0 0 2 2h10"/></svg><span>Flashcard 3D</span></button>
-            </div>
-          </div>
-        </div>
-        <div class="it-filter-pills" id="mimi-vocab-unit-pills"></div>
-        <div class="it-filter-pills" id="mimi-vocab-status-pills"></div>
-        <div id="mimi-vocab-search-wrap" style="margin-bottom:1rem;">
-          <input type="text" class="search-input" id="mimi-vocab-search" placeholder="Tra từ nhanh theo Kanji, Kana, Hán Việt, nghĩa Việt hoặc từ ghép/liên ngữ..." oninput="app.mimiWorkspace.renderVocab()" style="width:100%;">
-        </div>
-        <div id="mimi-vocab-body"></div>
-      </div>
-
-      <!-- 9B. Shinkanzen Master Grammar -->
-      <div id="mimi-grammar-panel" style="display:none;">
-        <div class="mimi-sub-header">
-          <div>
-            <div class="mimi-sub-title">Ngữ pháp Shinkanzen Master — 新完全マスター文法</div>
-            <div class="mimi-sub-desc" id="mimi-grammar-subtitle">Hệ thống bài bản từng bài kèm cấu trúc kết hợp, phân biệt sắc thái (!) và ví dụ đối chiếu.</div>
-          </div>
-          <div class="mimi-sub-actions">
-            <div class="mimi-level-bar">
-              <span class="mimi-level-label">Cấp độ</span>
-              <div class="mimi-level-switch" role="group" aria-label="Chọn cấp độ JLPT">
-                <button type="button" class="mimi-level-btn active" data-mlevel="N2" onclick="app.mimiWorkspace.setLevel('N2')">JLPT N2</button>
-                <button type="button" class="mimi-level-btn" data-mlevel="N1" onclick="app.mimiWorkspace.setLevel('N1')">JLPT N1</button>
+              <div class="mimi-sub-actions-right">
+                <button class="btn btn-primary" onclick="app.mimiWorkspace.startVocabFlashcard()"><svg class="mimi-svg" viewBox="0 0 24 24"><rect width="14" height="18" x="7" y="4" rx="2"/><path d="M3 8v10a2 2 0 0 0 2 2h10"/></svg><span>Flashcard 3D</span></button>
               </div>
             </div>
-            <div class="mimi-sub-actions-right">
+          </div>
+          <div class="it-filter-pills" id="mimi-vocab-unit-pills"></div>
+          <div class="it-filter-pills" id="mimi-vocab-status-pills"></div>
+          <div id="mimi-vocab-search-wrap" style="margin-bottom:1rem;">
+            <input type="text" class="search-input" id="mimi-vocab-search" placeholder="Tra từ nhanh theo Kanji, Kana, Hán Việt, nghĩa Việt hoặc từ ghép/liên ngữ..." oninput="app.mimiWorkspace.renderVocab()" style="width:100%;">
+          </div>
+          <div id="mimi-vocab-body"></div>
+        </div>
+
+        <!-- 9B. Shinkanzen Master Grammar -->
+        <div id="mimi-grammar-panel" style="display:none;">
+          <div class="mimi-sub-header">
+            <div>
+              <div class="mimi-sub-title">Ngữ pháp Shinkanzen Master — 新完全マスター文法</div>
+              <div class="mimi-sub-desc" id="mimi-grammar-subtitle">Hệ thống bài bản từng bài kèm cấu trúc kết hợp, phân biệt sắc thái (!) và ví dụ đối chiếu.</div>
+            </div>
+            <div class="mimi-sub-actions">
               <span class="mimi-progress-pill" id="mimi-grammar-progress">Đã thuộc 0 mẫu</span>
-              <button class="btn btn-primary" onclick="app.mimiWorkspace.startGrammarFlashcard()"><svg class="mimi-svg" viewBox="0 0 24 24"><rect width="14" height="18" x="7" y="4" rx="2"/><path d="M3 8v10a2 2 0 0 0 2 2h10"/></svg><span>Flashcard 3D</span></button>
-            </div>
-          </div>
-        </div>
-        <div class="it-filter-pills" id="mimi-grammar-lesson-pills"></div>
-        <div id="mimi-grammar-search-wrap" style="margin-bottom:1rem;">
-          <input type="text" class="search-input" id="mimi-grammar-search" placeholder="Tìm mẫu ngữ pháp, cách kết hợp hoặc ý nghĩa tiếng Việt (VD: 〜にあたって, nhượng bộ)..." oninput="app.mimiWorkspace.renderGrammar()" style="width:100%;">
-        </div>
-        <div id="mimi-grammar-body"></div>
-      </div>
-
-      <!-- 9C. JLPT Real-Exam Practice Hub -->
-      <div id="mimi-exam-panel" style="display:none;">
-        <div class="mimi-sub-header">
-          <div>
-            <div class="mimi-sub-title">Luyện đề JLPT — Mimikara 練習問題 &amp; Shinkanzen 模擬試験</div>
-            <div class="mimi-sub-desc">Đề chuẩn kỳ thi thật (không hiện furigana hay tiếng Việt trước khi chọn đáp án), kèm nút mở bản dịch sau khi trả lời.</div>
-          </div>
-          <div class="mimi-sub-actions">
-            <div class="mimi-level-bar">
-              <span class="mimi-level-label">Cấp độ</span>
-              <div class="mimi-level-switch" role="group" aria-label="Chọn cấp độ JLPT">
-                <button type="button" class="mimi-level-btn active" data-mlevel="N2" onclick="app.mimiWorkspace.setLevel('N2')">JLPT N2</button>
-                <button type="button" class="mimi-level-btn" data-mlevel="N1" onclick="app.mimiWorkspace.setLevel('N1')">JLPT N1</button>
+              <div class="mimi-sub-actions-right">
+                <button class="btn btn-primary" onclick="app.mimiWorkspace.startGrammarFlashcard()"><svg class="mimi-svg" viewBox="0 0 24 24"><rect width="14" height="18" x="7" y="4" rx="2"/><path d="M3 8v10a2 2 0 0 0 2 2h10"/></svg><span>Flashcard 3D</span></button>
               </div>
             </div>
-            <div class="mimi-sub-actions-right">
+          </div>
+          <div class="it-filter-pills" id="mimi-grammar-lesson-pills"></div>
+          <div id="mimi-grammar-search-wrap" style="margin-bottom:1rem;">
+            <input type="text" class="search-input" id="mimi-grammar-search" placeholder="Tìm mẫu ngữ pháp, cách kết hợp hoặc ý nghĩa tiếng Việt (VD: 〜にあたって, nhượng bộ)..." oninput="app.mimiWorkspace.renderGrammar()" style="width:100%;">
+          </div>
+          <div id="mimi-grammar-body"></div>
+        </div>
+
+        <!-- 9C. JLPT Real-Exam Practice Hub -->
+        <div id="mimi-exam-panel" style="display:none;">
+          <div class="mimi-sub-header">
+            <div>
+              <div class="mimi-sub-title">Luyện đề JLPT — Mimikara 練習問題 &amp; Shinkanzen 模擬試験</div>
+              <div class="mimi-sub-desc">Đề chuẩn kỳ thi thật (không hiện furigana hay tiếng Việt trước khi chọn đáp án), kèm nút mở bản dịch sau khi trả lời.</div>
+            </div>
+            <div class="mimi-sub-actions">
               <span class="mimi-progress-pill" id="mimi-exam-progress">Đã làm 0 câu</span>
             </div>
           </div>
+          <div id="mimi-exam-body"></div>
         </div>
-        <div id="mimi-exam-body"></div>
       </div>
     </section>
 
   </main>
+
+  <!-- Mimikara N2/N1 Horizontal Slide Curtain (stays strictly below header navbar) -->
+  <div class="mimi-level-curtain" id="mimi-level-curtain" aria-hidden="true">
+    <div class="mimi-curtain-pattern"></div>
+    <div class="mimi-curtain-inner">
+      <div class="mimi-curtain-kicker">JLPT LEVEL</div>
+      <div class="mimi-curtain-code" id="mimi-curtain-code">N1</div>
+      <div class="mimi-curtain-sub" id="mimi-curtain-sub">耳から覚える N1 · 新完全マスター N1</div>
+      <div class="mimi-curtain-bar"><div class="mimi-curtain-bar-fill"></div></div>
+    </div>
+  </div>
 
   <footer class="jitsumu-footer">
     <div class="jitsumu-footer-inner">
@@ -2867,7 +2875,7 @@
   <script src="/components/bjt-workspace.js?v=17"></script>
   <script src="/components/brse-workspace.js?v=4"></script>
   <script src="/components/itpp-workspace.js?v=3"></script>
-  <script src="/components/mimi-workspace.js?v=1"></script>
+  <script src="/components/mimi-workspace.js?v=2"></script>
 
   <!-- Main App Script -->
   <script>

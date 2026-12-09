@@ -46,6 +46,7 @@
       this.fcState = null;   // { kind: 'vocab'|'grammar', queue, index, flipped }
       this.examState = null; // { mode, label, queue, index, answered, selected, correct, streak, results, timerSec, timerId }
       this._navSeq = 0;
+      this._levelSeq = 0;
       this._bindKeys();
     }
 
@@ -125,6 +126,9 @@
         this._syncLevelButtons();
         return;
       }
+
+      const goingToN1 = lv === 'N1';
+      const seq = ++this._levelSeq;
       this._stopExamTimer();
       this.level = lv;
       localStorage.setItem(LEVEL_KEY, lv);
@@ -134,14 +138,83 @@
       this.grammarLimit = 30;
       this.fcState = null;
       this.examState = null;
-      this._syncLevelButtons();
 
-      const ok = await this.ensureDataLoaded();
-      if (!ok) return;
-      this._renderCurrentSubView();
+      const stage = document.getElementById('mimi-stage');
+      const curtain = document.getElementById('mimi-level-curtain');
+      const reducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      if (reducedMotion || !stage || !curtain) {
+        this._syncLevelButtons();
+        const ok = await this.ensureDataLoaded();
+        if (!ok || seq !== this._levelSeq) return;
+        this._renderCurrentSubView();
+        return;
+      }
+
+      const wait = ms => new Promise(resolve => setTimeout(resolve, ms));
+      const headerEl = document.querySelector('header');
+      const headerH = headerEl ? Math.max(0, Math.round(headerEl.getBoundingClientRect().bottom)) : 64;
+      curtain.style.setProperty('--mimi-header-h', `${headerH}px`);
+
+      const codeEl = document.getElementById('mimi-curtain-code');
+      const subEl = document.getElementById('mimi-curtain-sub');
+      if (codeEl) codeEl.textContent = lv;
+      if (subEl) {
+        subEl.textContent = lv === 'N1'
+          ? '耳から覚える N1 · 新完全マスター N1'
+          : '耳から覚える N2 · 新完全マスター N2';
+      }
+
+      const loadPromise = this.ensureDataLoaded({ silent: true });
+
+      stage.classList.remove('is-sliding-out-left', 'is-sliding-out-right', 'is-pre-enter-right', 'is-pre-enter-left', 'is-sliding-in');
+      curtain.classList.remove('from-right', 'from-left', 'enter', 'exit-left', 'exit-right');
+      curtain.classList.add(goingToN1 ? 'from-right' : 'from-left');
+      document.body.classList.add('mimi-level-sliding');
+      void curtain.offsetWidth;
+
+      stage.classList.add(goingToN1 ? 'is-sliding-out-left' : 'is-sliding-out-right');
+      curtain.classList.remove('from-right', 'from-left');
+      curtain.classList.add('enter');
+
+      await wait(320);
+      if (seq !== this._levelSeq) return;
+
+      const [ok] = await Promise.all([loadPromise, wait(240)]);
+      if (seq !== this._levelSeq) return;
+
+      this._syncLevelButtons();
+      if (ok) {
+        this._renderCurrentSubView();
+      } else {
+        const target = document.getElementById('mimi-vocab-body')
+          || document.getElementById('mimi-grammar-body')
+          || document.getElementById('mimi-exam-body');
+        if (target) {
+          target.innerHTML = `<div style="color:var(--danger); padding:2rem; text-align:center;">Không thể tải dữ liệu ${lv}. Vui lòng thử lại.</div>`;
+        }
+      }
+      window.scrollTo({ top: 0, behavior: 'instant' });
+
+      stage.classList.remove('is-sliding-out-left', 'is-sliding-out-right');
+      stage.classList.add(goingToN1 ? 'is-pre-enter-right' : 'is-pre-enter-left');
+      void stage.offsetWidth;
+
+      curtain.classList.remove('enter');
+      curtain.classList.add(goingToN1 ? 'exit-left' : 'exit-right');
+      stage.classList.remove('is-pre-enter-right', 'is-pre-enter-left');
+      stage.classList.add('is-sliding-in');
+
+      await wait(350);
+      if (seq !== this._levelSeq) return;
+
+      stage.classList.remove('is-sliding-in');
+      curtain.classList.remove('exit-left', 'exit-right', 'from-left', 'from-right', 'enter');
+      document.body.classList.remove('mimi-level-sliding');
     }
 
-    async ensureDataLoaded() {
+    async ensureDataLoaded(opts = {}) {
+      const { silent = false } = opts;
       const lv = this.level;
       const entry = this.cache[lv];
       if (entry.vocab && entry.grammar) return true;
@@ -149,7 +222,7 @@
       const target = document.getElementById('mimi-vocab-body')
         || document.getElementById('mimi-grammar-body')
         || document.getElementById('mimi-exam-body');
-      if (target) {
+      if (!silent && target) {
         target.innerHTML = `<div style="color:var(--text-muted); padding:2rem; text-align:center;">Đang tải giáo trình Mimikara &amp; Shinkanzen ${lv}...</div>`;
       }
 
@@ -169,7 +242,7 @@
         }
         return true;
       } catch (e) {
-        if (target) {
+        if (!silent && target) {
           target.innerHTML = `<div style="color:var(--danger); padding:2rem; text-align:center;">Không thể tải dữ liệu ${lv}. Vui lòng thử lại.</div>`;
         }
         return false;

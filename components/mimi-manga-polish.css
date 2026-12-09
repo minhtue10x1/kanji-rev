@@ -25,47 +25,89 @@ html[data-workspace="mimi"][data-theme="dark"] {
   --card-bg: #181920;
 }
 
-/* --- Level Switcher Pill (JLPT N2 | JLPT N1) --- */
-html[data-workspace="mimi"] .mimi-level-bar {
-  display: inline-flex;
+/* --- Standalone JLPT Level Switcher Dock (N2 | N1) --- */
+html[data-workspace="mimi"] .mimi-level-dock {
+  margin-bottom: 1rem;
+  padding: 0.72rem 1rem;
+  background: var(--surface-elevated);
+  border: 2px solid var(--border);
+  border-radius: 14px;
+  box-shadow: 4px 4px 0 var(--border);
+  display: flex;
   align-items: center;
-  gap: 0.55rem;
+  justify-content: space-between;
+  gap: 0.85rem;
   flex-wrap: wrap;
 }
 
-html[data-workspace="mimi"] .mimi-level-label {
+html[data-workspace="mimi"] .mimi-level-dock-meta {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+}
+
+html[data-workspace="mimi"] .mimi-level-dock-kicker {
   font-family: var(--font-mono);
-  font-size: 0.72rem;
+  font-size: 0.7rem;
   font-weight: 800;
   letter-spacing: 0.08em;
   text-transform: uppercase;
+  padding: 0.2rem 0.55rem;
+  border-radius: 6px;
+  background: var(--primary-light);
+  color: var(--primary);
+  border: 1.5px solid var(--primary);
+}
+
+html[data-workspace="mimi"] .mimi-level-dock-hint {
+  font-size: 0.82rem;
+  font-weight: 600;
   color: var(--text-muted);
 }
 
 html[data-workspace="mimi"] .mimi-level-switch {
   display: inline-flex;
-  align-items: center;
+  align-items: stretch;
   padding: 4px;
   border: 2px solid var(--border);
-  border-radius: 11px;
-  background: var(--surface-elevated);
+  border-radius: 12px;
+  background: var(--card-bg);
   box-shadow: 3px 3px 0 var(--border);
-  gap: 4px;
+  gap: 5px;
   flex-shrink: 0;
 }
 
 html[data-workspace="mimi"] .mimi-level-btn {
-  padding: 0.42rem 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  min-width: 158px;
+  padding: 0.44rem 0.95rem;
   border: 1.5px solid transparent;
-  border-radius: 7px;
+  border-radius: 8px;
   background: transparent;
   color: var(--text);
-  font-family: var(--font-mono);
-  font-size: 0.86rem;
-  font-weight: 800;
-  letter-spacing: 0.02em;
   cursor: pointer;
+  text-align: left;
   transition: background 0.14s ease, color 0.14s ease, border-color 0.14s ease, transform 0.12s ease;
+}
+
+html[data-workspace="mimi"] .mimi-lvl-code {
+  font-family: var(--font-mono);
+  font-size: 0.92rem;
+  font-weight: 900;
+  letter-spacing: 0.02em;
+  line-height: 1.15;
+}
+
+html[data-workspace="mimi"] .mimi-lvl-sub {
+  font-size: 0.7rem;
+  font-weight: 600;
+  opacity: 0.78;
+  margin-top: 0.1rem;
+  line-height: 1.2;
 }
 
 html[data-workspace="mimi"] .mimi-level-btn:hover:not(.active) {
@@ -77,7 +119,7 @@ html[data-workspace="mimi"] .mimi-level-btn:hover:not(.active) {
 html[data-workspace="mimi"] .mimi-level-btn.active {
   background: var(--primary);
   color: #FFFFFF;
-  border-color: var(--border);
+  border: 2px solid var(--border);
   box-shadow: 2px 2px 0 var(--border);
 }
 
@@ -90,22 +132,22 @@ html[data-workspace="mimi"] .mimi-sub-header {
   background: var(--card-bg);
   border: 2px solid var(--border);
   border-radius: 14px;
-  padding: 1.15rem 1.35rem;
+  padding: 1.1rem 1.35rem;
   box-shadow: 5px 5px 0 var(--border);
   margin-bottom: 1rem;
   display: flex;
   flex-direction: column;
   align-items: stretch;
-  gap: 0.85rem;
+  gap: 0.75rem;
 }
 
 html[data-workspace="mimi"] .mimi-sub-actions {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 0.75rem;
+  gap: 0.65rem;
   flex-wrap: wrap;
-  padding-top: 0.75rem;
+  padding-top: 0.7rem;
   border-top: 1.5px dashed var(--border-strong);
 }
 
@@ -774,11 +816,203 @@ html[data-workspace="mimi"] .mimi-kbd-hint code {
 }
 
 @media (max-width: 720px) {
+  html[data-workspace="mimi"] .mimi-level-dock {
+    padding: 0.68rem 0.85rem;
+  }
+  html[data-workspace="mimi"] .mimi-level-switch {
+    width: 100%;
+  }
+  html[data-workspace="mimi"] .mimi-level-btn {
+    flex: 1;
+    min-width: 0;
+  }
   html[data-workspace="mimi"] .mimi-vocab-grid,
   html[data-workspace="mimi"] .mimi-col-grid {
     grid-template-columns: 1fr;
   }
   html[data-workspace="mimi"] .bjt-hanko-stamp {
     right: 4.4rem;
+  }
+}
+
+/* --- Directional Horizontal Slide & Trailing N1/N2 Curtain Wipe --- */
+body.mimi-level-sliding {
+  overflow-x: hidden;
+}
+
+#mimi-stage.is-sliding-out-left {
+  will-change: transform, opacity;
+  transition: transform 320ms cubic-bezier(0.65, 0, 0.35, 1), opacity 260ms ease;
+  transform: translate3d(-104%, 0, 0);
+  opacity: 0.25;
+}
+
+#mimi-stage.is-sliding-out-right {
+  will-change: transform, opacity;
+  transition: transform 320ms cubic-bezier(0.65, 0, 0.35, 1), opacity 260ms ease;
+  transform: translate3d(104%, 0, 0);
+  opacity: 0.25;
+}
+
+#mimi-stage.is-pre-enter-right {
+  will-change: transform, opacity;
+  transition: none;
+  transform: translate3d(104%, 0, 0);
+  opacity: 0.25;
+}
+
+#mimi-stage.is-pre-enter-left {
+  will-change: transform, opacity;
+  transition: none;
+  transform: translate3d(-104%, 0, 0);
+  opacity: 0.25;
+}
+
+#mimi-stage.is-sliding-in {
+  will-change: transform, opacity;
+  transition: transform 340ms cubic-bezier(0.22, 1, 0.36, 1), opacity 280ms ease;
+  transform: translate3d(0, 0, 0);
+  opacity: 1;
+}
+
+.mimi-level-curtain {
+  position: fixed;
+  top: var(--mimi-header-h, 64px);
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 35;
+  background: var(--bg);
+  border-left: 4px solid #16161A;
+  border-right: 4px solid #16161A;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+  visibility: hidden;
+  overflow: hidden;
+  transform: translate3d(105%, 0, 0);
+  will-change: transform;
+}
+
+html[data-theme="dark"] .mimi-level-curtain {
+  background: #111217;
+  border-left-color: rgba(245, 242, 235, 0.35);
+  border-right-color: rgba(245, 242, 235, 0.35);
+}
+
+.mimi-level-curtain.from-right {
+  visibility: visible;
+  transition: none;
+  transform: translate3d(104%, 0, 0);
+}
+
+.mimi-level-curtain.from-left {
+  visibility: visible;
+  transition: none;
+  transform: translate3d(-104%, 0, 0);
+}
+
+.mimi-level-curtain.enter {
+  visibility: visible;
+  pointer-events: auto;
+  transition: transform 320ms cubic-bezier(0.65, 0, 0.35, 1);
+  transform: translate3d(0, 0, 0);
+}
+
+.mimi-level-curtain.exit-left {
+  visibility: visible;
+  transition: transform 340ms cubic-bezier(0.22, 1, 0.36, 1);
+  transform: translate3d(-104%, 0, 0);
+}
+
+.mimi-level-curtain.exit-right {
+  visibility: visible;
+  transition: transform 340ms cubic-bezier(0.22, 1, 0.36, 1);
+  transform: translate3d(104%, 0, 0);
+}
+
+.mimi-curtain-pattern {
+  position: absolute;
+  inset: 0;
+  opacity: 0.08;
+  background-image: repeating-linear-gradient(
+    -45deg,
+    var(--primary) 0,
+    var(--primary) 2px,
+    transparent 2px,
+    transparent 14px
+  );
+  pointer-events: none;
+}
+
+.mimi-curtain-inner {
+  position: relative;
+  text-align: center;
+  padding: 2rem 1.5rem;
+}
+
+.mimi-curtain-kicker {
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  font-weight: 800;
+  letter-spacing: 0.24em;
+  color: var(--text-muted);
+}
+
+.mimi-curtain-code {
+  font-family: var(--font-mono);
+  font-size: clamp(5rem, 16vw, 9.5rem);
+  font-weight: 900;
+  line-height: 0.95;
+  color: var(--primary);
+  text-shadow: 6px 6px 0 #16161A;
+  letter-spacing: -0.04em;
+  margin: 0.25rem 0;
+}
+
+html[data-theme="dark"] .mimi-curtain-code {
+  text-shadow: 6px 6px 0 rgba(0, 0, 0, 0.75);
+}
+
+.mimi-curtain-sub {
+  font-family: var(--font-jp);
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--text);
+  margin-top: 0.45rem;
+}
+
+.mimi-curtain-bar {
+  width: min(260px, 68vw);
+  height: 5px;
+  margin: 1rem auto 0;
+  border-radius: 999px;
+  border: 1.5px solid var(--border);
+  background: var(--surface-elevated);
+  overflow: hidden;
+}
+
+.mimi-curtain-bar-fill {
+  width: 100%;
+  height: 100%;
+  background: var(--primary);
+  transform-origin: left center;
+  transform: scaleX(0);
+}
+
+.mimi-level-curtain.enter .mimi-curtain-bar-fill {
+  animation: mimiCurtainFill 540ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes mimiCurtainFill {
+  0% { transform: scaleX(0); }
+  100% { transform: scaleX(1); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #mimi-stage,
+  .mimi-level-curtain {
+    transition: none !important;
   }
 }
