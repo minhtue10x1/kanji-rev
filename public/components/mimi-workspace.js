@@ -17,6 +17,14 @@
       .replace(/'/g, '&#39;');
   }
 
+  function getExJa(ex) {
+    return ex ? String(ex.ja || ex.jp || '') : '';
+  }
+
+  function safeJsStr(val) {
+    return JSON.stringify(String(val == null ? '' : val)).replace(/"/g, '&quot;');
+  }
+
   const STORAGE_KEY = 'kanji_mimi_progress_v1';
   const LEVEL_KEY = 'kanji_mimi_level';
 
@@ -167,50 +175,57 @@
 
       const loadPromise = this.ensureDataLoaded({ silent: true });
 
-      stage.classList.remove('is-sliding-out-left', 'is-sliding-out-right', 'is-pre-enter-right', 'is-pre-enter-left', 'is-sliding-in');
-      curtain.classList.remove('from-right', 'from-left', 'enter', 'exit-left', 'exit-right');
-      curtain.classList.add(goingToN1 ? 'from-right' : 'from-left');
-      document.body.classList.add('mimi-level-sliding');
-      void curtain.offsetWidth;
+      try {
+        stage.classList.remove('is-sliding-out-left', 'is-sliding-out-right', 'is-pre-enter-right', 'is-pre-enter-left', 'is-sliding-in');
+        curtain.classList.remove('from-right', 'from-left', 'enter', 'exit-left', 'exit-right');
+        curtain.classList.add(goingToN1 ? 'from-right' : 'from-left');
+        document.body.classList.add('mimi-level-sliding');
+        void curtain.offsetWidth;
 
-      stage.classList.add(goingToN1 ? 'is-sliding-out-left' : 'is-sliding-out-right');
-      curtain.classList.remove('from-right', 'from-left');
-      curtain.classList.add('enter');
+        stage.classList.add(goingToN1 ? 'is-sliding-out-left' : 'is-sliding-out-right');
+        curtain.classList.remove('from-right', 'from-left');
+        curtain.classList.add('enter');
 
-      await wait(320);
-      if (seq !== this._levelSeq) return;
+        await wait(320);
+        if (seq !== this._levelSeq) return;
 
-      const [ok] = await Promise.all([loadPromise, wait(240)]);
-      if (seq !== this._levelSeq) return;
+        const [ok] = await Promise.all([loadPromise, wait(240)]);
+        if (seq !== this._levelSeq) return;
 
-      this._syncLevelButtons();
-      if (ok) {
-        this._renderCurrentSubView();
-      } else {
-        const target = document.getElementById('mimi-vocab-body')
-          || document.getElementById('mimi-grammar-body')
-          || document.getElementById('mimi-exam-body');
-        if (target) {
-          target.innerHTML = `<div style="color:var(--danger); padding:2rem; text-align:center;">Không thể tải dữ liệu ${lv}. Vui lòng thử lại.</div>`;
+        this._syncLevelButtons();
+        if (ok) {
+          try {
+            this._renderCurrentSubView();
+          } catch (renderErr) {
+            console.error('[MimiWorkspace] render error:', renderErr);
+          }
+        } else {
+          const target = document.getElementById('mimi-vocab-body')
+            || document.getElementById('mimi-grammar-body')
+            || document.getElementById('mimi-exam-body');
+          if (target) {
+            target.innerHTML = `<div style="color:var(--danger); padding:2rem; text-align:center;">Không thể tải dữ liệu ${lv}. Vui lòng thử lại.</div>`;
+          }
+        }
+        window.scrollTo({ top: 0, behavior: 'instant' });
+
+        stage.classList.remove('is-sliding-out-left', 'is-sliding-out-right');
+        stage.classList.add(goingToN1 ? 'is-pre-enter-right' : 'is-pre-enter-left');
+        void stage.offsetWidth;
+
+        curtain.classList.remove('enter');
+        curtain.classList.add(goingToN1 ? 'exit-left' : 'exit-right');
+        stage.classList.remove('is-pre-enter-right', 'is-pre-enter-left');
+        stage.classList.add('is-sliding-in');
+
+        await wait(350);
+      } finally {
+        if (seq === this._levelSeq) {
+          stage.classList.remove('is-sliding-out-left', 'is-sliding-out-right', 'is-pre-enter-right', 'is-pre-enter-left', 'is-sliding-in');
+          curtain.classList.remove('exit-left', 'exit-right', 'from-left', 'from-right', 'enter');
+          document.body.classList.remove('mimi-level-sliding');
         }
       }
-      window.scrollTo({ top: 0, behavior: 'instant' });
-
-      stage.classList.remove('is-sliding-out-left', 'is-sliding-out-right');
-      stage.classList.add(goingToN1 ? 'is-pre-enter-right' : 'is-pre-enter-left');
-      void stage.offsetWidth;
-
-      curtain.classList.remove('enter');
-      curtain.classList.add(goingToN1 ? 'exit-left' : 'exit-right');
-      stage.classList.remove('is-pre-enter-right', 'is-pre-enter-left');
-      stage.classList.add('is-sliding-in');
-
-      await wait(350);
-      if (seq !== this._levelSeq) return;
-
-      stage.classList.remove('is-sliding-in');
-      curtain.classList.remove('exit-left', 'exit-right', 'from-left', 'from-right', 'enter');
-      document.body.classList.remove('mimi-level-sliding');
     }
 
     async ensureDataLoaded(opts = {}) {
@@ -265,6 +280,12 @@
 
     async navigateSubView(subView) {
       const navId = (this._navSeq = (this._navSeq || 0) + 1);
+      this._levelSeq++;
+      const stage = document.getElementById('mimi-stage');
+      const curtain = document.getElementById('mimi-level-curtain');
+      if (stage) stage.classList.remove('is-sliding-out-left', 'is-sliding-out-right', 'is-pre-enter-right', 'is-pre-enter-left', 'is-sliding-in');
+      if (curtain) curtain.classList.remove('exit-left', 'exit-right', 'from-left', 'from-right', 'enter');
+      document.body.classList.remove('mimi-level-sliding');
       this._stopExamTimer();
       this.subView = subView;
       this.fcState = null;
@@ -503,7 +524,7 @@
           ${shown.map(w => {
             const isDone = prog.masteredVocab.includes(w.id);
             const pitchTxt = (w.pitch_accent && w.pitch_accent.length) ? w.pitch_accent.join('/') : '';
-            const safeWord = JSON.stringify(w.word).replace(/"/g, '&quot;');
+            const safeWord = safeJsStr(w.word);
             return `
               <div class="mimi-vocab-card ${isDone ? 'mastered' : ''}">
                 ${isDone ? '<span class="bjt-hanko-stamp" aria-hidden="true">済</span>' : ''}
@@ -530,7 +551,7 @@
                   <div class="mimi-ex-box">
                     ${w.examples.slice(0, 2).map(ex => `
                       <div>
-                        <div class="mimi-ex-ja">${escapeHtml(ex.ja)}</div>
+                        <div class="mimi-ex-ja">${escapeHtml(getExJa(ex))}</div>
                         ${ex.vi ? `<div class="mimi-ex-vi">${escapeHtml(ex.vi)}</div>` : ''}
                       </div>
                     `).join('')}
@@ -740,11 +761,12 @@
                   ${exs.length ? `
                     <div style="display:flex; flex-direction:column; gap:0.45rem; margin-top:0.8rem;">
                       ${exs.map(ex => {
-                        const safeJa = JSON.stringify(ex.ja).replace(/"/g, '&quot;');
+                        const exJa = getExJa(ex);
+                        const safeJa = safeJsStr(exJa);
                         return `
                           <div class="mimi-ex-box" style="flex-direction:row; justify-content:space-between; align-items:flex-start; gap:0.6rem;">
                             <div style="flex:1;">
-                              <div class="mimi-ex-ja">${escapeHtml(ex.ja)}</div>
+                              <div class="mimi-ex-ja">${escapeHtml(exJa)}</div>
                               ${ex.vi ? `<div class="mimi-ex-vi" style="margin-top:0.2rem;">${escapeHtml(ex.vi)}</div>` : ''}
                             </div>
                             <button type="button" class="mimi-icon-btn" title="Nghe câu ví dụ" onclick="app.mimiWorkspace.speak(${safeJa})">${ICONS.speak}</button>
@@ -756,7 +778,7 @@
                   ${sibs.length ? `
                     <div class="mimi-sibling-chips">
                       <span style="font-size:0.75rem; font-weight:700; color:var(--text-muted);">Mẫu tương đồng:</span>
-                      ${sibs.map(s => `<button type="button" class="mimi-sibling-chip" onclick="app.mimiWorkspace.jumpToPattern(${JSON.stringify(s).replace(/"/g, '&quot;')})">${escapeHtml(s)}</button>`).join('')}
+                      ${sibs.map(s => `<button type="button" class="mimi-sibling-chip" onclick="app.mimiWorkspace.jumpToPattern(${safeJsStr(s)})">${escapeHtml(s)}</button>`).join('')}
                     </div>
                   ` : ''}
                 </div>
@@ -825,8 +847,10 @@
       const pct = Math.round(((st.index + 1) / st.queue.length) * 100);
       const isVocab = st.kind === 'vocab';
       const frontText = isVocab ? item.word : item.pattern;
-      const speakTarget = isVocab ? item.word : (item.examples && item.examples[0] ? item.examples[0].ja : item.pattern);
-      const safeSpeak = JSON.stringify(speakTarget).replace(/"/g, '&quot;');
+      const firstEx = item.examples && item.examples[0];
+      const firstExJa = getExJa(firstEx);
+      const speakTarget = isVocab ? item.word : (firstExJa || item.pattern);
+      const safeSpeak = safeJsStr(speakTarget);
 
       body.innerHTML = `
         <div style="max-width:640px; margin:0 auto;">
@@ -849,10 +873,10 @@
                 <div style="font-size:1.12rem; font-weight:800; color:var(--text);">${escapeHtml(isVocab ? item.meaning : item.meaningVi)}</div>
                 ${isVocab && item.noteVi ? `<div style="font-size:0.82rem; color:var(--primary); font-weight:600;">※ ${escapeHtml(item.noteVi)}</div>` : ''}
                 ${!isVocab && item.nuanceVi ? `<div class="mimi-nuance-box" style="text-align:left; margin-top:0.2rem;">${escapeHtml(item.nuanceVi)}</div>` : ''}
-                ${(item.examples && item.examples[0]) ? `
+                ${firstEx ? `
                   <div class="mimi-ex-box" style="text-align:left; width:100%; margin-top:0.25rem;">
-                    <div class="mimi-ex-ja">${escapeHtml(item.examples[0].ja)}</div>
-                    ${item.examples[0].vi ? `<div class="mimi-ex-vi">${escapeHtml(item.examples[0].vi)}</div>` : ''}
+                    <div class="mimi-ex-ja">${escapeHtml(firstExJa)}</div>
+                    ${firstEx.vi ? `<div class="mimi-ex-vi">${escapeHtml(firstEx.vi)}</div>` : ''}
                   </div>
                 ` : ''}
               </div>
@@ -901,9 +925,10 @@
           words.forEach(w => { (byUnit[w.unit] = byUnit[w.unit] || []).push(w); });
 
           words.forEach(w => {
-            const ex = w.examples.find(e => e.ja && e.ja.includes(w.word) && !hasVi(e.ja));
+            const ex = w.examples.find(e => { const j = getExJa(e); return j && j.includes(w.word) && !hasVi(j); });
             if (!ex) return;
-            const cloze = stripFuri(ex.ja).replace(w.word, '（　　　）');
+            const exJa = getExJa(ex);
+            const cloze = stripFuri(exJa).replace(w.word, '（　　　）');
             if (!cloze.includes('（　　　）')) return;
             const candPool = (byUnit[w.unit] && byUnit[w.unit].length >= 6) ? byUnit[w.unit] : words;
             const dist = candPool
@@ -917,10 +942,10 @@
               kind: 'vocab',
               source: `Từ vựng ${this.level} · Unit ${w.unit}`,
               questionJa: cloze,
-              questionVi: ex.vi || `${ex.ja} (${w.meaning})`,
+              questionVi: ex.vi || `${exJa} (${w.meaning})`,
               options: opts.map(o => o.t),
               answerIndex: opts.findIndex(o => o.ok),
-              explanationVi: `Đáp án đúng: 「${w.word}」 (${w.reading}${w.han_viet ? ` · ${w.han_viet}` : ''}) — ${w.meaning}. Câu hoàn chỉnh: ${ex.ja}`
+              explanationVi: `Đáp án đúng: 「${w.word}」 (${w.reading}${w.han_viet ? ` · ${w.han_viet}` : ''}) — ${w.meaning}. Câu hoàn chỉnh: ${exJa}`
             });
           });
         }
@@ -948,9 +973,10 @@
           patterns.forEach(p => {
             const rawCore = cleanPat(p.pattern);
             if (!rawCore || rawCore.length < 2 || hasVi(rawCore)) return;
-            const ex = (p.examples || []).find(e => e.ja && e.ja.includes(rawCore) && !hasVi(e.ja));
+            const ex = (p.examples || []).find(e => { const j = getExJa(e); return j && j.includes(rawCore) && !hasVi(j); });
             if (!ex) return;
-            const cloze = stripFuri(ex.ja).replace(rawCore, '（　　　）');
+            const exJa = getExJa(ex);
+            const cloze = stripFuri(exJa).replace(rawCore, '（　　　）');
             if (!cloze.includes('（　　　）')) return;
 
             const sibNames = new Set((p.nuance_group_patterns || []).map(cleanPat).filter(x => x && x !== rawCore && !hasVi(x)));
@@ -970,7 +996,7 @@
               questionVi: `${ex.vi || ex.translation || ''}`,
               options: opts.map(o => o.t),
               answerIndex: opts.findIndex(o => o.ok),
-              explanationVi: `Mẫu 「${p.pattern}」 (${p.formation || ''}): ${p.meaningVi}. ${p.nuanceVi || ''} | Câu gốc: ${ex.ja}`
+              explanationVi: `Mẫu 「${p.pattern}」 (${p.formation || ''}): ${p.meaningVi}. ${p.nuanceVi || ''} | Câu gốc: ${exJa}`
             });
           });
         }
@@ -1203,7 +1229,7 @@
       const q = st.queue[st.index];
       st.answered = false;
       const pct = Math.round(((st.index + 1) / st.queue.length) * 100);
-      const safeSpeak = JSON.stringify(q.questionJa).replace(/"/g, '&quot;');
+      const safeSpeak = safeJsStr(q.questionJa);
 
       body.innerHTML = `
         <div style="max-width:720px; margin:0 auto;">
