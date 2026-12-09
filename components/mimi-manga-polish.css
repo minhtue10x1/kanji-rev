@@ -12,6 +12,8 @@ html[data-workspace="mimi"] {
   --accent-hover: #0E7490;
   --border: #16161A;
   --card-bg: #FFFFFF;
+  --manga-stamp: #C82333;
+  --font-manga-jp: 'Noto Serif JP', serif;
 }
 
 html[data-workspace="mimi"][data-theme="dark"] {
@@ -23,6 +25,23 @@ html[data-workspace="mimi"][data-theme="dark"] {
   --accent-hover: #67E8F9;
   --border: rgba(245, 242, 235, 0.28);
   --card-bg: #181920;
+  --manga-stamp: #F87171;
+}
+
+/* Red Hanko stamp (済) polish inside Mimikara cards */
+html[data-workspace="mimi"] .bjt-hanko-stamp {
+  top: 0.7rem;
+  right: 5.15rem;
+  border: 2.5px solid var(--manga-stamp);
+  color: var(--manga-stamp);
+  font-family: var(--font-manga-jp);
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--manga-stamp) 35%, transparent);
+  animation: mimiHankoDrop 0.28s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes mimiHankoDrop {
+  0% { transform: rotate(-18deg) scale(1.45); opacity: 0; }
+  100% { transform: rotate(-12deg) scale(1); opacity: 0.9; }
 }
 
 /* --- Standalone JLPT Level Switcher Dock (N2 | N1) --- */
@@ -447,12 +466,68 @@ html[data-workspace="mimi"] .mimi-fc-card {
   position: relative;
   min-height: 300px;
   transform-style: preserve-3d;
-  transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+  transition: transform 0.52s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.22s ease;
   cursor: pointer;
 }
 
 html[data-workspace="mimi"] .mimi-fc-card.is-flipped {
   transform: rotateY(180deg);
+}
+
+html[data-workspace="mimi"] .mimi-fc-card.swipe-left {
+  transform: translateX(-88px) rotate(-6deg);
+  opacity: 0;
+}
+
+html[data-workspace="mimi"] .mimi-fc-card.swipe-right {
+  transform: translateX(88px) rotate(6deg);
+  opacity: 0;
+}
+
+html[data-workspace="mimi"] .mimi-fc-card.is-flipped.swipe-left {
+  transform: rotateY(180deg) translateX(88px) rotate(6deg);
+  opacity: 0;
+}
+
+html[data-workspace="mimi"] .mimi-fc-card.is-flipped.swipe-right {
+  transform: rotateY(180deg) translateX(-88px) rotate(-6deg);
+  opacity: 0;
+}
+
+html[data-workspace="mimi"] .mimi-fc-card.card-enter {
+  animation: mimiCardIn 0.24s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes mimiCardIn {
+  0% { opacity: 0; transform: translateX(30px) scale(0.97); }
+  100% { opacity: 1; transform: translateX(0) scale(1); }
+}
+
+/* Inline Unit Picker for Vocab Test */
+html[data-workspace="mimi"] .mimi-unit-test-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(235px, 1fr));
+  gap: 0.78rem;
+}
+
+html[data-workspace="mimi"] .mimi-unit-test-card {
+  background: var(--card-bg);
+  border: 2px solid var(--border);
+  border-radius: 12px;
+  padding: 0.95rem 1.05rem;
+  box-shadow: 4px 4px 0 var(--border);
+  text-align: left;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  transition: transform 0.13s ease, box-shadow 0.13s ease, border-color 0.13s ease;
+}
+
+html[data-workspace="mimi"] .mimi-unit-test-card:hover {
+  transform: translate(-2px, -2px);
+  border-color: var(--primary);
+  box-shadow: 6px 6px 0 var(--primary);
 }
 
 html[data-workspace="mimi"] .mimi-fc-face {

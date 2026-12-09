@@ -53,6 +53,7 @@
       this._lastGrammarQuery = '';
       this.fcState = null;   // { kind: 'vocab'|'grammar', queue, index, flipped }
       this.examState = null; // { mode, label, queue, index, answered, selected, correct, streak, results, timerSec, timerId }
+      this.vocabUnitPickerOpen = false;
       this._navSeq = 0;
       this._levelSeq = 0;
       this._bindKeys();
@@ -64,7 +65,7 @@
         const tag = (e.target && e.target.tagName) ? e.target.tagName.toLowerCase() : '';
         if (tag === 'input' || tag === 'textarea' || tag === 'select' || (e.target && e.target.isContentEditable)) return;
 
-        if (this.subView === 'exam' && this.examState) {
+        if ((this.subView === 'exam' || this.subView === 'vocab') && this.examState) {
           const st = this.examState;
           if (st.index >= st.queue.length) return;
           if (!st.answered && e.key >= '1' && e.key <= '4') {
@@ -146,6 +147,7 @@
       this.grammarLimit = 30;
       this.fcState = null;
       this.examState = null;
+      this.vocabUnitPickerOpen = false;
 
       const stage = document.getElementById('mimi-stage');
       const curtain = document.getElementById('mimi-level-curtain');
@@ -290,6 +292,7 @@
       this.subView = subView;
       this.fcState = null;
       this.examState = null;
+      this.vocabUnitPickerOpen = false;
 
       if (this.app.currentView !== 'mimi') {
         this.app.navigate('mimi');
@@ -347,6 +350,8 @@
       this.vocabUnit = u === 'all' || u === 'columns' ? u : Number(u);
       this.vocabLimit = 40;
       this.fcState = null;
+      this.examState = null;
+      this.vocabUnitPickerOpen = false;
       this.renderVocab();
     }
 
@@ -354,6 +359,7 @@
       this.vocabStatus = st;
       this.vocabLimit = 40;
       this.fcState = null;
+      this.vocabUnitPickerOpen = false;
       this.renderVocab();
     }
 
@@ -421,11 +427,128 @@
         this.app.showToast('Không có từ nào trong bộ lọc hiện tại.');
         return;
       }
+      this._stopExamTimer();
+      this.examState = null;
+      this.vocabUnitPickerOpen = false;
       const prog = this.getProgress();
       const unmastered = pool.filter(w => !prog.masteredVocab.includes(w.id));
       const queue = (unmastered.length ? unmastered : pool).slice().sort(() => Math.random() - 0.5).slice(0, 35);
       this.fcState = { kind: 'vocab', queue, index: 0, flipped: false };
       this.renderVocab();
+    }
+
+    _buildVocabUnitExamPool(unitNum) {
+      const vd = this._curVocab();
+      const u = Number(unitNum);
+      const stripFuri = s => String(s || '').replace(/[（(][ぁ-ん]{1,8}[）)]/g, '');
+      const hasVi = s => /[àáảãạăắằẳẵặâấầẩẫậèéẻẽẹêếềểễệìíỉĩịòóỏõọôốồổỗộơớờởỡợùúủũụưứừửữựỳýỷỹỵđ]/i.test(String(s || ''));
+      const out = [];
+      const seenIds = new Set();
+
+      if (this.level === 'N1') {
+        const unitExams = ((vd && vd.exams) || []).filter(q => Number(q.unit) === u);
+        unitExams.forEach(q => {
+          if (seenIds.has(q.id)) return;
+          seenIds.add(q.id);
+          out.push({
+            id: q.id,
+            kind: 'vocab',
+            source: q.source || `Mimikara N1 Unit ${String(u).padStart(2, '0')}`,
+            questionJa: stripFuri(q.questionJa),
+            questionVi: q.questionVi || '',
+            options: (q.options || []).map(stripFuri),
+            answerIndex: q.answerIndex,
+            explanationVi: q.explanationVi
+          });
+        });
+      }
+
+      if (out.length < 15) {
+        const allWords = ((vd && vd.words) || []).filter(w => !hasVi(w.word) && w.examples && w.examples.length);
+        const unitWords = allWords.filter(w => Number(w.unit) === u);
+        const candPool = unitWords.length >= 6 ? unitWords : allWords;
+        unitWords.forEach(w => {
+          const ex = w.examples.find(e => {
+            const j = getExJa(e);
+            return j && j.includes(w.word) && !hasVi(j);
+          });
+          if (!ex) return;
+          const exJa = getExJa(ex);
+          const cloze = stripFuri(exJa).replace(w.word, '（　　　）');
+          if (!cloze.includes('（　　　）')) return;
+          const dist = candPool
+            .filter(c => c.id !== w.id && c.word !== w.word && !hasVi(c.word))
+            .sort(() => Math.random() - 0.5)
+            .slice(0, 3);
+          if (dist.length < 3) return;
+          const opts = [{ t: w.word, ok: true }, ...dist.map(d => ({ t: d.word, ok: false }))].sort(() => Math.random() - 0.5);
+          const qid = `vq_${w.id}`;
+          if (seenIds.has(qid)) return;
+          seenIds.add(qid);
+          out.push({
+            id: qid,
+            kind: 'vocab',
+            source: `Từ vựng ${this.level} · Unit ${String(u).padStart(2, '0')}`,
+            questionJa: cloze,
+            questionVi: ex.vi || `${exJa} (${w.meaning})`,
+            options: opts.map(o => o.t),
+            answerIndex: opts.findIndex(o => o.ok),
+            explanationVi: `Đáp án đúng: 「${w.word}」 (${w.reading}${w.han_viet ? ` · ${w.han_viet}` : ''}) — ${w.meaning}. Câu hoàn chỉnh: ${exJa}`
+          });
+        });
+      }
+
+      return out;
+    }
+
+    handleVocabUnitTestClick() {
+      if (typeof this.vocabUnit === 'number') {
+        this.startVocabUnitTest(this.vocabUnit);
+        return;
+      }
+      this._stopExamTimer();
+      this.fcState = null;
+      this.examState = null;
+      this.vocabUnitPickerOpen = !this.vocabUnitPickerOpen;
+      this.renderVocab();
+    }
+
+    _closeUnitTestPicker() {
+      this.vocabUnitPickerOpen = false;
+      this.renderVocab();
+    }
+
+    startVocabUnitTest(unitNum) {
+      const pool = this._buildVocabUnitExamPool(unitNum);
+      if (!pool.length) {
+        this.app.showToast(`Chưa có câu hỏi cho Unit ${unitNum}.`);
+        return;
+      }
+      this.fcState = null;
+      this.vocabUnitPickerOpen = false;
+      const uPad = String(unitNum).padStart(2, '0');
+      const queue = pool.slice().sort(() => Math.random() - 0.5).slice(0, 20);
+      this.startExam({
+        mode: 'vocab_unit',
+        customQueue: queue,
+        label: `Test Unit ${uPad} (${this.level})`
+      });
+    }
+
+    startVocabRandomTest() {
+      const pool = this._buildExamPool('vocab');
+      if (!pool.length) {
+        this.app.showToast('Chưa đủ dữ liệu đề từ vựng.');
+        return;
+      }
+      this.fcState = null;
+      this.vocabUnitPickerOpen = false;
+      const queue = pool.slice().sort(() => Math.random() - 0.5).slice(0, 20);
+      this.startExam({
+        mode: 'vocab_random',
+        customQueue: queue,
+        label: `Test ngẫu nhiên Từ vựng ${this.level} (20 câu)`
+      });
     }
 
     renderVocab() {
@@ -451,10 +574,54 @@
           : `Mimikara Oboeru N2 · ${words.length} từ kèm Hán Việt, Pitch Accent và phân tích Kanji chi tiết.`;
       }
 
-      const hideFilters = !!this.fcState;
+      const unitTestLbl = document.getElementById('mimi-vocab-unit-test-label');
+      if (unitTestLbl) {
+        unitTestLbl.textContent = typeof this.vocabUnit === 'number'
+          ? `Test Unit ${String(this.vocabUnit).padStart(2, '0')}`
+          : 'Test từng Unit';
+      }
+
+      const hideFilters = !!this.fcState || !!this.examState || !!this.vocabUnitPickerOpen;
       if (unitPills) unitPills.style.display = hideFilters ? 'none' : '';
       if (statusPills) statusPills.style.display = (hideFilters || this.vocabUnit === 'columns') ? 'none' : '';
       if (searchWrap) searchWrap.style.display = (hideFilters || this.vocabUnit === 'columns') ? 'none' : '';
+
+      if (this.examState && this.subView === 'vocab') {
+        if (this.examState.index >= this.examState.queue.length) {
+          this._renderExamSummary(body);
+        } else {
+          this._renderExamQuestion(body);
+        }
+        return;
+      }
+
+      if (this.vocabUnitPickerOpen) {
+        body.innerHTML = `
+          <div>
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:0.75rem; margin-bottom:0.9rem; flex-wrap:wrap;">
+              <button class="btn btn-sm" onclick="app.mimiWorkspace._closeUnitTestPicker()">← Quay lại từ vựng</button>
+              <span style="font-size:0.86rem; font-weight:700; color:var(--text-muted);">Chọn 1 Unit để làm bài kiểm tra ${this.level} (tối đa 20 câu)</span>
+            </div>
+            <div class="mimi-unit-test-grid">
+              ${units.map(u => {
+                const qCount = this._buildVocabUnitExamPool(u.unit).length;
+                return `
+                  <button type="button" class="mimi-unit-test-card" onclick="app.mimiWorkspace.startVocabUnitTest(${u.unit})">
+                    <div style="display:flex; justify-content:space-between; align-items:center; gap:0.5rem;">
+                      <span class="mimi-num-badge">UNIT ${String(u.unit).padStart(2, '0')}</span>
+                      <span style="font-family:var(--font-mono); font-size:0.74rem; font-weight:700; color:var(--text-muted);">${qCount} câu</span>
+                    </div>
+                    <div style="font-family:var(--font-jp); font-weight:800; font-size:0.96rem; color:var(--text);">${escapeHtml(u.titleJp || u.title)}</div>
+                    ${u.titleVi ? `<div style="font-size:0.78rem; color:var(--text-muted);">${escapeHtml(u.titleVi)}</div>` : ''}
+                    <div style="font-size:0.78rem; font-weight:800; color:var(--primary); margin-top:0.2rem;">Làm bài test Unit →</div>
+                  </button>
+                `;
+              }).join('')}
+            </div>
+          </div>
+        `;
+        return;
+      }
 
       if (this.fcState && this.fcState.kind === 'vocab') {
         this._renderFlashcard(body);
@@ -812,7 +979,8 @@
 
     _markFlashcard(known) {
       const st = this.fcState;
-      if (!st || st.index >= st.queue.length) return;
+      if (!st || st.animating || st.index >= st.queue.length) return;
+      st.animating = true;
       const item = st.queue[st.index];
       const prog = this.getProgress();
       const arr = st.kind === 'vocab' ? prog.masteredVocab : prog.masteredGrammar;
@@ -824,10 +992,25 @@
         arr.splice(idx, 1);
         this.saveProgress(prog);
       }
-      st.index++;
-      st.flipped = false;
-      if (st.kind === 'vocab') this.renderVocab();
-      else this.renderGrammar();
+
+      const advance = () => {
+        if (this.fcState !== st) return;
+        st.index++;
+        st.flipped = false;
+        st.animating = false;
+        st.justAdvanced = true;
+        if (st.kind === 'vocab') this.renderVocab();
+        else this.renderGrammar();
+      };
+
+      const card = document.getElementById('mimi-fc-card');
+      const reducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (card && !reducedMotion) {
+        card.classList.add(known ? 'swipe-right' : 'swipe-left');
+        setTimeout(advance, 230);
+      } else {
+        advance();
+      }
     }
 
     _renderFlashcard(body) {
@@ -852,6 +1035,9 @@
       const speakTarget = isVocab ? item.word : (firstExJa || item.pattern);
       const safeSpeak = safeJsStr(speakTarget);
 
+      const enterCls = st.justAdvanced ? 'card-enter' : '';
+      st.justAdvanced = false;
+
       body.innerHTML = `
         <div style="max-width:640px; margin:0 auto;">
           <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.65rem;">
@@ -860,7 +1046,7 @@
           </div>
           <div class="progress-bar" style="margin-bottom:1.1rem;"><div class="progress-fill" style="width:${pct}%;"></div></div>
           <div class="mimi-fc-scene">
-            <div class="mimi-fc-card ${st.flipped ? 'is-flipped' : ''}" id="mimi-fc-card" onclick="app.mimiWorkspace._flipFlashcard()">
+            <div class="mimi-fc-card ${st.flipped ? 'is-flipped' : ''} ${enterCls}" id="mimi-fc-card" onclick="app.mimiWorkspace._flipFlashcard()">
               <div class="mimi-fc-face front">
                 <span class="mimi-num-badge" style="margin-bottom:0.55rem;">${this.level} ${isVocab ? `#${item.num}` : `Bài ${item.lesson}`}</span>
                 <div style="font-family:var(--font-jp); font-size:1.95rem; font-weight:800; color:var(--text);">${escapeHtml(frontText)}</div>
@@ -1056,13 +1242,13 @@
           if (this.examState.timerSec <= 0) {
             this._stopExamTimer();
             this.examState.index = this.examState.queue.length;
-            this.renderExam();
+            this._renderCurrentSubView();
             this.app.showToast(`Hết giờ thi thử JLPT ${this.level}!`);
           }
         }, 1000);
       }
 
-      this.renderExam();
+      this._renderCurrentSubView();
     }
 
     _formatTimer(sec) {
@@ -1073,7 +1259,7 @@
     _exitExam() {
       this._stopExamTimer();
       this.examState = null;
-      this.renderExam();
+      this._renderCurrentSubView();
     }
 
     _toggleExamTrans() {
@@ -1138,7 +1324,7 @@
     _nextExamQuestion() {
       if (!this.examState) return;
       this.examState.index++;
-      this.renderExam();
+      this._renderCurrentSubView();
       window.scrollTo({ top: 0, behavior: 'smooth' });
     }
 
@@ -1299,7 +1485,7 @@
           </div>
           <div style="display:flex; justify-content:center; gap:0.7rem; flex-wrap:wrap;">
             ${wrongCount > 0 ? `<button class="btn" style="border:2px solid #DC2626; color:#DC2626; font-weight:700;" onclick="app.mimiWorkspace._retrySessionWrong()">Ôn lại ${wrongCount} câu vừa sai</button>` : ''}
-            <button class="btn btn-primary" onclick="app.mimiWorkspace._exitExam()">Quay lại kho đề →</button>
+            <button class="btn btn-primary" onclick="app.mimiWorkspace._exitExam()">${this.subView === 'vocab' ? 'Quay lại từ vựng →' : 'Quay lại kho đề →'}</button>
           </div>
         </div>
       `;
