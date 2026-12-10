@@ -192,7 +192,7 @@
           sub: 'N2 & N1 · Từ vựng · Ngữ pháp · Đề thi',
           docTitle: 'Mimikara & Shinkanzen (N2 & N1) — JitsumuJP',
           toastTitle: 'Mimikara & Shinkanzen',
-          toastSub: 'N2 & N1 · 2.325 Từ vựng · 282 Ngữ pháp · Luyện đề JLPT'
+          toastSub: 'N2 & N1 · 2.330 Từ vựng · 282 Ngữ pháp · 49 コラム · Đề JLPT'
         }
       }[workspace];
 

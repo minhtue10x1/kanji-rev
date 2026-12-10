@@ -246,8 +246,8 @@
       try {
         const slug = lv.toLowerCase();
         const [vRes, gRes] = await Promise.all([
-          entry.vocab ? Promise.resolve(null) : fetch(`/data/mimi-vocab-${slug}.json?v=1`),
-          entry.grammar ? Promise.resolve(null) : fetch(`/data/mimi-grammar-${slug}.json?v=1`)
+          entry.vocab ? Promise.resolve(null) : fetch(`/data/mimi-vocab-${slug}.json?v=2`),
+          entry.grammar ? Promise.resolve(null) : fetch(`/data/mimi-grammar-${slug}.json?v=2`)
         ]);
         if (vRes) {
           if (!vRes.ok) throw new Error('Vocab HTTP ' + vRes.status);
@@ -445,23 +445,21 @@
       const out = [];
       const seenIds = new Set();
 
-      if (this.level === 'N1') {
-        const unitExams = ((vd && vd.exams) || []).filter(q => Number(q.unit) === u);
-        unitExams.forEach(q => {
-          if (seenIds.has(q.id)) return;
-          seenIds.add(q.id);
-          out.push({
-            id: q.id,
-            kind: 'vocab',
-            source: q.source || `Mimikara N1 Unit ${String(u).padStart(2, '0')}`,
-            questionJa: stripFuri(q.questionJa),
-            questionVi: q.questionVi || '',
-            options: (q.options || []).map(stripFuri),
-            answerIndex: q.answerIndex,
-            explanationVi: q.explanationVi
-          });
+      const unitExams = ((vd && vd.exams) || []).filter(q => Number(q.unit) === u);
+      unitExams.forEach(q => {
+        if (seenIds.has(q.id)) return;
+        seenIds.add(q.id);
+        out.push({
+          id: q.id,
+          kind: 'vocab',
+          source: q.source || `Mimikara ${this.level} Unit ${String(u).padStart(2, '0')}`,
+          questionJa: stripFuri(q.questionJa),
+          questionVi: q.questionVi || '',
+          options: (q.options || []).map(stripFuri),
+          answerIndex: q.answerIndex,
+          explanationVi: q.explanationVi
         });
-      }
+      });
 
       if (out.length < 15) {
         const allWords = ((vd && vd.words) || []).filter(w => !hasVi(w.word) && w.examples && w.examples.length);
@@ -570,8 +568,8 @@
       if (statsEl) statsEl.textContent = `Đã thuộc ${doneCount}/${words.length} từ ${this.level}`;
       if (subtitleEl) {
         subtitleEl.textContent = this.level === 'N1'
-          ? `Mimikara Oboeru N1 · ${words.length} từ kèm Liên ngữ (連), Hợp thành (合), Đồng/Trái nghĩa & 26 コラム.`
-          : `Mimikara Oboeru N2 · ${words.length} từ kèm Hán Việt, Pitch Accent và phân tích Kanji chi tiết.`;
+          ? `Mimikara Oboeru N1 · ${words.length} từ kèm Liên ngữ (連), Hợp thành (合), Đồng/Trái nghĩa & ${columns.length} コラム.`
+          : `Mimikara Oboeru N2 · ${words.length} từ kèm Hán Việt, Pitch Accent, Liên ngữ (連), Hợp thành (合) & ${columns.length} コラム.`;
       }
 
       const unitTestLbl = document.getElementById('mimi-vocab-unit-test-label');
@@ -634,7 +632,7 @@
           html += `<button class="it-pill-btn ${this.vocabUnit === u.unit ? 'active' : ''}" onclick="app.mimiWorkspace.setVocabUnit(${u.unit})">${escapeHtml(u.titleJp || u.title)} (${u.count})</button>`;
         });
         if (columns.length > 0) {
-          html += `<button class="it-pill-btn ${this.vocabUnit === 'columns' ? 'active' : ''}" onclick="app.mimiWorkspace.setVocabUnit('columns')">26 コラム Chuyên đề (${columns.length})</button>`;
+          html += `<button class="it-pill-btn ${this.vocabUnit === 'columns' ? 'active' : ''}" onclick="app.mimiWorkspace.setVocabUnit('columns')">${columns.length} コラム Chuyên đề (${columns.length})</button>`;
         }
         unitPills.innerHTML = html;
       }
@@ -760,7 +758,7 @@
     // ==================== TAB 2: SHINKANZEN GRAMMAR ====================
 
     setGrammarLesson(les) {
-      this.grammarLesson = les === 'all' ? 'all' : Number(les);
+      this.grammarLesson = (les === 'all' || les === 'tables') ? les : Number(les);
       this.grammarLimit = 30;
       this.fcState = null;
       this.renderGrammar();
@@ -852,6 +850,7 @@
 
       const patterns = gd.patterns || [];
       const lessons = gd.lessons || [];
+      const summaryTables = gd.summaryTables || [];
       const prog = this.getProgress();
       const done = patterns.filter(p => prog.masteredGrammar.includes(p.id)).length;
 
@@ -859,12 +858,12 @@
       if (subtitleEl) {
         subtitleEl.textContent = this.level === 'N1'
           ? `Shinkanzen Master N1 Grammar · 20 bài (${patterns.length} mẫu) kèm quy tắc sắc thái (!) và nhóm mẫu đồng nghĩa.`
-          : `Shinkanzen Master N2 Grammar · ${lessons.length} bài (${patterns.length} mẫu) kèm phân biệt sắc thái và ví dụ chi tiết.`;
+          : `Shinkanzen Master N2 Grammar · ${lessons.length} bài (${patterns.length} mẫu) kèm phân biệt sắc thái & ${summaryTables.length} Bảng tổng hợp IV (A–G).`;
       }
 
       const hideFilters = !!this.fcState;
       if (pillsEl) pillsEl.style.display = hideFilters ? 'none' : '';
-      if (searchWrap) searchWrap.style.display = hideFilters ? 'none' : '';
+      if (searchWrap) searchWrap.style.display = (hideFilters || this.grammarLesson === 'tables') ? 'none' : '';
 
       if (this.fcState && this.fcState.kind === 'grammar') {
         this._renderFlashcard(body);
@@ -873,11 +872,59 @@
 
       if (pillsEl) {
         let html = `<button class="it-pill-btn ${this.grammarLesson === 'all' ? 'active' : ''}" onclick="app.mimiWorkspace.setGrammarLesson('all')">Tất cả (${patterns.length})</button>`;
+        if (summaryTables.length > 0) {
+          html += `<button class="it-pill-btn ${this.grammarLesson === 'tables' ? 'active' : ''}" onclick="app.mimiWorkspace.setGrammarLesson('tables')">${summaryTables.length} Bảng tổng hợp IV (A–G)</button>`;
+        }
         lessons.forEach(l => {
-          const shortLbl = this.level === 'N1' ? `${l.lesson}課 ${l.titleJp}` : `Bài ${l.lesson}`;
+          const shortLbl = l.titleJp ? `${l.lesson}課 ${l.titleJp}` : `Bài ${l.lesson}`;
           html += `<button class="it-pill-btn ${this.grammarLesson === l.lesson ? 'active' : ''}" onclick="app.mimiWorkspace.setGrammarLesson(${l.lesson})">${escapeHtml(shortLbl)} (${l.count})</button>`;
         });
         pillsEl.innerHTML = html;
+      }
+
+      if (this.grammarLesson === 'tables' && summaryTables.length > 0) {
+        body.innerHTML = `
+          <div class="mimi-table-grid">
+            ${summaryTables.map(t => `
+              <div class="mimi-table-card">
+                <div style="display:flex; justify-content:space-between; align-items:center; gap:0.5rem;">
+                  <span class="mimi-num-badge">整理 ${escapeHtml(t.code)}</span>
+                  <span style="font-family:var(--font-mono); font-size:0.74rem; font-weight:700; color:var(--text-muted);">${(t.groups || []).reduce((s, g) => s + (g.items || []).length, 0)} mục</span>
+                </div>
+                <div style="font-family:var(--font-jp); font-weight:800; font-size:1.12rem; color:var(--text);">${escapeHtml(t.titleJp)}</div>
+                <div style="font-size:0.86rem; font-weight:700; color:var(--primary); margin-bottom:0.25rem;">${escapeHtml(t.titleVi)}</div>
+                ${(t.groups || []).map(g => `
+                  <div class="mimi-table-group">
+                    <div class="mimi-table-group-head">
+                      <span style="font-family:var(--font-jp); font-weight:800; color:var(--text);">${escapeHtml(g.headingJp)}</span>
+                      ${g.headingVi ? `<span style="font-size:0.78rem; color:var(--text-muted);"> · ${escapeHtml(g.headingVi)}</span>` : ''}
+                    </div>
+                    <div style="display:flex; flex-direction:column; gap:0.38rem;">
+                      ${(g.items || []).map(it => `
+                        <div class="mimi-table-row">
+                          <div style="display:flex; justify-content:space-between; align-items:baseline; gap:0.5rem; flex-wrap:wrap;">
+                            <strong style="font-family:var(--font-jp); font-size:0.94rem; color:var(--primary);">${escapeHtml(it.pattern)}</strong>
+                            ${it.noteVi ? `<span style="font-size:0.78rem; color:var(--text-muted); font-weight:600;">${escapeHtml(it.noteVi)}</span>` : ''}
+                          </div>
+                          ${it.exampleJa ? `
+                            <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:0.4rem; margin-top:0.18rem;">
+                              <div style="font-size:0.8rem; line-height:1.45;">
+                                <div style="font-family:var(--font-jp); color:var(--text);">${escapeHtml(it.exampleJa)}</div>
+                                ${it.exampleVi ? `<div style="color:var(--text-muted);">${escapeHtml(it.exampleVi)}</div>` : ''}
+                              </div>
+                              <button type="button" class="mimi-icon-btn" style="width:26px; height:26px;" title="Nghe ví dụ" onclick="app.mimiWorkspace.speak(${safeJsStr(it.exampleJa)})">${ICONS.speak}</button>
+                            </div>
+                          ` : ''}
+                        </div>
+                      `).join('')}
+                    </div>
+                  </div>
+                `).join('')}
+              </div>
+            `).join('')}
+          </div>
+        `;
+        return;
       }
 
       const curQ = (document.getElementById('mimi-grammar-search')?.value || '').trim().toLowerCase();
@@ -1091,12 +1138,12 @@
       // 1. Vocab authentic or generated Cloze questions (pure JP before answering)
       if (kind === 'vocab' || kind === 'mixed') {
         const bookVocabExams = (vd && vd.exams) || [];
-        if (bookVocabExams.length && this.level === 'N1') {
+        if (bookVocabExams.length) {
           bookVocabExams.forEach(q => {
             out.push({
               id: q.id,
               kind: 'vocab',
-              source: q.source || 'Mimikara N1 練習問題 II',
+              source: q.source || `Mimikara ${this.level} 練習問題 II`,
               questionJa: stripFuri(q.questionJa),
               questionVi: q.questionVi || '',
               options: q.options.map(stripFuri),
@@ -1137,15 +1184,15 @@
         }
       }
 
-      // 2. Grammar authentic (N1 Shinkanzen) or contrast-cloze (N2 Shinkanzen)
+      // 2. Grammar authentic (Shinkanzen N1 & N2) or contrast-cloze fallback
       if (kind === 'grammar' || kind === 'mixed') {
         const bookGrExams = (gd && gd.exams) || [];
-        if (bookGrExams.length && this.level === 'N1') {
+        if (bookGrExams.length) {
           bookGrExams.forEach(q => {
             out.push({
               id: q.id,
               kind: 'grammar',
-              source: q.source || 'Shinkanzen N1',
+              source: q.source || `Shinkanzen ${this.level}`,
               questionJa: stripFuri(q.questionJa),
               questionVi: q.questionVi || '',
               options: q.options.map(stripFuri),
@@ -1366,26 +1413,29 @@
         return;
       }
 
+      const hasBookVoExams = !!((vd && vd.exams) || []).length;
+      const hasBookGrExams = !!((gd && gd.exams) || []).length;
+
       body.innerHTML = `
         <div class="mimi-exam-grid">
           <button type="button" class="mimi-exam-card" onclick="app.mimiWorkspace.startExam({ mode:'vocab', count:20, label:'Luyện Từ vựng ${this.level}' })">
-            <span class="mimi-num-badge">${this.level === 'N1' ? '練習問題 II Chuẩn Sách' : 'Cloze Ngữ cảnh N2'}</span>
+            <span class="mimi-num-badge">${hasBookVoExams ? '練習問題 II Chuẩn Sách' : `Cloze Ngữ cảnh ${this.level}`}</span>
             <div style="font-size:1.1rem; font-weight:800; color:var(--text);">Trắc nghiệm Từ vựng ${this.level}</div>
             <div style="font-size:0.84rem; color:var(--text-muted); flex:1;">
-              ${this.level === 'N1'
-                ? `${vPool.length} câu 練習問題 II bóc trực tiếp từ sách Mimikara Oboeru N1 — thuần tiếng Nhật chuẩn đề thi thật.`
-                : `${vPool.length} câu điền từ vào ngữ cảnh thực tế từ kho 1.155 từ Mimikara N2 — thuần tiếng Nhật.`}
+              ${hasBookVoExams
+                ? `${vPool.length} câu 練習問題 II bóc trực tiếp từ sách Mimikara Oboeru ${this.level} — thuần tiếng Nhật chuẩn đề thi thật.`
+                : `${vPool.length} câu điền từ vào ngữ cảnh thực tế từ kho Mimikara ${this.level} — thuần tiếng Nhật.`}
             </div>
             <div style="font-size:0.82rem; font-weight:800; color:var(--primary);">Làm 20 câu →</div>
           </button>
 
           <button type="button" class="mimi-exam-card" onclick="app.mimiWorkspace.startExam({ mode:'grammar', count:20, label:'Luyện Ngữ pháp ${this.level}' })">
-            <span class="mimi-num-badge">${this.level === 'N1' ? '問題 & 模擬試験' : 'Đối chiếu Nhóm Sắc thái'}</span>
+            <span class="mimi-num-badge">${hasBookGrExams ? '問題 & 模擬試験' : 'Đối chiếu Nhóm Sắc thái'}</span>
             <div style="font-size:1.1rem; font-weight:800; color:var(--text);">Trắc nghiệm Ngữ pháp ${this.level}</div>
             <div style="font-size:0.84rem; color:var(--text-muted); flex:1;">
-              ${this.level === 'N1'
-                ? `${gPool.length} câu 問題 tích lũy & 模擬試験 từ Shinkanzen N1 (bao gồm dạng ★ sắp xếp câu).`
-                : `${gPool.length} câu bẫy phân biệt các mẫu dễ nhầm trong cùng nhóm sắc thái Shinkanzen N2.`}
+              ${hasBookGrExams
+                ? `${gPool.length} câu 問題 tích lũy & 模擬試験 từ Shinkanzen ${this.level} (bao gồm dạng ★ sắp xếp câu).`
+                : `${gPool.length} câu bẫy phân biệt các mẫu dễ nhầm trong cùng nhóm sắc thái Shinkanzen ${this.level}.`}
             </div>
             <div style="font-size:0.82rem; font-weight:800; color:var(--primary);">Làm 20 câu →</div>
           </button>

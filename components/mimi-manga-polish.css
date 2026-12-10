@@ -457,6 +457,42 @@ html[data-workspace="mimi"] .mimi-col-card {
   gap: 0.45rem;
 }
 
+/* Grammar Organization Summary Tables (IV A-G) */
+html[data-workspace="mimi"] .mimi-table-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(360px, 1fr));
+  gap: 1rem;
+}
+
+html[data-workspace="mimi"] .mimi-table-card {
+  background: var(--card-bg);
+  border: 2px solid var(--border);
+  border-radius: 14px;
+  padding: 1.15rem 1.2rem;
+  box-shadow: 5px 5px 0 var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+html[data-workspace="mimi"] .mimi-table-group {
+  border-top: 1.5px dashed var(--border-strong);
+  padding-top: 0.55rem;
+  margin-top: 0.2rem;
+}
+
+html[data-workspace="mimi"] .mimi-table-group-head {
+  font-size: 0.88rem;
+  margin-bottom: 0.4rem;
+}
+
+html[data-workspace="mimi"] .mimi-table-row {
+  padding: 0.42rem 0.6rem;
+  border-radius: 8px;
+  background: var(--surface-elevated);
+  border: 1px solid var(--border-strong);
+}
+
 /* --- 3D Flashcard --- */
 html[data-workspace="mimi"] .mimi-fc-scene {
   perspective: 1100px;
@@ -902,7 +938,8 @@ html[data-workspace="mimi"] .mimi-kbd-hint code {
     min-width: 0;
   }
   html[data-workspace="mimi"] .mimi-vocab-grid,
-  html[data-workspace="mimi"] .mimi-col-grid {
+  html[data-workspace="mimi"] .mimi-col-grid,
+  html[data-workspace="mimi"] .mimi-table-grid {
     grid-template-columns: 1fr;
   }
   html[data-workspace="mimi"] .bjt-hanko-stamp {
