@@ -20,7 +20,7 @@
   <link rel="stylesheet" href="/components/workspace-switcher.css?v=11">
   <link rel="stylesheet" href="/components/it-motion-polish.css?v=4">
   <link rel="stylesheet" href="/components/bjt-manga-polish.css?v=7">
-  <link rel="stylesheet" href="/components/kanji-manga-polish.css?v=2">
+  <link rel="stylesheet" href="/components/kanji-manga-polish.css?v=3">
   <link rel="stylesheet" href="/components/brse-manga-polish.css?v=2">
   <link rel="stylesheet" href="/components/itpp-manga-polish.css?v=3">
   <link rel="stylesheet" href="/components/mimi-manga-polish.css?v=6">
@@ -2553,6 +2553,17 @@
     </div>
   </div>
 
+  <!-- Kanji Master N5-N1 Vertical Slide Curtain (Vermilion & Washi, below header navbar) -->
+  <div class="kanji-level-curtain" id="kanji-level-curtain" aria-hidden="true">
+    <div class="kanji-curtain-pattern"></div>
+    <div class="kanji-curtain-inner">
+      <div class="kanji-curtain-kicker" id="kanji-curtain-kicker">漢字マスター · 漢字道場</div>
+      <div class="kanji-curtain-code" id="kanji-curtain-code">N3</div>
+      <div class="kanji-curtain-sub" id="kanji-curtain-sub">JLPT N3 · 376 chữ Kanji</div>
+      <div class="kanji-curtain-bar"><div class="kanji-curtain-bar-fill"></div></div>
+    </div>
+  </div>
+
   <footer class="jitsumu-footer">
     <div class="jitsumu-footer-inner">
       <span class="jitsumu-footer-brand">
@@ -2995,8 +3006,78 @@
           return;
         }
 
-        // If not studying, switch level immediately
-        this.setLevel(newLevel);
+        // If not studying, switch level with vertical curtain transition
+        this._switchLevelWithCurtain(newLevel);
+      }
+
+      async _switchLevelWithCurtain(newLevel, navigateHome = false) {
+        const rank = { N5: 1, N4: 2, N3: 3, N2: 4, N1: 5 };
+        const goingUp = (rank[newLevel] || 3) > (rank[this.currentLevel] || 3);
+        const seq = (this._kanjiCurtainSeq = (this._kanjiCurtainSeq || 0) + 1);
+
+        const mainEl = document.querySelector('main');
+        const curtain = document.getElementById('kanji-level-curtain');
+        const reducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+        if (reducedMotion || !mainEl || !curtain) {
+          await this.setLevel(newLevel);
+          if (navigateHome) this.navigate('home');
+          return;
+        }
+
+        const wait = ms => new Promise(resolve => setTimeout(resolve, ms));
+        const headerEl = document.querySelector('header');
+        const headerH = headerEl ? Math.max(0, Math.round(headerEl.getBoundingClientRect().bottom)) : 64;
+        curtain.style.setProperty('--kanji-header-h', `${headerH}px`);
+
+        const targetList = (window.KANJI_DATA_BY_LEVEL && window.KANJI_DATA_BY_LEVEL[newLevel]) || [];
+        const codeEl = document.getElementById('kanji-curtain-code');
+        const subEl = document.getElementById('kanji-curtain-sub');
+        const kickerEl = document.getElementById('kanji-curtain-kicker');
+        if (codeEl) codeEl.textContent = newLevel;
+        if (kickerEl) kickerEl.textContent = goingUp ? '▲ 漢字マスター · CẤP ĐỘ CAO HƠN' : '▼ 漢字マスター · 漢字道場';
+        if (subEl) subEl.textContent = `JLPT ${newLevel} · ${targetList.length} chữ Kanji`;
+
+        try {
+          mainEl.classList.remove('is-kanji-out-up', 'is-kanji-out-down', 'is-kanji-pre-bottom', 'is-kanji-pre-top', 'is-kanji-in');
+          curtain.classList.remove('from-bottom', 'from-top', 'enter', 'exit-up', 'exit-down');
+          curtain.classList.add(goingUp ? 'from-bottom' : 'from-top');
+          document.body.classList.add('kanji-level-sliding');
+          void curtain.offsetWidth;
+
+          mainEl.classList.add(goingUp ? 'is-kanji-out-up' : 'is-kanji-out-down');
+          curtain.classList.remove('from-bottom', 'from-top');
+          curtain.classList.add('enter');
+
+          await wait(300);
+          if (seq !== this._kanjiCurtainSeq) return;
+
+          await Promise.all([
+            this.setLevel(newLevel),
+            wait(220)
+          ]);
+          if (seq !== this._kanjiCurtainSeq) return;
+
+          if (navigateHome) this.navigate('home');
+          window.scrollTo({ top: 0, behavior: 'instant' });
+
+          mainEl.classList.remove('is-kanji-out-up', 'is-kanji-out-down');
+          mainEl.classList.add(goingUp ? 'is-kanji-pre-bottom' : 'is-kanji-pre-top');
+          void mainEl.offsetWidth;
+
+          curtain.classList.remove('enter');
+          curtain.classList.add(goingUp ? 'exit-up' : 'exit-down');
+          mainEl.classList.remove('is-kanji-pre-bottom', 'is-kanji-pre-top');
+          mainEl.classList.add('is-kanji-in');
+
+          await wait(340);
+        } finally {
+          if (seq === this._kanjiCurtainSeq) {
+            mainEl.classList.remove('is-kanji-out-up', 'is-kanji-out-down', 'is-kanji-pre-bottom', 'is-kanji-pre-top', 'is-kanji-in');
+            curtain.classList.remove('from-bottom', 'from-top', 'enter', 'exit-up', 'exit-down');
+            document.body.classList.remove('kanji-level-sliding');
+          }
+        }
       }
 
       cancelExitStudy() {
@@ -3021,11 +3102,8 @@
         this.saveLocal();
         await this.syncSessionSaveToCloud();
 
-        // 2. Switch to target level
-        await this.setLevel(target);
-
-        // 3. Jump to home view of the newly selected level
-        this.navigate('home');
+        // 2. Switch to target level with vertical curtain transition and return to home
+        await this._switchLevelWithCurtain(target, true);
 
         this.pendingTargetLevel = null;
       }

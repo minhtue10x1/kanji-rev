@@ -347,3 +347,204 @@ html:not([data-workspace]) .special-table-wrap {
   border-radius: 8px;
   box-shadow: 4px 4px 0 var(--manga-shadow);
 }
+
+/* --- Vertical Level Transition Curtain (N5 <-> N1, Vermilion & Washi Theme) --- */
+body.kanji-level-sliding {
+  overflow: hidden;
+}
+
+main.is-kanji-out-up {
+  will-change: transform, opacity;
+  transition: transform 300ms cubic-bezier(0.65, 0, 0.35, 1), opacity 240ms ease;
+  transform: translate3d(0, -100vh, 0);
+  opacity: 0.2;
+}
+
+main.is-kanji-out-down {
+  will-change: transform, opacity;
+  transition: transform 300ms cubic-bezier(0.65, 0, 0.35, 1), opacity 240ms ease;
+  transform: translate3d(0, 100vh, 0);
+  opacity: 0.2;
+}
+
+main.is-kanji-pre-bottom {
+  will-change: transform, opacity;
+  transition: none;
+  transform: translate3d(0, 48vh, 0);
+  opacity: 0.15;
+}
+
+main.is-kanji-pre-top {
+  will-change: transform, opacity;
+  transition: none;
+  transform: translate3d(0, -48vh, 0);
+  opacity: 0.15;
+}
+
+main.is-kanji-in {
+  will-change: transform, opacity;
+  transition: transform 330ms cubic-bezier(0.22, 1, 0.36, 1), opacity 260ms ease;
+  transform: translate3d(0, 0, 0);
+  opacity: 1;
+}
+
+.kanji-level-curtain {
+  position: fixed;
+  top: var(--kanji-header-h, 64px);
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 35;
+  background: #FAF6EC;
+  border-top: 4px solid #16161A;
+  border-bottom: 4px solid #16161A;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+  visibility: hidden;
+  overflow: hidden;
+  transform: translate3d(0, 105%, 0);
+  will-change: transform;
+}
+
+html[data-theme="dark"] .kanji-level-curtain {
+  background: #0D0E13;
+  border-top-color: rgba(245, 242, 235, 0.35);
+  border-bottom-color: rgba(245, 242, 235, 0.35);
+}
+
+.kanji-level-curtain.from-bottom {
+  visibility: visible;
+  transition: none;
+  transform: translate3d(0, 104%, 0);
+}
+
+.kanji-level-curtain.from-top {
+  visibility: visible;
+  transition: none;
+  transform: translate3d(0, -104%, 0);
+}
+
+.kanji-level-curtain.enter {
+  visibility: visible;
+  pointer-events: auto;
+  transition: transform 300ms cubic-bezier(0.65, 0, 0.35, 1);
+  transform: translate3d(0, 0, 0);
+}
+
+.kanji-level-curtain.exit-up {
+  visibility: visible;
+  transition: transform 330ms cubic-bezier(0.22, 1, 0.36, 1);
+  transform: translate3d(0, -104%, 0);
+}
+
+.kanji-level-curtain.exit-down {
+  visibility: visible;
+  transition: transform 330ms cubic-bezier(0.22, 1, 0.36, 1);
+  transform: translate3d(0, 104%, 0);
+}
+
+.kanji-curtain-pattern {
+  position: absolute;
+  inset: 0;
+  opacity: 0.085;
+  background-image: radial-gradient(#D9381E 1.3px, transparent 1.3px);
+  background-size: 16px 16px;
+  pointer-events: none;
+}
+
+html[data-theme="dark"] .kanji-curtain-pattern {
+  background-image: radial-gradient(#F97316 1.3px, transparent 1.3px);
+}
+
+.kanji-curtain-inner {
+  position: relative;
+  text-align: center;
+  padding: 2rem 1.5rem;
+}
+
+.kanji-curtain-kicker {
+  font-family: 'Noto Sans JP', sans-serif;
+  font-size: 0.85rem;
+  font-weight: 800;
+  letter-spacing: 0.24em;
+  color: #52525B;
+}
+
+html[data-theme="dark"] .kanji-curtain-kicker {
+  color: #A1A1AA;
+}
+
+.kanji-curtain-code {
+  font-family: var(--font-mono, 'JetBrains Mono', monospace);
+  font-size: clamp(5rem, 16vw, 9.5rem);
+  font-weight: 900;
+  line-height: 0.95;
+  color: #D9381E;
+  text-shadow: 6px 6px 0 #16161A;
+  letter-spacing: -0.04em;
+  margin: 0.25rem 0;
+}
+
+html[data-theme="dark"] .kanji-curtain-code {
+  color: #F97316;
+  text-shadow: 6px 6px 0 rgba(0, 0, 0, 0.8);
+}
+
+.kanji-curtain-sub {
+  font-family: 'Noto Sans JP', 'Inter', sans-serif;
+  font-size: 0.98rem;
+  font-weight: 700;
+  color: #16161A;
+  margin-top: 0.45rem;
+}
+
+html[data-theme="dark"] .kanji-curtain-sub {
+  color: #F5F2EB;
+}
+
+.kanji-curtain-bar {
+  width: min(260px, 68vw);
+  height: 5px;
+  margin: 1rem auto 0;
+  border-radius: 999px;
+  border: 1.5px solid #16161A;
+  background: #F2ECE0;
+  overflow: hidden;
+}
+
+html[data-theme="dark"] .kanji-curtain-bar {
+  border-color: rgba(245, 242, 235, 0.35);
+  background: #1D202B;
+}
+
+.kanji-curtain-bar-fill {
+  width: 100%;
+  height: 100%;
+  background: #D9381E;
+  transform-origin: left center;
+  transform: scaleX(0);
+}
+
+html[data-theme="dark"] .kanji-curtain-bar-fill {
+  background: #F97316;
+}
+
+.kanji-level-curtain.enter .kanji-curtain-bar-fill {
+  animation: kanjiCurtainFill 500ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes kanjiCurtainFill {
+  0% { transform: scaleX(0); }
+  100% { transform: scaleX(1); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  main.is-kanji-out-up,
+  main.is-kanji-out-down,
+  main.is-kanji-in,
+  .kanji-level-curtain {
+    transition: none !important;
+  }
+}
