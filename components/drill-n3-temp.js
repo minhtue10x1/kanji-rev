@@ -32,6 +32,39 @@
     return esc(str).replace(/([一-龯々ヶ]+)\[([ぁ-んァ-ヶー]+)\]/g, '<ruby>$1<rt>$2</rt></ruby>');
   }
 
+  function escRegex(s) {
+    return String(s).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  }
+
+  function formatQuestionJa(str) {
+    return esc(str).replace(/【([^】]+)】/g, '<span class="dn3-ul">$1</span>');
+  }
+
+  function formatOptionJa(opt, q) {
+    const safeOpt = esc(opt);
+    if (!q || q.section !== 'youhou' || !q.targetWord) return safeOpt;
+    const tw = String(q.targetWord);
+    let patStr = escRegex(tw);
+    if (tw.endsWith('する')) {
+      patStr = escRegex(tw.slice(0, -2)) + '(?:される|された|しない|しよう|して|した|する|し)?';
+    } else if (tw.endsWith('な')) {
+      patStr = escRegex(tw.slice(0, -1)) + '(?:な|だ|に)?';
+    } else if (tw.endsWith('い')) {
+      patStr = escRegex(tw.slice(0, -1)) + '(?:かった|くない|くて|く|い)';
+    } else {
+      const last = tw.slice(-1);
+      const tails = {
+        'る': '(?:らない|ました|ます|った|って|ない|ろう|る|た|て|り)',
+        'く': '(?:かない|きました|きます|いた|いて|こう|く|け|き)',
+        'す': '(?:さない|しました|します|した|して|そう|す|せ|し)',
+        'う': '(?:わない|いました|います|った|って|おう|う|え|い)',
+        'む': '(?:まない|みました|みます|んだ|んで|もう|む|め|み)'
+      };
+      if (tails[last]) patStr = escRegex(tw.slice(0, -1)) + tails[last];
+    }
+    return safeOpt.replace(new RegExp(patStr), '<span class="dn3-ul">$&</span>');
+  }
+
   function safeJs(str) {
     return JSON.stringify(String(str == null ? '' : str)).replace(/"/g, '&quot;');
   }
@@ -215,6 +248,14 @@
       .dn3-ruby-exp ruby { ruby-position: over; }
       .dn3-ruby-exp rt { font-size: 0.64em; font-weight: 600; color: #B45309; letter-spacing: 0.01em; }
       html[data-theme="dark"] .dn3-ruby-exp rt { color: #FCD34D; }
+      .dn3-ul {
+        text-decoration: underline;
+        text-decoration-thickness: 2.5px;
+        text-underline-offset: 4px;
+        text-decoration-color: #D97706;
+        font-weight: 800;
+      }
+      html[data-theme="dark"] .dn3-ul { text-decoration-color: #FBBF24; }
       .dn3-rounds { display: grid; grid-template-columns: repeat(auto-fill, minmax(175px, 1fr)); gap: 0.65rem; }
       .dn3-round-card {
         background: var(--surface, #fff); border: 2px solid #16161A; border-radius: 10px;
@@ -690,13 +731,13 @@
               <span class="dn3-badge">${esc(sec.labelJp)} · 第${q.round}回 #${q.num}</span>
               <button class="dn3-icon-btn" title="Nghe" onclick="drillN3Temp.speak(${safeJs(q.questionJa)})">🔊</button>
             </div>
-            <div style="font-family:'Noto Sans JP',sans-serif; font-size:1.14rem; font-weight:600; line-height:1.75;">${esc(q.questionJa)}</div>
+            <div style="font-family:'Noto Sans JP',sans-serif; font-size:1.14rem; font-weight:600; line-height:1.75;">${formatQuestionJa(q.questionJa)}</div>
           </div>
           <div style="display:flex; flex-direction:column; gap:0.5rem;">
             ${q.options.map((o, i) => `
               <button class="dn3-opt" id="dn3-opt-${i}" onclick="drillN3Temp._pickOpt(${i})">
                 <span class="dn3-keycap">${i + 1}</span>
-                <span>${esc(o)}</span>
+                <span>${formatOptionJa(o, q)}</span>
               </button>
             `).join('')}
           </div>
