@@ -406,7 +406,7 @@
       else go();
     }
 
-    startQuiz({ section = null, round = null, random = false, mistakes = false, label = 'Luyện đề Drill N3' }) {
+    startQuiz({ section = null, round = null, random = false, mistakes = false, count = 20, label = 'Luyện đề Drill N3' }) {
       const all = (this.data && this.data.questions) || [];
       const prog = this._getProg();
       let pool = all;
@@ -414,7 +414,10 @@
       else if (section && round != null) pool = all.filter(q => q.section === section && Number(q.round) === Number(round));
       else if (section) pool = all.filter(q => q.section === section);
       if (!pool.length) return;
-      const queue = (random || mistakes) ? pool.slice().sort(() => Math.random() - 0.5).slice(0, 20) : pool.slice();
+      const cap = Math.max(1, Number(count) || 20);
+      const queue = mistakes
+        ? pool.slice().sort(() => Math.random() - 0.5)
+        : (random ? pool.slice().sort(() => Math.random() - 0.5).slice(0, cap) : pool.slice());
       this.tab = 'quiz';
       this.quiz = { label, queue, index: 0, answered: false, selected: -1, correct: 0, results: [] };
       this.render();
@@ -546,8 +549,10 @@
           const secInfo = SEC_MAP[this.quizSec] || { labelJp: this.quizSec, labelVi: '' };
           bodyHtml = `
             <div style="display:flex; gap:0.5rem; flex-wrap:wrap; margin-bottom:0.9rem;">
-              <button class="dn3-btn primary" onclick="drillN3Temp.startQuiz({ random: true, label: 'Test ngẫu nhiên 20 câu (Cả 5 phần)' })">⚡ Test ngẫu nhiên 20 câu (Cả 5 phần)</button>
-              <button class="dn3-btn" onclick="drillN3Temp.startQuiz({ section: '${this.quizSec}', random: true, label: 'Test ngẫu nhiên 20 câu · ${secInfo.labelJp}' })">🎲 Trộn 20 câu (${esc(secInfo.labelJp)})</button>
+              <button class="dn3-btn primary" onclick="drillN3Temp.startQuiz({ random: true, count: 20, label: 'Test ngẫu nhiên 20 câu (Cả 5 phần)' })">⚡ Test 20 câu (Cả 5 phần)</button>
+              <button class="dn3-btn primary" onclick="drillN3Temp.startQuiz({ random: true, count: 50, label: 'Test ngẫu nhiên 50 câu (Cả 5 phần)' })">⚡ Test 50 câu (Cả 5 phần)</button>
+              <button class="dn3-btn" onclick="drillN3Temp.startQuiz({ section: '${this.quizSec}', random: true, count: 20, label: 'Trộn 20 câu · ${secInfo.labelJp}' })">🎲 Trộn 20 câu (${esc(secInfo.labelJp)})</button>
+              <button class="dn3-btn" onclick="drillN3Temp.startQuiz({ section: '${this.quizSec}', random: true, count: 50, label: 'Trộn 50 câu · ${secInfo.labelJp}' })">🎲 Trộn 50 câu (${esc(secInfo.labelJp)})</button>
               ${wrongQ > 0 ? `<button class="dn3-btn" style="border-color:#DC2626; color:#DC2626;" onclick="drillN3Temp.startQuiz({ mistakes: true, label: 'Ôn lại ${wrongQ} câu sai' })">🔥 Ôn ${wrongQ} câu hay sai</button>` : ''}
             </div>
             <div class="dn3-pills">
