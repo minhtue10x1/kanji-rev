@@ -28,7 +28,7 @@
         "りゆう"
       ],
       "answerIndex": 3,
-      "explanationVi": "理由 (りゆう · LÝ DO): lý do. Phương án nhiễu: 2 利用 (りよう)."
+      "explanationVi": "理由[りゆう] (LÝ DO): lý do. Phương án nhiễu: 2 利用[りよう]."
     },
     {
       "id": "dn3-yomi-002",
@@ -47,7 +47,7 @@
         "しめど"
       ],
       "answerIndex": 1,
-      "explanationVi": "湿度 (しつど · THẤP ĐỘ): độ ẩm. Phương án nhiễu: 1・3 湿気 (しっけ／しっき: hơi ẩm)."
+      "explanationVi": "湿度[しつど] (THẤP ĐỘ): độ ẩm. Phương án nhiễu: 1・3 湿気[しっけ] (しっけ／しっき: hơi ẩm)."
     },
     {
       "id": "dn3-yomi-003",
@@ -66,7 +66,7 @@
         "かわります"
       ],
       "answerIndex": 0,
-      "explanationVi": "足ります (たります · TÚC, nguyên thể 足りる): đủ. Phương án nhiễu: 2 借ります (mượn), 3 余ります (thừa), 4 変わります／代わります (thay đổi/thay thế)."
+      "explanationVi": "足[た]ります (TÚC, nguyên thể 足[た]りる): đủ. Phương án nhiễu: 2 借[か]ります (mượn), 3 余[あま]ります (thừa), 4 変[か]わります／代[か]わります (thay đổi/thay thế)."
     },
     {
       "id": "dn3-yomi-004",
@@ -85,7 +85,7 @@
         "ふてい"
       ],
       "answerIndex": 2,
-      "explanationVi": "否定 (ひてい · PHỦ ĐỊNH): phủ nhận, phủ định. Chú ý chữ 否 đọc là ひ (không đọc ふ) và 定 đọc là てい."
+      "explanationVi": "否定[ひてい] (PHỦ ĐỊNH): phủ nhận, phủ định. Chú ý chữ 否[ひ] đọc là ひ (không đọc ふ) và 定[てい] đọc là てい."
     },
     {
       "id": "dn3-yomi-005",
@@ -104,7 +104,7 @@
         "こけい"
       ],
       "answerIndex": 1,
-      "explanationVi": "小型 (こがた · TIỂU HÌNH): cỡ nhỏ, loại nhỏ (tương tự 大型 おおがた: cỡ lớn)."
+      "explanationVi": "小型[こがた] (TIỂU HÌNH): cỡ nhỏ, loại nhỏ (tương tự 大型[おおがた]: cỡ lớn)."
     },
     {
       "id": "dn3-yomi-006",
@@ -123,7 +123,7 @@
         "しそたて"
       ],
       "answerIndex": 2,
-      "explanationVi": "子育て (こそだて · TỬ DỤC): việc nuôi dạy con cái (ghép từ 子 こ + 育てる そだてる)."
+      "explanationVi": "子[こ]育[そだ]て (TỬ DỤC): việc nuôi dạy con cái (ghép từ 子[こ] + 育[そだ]てる)."
     },
     {
       "id": "dn3-yomi-007",
@@ -142,7 +142,7 @@
         "そうちょう"
       ],
       "answerIndex": 3,
-      "explanationVi": "早朝 (そうちょう · TẢO TRIỀU): sáng sớm. Đọc theo âm On: 早 (そう) + 朝 (ちょう)."
+      "explanationVi": "早朝[そうちょう] (TẢO TRIỀU): sáng sớm. Đọc theo âm On: 早[そう] + 朝[ちょう]."
     },
     {
       "id": "dn3-yomi-008",
@@ -161,7 +161,7 @@
         "むすこ"
       ],
       "answerIndex": 2,
-      "explanationVi": "孫 (まご · TÔN): cháu (nội/ngoại). Phương án nhiễu: 1 妻 (vợ), 2 娘 (con gái), 4 息子 (con trai)."
+      "explanationVi": "孫[まご] (TÔN): cháu (nội/ngoại). Phương án nhiễu: 1 妻[つま] (vợ), 2 娘[むすめ] (con gái), 4 息子[むすこ] (con trai)."
     },
     {
       "id": "dn3-yomi-009",
@@ -180,7 +180,7 @@
         "くらべて"
       ],
       "answerIndex": 3,
-      "explanationVi": "比べて (くらべて · TỶ, nguyên thể 比べる): so sánh. Phương án nhiễu: 1 述べて (trình bày), 2 並べて (xếp hàng), 3 調べて (tra cứu)."
+      "explanationVi": "比[くら]べて (TỶ, nguyên thể 比[くら]べる): so sánh. Phương án nhiễu: 1 述[の]べて (trình bày), 2 並[なら]べて (xếp hàng), 3 調[しら]べて (tra cứu)."
     },
     {
       "id": "dn3-yomi-010",
@@ -199,7 +199,7 @@
         "がんぼう"
       ],
       "answerIndex": 1,
-      "explanationVi": "希望 (きぼう · HY VỌNG): hy vọng, nguyện vọng. Phương án nhiễu: 1 志望／死亡／脂肪 (しぼう), 4 願望 (がんぼう)."
+      "explanationVi": "希望[きぼう] (HY VỌNG): hy vọng, nguyện vọng. Phương án nhiễu: 1 志望[しぼう]／死亡[しぼう]／脂肪[しぼう], 4 願望[がんぼう]."
     },
     {
       "id": "dn3-yomi-011",
@@ -218,7 +218,7 @@
         "かんぜん"
       ],
       "answerIndex": 0,
-      "explanationVi": "当然 (とうぜん · ĐƯƠNG NHIÊN): đương nhiên. Phương án nhiễu: 2 突然 (đột nhiên), 3 自然 (tự nhiên), 4 完全 (hoàn toàn)."
+      "explanationVi": "当然[とうぜん] (ĐƯƠNG NHIÊN): đương nhiên. Phương án nhiễu: 2 突然[とつぜん] (đột nhiên), 3 自然[しぜん] (tự nhiên), 4 完全[かんぜん] (hoàn toàn)."
     },
     {
       "id": "dn3-yomi-012",
@@ -237,7 +237,7 @@
         "ためして"
       ],
       "answerIndex": 2,
-      "explanationVi": "表して (あらわして · BIỂU, nguyên thể 表す): biểu thị, thể hiện. Phương án nhiễu: 1 示して (chỉ ra), 4 試して (thử)."
+      "explanationVi": "表[あらわ]して (BIỂU, nguyên thể 表[あらわ]す): biểu thị, thể hiện. Phương án nhiễu: 1 示[しめ]して (chỉ ra), 4 試[ため]して (thử)."
     },
     {
       "id": "dn3-yomi-013",
@@ -256,7 +256,7 @@
         "こころず"
       ],
       "answerIndex": 1,
-      "explanationVi": "必ず (かならず · TẤT): nhất định, chắc chắn. Phương án nhiễu: 3 変わらず (không thay đổi)."
+      "explanationVi": "必[かなら]ず (TẤT): nhất định, chắc chắn. Phương án nhiễu: 3 変[か]わらず (không thay đổi)."
     },
     {
       "id": "dn3-yomi-014",
@@ -275,7 +275,7 @@
         "きけん"
       ],
       "answerIndex": 2,
-      "explanationVi": "期限 (きげん · KỲ HẠN): thời hạn, hạn chót. Phương án nhiễu: 1 期間／機関／器官 (きかん), 4 危険 (きけん: nguy hiểm)."
+      "explanationVi": "期限[きげん] (KỲ HẠN): thời hạn, hạn chót. Phương án nhiễu: 1 期間[きかん]／機関[きかん]／器官[きかん], 4 危険[きけん] (nguy hiểm)."
     },
     {
       "id": "dn3-yomi-015",
@@ -294,7 +294,7 @@
         "よくじつ"
       ],
       "answerIndex": 3,
-      "explanationVi": "翌日 (よくじつ · DỰC NHẬT): ngày hôm sau. Phương án nhiễu: 2 当日 (とうじつ: đúng ngày hôm đó)."
+      "explanationVi": "翌日[よくじつ] (DỰC NHẬT): ngày hôm sau. Phương án nhiễu: 2 当日[とうじつ] (đúng ngày hôm đó)."
     },
     {
       "id": "dn3-yomi-016",
@@ -313,7 +313,7 @@
         "にわ"
       ],
       "answerIndex": 3,
-      "explanationVi": "庭 (にわ · ĐÌNH): sân vườn. Phương án nhiễu: 1 外 (bên ngoài), 3 前 (phía trước)."
+      "explanationVi": "庭[にわ] (ĐÌNH): sân vườn. Phương án nhiễu: 1 外[そと] (bên ngoài), 3 前[まえ] (phía trước)."
     },
     {
       "id": "dn3-yomi-017",
@@ -332,7 +332,7 @@
         "はなれて"
       ],
       "answerIndex": 2,
-      "explanationVi": "流れて (ながれて · LƯU, nguyên thể 流れる): chảy, phát ra (nhạc). Phương án nhiễu: 1 隠れて (trốn), 2 別れて／分かれて (chia tay/chia ra), 4 離れて (rời xa)."
+      "explanationVi": "流[なが]れて (LƯU, nguyên thể 流[なが]れる): chảy, phát ra (nhạc). Phương án nhiễu: 1 隠[かく]れて (trốn), 2 別[わか]れて／分[わか]れて (chia tay/chia ra), 4 離[はな]れて (rời xa)."
     },
     {
       "id": "dn3-yomi-018",
@@ -351,7 +351,7 @@
         "ようびん"
       ],
       "answerIndex": 2,
-      "explanationVi": "郵便 (ゆうびん · BƯU TIỆN): bưu điện. Chú ý 郵 đọc ゆう và 便 trong nghĩa thư từ/chuyến bay đọc びん."
+      "explanationVi": "郵便[ゆうびん] (BƯU TIỆN): bưu điện. Chú ý 郵[ゆう] đọc ゆう và 便[びん] trong nghĩa thư từ/chuyến bay đọc びん."
     },
     {
       "id": "dn3-yomi-019",
@@ -370,7 +370,7 @@
         "しゅっぱん"
       ],
       "answerIndex": 3,
-      "explanationVi": "出版 (しゅっぱん · XUẤT BẢN): xuất bản. Chú ý biến âm xúc âm っ + bán đục âm ぱ."
+      "explanationVi": "出版[しゅっぱん] (XUẤT BẢN): xuất bản. Chú ý biến âm xúc âm っ + bán đục âm ぱ."
     },
     {
       "id": "dn3-yomi-020",
@@ -389,7 +389,7 @@
         "つき"
       ],
       "answerIndex": 0,
-      "explanationVi": "星 (ほし · TINH): ngôi sao. Phương án nhiễu: 2 空 (bầu trời), 4 月 (mặt trăng)."
+      "explanationVi": "星[ほし] (TINH): ngôi sao. Phương án nhiễu: 2 空[そら] (bầu trời), 4 月[つき] (mặt trăng)."
     },
     {
       "id": "dn3-yomi-021",
@@ -408,7 +408,7 @@
         "むすめ"
       ],
       "answerIndex": 1,
-      "explanationVi": "息子 (むすこ · TỨC TỬ): con trai (cách đọc đặc biệt). Phương án nhiễu: 4 娘 (むすめ: con gái)."
+      "explanationVi": "息子[むすこ] (TỨC TỬ): con trai (cách đọc đặc biệt). Phương án nhiễu: 4 娘[むすめ] (con gái)."
     },
     {
       "id": "dn3-yomi-022",
@@ -427,7 +427,7 @@
         "けんきゅう"
       ],
       "answerIndex": 3,
-      "explanationVi": "研究 (けんきゅう · NGHIÊN CỨU): nghiên cứu. Phương án nhiễu: 1 検査 (kiểm tra), 2 発表 (phát biểu), 3 説明 (giải thích)."
+      "explanationVi": "研究[けんきゅう] (NGHIÊN CỨU): nghiên cứu. Phương án nhiễu: 1 検査[けんさ] (kiểm tra), 2 発表[はっぴょう] (phát biểu), 3 説明[せつめい] (giải thích)."
     },
     {
       "id": "dn3-yomi-023",
@@ -446,7 +446,7 @@
         "めずらしい"
       ],
       "answerIndex": 3,
-      "explanationVi": "珍しい (めずらしい · TRÂN): hiếm, lạ. Phương án nhiễu: 1 優しい／易しい (dịu dàng/dễ), 3 怪しい (đáng ngờ)."
+      "explanationVi": "珍[めずら]しい (TRÂN): hiếm, lạ. Phương án nhiễu: 1 優[やさ]しい／易[やさ]しい (dịu dàng/dễ), 3 怪[あや]しい (đáng ngờ)."
     },
     {
       "id": "dn3-yomi-024",
@@ -465,7 +465,7 @@
         "ちんし"
       ],
       "answerIndex": 0,
-      "explanationVi": "禁止 (きんし · CẤM CHỈ): cấm, nghiêm cấm. Chú ý chữ 禁 đọc là きん (cũng gặp trong 禁煙 きんえん)."
+      "explanationVi": "禁止[きんし] (CẤM CHỈ): cấm, nghiêm cấm. Chú ý chữ 禁[きん] đọc là きん (cũng gặp trong 禁煙[きんえん])."
     },
     {
       "id": "dn3-yomi-025",
@@ -484,7 +484,7 @@
         "しゅうい"
       ],
       "answerIndex": 3,
-      "explanationVi": "周囲 (しゅうい · CHU VI): xung quanh. Chú ý 周 có trường âm しゅう (không có đục âm)."
+      "explanationVi": "周囲[しゅうい] (CHU VI): xung quanh. Chú ý 周[しゅう] có trường âm しゅう (không có đục âm)."
     },
     {
       "id": "dn3-yomi-026",
@@ -503,7 +503,7 @@
         "ととのえた"
       ],
       "answerIndex": 1,
-      "explanationVi": "栄えた (さかえた · VINH, nguyên thể 栄える): hưng thịnh, phồn vinh. Phương án nhiễu: 1 伝えた (truyền đạt), 3 交えた (pha trộn), 4 整えた (chỉnh đốn)."
+      "explanationVi": "栄[さか]えた (VINH, nguyên thể 栄[さか]える): hưng thịnh, phồn vinh. Phương án nhiễu: 1 伝[つた]えた (truyền đạt), 3 交[まじ]えた (pha trộn), 4 整[ととの]えた (chỉnh đốn)."
     },
     {
       "id": "dn3-yomi-027",
@@ -522,7 +522,7 @@
         "まっくろ"
       ],
       "answerIndex": 1,
-      "explanationVi": "真っ赤 (まっか · CHÂN XÍCH): đỏ bừng, đỏ chót (chú ý không đọc まっあか). Phương án nhiễu: 3 真っ青 (xanh mét), 4 真っ黒 (đen kịt)."
+      "explanationVi": "真[ま]っ赤[か] (CHÂN XÍCH): đỏ bừng, đỏ chót (chú ý không đọc まっあか). Phương án nhiễu: 3 真[ま]っ青[さお] (xanh mét), 4 真[ま]っ黒[くろ] (đen kịt)."
     },
     {
       "id": "dn3-yomi-028",
@@ -541,7 +541,7 @@
         "ゆびさし"
       ],
       "answerIndex": 2,
-      "explanationVi": "指示 (しじ · CHỈ THỊ): chỉ thị, hướng dẫn. Chú ý 示 đọc là じ (có đục âm)."
+      "explanationVi": "指示[しじ] (CHỈ THỊ): chỉ thị, hướng dẫn. Chú ý 示[じ] đọc là じ (có đục âm)."
     },
     {
       "id": "dn3-yomi-029",
@@ -560,7 +560,7 @@
         "はって"
       ],
       "answerIndex": 0,
-      "explanationVi": "破って (やぶって · PHÁ, nguyên thể 破る): phá vỡ, xé rách. Phương án nhiễu: 2 割って (làm vỡ), 4 張って (dán/căng)."
+      "explanationVi": "破[やぶ]って (PHÁ, nguyên thể 破[やぶ]る): phá vỡ, xé rách. Phương án nhiễu: 2 割[わ]って (làm vỡ), 4 張[は]って (dán/căng)."
     },
     {
       "id": "dn3-yomi-030",
@@ -579,7 +579,7 @@
         "みょうごじつ"
       ],
       "answerIndex": 2,
-      "explanationVi": "明後日 (みょうごにち／あさって · MINH HẬU NHẬT): ngày kia. Trong văn nói trang trọng đọc みょうごにち."
+      "explanationVi": "明後日[みょうごにち] (còn đọc あさって · MINH HẬU NHẬT): ngày kia. Trong văn nói trang trọng đọc みょうごにち."
     },
     {
       "id": "dn3-yomi-031",
@@ -598,7 +598,7 @@
         "たたみ"
       ],
       "answerIndex": 2,
-      "explanationVi": "床 (ゆか · SÀNG): sàn nhà. Phương án nhiễu: 1 椅子 (ghế), 4 畳 (chiếu tatami)."
+      "explanationVi": "床[ゆか] (SÀNG): sàn nhà. Phương án nhiễu: 1 椅子[いす] (ghế), 4 畳[たたみ] (chiếu tatami)."
     },
     {
       "id": "dn3-yomi-032",
@@ -617,7 +617,7 @@
         "さらあつ"
       ],
       "answerIndex": 0,
-      "explanationVi": "血圧 (けつあつ · HUYẾT ÁP): huyết áp. Phương án nhiễu: 2 気圧 (きあつ: khí áp)."
+      "explanationVi": "血圧[けつあつ] (HUYẾT ÁP): huyết áp. Phương án nhiễu: 2 気圧[きあつ] (khí áp)."
     },
     {
       "id": "dn3-yomi-033",
@@ -636,7 +636,7 @@
         "けいさい"
       ],
       "answerIndex": 1,
-      "explanationVi": "経済 (けいざい · KINH TẾ): kinh tế. Phương án nhiễu: 4 掲載 (けいさい: đăng tải)."
+      "explanationVi": "経済[けいざい] (KINH TẾ): kinh tế. Phương án nhiễu: 4 掲載[けいさい] (đăng tải)."
     },
     {
       "id": "dn3-yomi-034",
@@ -655,7 +655,7 @@
         "いとなんで"
       ],
       "answerIndex": 3,
-      "explanationVi": "営んで (いとなんで · DOANH, nguyên thể 営む): kinh doanh, vận hành. Phương án nhiễu: 1 悩んで (phiền não), 2 挟んで (kẹp), 3 励んで (nỗ lực)."
+      "explanationVi": "営[いとな]んで (DOANH, nguyên thể 営[いとな]む): kinh doanh, vận hành. Phương án nhiễu: 1 悩[なや]んで (phiền não), 2 挟[はさ]んで (kẹp), 3 励[はげ]んで (nỗ lực)."
     },
     {
       "id": "dn3-yomi-035",
@@ -674,7 +674,7 @@
         "ししゅつ"
       ],
       "answerIndex": 3,
-      "explanationVi": "支出 (ししゅつ · CHI XUẤT): chi tiêu, khoản chi. Đọc theo âm On: 支 (し) + 出 (しゅつ), không có xúc âm."
+      "explanationVi": "支出[ししゅつ] (CHI XUẤT): chi tiêu, khoản chi. Đọc theo âm On: 支[し] + 出[しゅつ], không có xúc âm."
     },
     {
       "id": "dn3-yomi-036",
@@ -693,7 +693,7 @@
         "ほそい"
       ],
       "answerIndex": 0,
-      "explanationVi": "鋭い (するどい · DUỆ): sắc nhọn, sắc bén. Phương án nhiễu: 2 丸い／円い (tròn), 3 短い (ngắn), 4 細い (mảnh, nhỏ)."
+      "explanationVi": "鋭[するど]い (DUỆ): sắc nhọn, sắc bén. Phương án nhiễu: 2 丸[まる]い／円[まる]い (tròn), 3 短[みじか]い (ngắn), 4 細[ほそ]い (mảnh, nhỏ)."
     },
     {
       "id": "dn3-yomi-037",
@@ -712,7 +712,7 @@
         "くるろ"
       ],
       "answerIndex": 1,
-      "explanationVi": "苦労 (くろう · KHỔ LAO): vất vả, khó nhọc. Phương án nhiễu: 3 黒 (くろ: màu đen)."
+      "explanationVi": "苦労[くろう] (KHỔ LAO): vất vả, khó nhọc. Phương án nhiễu: 3 黒[くろ] (màu đen)."
     },
     {
       "id": "dn3-yomi-038",
@@ -731,7 +731,7 @@
         "ほか"
       ],
       "answerIndex": 1,
-      "explanationVi": "外科 (げか · NGOẠI KHOA): khoa ngoại (chú ý 外 đọc là げ, không đọc がい). Phương án nhiễu: 4 他 (ほか: khác)."
+      "explanationVi": "外科[げか] (NGOẠI KHOA): khoa ngoại (chú ý 外[げ] đọc là げ, không đọc がい). Phương án nhiễu: 4 他[ほか] (khác)."
     },
     {
       "id": "dn3-yomi-039",
@@ -750,7 +750,7 @@
         "わすれもの"
       ],
       "answerIndex": 3,
-      "explanationVi": "忘れ物 (わすれもの · VONG VẬT): đồ để quên. Phương án nhiễu: 1 壊れ物 (đồ dễ vỡ)."
+      "explanationVi": "忘[わす]れ物[もの] (VONG VẬT): đồ để quên. Phương án nhiễu: 1 壊[こわ]れ物[もの] (đồ dễ vỡ)."
     },
     {
       "id": "dn3-yomi-040",
@@ -769,7 +769,7 @@
         "おっとう"
       ],
       "answerIndex": 2,
-      "explanationVi": "夫 (おっと · PHU): chồng. Phương án nhiễu: 1 音 (âm thanh), 2 弟 (em trai)."
+      "explanationVi": "夫[おっと] (PHU): chồng. Phương án nhiễu: 1 音[おと] (âm thanh), 2 弟[おとうと] (em trai)."
     },
     {
       "id": "dn3-yomi-041",
@@ -788,7 +788,7 @@
         "びきたい"
       ],
       "answerIndex": 2,
-      "explanationVi": "引退 (いんたい · DẪN THOÁI): giải nghệ, về hưu. Phương án nhiễu: 2 額 (ひたい: trán)."
+      "explanationVi": "引退[いんたい] (DẪN THOÁI): giải nghệ, về hưu. Phương án nhiễu: 2 額[ひたい] (trán)."
     },
     {
       "id": "dn3-yomi-042",
@@ -807,7 +807,7 @@
         "あせ"
       ],
       "answerIndex": 0,
-      "explanationVi": "涙 (なみだ · LỆ): nước mắt. Phương án nhiễu: 2 汚れ (vết bẩn), 3 波 (sóng), 4 汗 (mồ hôi)."
+      "explanationVi": "涙[なみだ] (LỆ): nước mắt. Phương án nhiễu: 2 汚[よご]れ (vết bẩn), 3 波[なみ] (sóng), 4 汗[あせ] (mồ hôi)."
     },
     {
       "id": "dn3-yomi-043",
@@ -826,7 +826,7 @@
         "とまった"
       ],
       "answerIndex": 3,
-      "explanationVi": "泊まった (とまった · BẠC, nguyên thể 泊まる): nghỉ qua đêm. Phương án nhiễu: 1 困った (gặp khó khăn), 2 貯まった (tích lũy)."
+      "explanationVi": "泊[と]まった (BẠC, nguyên thể 泊[と]まる): nghỉ qua đêm. Phương án nhiễu: 1 困[こま]った (gặp khó khăn), 2 貯[た]まった (tích lũy)."
     },
     {
       "id": "dn3-yomi-044",
@@ -845,7 +845,7 @@
         "りっは"
       ],
       "answerIndex": 1,
-      "explanationVi": "立派 (りっぱ · LẬP PHÁI): xuất sắc, tuyệt vời, chững chạc. Chú ý biến âm xúc âm っ + bán đục âm ぱ."
+      "explanationVi": "立派[りっぱ] (LẬP PHÁI): xuất sắc, tuyệt vời, chững chạc. Chú ý biến âm xúc âm っ + bán đục âm ぱ."
     },
     {
       "id": "dn3-yomi-045",
@@ -864,7 +864,7 @@
         "けんさ"
       ],
       "answerIndex": 3,
-      "explanationVi": "検査 (けんさ · KIỂM TRA): kiểm tra, xét nghiệm. Phương án nhiễu: 3 検索 (けんさく: tìm kiếm, tra cứu)."
+      "explanationVi": "検査[けんさ] (KIỂM TRA): kiểm tra, xét nghiệm. Phương án nhiễu: 3 検索[けんさく] (tìm kiếm, tra cứu)."
     },
     {
       "id": "dn3-yomi-046",
@@ -883,7 +883,7 @@
         "しめい"
       ],
       "answerIndex": 3,
-      "explanationVi": "氏名 (しめい · THỊ DANH): họ và tên. Đọc theo âm On: 氏 (し) + 名 (めい)."
+      "explanationVi": "氏名[しめい] (THỊ DANH): họ và tên. Đọc theo âm On: 氏[し] + 名[めい]."
     },
     {
       "id": "dn3-yomi-047",
@@ -902,7 +902,7 @@
         "とらえて"
       ],
       "answerIndex": 1,
-      "explanationVi": "伝えて (つたえて · TRUYỀN, nguyên thể 伝える): truyền đạt, nhắn lại. Phương án nhiễu: 1 努めて／勤めて／務めて, 3 与えて (trao cho), 4 捕らえて (bắt giữ)."
+      "explanationVi": "伝[つた]えて (TRUYỀN, nguyên thể 伝[つた]える): truyền đạt, nhắn lại. Phương án nhiễu: 1 努[つと]めて／勤[つと]めて／務[つと]めて, 3 与[あた]えて (trao cho), 4 捕[と]らえて (bắt giữ)."
     },
     {
       "id": "dn3-yomi-048",
@@ -921,7 +921,7 @@
         "かしゃ"
       ],
       "answerIndex": 2,
-      "explanationVi": "患者 (かんじゃ · HOẠN GIẢ): bệnh nhân (chú ý 者 có đục âm じゃ). Phương án nhiễu: 1 感謝 (cảm tạ), 4 貨車 (toa xe chở hàng)."
+      "explanationVi": "患者[かんじゃ] (HOẠN GIẢ): bệnh nhân (chú ý 者[じゃ] có đục âm じゃ). Phương án nhiễu: 1 感謝[かんしゃ] (cảm tạ), 4 貨車[かしゃ] (toa xe chở hàng)."
     },
     {
       "id": "dn3-yomi-049",
@@ -940,7 +940,7 @@
         "からんだ"
       ],
       "answerIndex": 1,
-      "explanationVi": "沈んだ (しずんだ · TRẦM, nguyên thể 沈む): chìm, lặn. Phương án nhiễu: 1 選んだ (đã chọn)."
+      "explanationVi": "沈[しず]んだ (TRẦM, nguyên thể 沈[しず]む): chìm, lặn. Phương án nhiễu: 1 選[えら]んだ (đã chọn)."
     },
     {
       "id": "dn3-yomi-050",
@@ -959,7 +959,7 @@
         "こうじん"
       ],
       "answerIndex": 2,
-      "explanationVi": "個人 (こじん · CÁ NHÂN): cá nhân. Chú ý 個 đọc là こ (không trường âm) và 人 đọc là じん."
+      "explanationVi": "個人[こじん] (CÁ NHÂN): cá nhân. Chú ý 個[こ] đọc là こ (không trường âm) và 人[じん] đọc là じん."
     },
     {
       "id": "dn3-yomi-051",
@@ -978,7 +978,7 @@
         "けってい"
       ],
       "answerIndex": 2,
-      "explanationVi": "結果 (けっか · KẾT QUẢ): kết quả. Phương án nhiễu: 1 結末 (kết cục), 2 結論 (kết luận), 4 決定 (quyết định)."
+      "explanationVi": "結果[けっか] (KẾT QUẢ): kết quả. Phương án nhiễu: 1 結末[けつまつ] (kết cục), 2 結論[けつろん] (kết luận), 4 決定[けってい] (quyết định)."
     },
     {
       "id": "dn3-yomi-052",
@@ -997,7 +997,7 @@
         "かみ"
       ],
       "answerIndex": 3,
-      "explanationVi": "髪 (かみ · PHÁT): tóc. Phương án nhiễu: 1 服 (quần áo), 2 毛 (lông/tóc)."
+      "explanationVi": "髪[かみ] (PHÁT): tóc. Phương án nhiễu: 1 服[ふく] (quần áo), 2 毛[け] (lông/tóc)."
     },
     {
       "id": "dn3-yomi-053",
@@ -1016,7 +1016,7 @@
         "ぬれて"
       ],
       "answerIndex": 0,
-      "explanationVi": "連れて (つれて · LIÊN, nguyên thể 連れる): dẫn theo. Phương án nhiễu: 2 晴れて (trời nắng), 3 慣れて (quen)."
+      "explanationVi": "連[つ]れて (LIÊN, nguyên thể 連[つ]れる): dẫn theo. Phương án nhiễu: 2 晴[は]れて (trời nắng), 3 慣[な]れて (quen)."
     },
     {
       "id": "dn3-yomi-054",
@@ -1035,7 +1035,7 @@
         "あいしゅ"
       ],
       "answerIndex": 2,
-      "explanationVi": "相手 (あいて · TƯƠNG THỦ): đối thủ, đối phương. Đọc theo âm Kun: 相 (あい) + 手 (て)."
+      "explanationVi": "相手[あいて] (TƯƠNG THỦ): đối thủ, đối phương. Đọc theo âm Kun: 相[あい] + 手[て]."
     },
     {
       "id": "dn3-yomi-055",
@@ -1054,7 +1054,7 @@
         "けつてい"
       ],
       "answerIndex": 1,
-      "explanationVi": "決定 (けってい · QUYẾT ĐỊNH): quyết định. Chú ý chữ 決 biến thành xúc âm けっ."
+      "explanationVi": "決定[けってい] (QUYẾT ĐỊNH): quyết định. Chú ý chữ 決[けっ] biến thành xúc âm けっ."
     },
     {
       "id": "dn3-yomi-056",
@@ -1073,7 +1073,7 @@
         "みちく"
       ],
       "answerIndex": 2,
-      "explanationVi": "道具 (どうぐ · ĐẠO CỤ): dụng cụ. Đọc theo âm On: 道 (どう) + 具 (ぐ)."
+      "explanationVi": "道具[どうぐ] (ĐẠO CỤ): dụng cụ. Đọc theo âm On: 道[どう] + 具[ぐ]."
     },
     {
       "id": "dn3-yomi-057",
@@ -1092,7 +1092,7 @@
         "にくまれて"
       ],
       "answerIndex": 2,
-      "explanationVi": "含まれて (ふくまれて · HÀM, bị động của 含む): được chứa, bao gồm. Phương án nhiễu: 1 頼まれて (được nhờ), 2 包まれて (được bọc), 4 憎まれて (bị ghét)."
+      "explanationVi": "含[ふく]まれて (HÀM, bị động của 含[ふく]む): được chứa, bao gồm. Phương án nhiễu: 1 頼[たの]まれて (được nhờ), 2 包[つつ]まれて (được bọc), 4 憎[にく]まれて (bị ghét)."
     },
     {
       "id": "dn3-yomi-058",
@@ -1111,7 +1111,7 @@
         "ようぼう"
       ],
       "answerIndex": 1,
-      "explanationVi": "予防 (よぼう · DỰ PHÒNG): phòng ngừa. Phương án nhiễu: 1 予報 (dự báo), 3 用法 (cách dùng), 4 要望 (yêu cầu, mong muốn)."
+      "explanationVi": "予防[よぼう] (DỰ PHÒNG): phòng ngừa. Phương án nhiễu: 1 予報[よほう] (dự báo), 3 用法[ようほう] (cách dùng), 4 要望[ようぼう] (yêu cầu, mong muốn)."
     },
     {
       "id": "dn3-yomi-059",
@@ -1130,7 +1130,7 @@
         "おもに"
       ],
       "answerIndex": 3,
-      "explanationVi": "主に (おもに · CHỦ): chủ yếu. Phương án nhiễu: 2 特に (đặc biệt), 3 共に (cùng với)."
+      "explanationVi": "主[おも]に (CHỦ): chủ yếu. Phương án nhiễu: 2 特[とく]に (đặc biệt), 3 共[とも]に (cùng với)."
     },
     {
       "id": "dn3-yomi-060",
@@ -1149,7 +1149,7 @@
         "くにせっき"
       ],
       "answerIndex": 0,
-      "explanationVi": "国籍 (こくせき · QUỐC TỊCH): quốc tịch. Chú ý không biến thành xúc âm (không đọc こっせき)."
+      "explanationVi": "国籍[こくせき] (QUỐC TỊCH): quốc tịch. Chú ý không biến thành xúc âm (không đọc こっせき)."
     },
     {
       "id": "dn3-yomi-061",
@@ -1168,7 +1168,7 @@
         "とって"
       ],
       "answerIndex": 2,
-      "explanationVi": "登って (のぼって · ĐĂNG, nguyên thể 登る): leo (núi). Phương án nhiễu: 1 通って (đi qua), 2 上がって (lên), 4 取って (lấy)."
+      "explanationVi": "登[のぼ]って (ĐĂNG, nguyên thể 登[のぼ]る): leo (núi). Phương án nhiễu: 1 通[とお]って (đi qua), 2 上[あ]がって (lên), 4 取[と]って (lấy)."
     },
     {
       "id": "dn3-yomi-062",
@@ -1187,7 +1187,7 @@
         "がんけ"
       ],
       "answerIndex": 2,
-      "explanationVi": "関係 (かんけい · QUAN HỆ): quan hệ. Chú ý 関 đọc かん (không đục âm) và 係 đọc けい (có trường âm)."
+      "explanationVi": "関係[かんけい] (QUAN HỆ): quan hệ. Chú ý 関[かん] đọc かん (không đục âm) và 係[けい] đọc けい (có trường âm)."
     },
     {
       "id": "dn3-yomi-063",
@@ -1206,7 +1206,7 @@
         "いす"
       ],
       "answerIndex": 1,
-      "explanationVi": "机 (つくえ · KỶ): cái bàn. Phương án nhiễu: 1 服 (quần áo), 3 靴 (giày), 4 椅子 (ghế)."
+      "explanationVi": "机[つくえ] (KỶ): cái bàn. Phương án nhiễu: 1 服[ふく] (quần áo), 3 靴[くつ] (giày), 4 椅子[いす] (ghế)."
     },
     {
       "id": "dn3-yomi-064",
@@ -1225,7 +1225,7 @@
         "げいじゅつか"
       ],
       "answerIndex": 3,
-      "explanationVi": "芸術家 (げいじゅつか · NGHỆ THUẬT GIA): nghệ sĩ. Chú ý phân biệt 芸 (げい) với 技 (ぎ trong 技術 ぎじゅつ)."
+      "explanationVi": "芸術家[げいじゅつか] (NGHỆ THUẬT GIA): nghệ sĩ. Chú ý phân biệt 芸[げい] với 技[ぎ] (trong 技術[ぎじゅつ])."
     },
     {
       "id": "dn3-yomi-065",
@@ -1244,7 +1244,7 @@
         "かた"
       ],
       "answerIndex": 2,
-      "explanationVi": "指 (ゆび · CHỈ): ngón tay. Phương án nhiễu: 1 手 (bàn tay), 2 腕 (cánh tay), 4 肩／方／型 (vai/phía/khuôn)."
+      "explanationVi": "指[ゆび] (CHỈ): ngón tay. Phương án nhiễu: 1 手[て] (bàn tay), 2 腕[うで] (cánh tay), 4 肩[かた]／方[かた]／型[かた] (vai/phía/khuôn)."
     },
     {
       "id": "dn3-yomi-066",
@@ -1263,7 +1263,7 @@
         "みちぞく"
       ],
       "answerIndex": 1,
-      "explanationVi": "満足 (まんぞく · MÃN TÚC): hài lòng, thỏa mãn. Chú ý 足 trong 満足 đọc có đục âm là ぞく."
+      "explanationVi": "満足[まんぞく] (MÃN TÚC): hài lòng, thỏa mãn. Chú ý 足[ぞく] trong 満足[まんぞく] đọc có đục âm là ぞく."
     },
     {
       "id": "dn3-yomi-067",
@@ -1282,7 +1282,7 @@
         "まがって"
       ],
       "answerIndex": 3,
-      "explanationVi": "曲がって (まがって · KHÚC, nguyên thể 曲がる): cong, lệch, rẽ. Phương án nhiễu: 1 下がって (hạ xuống), 2 上がって (tăng lên)."
+      "explanationVi": "曲[ま]がって (KHÚC, nguyên thể 曲[ま]がる): cong, lệch, rẽ. Phương án nhiễu: 1 下[さ]がって (hạ xuống), 2 上[あ]がって (tăng lên)."
     },
     {
       "id": "dn3-yomi-068",
@@ -1301,7 +1301,7 @@
         "りょしゅしょ"
       ],
       "answerIndex": 0,
-      "explanationVi": "領収書 (りょうしゅうしょ · LĨNH THU THƯ): biên lai, hóa đơn. Chú ý cả 領 (りょう) và 収 (しゅう) đều có trường âm."
+      "explanationVi": "領収書[りょうしゅうしょ] (LĨNH THU THƯ): biên lai, hóa đơn. Chú ý cả 領[りょう] và 収[しゅう] đều có trường âm."
     },
     {
       "id": "dn3-yomi-069",
@@ -1320,7 +1320,7 @@
         "しんしゃ"
       ],
       "answerIndex": 0,
-      "explanationVi": "神社 (じんじゃ · THẦN XÃ): đền thờ Thần đạo (cả hai chữ đều có đục âm). Phương án nhiễu: 3 信者 (しんじゃ: tín đồ)."
+      "explanationVi": "神社[じんじゃ] (THẦN XÃ): đền thờ Thần đạo (cả hai chữ đều có đục âm). Phương án nhiễu: 3 信者[しんじゃ] (tín đồ)."
     },
     {
       "id": "dn3-yomi-070",
@@ -1339,7 +1339,7 @@
         "さびしく"
       ],
       "answerIndex": 1,
-      "explanationVi": "涼しく (すずしく · LƯƠNG, nguyên thể 涼しい): mát mẻ. Phương án nhiễu: 1 激しく (dữ dội), 3 苦しく (khổ sở), 4 寂しく (cô đơn)."
+      "explanationVi": "涼[すず]しく (LƯƠNG, nguyên thể 涼[すず]しい): mát mẻ. Phương án nhiễu: 1 激[はげ]しく (dữ dội), 3 苦[くる]しく (khổ sở), 4 寂[さび]しく (cô đơn)."
     },
     {
       "id": "dn3-yomi-071",
@@ -1358,7 +1358,7 @@
         "おしはらい"
       ],
       "answerIndex": 3,
-      "explanationVi": "お支払い (おしはらい · CHI PHẤT, từ 支払う): việc thanh toán. Chú ý 払 giữ nguyên âm は, không biến đục âm thành ば."
+      "explanationVi": "お支払[しはら]い (CHI PHẤT, từ 支払[しはら]う): việc thanh toán. Chú ý 払[はら] giữ nguyên âm は, không biến đục âm thành ば."
     },
     {
       "id": "dn3-yomi-072",
@@ -1377,7 +1377,7 @@
         "とっきゅう"
       ],
       "answerIndex": 3,
-      "explanationVi": "特急 (とっきゅう · ĐẶC CẤP): tàu tốc hành đặc biệt. Chú ý biến âm xúc âm とっ và trường âm きゅう."
+      "explanationVi": "特急[とっきゅう] (ĐẶC CẤP): tàu tốc hành đặc biệt. Chú ý biến âm xúc âm とっ và trường âm きゅう."
     },
     {
       "id": "dn3-yomi-073",
@@ -1396,7 +1396,7 @@
         "うつる"
       ],
       "answerIndex": 1,
-      "explanationVi": "困る (こまる · KHỐN): gặp khó khăn, rắc rối. Phương án nhiễu: 1 詰まる (tắc nghẽn), 3 戻る (quay lại), 4 移る／写る／映る."
+      "explanationVi": "困[こま]る (KHỐN): gặp khó khăn, rắc rối. Phương án nhiễu: 1 詰[つ]まる (tắc nghẽn), 3 戻[もど]る (quay lại), 4 移[うつ]る／写[うつ]る／映[うつ]る."
     },
     {
       "id": "dn3-yomi-074",
@@ -1415,7 +1415,7 @@
         "ちゅうめ"
       ],
       "answerIndex": 2,
-      "explanationVi": "注目 (ちゅうもく · CHÚ MỤC): sự chú ý, quan tâm. Chú ý 注 có trường âm ちゅう và 目 đọc là もく."
+      "explanationVi": "注目[ちゅうもく] (CHÚ MỤC): sự chú ý, quan tâm. Chú ý 注[ちゅう] có trường âm ちゅう và 目[もく] đọc là もく."
     },
     {
       "id": "dn3-yomi-075",
@@ -1434,7 +1434,7 @@
         "どくりつ"
       ],
       "answerIndex": 3,
-      "explanationVi": "独立 (どくりつ · ĐỘC LẬP): độc lập, ra làm riêng. Phương án nhiễu: 2 自立 (じりつ: tự lập)."
+      "explanationVi": "独立[どくりつ] (ĐỘC LẬP): độc lập, ra làm riêng. Phương án nhiễu: 2 自立[じりつ] (tự lập)."
     },
     {
       "id": "dn3-yomi-076",
@@ -1453,7 +1453,7 @@
         "こそだて"
       ],
       "answerIndex": 1,
-      "explanationVi": "育児 (いくじ · DỤC NHI): nuôi dạy con. Phương án nhiễu: 3 飼育 (しいく: chăn nuôi), 4 子育て (こそだて: nuôi con)."
+      "explanationVi": "育児[いくじ] (DỤC NHI): nuôi dạy con. Phương án nhiễu: 3 飼育[しいく] (chăn nuôi), 4 子[こ]育[そだ]て (nuôi con)."
     },
     {
       "id": "dn3-yomi-077",
@@ -1472,7 +1472,7 @@
         "かいとう"
       ],
       "answerIndex": 3,
-      "explanationVi": "解答 (かいとう · GIẢI ĐÁP): đáp án, giải đáp (cả 解 và 答 đều không có đục âm)."
+      "explanationVi": "解答[かいとう] (GIẢI ĐÁP): đáp án, giải đáp (cả 解[かい] và 答[とう] đều không có đục âm)."
     },
     {
       "id": "dn3-yomi-078",
@@ -1491,7 +1491,7 @@
         "やわらかい"
       ],
       "answerIndex": 1,
-      "explanationVi": "細かい (こまかい · TẾ): nhỏ nhặt, chi tiết. Phương án nhiễu: 1 暖かい／温かい (ấm áp), 3 短い (ngắn), 4 柔らかい／軟らかい (mềm)."
+      "explanationVi": "細[こま]かい (TẾ): nhỏ nhặt, chi tiết. Phương án nhiễu: 1 暖[あたた]かい／温[あたた]かい (ấm áp), 3 短[みじか]い (ngắn), 4 柔[やわ]らかい／軟[やわ]らかい (mềm)."
     },
     {
       "id": "dn3-yomi-079",
@@ -1510,7 +1510,7 @@
         "くうごう"
       ],
       "answerIndex": 2,
-      "explanationVi": "空港 (くうこう · KHÔNG CẢNG): sân bay. Cả hai chữ 空 (くう) và 港 (こう) đều có trường âm và không có đục âm."
+      "explanationVi": "空港[くうこう] (KHÔNG CẢNG): sân bay. Cả hai chữ 空[くう] và 港[こう] đều có trường âm và không có đục âm."
     },
     {
       "id": "dn3-yomi-080",
@@ -1529,7 +1529,7 @@
         "おとり"
       ],
       "answerIndex": 0,
-      "explanationVi": "香り (かおり · HƯƠNG): hương thơm. Phương án nhiễu: 3 借り (かり: vay mượn)."
+      "explanationVi": "香[かお]り (HƯƠNG): hương thơm. Phương án nhiễu: 3 借[か]り (vay mượn)."
     },
     {
       "id": "dn3-hyouki-001",
@@ -1548,7 +1548,7 @@
         "遠れて"
       ],
       "answerIndex": 2,
-      "explanationVi": "遅れて (おくれて · TRÌ): bị trễ. Các chữ nhiễu: 送 (TỐNG - gửi), 辺 (BIÊN - vùng quanh), 遠 (VIỄN - xa)."
+      "explanationVi": "遅[おく]れて (おくれて · TRÌ): bị trễ. Các chữ nhiễu: 送[おく] (TỐNG - gửi), 辺[へん] (BIÊN - vùng quanh), 遠[とお] (VIỄN - xa)."
     },
     {
       "id": "dn3-hyouki-002",
@@ -1567,7 +1567,7 @@
         "成功"
       ],
       "answerIndex": 3,
-      "explanationVi": "成功 (せいこう · THÀNH CÔNG): thành công. Các phương án 正功, 正効, 成効 đều không phải từ có nghĩa."
+      "explanationVi": "成功[せいこう] (せいこう · THÀNH CÔNG): thành công. Các phương án 正功, 正効, 成効 đều không phải từ có nghĩa."
     },
     {
       "id": "dn3-hyouki-003",
@@ -1586,7 +1586,7 @@
         "熱い"
       ],
       "answerIndex": 3,
-      "explanationVi": "熱い (あつい · NHIỆT): nóng (vật thể, nước, thức ăn). Các chữ nhiễu: 暑い (nóng thời tiết), 温い (ấm/nguội), 厚い (dày)."
+      "explanationVi": "熱[あつ]い (あつい · NHIỆT): nóng (vật thể, nước, thức ăn). Các chữ nhiễu: 暑[あつ]い (nóng thời tiết), 温[ぬる]い (ấm/nguội), 厚[あつ]い (dày)."
     },
     {
       "id": "dn3-hyouki-004",
@@ -1605,7 +1605,7 @@
         "対風"
       ],
       "answerIndex": 0,
-      "explanationVi": "台風 (たいふう · ĐÀI PHONG): bão. Các chữ nhiễu: 大風 (おおかぜ - gió lớn); 太風, 対風 không phải từ đúng."
+      "explanationVi": "台風[たいふう] (たいふう · ĐÀI PHONG): bão. Các chữ nhiễu: 大風[おおかぜ] (おおかぜ - gió lớn); 太風, 対風 không phải từ đúng."
     },
     {
       "id": "dn3-hyouki-005",
@@ -1624,7 +1624,7 @@
         "借"
       ],
       "answerIndex": 2,
-      "explanationVi": "昔 (むかし · TÍCH): ngày xưa. Các chữ nhiễu: 惜 (TÍCH - tiếc, 惜しい), 音 (ÂM - âm thanh, おと), 借 (TÁ - mượn, 借りる)."
+      "explanationVi": "昔[むかし] (むかし · TÍCH): ngày xưa. Các chữ nhiễu: 惜[お] (TÍCH - tiếc, 惜[お]しい), 音[おと] (ÂM - âm thanh, おと), 借[か] (TÁ - mượn, 借[か]りる)."
     },
     {
       "id": "dn3-hyouki-006",
@@ -1643,7 +1643,7 @@
         "魚行"
       ],
       "answerIndex": 0,
-      "explanationVi": "漁業 (ぎょぎょう · NGƯ NGHIỆP): nghề đánh cá. Dùng chữ 漁 (đánh bắt cá) và 業 (nghề nghiệp), không dùng 魚 hay 行."
+      "explanationVi": "漁業[ぎょぎょう] (ぎょぎょう · NGƯ NGHIỆP): nghề đánh cá. Dùng chữ 漁[ぎょ] (đánh bắt cá) và 業[ぎょう] (nghề nghiệp), không dùng 魚[さかな] hay 行[ぎょう]."
     },
     {
       "id": "dn3-hyouki-007",
@@ -1662,7 +1662,7 @@
         "大利"
       ],
       "answerIndex": 2,
-      "explanationVi": "代理 (だいり · ĐẠI LÝ): đại diện, thay mặt. Các phương án 代利, 大理, 大利 đều không đúng."
+      "explanationVi": "代理[だいり] (だいり · ĐẠI LÝ): đại diện, thay mặt. Các phương án 代利, 大理, 大利 đều không đúng."
     },
     {
       "id": "dn3-hyouki-008",
@@ -1681,7 +1681,7 @@
         "引かった"
       ],
       "answerIndex": 0,
-      "explanationVi": "弱かった (よわかった · NHƯỢC): yếu. Các chữ nhiễu: 強かった (つよかった - khỏe/mạnh), 張 (TRƯƠNG - căng), 引 (DẪN - kéo)."
+      "explanationVi": "弱[よわ]かった (よわかった · NHƯỢC): yếu. Các chữ nhiễu: 強[つよ]かった (つよかった - khỏe/mạnh), 張[は] (TRƯƠNG - căng), 引[ひ] (DẪN - kéo)."
     },
     {
       "id": "dn3-hyouki-009",
@@ -1700,7 +1700,7 @@
         "迷物"
       ],
       "answerIndex": 1,
-      "explanationVi": "名物 (めいぶつ · DANH VẬT): đặc sản nổi tiếng. Các phương án 明物, 命物, 迷物 không phải từ đúng."
+      "explanationVi": "名物[めいぶつ] (めいぶつ · DANH VẬT): đặc sản nổi tiếng. Các phương án 明物, 命物, 迷物 không phải từ đúng."
     },
     {
       "id": "dn3-hyouki-010",
@@ -1719,7 +1719,7 @@
         "河能"
       ],
       "answerIndex": 2,
-      "explanationVi": "可能 (かのう · KHẢ NĂNG): có thể, khả thi. Các phương án 何納, 向納, 河能 không phải từ có nghĩa."
+      "explanationVi": "可能[かのう] (かのう · KHẢ NĂNG): có thể, khả thi. Các phương án 何納, 向納, 河能 không phải từ có nghĩa."
     },
     {
       "id": "dn3-hyouki-011",
@@ -1738,7 +1738,7 @@
         "手使って"
       ],
       "answerIndex": 1,
-      "explanationVi": "手伝って (てつだって · THỦ TRUYỀN): giúp đỡ. Các phương án 手便って, 手作って, 手使って đều sai chữ Hán."
+      "explanationVi": "手伝[てつだ]って (てつだって · THỦ TRUYỀN): giúp đỡ. Các phương án 手便って, 手作って, 手使って đều sai chữ Hán."
     },
     {
       "id": "dn3-hyouki-012",
@@ -1757,7 +1757,7 @@
         "血"
       ],
       "answerIndex": 2,
-      "explanationVi": "皿 (さら · MÃNH): cái đĩa. Các chữ nhiễu: 冊 (SÁCH - quyển), 曲 (KHÚC - bản nhạc/cong, きょく), 血 (HUYẾT - máu, ち)."
+      "explanationVi": "皿[さら] (さら · MÃNH): cái đĩa. Các chữ nhiễu: 冊[さつ] (SÁCH - quyển), 曲[きょく] (KHÚC - bản nhạc/cong, きょく), 血[ち] (HUYẾT - máu, ち)."
     },
     {
       "id": "dn3-hyouki-013",
@@ -1776,7 +1776,7 @@
         "投書"
       ],
       "answerIndex": 3,
-      "explanationVi": "投書 (とうしょ · ĐẦU THƯ): gửi thư/bài cho báo. Chữ nhiễu: 当初 (とうしょ · ĐƯƠNG SƠ - ban đầu); 投少, 当所 không hợp nghĩa."
+      "explanationVi": "投書[とうしょ] (とうしょ · ĐẦU THƯ): gửi thư/bài cho báo. Chữ nhiễu: 当初[とうしょ] (とうしょ · ĐƯƠNG SƠ - ban đầu); 投少, 当所 không hợp nghĩa."
     },
     {
       "id": "dn3-hyouki-014",
@@ -1795,7 +1795,7 @@
         "近く"
       ],
       "answerIndex": 1,
-      "explanationVi": "速く (はやく · TỐC): nhanh về tốc độ. Các chữ nhiễu: 早く (sớm về thời gian), 遅く (おそく - muộn/chậm), 近く (ちかく - gần)."
+      "explanationVi": "速[はや]く (はやく · TỐC): nhanh về tốc độ. Các chữ nhiễu: 早[はや]く (sớm về thời gian), 遅[おそ]く (おそく - muộn/chậm), 近[ちか]く (ちかく - gần)."
     },
     {
       "id": "dn3-hyouki-015",
@@ -1814,7 +1814,7 @@
         "仲史"
       ],
       "answerIndex": 0,
-      "explanationVi": "中央 (ちゅうおう · TRUNG ƯƠNG): chính giữa, trung tâm. Không nhầm 中 với 仲 (quan hệ) hay 央 với 史 (lịch sử)."
+      "explanationVi": "中央[ちゅうおう] (ちゅうおう · TRUNG ƯƠNG): chính giữa, trung tâm. Không nhầm 中[なか] với 仲[なか] (quan hệ) hay 央[おう] với 史[し] (lịch sử)."
     },
     {
       "id": "dn3-hyouki-016",
@@ -1833,7 +1833,7 @@
         "着く"
       ],
       "answerIndex": 2,
-      "explanationVi": "届く (とどく · GIỚI): được giao đến, tới nơi. Các chữ nhiễu: 着く (つく - đến), 由 (DO), 屋 (ỐC - nhà)."
+      "explanationVi": "届[とど]く (とどく · GIỚI): được giao đến, tới nơi. Các chữ nhiễu: 着[つ]く (つく - đến), 由[ゆ] (DO), 屋[や] (ỐC - nhà)."
     },
     {
       "id": "dn3-hyouki-017",
@@ -1852,7 +1852,7 @@
         "自子"
       ],
       "answerIndex": 0,
-      "explanationVi": "事故 (じこ · SỰ CỐ): tai nạn, sự cố. Không nhầm 事 (sự việc) với 自 (tự mình) hay 故 với 己/子."
+      "explanationVi": "事故[じこ] (じこ · SỰ CỐ): tai nạn, sự cố. Không nhầm 事[こと] (sự việc) với 自[じ] (tự mình) hay 故[こ] với 己[こ]/子[こ]."
     },
     {
       "id": "dn3-hyouki-018",
@@ -1871,7 +1871,7 @@
         "釣"
       ],
       "answerIndex": 2,
-      "explanationVi": "針 (はり · CHÂM): cây kim. Các chữ nhiễu: 鉢 (はち - chậu cây), 釘 (くぎ - cái đinh), 釣 (ĐIẾU - câu cá, つる)."
+      "explanationVi": "針[はり] (はり · CHÂM): cây kim. Các chữ nhiễu: 鉢[はち] (はち - chậu cây), 釘[くぎ] (くぎ - cái đinh), 釣[つ] (ĐIẾU - câu cá, つる)."
     },
     {
       "id": "dn3-hyouki-019",
@@ -1890,7 +1890,7 @@
         "命例"
       ],
       "answerIndex": 0,
-      "explanationVi": "命令 (めいれい · MỆNH LỆNH): mệnh lệnh, ra lệnh. Không nhầm 命 với 明 (sáng) hay 令 với 例 (ví dụ)."
+      "explanationVi": "命令[めいれい] (めいれい · MỆNH LỆNH): mệnh lệnh, ra lệnh. Không nhầm 命[めい] với 明[めい] (sáng) hay 令[れい] với 例[れい] (ví dụ)."
     },
     {
       "id": "dn3-hyouki-020",
@@ -1909,7 +1909,7 @@
         "幸せ"
       ],
       "answerIndex": 3,
-      "explanationVi": "幸せ (しあわせ · HẠNH): hạnh phúc. Các chữ nhiễu gần nét: 辛 (TÂN - cay, 辛い), 軍 (QUÂN), 孝 (HIẾU)."
+      "explanationVi": "幸[しあわ]せ (しあわせ · HẠNH): hạnh phúc. Các chữ nhiễu gần nét: 辛[から] (TÂN - cay, 辛[から]い), 軍[ぐん] (QUÂN), 孝[こう] (HIẾU)."
     },
     {
       "id": "dn3-hyouki-021",
@@ -1928,7 +1928,7 @@
         "借し貨り"
       ],
       "answerIndex": 0,
-      "explanationVi": "貸し借り (かしかり · THẢI TÁ): việc cho vay và đi mượn (貸す: cho vay, 借りる: mượn). Không nhầm 貸 (thải) với 貨 (hóa - hàng hóa/tiền tệ)."
+      "explanationVi": "貸[か]し借[か]り (かしかり · THẢI TÁ): việc cho vay và đi mượn (貸[か]す: cho vay, 借[か]りる: mượn). Không nhầm 貸[か] (thải) với 貨[か] (hóa - hàng hóa/tiền tệ)."
     },
     {
       "id": "dn3-hyouki-022",
@@ -1947,7 +1947,7 @@
         "意未"
       ],
       "answerIndex": 1,
-      "explanationVi": "意味 (いみ · Ý VỊ): ý nghĩa. Các chữ nhiễu: 意見 (いけん - ý kiến); 意知, 意未 không phải từ đúng."
+      "explanationVi": "意味[いみ] (いみ · Ý VỊ): ý nghĩa. Các chữ nhiễu: 意見[いけん] (いけん - ý kiến); 意知, 意未 không phải từ đúng."
     },
     {
       "id": "dn3-hyouki-023",
@@ -1966,7 +1966,7 @@
         "日記"
       ],
       "answerIndex": 3,
-      "explanationVi": "日記 (にっき · NHẬT KÝ): nhật ký. Không nhầm 日 với 自/白/目 hay 記 với 紀."
+      "explanationVi": "日記[にっき] (にっき · NHẬT KÝ): nhật ký. Không nhầm 日[にち] với 自[じ]/白[しろ]/目[め] hay 記[き] với 紀[き]."
     },
     {
       "id": "dn3-hyouki-024",
@@ -1985,7 +1985,7 @@
         "折った"
       ],
       "answerIndex": 0,
-      "explanationVi": "拾った (ひろった · THẬP): nhặt được. Các chữ nhiễu: 捨 (XẢ - vứt, 捨てる), 払った (はらった - trả tiền), 折った (おった - bẻ gãy)."
+      "explanationVi": "拾[ひろ]った (ひろった · THẬP): nhặt được. Các chữ nhiễu: 捨[す] (XẢ - vứt, 捨[す]てる), 払[はら]った (はらった - trả tiền), 折[お]った (おった - bẻ gãy)."
     },
     {
       "id": "dn3-hyouki-025",
@@ -2004,7 +2004,7 @@
         "率行"
       ],
       "answerIndex": 0,
-      "explanationVi": "卒業 (そつぎょう · TỐT NGHIỆP): tốt nghiệp. Không nhầm 卒 (tốt) với 率 (suất/tỷ lệ) hay 業 với 行."
+      "explanationVi": "卒業[そつぎょう] (そつぎょう · TỐT NGHIỆP): tốt nghiệp. Không nhầm 卒[そつ] (tốt) với 率[りつ] (suất/tỷ lệ) hay 業[ぎょう] với 行[ぎょう]."
     },
     {
       "id": "dn3-hyouki-026",
@@ -2023,7 +2023,7 @@
         "泳"
       ],
       "answerIndex": 0,
-      "explanationVi": "湖 (みずうみ · HỒ): hồ. Các chữ nhiễu: 池 (いけ - ao), 河 (かわ - sông), 泳 (VỊNH - bơi, およぐ)."
+      "explanationVi": "湖[みずうみ] (みずうみ · HỒ): hồ. Các chữ nhiễu: 池[いけ] (いけ - ao), 河[かわ] (かわ - sông), 泳[およ] (VỊNH - bơi, およぐ)."
     },
     {
       "id": "dn3-hyouki-027",
@@ -2042,7 +2042,7 @@
         "太い"
       ],
       "answerIndex": 3,
-      "explanationVi": "太い (ふとい · THÁI): to bản, dày. Các chữ nhiễu gần nét: 夫 (PHU - chồng), 大 (ĐẠI - lớn, 大きい), 犬 (KHUYỂN - chó)."
+      "explanationVi": "太[ふと]い (ふとい · THÁI): to bản, dày. Các chữ nhiễu gần nét: 夫[おっと] (PHU - chồng), 大[おお] (ĐẠI - lớn, 大[おお]きい), 犬[いぬ] (KHUYỂN - chó)."
     },
     {
       "id": "dn3-hyouki-028",
@@ -2061,7 +2061,7 @@
         "留巣"
       ],
       "answerIndex": 0,
-      "explanationVi": "留守 (るす · LƯU THỦ): vắng nhà. Các phương án 留待, 留家, 留巣 không phải từ đúng."
+      "explanationVi": "留守[るす] (るす · LƯU THỦ): vắng nhà. Các phương án 留待, 留家, 留巣 không phải từ đúng."
     },
     {
       "id": "dn3-hyouki-029",
@@ -2080,7 +2080,7 @@
         "毛色"
       ],
       "answerIndex": 2,
-      "explanationVi": "景色 (けしき · CẢNH SẮC): phong cảnh. Các chữ nhiễu: 風景 (ふうけい - phong cảnh), 形式 (けいしき - hình thức), 毛色 (けいろ - màu lông)."
+      "explanationVi": "景色[けしき] (けしき · CẢNH SẮC): phong cảnh. Các chữ nhiễu: 風景[ふうけい] (ふうけい - phong cảnh), 形式[けいしき] (けいしき - hình thức), 毛色[けいろ] (けいろ - màu lông)."
     },
     {
       "id": "dn3-hyouki-030",
@@ -2099,7 +2099,7 @@
         "起んだ"
       ],
       "answerIndex": 1,
-      "explanationVi": "選んだ (えらんだ · TUYỂN): đã chọn. Các chữ nhiễu: 運んだ (はこんだ - mang/vác), 過 (QUÁ - quá/trôi qua), 起 (KHỞI - thức dậy/xảy ra)."
+      "explanationVi": "選[えら]んだ (えらんだ · TUYỂN): đã chọn. Các chữ nhiễu: 運[はこ]んだ (はこんだ - mang/vác), 過[す] (QUÁ - quá/trôi qua), 起[お] (KHỞI - thức dậy/xảy ra)."
     },
     {
       "id": "dn3-hyouki-031",
@@ -2118,7 +2118,7 @@
         "格立"
       ],
       "answerIndex": 2,
-      "explanationVi": "確率 (かくりつ · XÁC SUẤT): xác suất. Các phương án 各率, 角立, 格立 đều sai."
+      "explanationVi": "確率[かくりつ] (かくりつ · XÁC SUẤT): xác suất. Các phương án 各率, 角立, 格立 đều sai."
     },
     {
       "id": "dn3-hyouki-032",
@@ -2137,7 +2137,7 @@
         "占く"
       ],
       "answerIndex": 0,
-      "explanationVi": "古く (ふるく · CỔ): cũ. Các chữ nhiễu: 若く (わかく - trẻ), 苦く (にがく - đắng), 占 (CHIÊM - chiếm/bói)."
+      "explanationVi": "古[ふる]く (ふるく · CỔ): cũ. Các chữ nhiễu: 若[わか]く (わかく - trẻ), 苦[にが]く (にがく - đắng), 占[し] (CHIÊM - chiếm/bói)."
     },
     {
       "id": "dn3-hyouki-033",
@@ -2156,7 +2156,7 @@
         "言引"
       ],
       "answerIndex": 2,
-      "explanationVi": "原因 (げんいん · NGUYÊN NHÂN): nguyên nhân. Các phương án 元印, 現院, 言引 đều không phải từ đúng."
+      "explanationVi": "原因[げんいん] (げんいん · NGUYÊN NHÂN): nguyên nhân. Các phương án 元印, 現院, 言引 đều không phải từ đúng."
     },
     {
       "id": "dn3-hyouki-034",
@@ -2175,7 +2175,7 @@
         "意下"
       ],
       "answerIndex": 1,
-      "explanationVi": "以下 (いか · DĨ HẠ): trở xuống. Chữ nhiễu: 以降 (いこう - trở về sau); 意降, 意下 không phải từ đúng."
+      "explanationVi": "以下[いか] (いか · DĨ HẠ): trở xuống. Chữ nhiễu: 以降[いこう] (いこう - trở về sau); 意降, 意下 không phải từ đúng."
     },
     {
       "id": "dn3-hyouki-035",
@@ -2194,7 +2194,7 @@
         "胸"
       ],
       "answerIndex": 1,
-      "explanationVi": "腕 (うで · UYỂN): cánh tay, tay nghề. Các chữ nhiễu: 腹 (はら - bụng), 腰 (こし - thắt lưng), 胸 (むね - ngực)."
+      "explanationVi": "腕[うで] (うで · UYỂN): cánh tay, tay nghề. Các chữ nhiễu: 腹[はら] (はら - bụng), 腰[こし] (こし - thắt lưng), 胸[むね] (むね - ngực)."
     },
     {
       "id": "dn3-hyouki-036",
@@ -2213,7 +2213,7 @@
         "折った"
       ],
       "answerIndex": 2,
-      "explanationVi": "祈った (いのった · KỲ): cầu nguyện. Các chữ nhiễu: 折った (おった - bẻ/gấp), 所 (SỞ - nơi chốn), 近 (CẬN - gần)."
+      "explanationVi": "祈[いの]った (いのった · KỲ): cầu nguyện. Các chữ nhiễu: 折[お]った (おった - bẻ/gấp), 所[ところ] (SỞ - nơi chốn), 近[ちか] (CẬN - gần)."
     },
     {
       "id": "dn3-hyouki-037",
@@ -2232,7 +2232,7 @@
         "服習"
       ],
       "answerIndex": 2,
-      "explanationVi": "復習 (ふくしゅう · PHỤC TẬP): ôn tập. Không nhầm 復 (lặp lại) với 腹 (bụng), 複 (phức tạp), 服 (quần áo)."
+      "explanationVi": "復習[ふくしゅう] (ふくしゅう · PHỤC TẬP): ôn tập. Không nhầm 復[ふく] (lặp lại) với 腹[はら] (bụng), 複[ふく] (phức tạp), 服[ふく] (quần áo)."
     },
     {
       "id": "dn3-hyouki-038",
@@ -2251,7 +2251,7 @@
         "求めて"
       ],
       "answerIndex": 3,
-      "explanationVi": "求めて (もとめて · CẦU): tìm kiếm, yêu cầu. Các chữ nhiễu: 主 (CHỦ), 光 (QUANG - ánh sáng), 元 (NGUYÊN - gốc)."
+      "explanationVi": "求[もと]めて (もとめて · CẦU): tìm kiếm, yêu cầu. Các chữ nhiễu: 主[しゅ] (CHỦ), 光[ひかり] (QUANG - ánh sáng), 元[もと] (NGUYÊN - gốc)."
     },
     {
       "id": "dn3-hyouki-039",
@@ -2270,7 +2270,7 @@
         "物語"
       ],
       "answerIndex": 3,
-      "explanationVi": "物語 (ものがたり · VẬT NGỮ): câu chuyện. Không nhầm 物 với 者 (người) hay 語 (kể) với 話 (nói chuyện)."
+      "explanationVi": "物語[ものがたり] (ものがたり · VẬT NGỮ): câu chuyện. Không nhầm 物[もの] với 者[もの] (người) hay 語[かた] (kể) với 話[はなし] (nói chuyện)."
     },
     {
       "id": "dn3-hyouki-040",
@@ -2289,7 +2289,7 @@
         "積任"
       ],
       "answerIndex": 1,
-      "explanationVi": "責任 (せきにん · TRÁCH NHIỆM): trách nhiệm. Không nhầm 責 với 席 (chỗ ngồi), 績 (thành tích), 積 (chất đống)."
+      "explanationVi": "責任[せきにん] (せきにん · TRÁCH NHIỆM): trách nhiệm. Không nhầm 責[せき] với 席[せき] (chỗ ngồi), 績[せき] (thành tích), 積[せき] (chất đống)."
     },
     {
       "id": "dn3-hyouki-041",
@@ -2308,7 +2308,7 @@
         "広野"
       ],
       "answerIndex": 0,
-      "explanationVi": "平野 (へいや · BÌNH DÃ): đồng bằng. Các chữ nhiễu: 大家 (おおや - chủ nhà), 部屋 (へや - căn phòng), 広野 (こうや - cánh đồng rộng)."
+      "explanationVi": "平野[へいや] (へいや · BÌNH DÃ): đồng bằng. Các chữ nhiễu: 大家[おおや] (おおや - chủ nhà), 部屋[へや] (へや - căn phòng), 広野[こうや] (こうや - cánh đồng rộng)."
     },
     {
       "id": "dn3-hyouki-042",
@@ -2327,7 +2327,7 @@
         "湯"
       ],
       "answerIndex": 2,
-      "explanationVi": "港 (みなと · CẢNG): bến cảng. Các chữ nhiễu: 渡 (ĐỘ - băng qua, わたる), 洗 (TẨY - rửa, あらう), 湯 (THANG - nước nóng, ゆ)."
+      "explanationVi": "港[みなと] (みなと · CẢNG): bến cảng. Các chữ nhiễu: 渡[わた] (ĐỘ - băng qua, わたる), 洗[あら] (TẨY - rửa, あらう), 湯[ゆ] (THANG - nước nóng, ゆ)."
     },
     {
       "id": "dn3-hyouki-043",
@@ -2346,7 +2346,7 @@
         "介招"
       ],
       "answerIndex": 2,
-      "explanationVi": "紹介 (しょうかい · THIỆU GIỚI): giới thiệu. Chữ nhiễu: 招待 (しょうたい - chiêu đãi/mời); 待招, 介招 không phải từ đúng."
+      "explanationVi": "紹介[しょうかい] (しょうかい · THIỆU GIỚI): giới thiệu. Chữ nhiễu: 招待[しょうたい] (しょうたい - chiêu đãi/mời); 待招, 介招 không phải từ đúng."
     },
     {
       "id": "dn3-hyouki-044",
@@ -2365,7 +2365,7 @@
         "電子"
       ],
       "answerIndex": 3,
-      "explanationVi": "電子 (でんし · ĐIỆN TỬ): điện tử (電子メール: email). Các phương án 伝子, 電支, 伝士 đều sai."
+      "explanationVi": "電子[でんし] (でんし · ĐIỆN TỬ): điện tử (電子[でんし]メール: email). Các phương án 伝子, 電支, 伝士 đều sai."
     },
     {
       "id": "dn3-hyouki-045",
@@ -2384,7 +2384,7 @@
         "額"
       ],
       "answerIndex": 0,
-      "explanationVi": "顔 (かお · NHAN): khuôn mặt. Các chữ nhiễu: 題 (だい - đề tài), 頭 (あたま - cái đầu), 額 (ひたい - trán / がく - số tiền)."
+      "explanationVi": "顔[かお] (かお · NHAN): khuôn mặt. Các chữ nhiễu: 題[だい] (だい - đề tài), 頭[あたま] (あたま - cái đầu), 額[ひたい] (ひたい - trán / がく - số tiền)."
     },
     {
       "id": "dn3-hyouki-046",
@@ -2403,7 +2403,7 @@
         "示来"
       ],
       "answerIndex": 1,
-      "explanationVi": "未来 (みらい · VỊ LAI): tương lai. Chú ý phân biệt 未 (nét ngang trên ngắn hơn) với 末 (MẠT - cuối, nét ngang trên dài hơn)."
+      "explanationVi": "未来[みらい] (みらい · VỊ LAI): tương lai. Chú ý phân biệt 未[み] (nét ngang trên ngắn hơn) với 末[まつ] (MẠT - cuối, nét ngang trên dài hơn)."
     },
     {
       "id": "dn3-hyouki-047",
@@ -2422,7 +2422,7 @@
         "亡くなった"
       ],
       "answerIndex": 3,
-      "explanationVi": "亡くなった (なくなった · VONG): qua đời (người). Chữ nhiễu: 無くなった (hết, mất đi đồ vật/thời gian); 失くなった, 死くなった sai cách viết."
+      "explanationVi": "亡[な]くなった (なくなった · VONG): qua đời (người). Chữ nhiễu: 無[な]くなった (hết, mất đi đồ vật/thời gian); 失くなった, 死くなった sai cách viết."
     },
     {
       "id": "dn3-hyouki-048",
@@ -2441,7 +2441,7 @@
         "試合"
       ],
       "answerIndex": 3,
-      "explanationVi": "試合 (しあい · THÍ HỢP): trận đấu. Không nhầm 試 (thử/thi) với 式 (buổi lễ) hay 合 với 会."
+      "explanationVi": "試合[しあい] (しあい · THÍ HỢP): trận đấu. Không nhầm 試[し] (thử/thi) với 式[しき] (buổi lễ) hay 合[あ] với 会[かい]."
     },
     {
       "id": "dn3-hyouki-049",
@@ -2460,7 +2460,7 @@
         "夢中"
       ],
       "answerIndex": 3,
-      "explanationVi": "夢中 (むちゅう · MỘNG TRUNG): mải mê, say sưa. Không nhầm 夢 (giấc mơ) với 無 (không) hay 中 với 注."
+      "explanationVi": "夢中[むちゅう] (むちゅう · MỘNG TRUNG): mải mê, say sưa. Không nhầm 夢[ゆめ] (giấc mơ) với 無[む] (không) hay 中[ちゅう] với 注[ちゅう]."
     },
     {
       "id": "dn3-hyouki-050",
@@ -2479,7 +2479,7 @@
         "夜態"
       ],
       "answerIndex": 1,
-      "explanationVi": "液体 (えきたい · DỊCH THỂ): chất lỏng. Không nhầm 液 (có bộ thủy 氵) với 夜 (đêm) hay 体 với 態."
+      "explanationVi": "液体[えきたい] (えきたい · DỊCH THỂ): chất lỏng. Không nhầm 液[えき] (có bộ thủy 氵) với 夜[よる] (đêm) hay 体[たい] với 態[たい]."
     },
     {
       "id": "dn3-hyouki-051",
@@ -2498,7 +2498,7 @@
         "字って"
       ],
       "answerIndex": 0,
-      "explanationVi": "実って (みのって · THỰC): kết trái, có kết quả tốt. Các chữ nhiễu: 定 (ĐỊNH), 受 (THỤ - nhận), 字 (TỰ - chữ)."
+      "explanationVi": "実[みの]って (みのって · THỰC): kết trái, có kết quả tốt. Các chữ nhiễu: 定[さだ] (ĐỊNH), 受[う] (THỤ - nhận), 字[じ] (TỰ - chữ)."
     },
     {
       "id": "dn3-hyouki-052",
@@ -2517,7 +2517,7 @@
         "要子"
       ],
       "answerIndex": 1,
-      "explanationVi": "様子 (ようす · DẠNG TỬ): tình trạng, dáng vẻ. Chữ nhiễu: 要旨 (ようし - yếu chỉ/ý chính); 容子, 要子 không đúng."
+      "explanationVi": "様子[ようす] (ようす · DẠNG TỬ): tình trạng, dáng vẻ. Chữ nhiễu: 要旨[ようし] (ようし - yếu chỉ/ý chính); 容子, 要子 không đúng."
     },
     {
       "id": "dn3-hyouki-053",
@@ -2536,7 +2536,7 @@
         "雪"
       ],
       "answerIndex": 0,
-      "explanationVi": "雲 (くも · VÂN): mây. Các chữ nhiễu cùng bộ vũ (雨): 電 (ĐIỆN), 雷 (かみなり - sấm sét), 雪 (ゆき - tuyết)."
+      "explanationVi": "雲[くも] (くも · VÂN): mây. Các chữ nhiễu cùng bộ vũ (雨[あめ]): 電[でん] (ĐIỆN), 雷[かみなり] (かみなり - sấm sét), 雪[ゆき] (ゆき - tuyết)."
     },
     {
       "id": "dn3-hyouki-054",
@@ -2555,7 +2555,7 @@
         "記測"
       ],
       "answerIndex": 2,
-      "explanationVi": "規則 (きそく · QUY TẮC): quy tắc. Không nhầm 規 với 基/期/記 hay 則 với 測 (đo lường)."
+      "explanationVi": "規則[きそく] (きそく · QUY TẮC): quy tắc. Không nhầm 規[き] với 基[き]/期[き]/記[き] hay 則[そく] với 測[そく] (đo lường)."
     },
     {
       "id": "dn3-hyouki-055",
@@ -2574,7 +2574,7 @@
         "失祝"
       ],
       "answerIndex": 1,
-      "explanationVi": "失礼 (しつれい · THẤT LỄ): thất lễ, xin phép (お先に失礼します). Không nhầm 失 với 矢 (mũi tên) hay 礼 với 祝."
+      "explanationVi": "失礼[しつれい] (しつれい · THẤT LỄ): thất lễ, xin phép (お先[さき]に失礼[しつれい]します). Không nhầm 失[しつ] với 矢[や] (mũi tên) hay 礼[れい] với 祝[しゅく]."
     },
     {
       "id": "dn3-hyouki-056",
@@ -2593,7 +2593,7 @@
         "別れた"
       ],
       "answerIndex": 3,
-      "explanationVi": "別れた (わかれた · BIỆT): chia tay (giữa người với người). Chữ nhiễu: 分かれた (phân tách, chia nhánh đường/nhóm); 若れた, 判れた không đúng."
+      "explanationVi": "別[わか]れた (わかれた · BIỆT): chia tay (giữa người với người). Chữ nhiễu: 分[わ]かれた (phân tách, chia nhánh đường/nhóm); 若れた, 判れた không đúng."
     },
     {
       "id": "dn3-hyouki-057",
@@ -2612,7 +2612,7 @@
         "知治"
       ],
       "answerIndex": 2,
-      "explanationVi": "知事 (ちじ · TRI SỰ): thống đốc tỉnh. Không nhầm 知 với 地 hay 事 với 治."
+      "explanationVi": "知事[ちじ] (ちじ · TRI SỰ): thống đốc tỉnh. Không nhầm 知[ち] với 地[ち] hay 事[じ] với 治[じ]."
     },
     {
       "id": "dn3-hyouki-058",
@@ -2631,7 +2631,7 @@
         "方角"
       ],
       "answerIndex": 2,
-      "explanationVi": "方向 (ほうこう · PHƯƠNG HƯỚNG): phương hướng. Chữ nhiễu: 方角 (ほうがく - phương vị); 方何, 方交 không phải từ đúng."
+      "explanationVi": "方向[ほうこう] (ほうこう · PHƯƠNG HƯỚNG): phương hướng. Chữ nhiễu: 方角[ほうがく] (ほうがく - phương vị); 方何, 方交 không phải từ đúng."
     },
     {
       "id": "dn3-hyouki-059",
@@ -2650,7 +2650,7 @@
         "油談"
       ],
       "answerIndex": 0,
-      "explanationVi": "油断 (ゆだん · DU ĐOẠN): chủ quan, lơ là. Không nhầm 油 (dầu) với 由 hay 断 với 談."
+      "explanationVi": "油断[ゆだん] (ゆだん · DU ĐOẠN): chủ quan, lơ là. Không nhầm 油[あぶら] (dầu) với 由[ゆ] hay 断[だん] với 談[だん]."
     },
     {
       "id": "dn3-hyouki-060",
@@ -2669,7 +2669,7 @@
         "抜"
       ],
       "answerIndex": 0,
-      "explanationVi": "枝 (えだ · CHI): cành cây (bộ mộc 木). Các chữ nhiễu: 材 (TÀI - vật liệu), 技 (わざ - kỹ thuật, bộ thủ 扌), 抜 (BẠT - nhổ/rút)."
+      "explanationVi": "枝[えだ] (えだ · CHI): cành cây (bộ mộc 木[き]). Các chữ nhiễu: 材[ざい] (TÀI - vật liệu), 技[わざ] (わざ - kỹ thuật, bộ thủ 扌), 抜[ぬ] (BẠT - nhổ/rút)."
     },
     {
       "id": "dn3-hyouki-061",
@@ -2688,7 +2688,7 @@
         "必用"
       ],
       "answerIndex": 1,
-      "explanationVi": "必要 (ひつよう · TẤT YẾU): cần thiết. Không nhầm 必 với 心 (trái tim) hay 要 với 用."
+      "explanationVi": "必要[ひつよう] (ひつよう · TẤT YẾU): cần thiết. Không nhầm 必[ひつ] với 心[こころ] (trái tim) hay 要[よう] với 用[よう]."
     },
     {
       "id": "dn3-hyouki-062",
@@ -2707,7 +2707,7 @@
         "空記"
       ],
       "answerIndex": 2,
-      "explanationVi": "空気 (くうき · KHÔNG KHÍ): không khí. Không nhầm 空 với 究 (nghiên cứu) hay 気 với 記."
+      "explanationVi": "空気[くうき] (くうき · KHÔNG KHÍ): không khí. Không nhầm 空[くう] với 究[きゅう] (nghiên cứu) hay 気[き] với 記[き]."
     },
     {
       "id": "dn3-hyouki-063",
@@ -2726,7 +2726,7 @@
         "可わる"
       ],
       "answerIndex": 0,
-      "explanationVi": "変わる (かわる · BIẾN): thay đổi. Các chữ nhiễu: 加わる (くわわる - tham gia/tăng thêm), 化 (HÓA - hóa thành, ばける), 可 (KHẢ)."
+      "explanationVi": "変[か]わる (かわる · BIẾN): thay đổi. Các chữ nhiễu: 加[くわ]わる (くわわる - tham gia/tăng thêm), 化[ば] (HÓA - hóa thành, ばける), 可[か] (KHẢ)."
     },
     {
       "id": "dn3-hyouki-064",
@@ -2745,7 +2745,7 @@
         "記録"
       ],
       "answerIndex": 3,
-      "explanationVi": "記録 (きろく · KÝ LỤC): kỷ lục, bản ghi chép. Các chữ nhiễu: 規則 (きそく - quy tắc), 議論 (ぎろん - thảo luận), 希望 (きぼう - hy vọng)."
+      "explanationVi": "記録[きろく] (きろく · KÝ LỤC): kỷ lục, bản ghi chép. Các chữ nhiễu: 規則[きそく] (きそく - quy tắc), 議論[ぎろん] (ぎろん - thảo luận), 希望[きぼう] (きぼう - hy vọng)."
     },
     {
       "id": "dn3-hyouki-065",
@@ -2764,7 +2764,7 @@
         "印像"
       ],
       "answerIndex": 2,
-      "explanationVi": "印象 (いんしょう · ẤN TƯỢNG): ấn tượng. Không nhầm 印 (ấn) với 引 (kéo) hay 象 (tượng - không có bộ nhân 亻) với 像 (bức tượng)."
+      "explanationVi": "印象[いんしょう] (いんしょう · ẤN TƯỢNG): ấn tượng. Không nhầm 印[いん] (ấn) với 引[ひ] (kéo) hay 象[しょう] (tượng - không có bộ nhân 亻) với 像[ぞう] (bức tượng)."
     },
     {
       "id": "dn3-hyouki-066",
@@ -2783,7 +2783,7 @@
         "自"
       ],
       "answerIndex": 0,
-      "explanationVi": "首 (くび · THỦ): cái cổ. Các chữ nhiễu: 道 (みち - con đường), 着 (TRƯỚC - mặc/đến), 自 (TỰ - tự mình)."
+      "explanationVi": "首[くび] (くび · THỦ): cái cổ. Các chữ nhiễu: 道[みち] (みち - con đường), 着[き] (TRƯỚC - mặc/đến), 自[じ] (TỰ - tự mình)."
     },
     {
       "id": "dn3-hyouki-067",
@@ -2802,7 +2802,7 @@
         "化各"
       ],
       "answerIndex": 0,
-      "explanationVi": "価格 (かかく · GIÁ CÁCH): giá cả. Các phương án 可格, 加各, 化各 đều không phải từ đúng."
+      "explanationVi": "価格[かかく] (かかく · GIÁ CÁCH): giá cả. Các phương án 可格, 加各, 化各 đều không phải từ đúng."
     },
     {
       "id": "dn3-hyouki-068",
@@ -2821,7 +2821,7 @@
         "お社い"
       ],
       "answerIndex": 2,
-      "explanationVi": "お祝い (おいわい · CHÚC): chúc mừng, quà mừng. Các chữ nhiễu: 礼 (LỄ - お礼), 祈 (KỲ - cầu nguyện, 祈り), 社 (XÃ)."
+      "explanationVi": "お祝[いわ]い (おいわい · CHÚC): chúc mừng, quà mừng. Các chữ nhiễu: 礼[れい] (LỄ - お礼[れい]), 祈[いの] (KỲ - cầu nguyện, 祈[いの]り), 社[しゃ] (XÃ)."
     },
     {
       "id": "dn3-hyouki-069",
@@ -2840,7 +2840,7 @@
         "外着"
       ],
       "answerIndex": 1,
-      "explanationVi": "上着 (うわぎ · THƯỢNG TRƯỚC): áo khoác ngoài. Các phương án 浮衣, 上服, 外着 không đúng."
+      "explanationVi": "上着[うわぎ] (うわぎ · THƯỢNG TRƯỚC): áo khoác ngoài. Các phương án 浮衣, 上服, 外着 không đúng."
     },
     {
       "id": "dn3-hyouki-070",
@@ -2859,7 +2859,7 @@
         "通貨"
       ],
       "answerIndex": 3,
-      "explanationVi": "通貨 (つうか · THÔNG HÓA): tiền tệ. Chữ nhiễu: 通過 (つうか · THÔNG QUÁ - đi qua, không dừng lại); 痛貨, 痛過 không đúng."
+      "explanationVi": "通貨[つうか] (つうか · THÔNG HÓA): tiền tệ. Chữ nhiễu: 通過[つうか] (つうか · THÔNG QUÁ - đi qua, không dừng lại); 痛貨, 痛過 không đúng."
     },
     {
       "id": "dn3-hyouki-071",
@@ -2878,7 +2878,7 @@
         "羽って"
       ],
       "answerIndex": 1,
-      "explanationVi": "習って (ならって · TẬP): học (đàn, bơi, ngoại ngữ...). Các chữ nhiễu: 替 (THẾ - thay thế), 翌 (DỰC - kế tiếp), 羽 (VŨ - lông vũ)."
+      "explanationVi": "習[なら]って (ならって · TẬP): học (đàn, bơi, ngoại ngữ...). Các chữ nhiễu: 替[か] (THẾ - thay thế), 翌[よく] (DỰC - kế tiếp), 羽[はね] (VŨ - lông vũ)."
     },
     {
       "id": "dn3-hyouki-072",
@@ -2897,7 +2897,7 @@
         "予放"
       ],
       "answerIndex": 1,
-      "explanationVi": "予報 (よほう · DỰ BÁO): dự báo (天気予報: dự báo thời tiết). Không nhầm 予 (trước) với 預 (gửi giữ) hay 報 với 放."
+      "explanationVi": "予報[よほう] (よほう · DỰ BÁO): dự báo (天気予報[てんきよほう]: dự báo thời tiết). Không nhầm 予[よ] (trước) với 預[あず] (gửi giữ) hay 報[ほう] với 放[ほう]."
     },
     {
       "id": "dn3-hyouki-073",
@@ -2916,7 +2916,7 @@
         "不勉"
       ],
       "answerIndex": 2,
-      "explanationVi": "不便 (ふべん · BẤT TIỆN): bất tiện. Không nhầm 不 với 非 hay 便 (tiện) với 勉 (cố gắng)."
+      "explanationVi": "不便[ふべん] (ふべん · BẤT TIỆN): bất tiện. Không nhầm 不[ふ] với 非[ひ] hay 便[べん] (tiện) với 勉[べん] (cố gắng)."
     },
     {
       "id": "dn3-hyouki-074",
@@ -2935,7 +2935,7 @@
         "小鳥"
       ],
       "answerIndex": 3,
-      "explanationVi": "小鳥 (ことり · TIỂU ĐIỂU): chim nhỏ. Chữ nhiễu: 小島 (こじま - đảo nhỏ); phân biệt 鳥 (chim) với 島 (đảo) và 小 với 子."
+      "explanationVi": "小鳥[ことり] (ことり · TIỂU ĐIỂU): chim nhỏ. Chữ nhiễu: 小島[こじま] (こじま - đảo nhỏ); phân biệt 鳥[とり] (chim) với 島[しま] (đảo) và 小[こ] với 子[こ]."
     },
     {
       "id": "dn3-hyouki-075",
@@ -2954,7 +2954,7 @@
         "迎え"
       ],
       "answerIndex": 3,
-      "explanationVi": "迎え (むかえ · NGHÊNH): đón (迎えに来る: đến đón). Các chữ nhiễu: 通 (THÔNG - đi lại), 送 (TỐNG - tiễn/gửi), 追 (TRUY - đuổi theo)."
+      "explanationVi": "迎[むか]え (むかえ · NGHÊNH): đón (迎[むか]えに来[く]る: đến đón). Các chữ nhiễu: 通[とお] (THÔNG - đi lại), 送[おく] (TỐNG - tiễn/gửi), 追[お] (TRUY - đuổi theo)."
     },
     {
       "id": "dn3-hyouki-076",
@@ -2973,7 +2973,7 @@
         "天丈"
       ],
       "answerIndex": 1,
-      "explanationVi": "天井 (てんじょう · THIÊN TỈNH): trần nhà. Các phương án 天状, 天場, 天丈 không phải từ đúng."
+      "explanationVi": "天井[てんじょう] (てんじょう · THIÊN TỈNH): trần nhà. Các phương án 天状, 天場, 天丈 không phải từ đúng."
     },
     {
       "id": "dn3-hyouki-077",
@@ -2992,7 +2992,7 @@
         "与えて"
       ],
       "answerIndex": 1,
-      "explanationVi": "考えて (かんがえて · KHẢO): suy nghĩ. Các chữ nhiễu: 与えて (あたえて - trao cho), 孝 (HIẾU), 号 (HIỆU)."
+      "explanationVi": "考[かんが]えて (かんがえて · KHẢO): suy nghĩ. Các chữ nhiễu: 与[あた]えて (あたえて - trao cho), 孝[こう] (HIẾU), 号[ごう] (HIỆU)."
     },
     {
       "id": "dn3-hyouki-078",
@@ -3011,7 +3011,7 @@
         "委説"
       ],
       "answerIndex": 0,
-      "explanationVi": "季節 (きせつ · QUÝ TIẾT): mùa. Không nhầm 季 với 期/気/委 hay 節 với 説."
+      "explanationVi": "季節[きせつ] (きせつ · QUÝ TIẾT): mùa. Không nhầm 季[き] với 期[き]/気[き]/委[い] hay 節[せつ] với 説[せつ]."
     },
     {
       "id": "dn3-hyouki-079",
@@ -3030,7 +3030,7 @@
         "実験"
       ],
       "answerIndex": 3,
-      "explanationVi": "実験 (じっけん · THỰC NGHIỆM): thí nghiệm. Không nhầm 実 với 事 hay 験 với 検/件."
+      "explanationVi": "実験[じっけん] (じっけん · THỰC NGHIỆM): thí nghiệm. Không nhầm 実[じつ] với 事[じ] hay 験[けん] với 検[けん]/件[けん]."
     },
     {
       "id": "dn3-hyouki-080",
@@ -3049,7 +3049,7 @@
         "二十日"
       ],
       "answerIndex": 3,
-      "explanationVi": "二十日 (はつか · NHỊ THẬP NHẬT): ngày 20. Các chữ nhiễu: 四日 (よっか - ngày 4), 八日 (ようか - ngày 8), 六日 (むいか - ngày 6)."
+      "explanationVi": "二十日[はつか] (はつか · NHỊ THẬP NHẬT): ngày 20. Các chữ nhiễu: 四日[よっか] (よっか - ngày 4), 八日[ようか] (ようか - ngày 8), 六日[むいか] (むいか - ngày 6)."
     },
     {
       "id": "dn3-hyouki-081",
@@ -3068,7 +3068,7 @@
         "最脳"
       ],
       "answerIndex": 0,
-      "explanationVi": "才能 (さいのう · TÀI NĂNG): tài năng. Không nhầm 才 (tài) với 最 (nhất) hay 能 (năng lực) với 脳 (não)."
+      "explanationVi": "才能[さいのう] (さいのう · TÀI NĂNG): tài năng. Không nhầm 才[さい] (tài) với 最[さい] (nhất) hay 能[のう] (năng lực) với 脳[のう] (não)."
     },
     {
       "id": "dn3-hyouki-082",
@@ -3087,7 +3087,7 @@
         "活れ"
       ],
       "answerIndex": 2,
-      "explanationVi": "汚れ (よごれ · Ô): bẩn (汚れる: bị bẩn). Các chữ nhiễu: 沈 (TRẦM - chìm), 洗 (TẨY - rửa), 活 (HOẠT - sống động)."
+      "explanationVi": "汚[よご]れ (よごれ · Ô): bẩn (汚[よご]れる: bị bẩn). Các chữ nhiễu: 沈[しず] (TRẦM - chìm), 洗[あら] (TẨY - rửa), 活[かつ] (HOẠT - sống động)."
     },
     {
       "id": "dn3-hyouki-083",
@@ -3106,7 +3106,7 @@
         "文辞"
       ],
       "answerIndex": 1,
-      "explanationVi": "文字 (もじ · VĂN TỰ): chữ viết, ký tự. Không nhầm 文 với 交 hay 字 với 辞."
+      "explanationVi": "文字[もじ] (もじ · VĂN TỰ): chữ viết, ký tự. Không nhầm 文[ぶん] với 交[こう] hay 字[じ] với 辞[じ]."
     },
     {
       "id": "dn3-hyouki-084",
@@ -3125,7 +3125,7 @@
         "可こう"
       ],
       "answerIndex": 2,
-      "explanationVi": "向こう (むこう · HƯỚNG): phía bên kia. Các chữ nhiễu: 何 (HÀ - cái gì), 荷 (HÀ - hành lý), 可 (KHẢ)."
+      "explanationVi": "向[む]こう (むこう · HƯỚNG): phía bên kia. Các chữ nhiễu: 何[なに] (HÀ - cái gì), 荷[に] (HÀ - hành lý), 可[か] (KHẢ)."
     },
     {
       "id": "dn3-hyouki-085",
@@ -3144,7 +3144,7 @@
         "天然"
       ],
       "answerIndex": 3,
-      "explanationVi": "天然 (てんねん · THIÊN NHIÊN): thiên nhiên, tự nhiên. Chữ nhiễu: 自然 (しぜん - tự nhiên); 夫念, 点念 không phải từ đúng."
+      "explanationVi": "天然[てんねん] (てんねん · THIÊN NHIÊN): thiên nhiên, tự nhiên. Chữ nhiễu: 自然[しぜん] (しぜん - tự nhiên); 夫念, 点念 không phải từ đúng."
     },
     {
       "id": "dn3-hyouki-086",
@@ -3163,7 +3163,7 @@
         "お察"
       ],
       "answerIndex": 0,
-      "explanationVi": "お宅 (おたく · TRẠCH): nhà của đối phương (cách nói lịch sự). Các chữ nhiễu: お宿 (おやど - nhà trọ), お家 (おうち/おいえ - nhà), 察 (SÁT)."
+      "explanationVi": "お宅[たく] (おたく · TRẠCH): nhà của đối phương (cách nói lịch sự). Các chữ nhiễu: お宿[やど] (おやど - nhà trọ), お家[うち] (おうち/おいえ - nhà), 察[さつ] (SÁT)."
     },
     {
       "id": "dn3-hyouki-087",
@@ -3182,7 +3182,7 @@
         "保存"
       ],
       "answerIndex": 3,
-      "explanationVi": "保存 (ほぞん · BẢO TỒN): bảo quản, lưu trữ. Không nhầm 保 với 補 (bù đắp) hay 存 với 損/在."
+      "explanationVi": "保存[ほぞん] (ほぞん · BẢO TỒN): bảo quản, lưu trữ. Không nhầm 保[ほ] với 補[ほ] (bù đắp) hay 存[ぞん] với 損[そん]/在[ざい]."
     },
     {
       "id": "dn3-hyouki-088",
@@ -3201,7 +3201,7 @@
         "送んで"
       ],
       "answerIndex": 1,
-      "explanationVi": "運んで (はこんで · VẬN): mang, chuyển. Các chữ nhiễu cùng bộ sước (辶): 連 (LIÊN - dẫn theo, つれる), 遅 (TRÌ - muộn), 送 (TỐNG - gửi)."
+      "explanationVi": "運[はこ]んで (はこんで · VẬN): mang, chuyển. Các chữ nhiễu cùng bộ sước (辶): 連[つ] (LIÊN - dẫn theo, つれる), 遅[おそ] (TRÌ - muộn), 送[おく] (TỐNG - gửi)."
     },
     {
       "id": "dn3-hyouki-089",
@@ -3220,7 +3220,7 @@
         "過固"
       ],
       "answerIndex": 2,
-      "explanationVi": "過去 (かこ · QUÁ KHỨ): quá khứ, đã qua. Không nhầm 去 với 故/古/固."
+      "explanationVi": "過去[かこ] (かこ · QUÁ KHỨ): quá khứ, đã qua. Không nhầm 去[きょ] với 故[こ]/古[こ]/固[こ]."
     },
     {
       "id": "dn3-hyouki-090",
@@ -3239,7 +3239,7 @@
         "深い"
       ],
       "answerIndex": 2,
-      "explanationVi": "浅い (あさい · THIỂN): nông, cạn. Các chữ nhiễu: 深い (ふかい - sâu), 泳 (VỊNH - bơi), 洗 (TẨY - rửa)."
+      "explanationVi": "浅[あさ]い (あさい · THIỂN): nông, cạn. Các chữ nhiễu: 深[ふか]い (ふかい - sâu), 泳[およ] (VỊNH - bơi), 洗[あら] (TẨY - rửa)."
     },
     {
       "id": "dn3-bun-001",
@@ -3258,7 +3258,7 @@
         "サークル"
       ],
       "answerIndex": 3,
-      "explanationVi": "サークル: câu lạc bộ (サークルに入る). Nhiễu: 1 ステージ (sân khấu), 2 コート (sân đấu), 3 サービス (dịch vụ)."
+      "explanationVi": "サークル: câu lạc bộ (サークルに入[はい]る). Nhiễu: 1 ステージ (sân khấu), 2 コート (sân đấu), 3 サービス (dịch vụ)."
     },
     {
       "id": "dn3-bun-002",
@@ -3277,7 +3277,7 @@
         "重大"
       ],
       "answerIndex": 1,
-      "explanationVi": "変（な）: kỳ lạ, khác thường (様子が変だ). Nhiễu: 1 気の毒 (đáng thương), 3 地味 (giản dị, trầm), 4 重大 (trọng đại)."
+      "explanationVi": "変[へん]（な）: kỳ lạ, khác thường (様子[ようす]が変[へん]だ). Nhiễu: 1 気[き]の毒[どく] (đáng thương), 3 地味[じみ] (giản dị, trầm), 4 重大[じゅうだい] (trọng đại)."
     },
     {
       "id": "dn3-bun-003",
@@ -3296,7 +3296,7 @@
         "にらんでいる"
       ],
       "answerIndex": 1,
-      "explanationVi": "まよう（迷う）: phân vân, do dự (どうしようか迷う). Nhiễu: 1 くやむ (hối hận), 3 はぶく (lược bỏ), 4 にらむ (lườm, trừng mắt)."
+      "explanationVi": "まよう（迷[まよ]う）: phân vân, do dự (どうしようか迷[まよ]う). Nhiễu: 1 くやむ (hối hận), 3 はぶく (lược bỏ), 4 にらむ (lườm, trừng mắt)."
     },
     {
       "id": "dn3-bun-004",
@@ -3315,7 +3315,7 @@
         "町中"
       ],
       "answerIndex": 0,
-      "explanationVi": "郊外: vùng ngoại ô (少し離れた郊外). Nhiễu: 2 住宅 (nhà ở), 3 都会 (đô thị), 4 町中 (trong phố)."
+      "explanationVi": "郊外[こうがい]: vùng ngoại ô (少[すこ]し離[はな]れた郊外[こうがい]). Nhiễu: 2 住宅[じゅうたく] (nhà ở), 3 都会[とかい] (đô thị), 4 町中[まちなか] (trong phố)."
     },
     {
       "id": "dn3-bun-005",
@@ -3334,7 +3334,7 @@
         "そろそろ"
       ],
       "answerIndex": 3,
-      "explanationVi": "そろそろ: sắp đến lúc (そろそろ時間です). Nhiễu: 1 ぐずぐず (lề mề), 2 まあまあ (tạm ổn), 3 まだまだ (vẫn còn lâu)."
+      "explanationVi": "そろそろ: sắp đến lúc (そろそろ時間[じかん]です). Nhiễu: 1 ぐずぐず (lề mề), 2 まあまあ (tạm ổn), 3 まだまだ (vẫn còn lâu)."
     },
     {
       "id": "dn3-bun-006",
@@ -3353,7 +3353,7 @@
         "逃げて"
       ],
       "answerIndex": 2,
-      "explanationVi": "あふれる: tràn ra (川の水があふれる). Nhiễu: 1 別れる (chia tay, tách ra), 2 こぼれる (đổ, vãi), 4 逃げる (chạy trốn)."
+      "explanationVi": "あふれる: tràn ra (川[かわ]の水[みず]があふれる). Nhiễu: 1 別[わか]れる (chia tay, tách ra), 2 こぼれる (đổ, vãi), 4 逃[に]げる (chạy trốn)."
     },
     {
       "id": "dn3-bun-007",
@@ -3372,7 +3372,7 @@
         "一流"
       ],
       "answerIndex": 3,
-      "explanationVi": "一流: hạng nhất, hàng đầu (一流の料理人). Nhiễu: 1 一般 (phổ thông, nói chung), 2 一等 (hạng nhất về giải thưởng/vé), 3 一位 (vị trí thứ nhất)."
+      "explanationVi": "一流[いちりゅう]: hạng nhất, hàng đầu (一流[いちりゅう]の料理人[りょうりにん]). Nhiễu: 1 一般[いっぱん] (phổ thông, nói chung), 2 一等[いっとう] (hạng nhất về giải thưởng/vé), 3 一位[いちい] (vị trí thứ nhất)."
     },
     {
       "id": "dn3-bun-008",
@@ -3391,7 +3391,7 @@
         "水"
       ],
       "answerIndex": 1,
-      "explanationVi": "お湯: nước nóng (お湯がわく). Nhiễu: 1 飲み物 (đồ uống), 3 お菓子 (bánh kẹo), 4 水 (nước lạnh; trong tiếng Nhật dùng お湯がわく chứ không dùng 水がわく)."
+      "explanationVi": "お湯[ゆ]: nước nóng (お湯[ゆ]がわく). Nhiễu: 1 飲[の]み物[もの] (đồ uống), 3 お菓子[かし] (bánh kẹo), 4 水[みず] (nước lạnh; trong tiếng Nhật dùng お湯[ゆ]がわく chứ không dùng 水[みず]がわく)."
     },
     {
       "id": "dn3-bun-009",
@@ -3410,7 +3410,7 @@
         "だまして"
       ],
       "answerIndex": 3,
-      "explanationVi": "だます: lừa gạt (人をだまして金を取る). Nhiễu: 1 ごまかす (lấp liếm, gian lận), 2 うらむ (oán hận), 3 じゃまする (cản trở, làm phiền)."
+      "explanationVi": "だます: lừa gạt (人[ひと]をだまして金[かね]を取[と]る). Nhiễu: 1 ごまかす (lấp liếm, gian lận), 2 うらむ (oán hận), 3 じゃまする (cản trở, làm phiền)."
     },
     {
       "id": "dn3-bun-010",
@@ -3429,7 +3429,7 @@
         "人類"
       ],
       "answerIndex": 2,
-      "explanationVi": "性格: tính cách (明るい性格). Nhiễu: 1 心理 (tâm lý), 2 精神 (tinh thần), 4 人類 (nhân loại)."
+      "explanationVi": "性格[せいかく]: tính cách (明[あか]るい性格[せいかく]). Nhiễu: 1 心理[しんり] (tâm lý), 2 精神[せいしん] (tinh thần), 4 人類[じんるい] (nhân loại)."
     },
     {
       "id": "dn3-bun-011",
@@ -3448,7 +3448,7 @@
         "なるほど"
       ],
       "answerIndex": 0,
-      "explanationVi": "なるべく: cố gắng hết mức có thể (なるべく運動をする). Nhiễu: 2 それほど (không đến mức đó), 3 かならずしも (không nhất thiết), 4 なるほど (ra là vậy)."
+      "explanationVi": "なるべく: cố gắng hết mức có thể (なるべく運動[うんどう]をする). Nhiễu: 2 それほど (không đến mức đó), 3 かならずしも (không nhất thiết), 4 なるほど (ra là vậy)."
     },
     {
       "id": "dn3-bun-012",
@@ -3467,7 +3467,7 @@
         "満開"
       ],
       "answerIndex": 0,
-      "explanationVi": "満員: chật kín người (ホールが満員だ). Nhiễu: 2 満足 (hài lòng), 3 満室 (hết phòng khách sạn), 4 満開 (hoa nở rộ)."
+      "explanationVi": "満員[まんいん]: chật kín người (ホールが満員[まんいん]だ). Nhiễu: 2 満足[まんぞく] (hài lòng), 3 満室[まんしつ] (hết phòng khách sạn), 4 満開[まんかい] (hoa nở rộ)."
     },
     {
       "id": "dn3-bun-013",
@@ -3486,7 +3486,7 @@
         "まっさお"
       ],
       "answerIndex": 1,
-      "explanationVi": "まっくら（真っ暗）: tối om, tối đen (電気が消えて真っ暗になった). Nhiễu: 1 まっくろ (đen kịt về màu sắc), 3 まっすぐ (thẳng tắp), 4 まっさお (xanh ngắt, tái mét)."
+      "explanationVi": "まっくら（真[ま]っ暗[くら]）: tối om, tối đen (電気[でんき]が消[き]えて真[ま]っ暗[くら]になった). Nhiễu: 1 まっくろ (đen kịt về màu sắc), 3 まっすぐ (thẳng tắp), 4 まっさお (xanh ngắt, tái mét)."
     },
     {
       "id": "dn3-bun-014",
@@ -3505,7 +3505,7 @@
         "文句"
       ],
       "answerIndex": 2,
-      "explanationVi": "悪口: lời nói xấu (人の悪口を言う). Nhiễu: 1 意地悪 (xấu tính, bắt nạt), 2 苦情 (khiếu nại), 4 文句 (phàn nàn)."
+      "explanationVi": "悪口[わるぐち]: lời nói xấu (人[ひと]の悪口[わるぐち]を言[い]う). Nhiễu: 1 意地悪[いじわる] (xấu tính, bắt nạt), 2 苦情[くじょう] (khiếu nại), 4 文句[もんく] (phàn nàn)."
     },
     {
       "id": "dn3-bun-015",
@@ -3524,7 +3524,7 @@
         "とにかく"
       ],
       "answerIndex": 2,
-      "explanationVi": "だいぶ: khá nhiều, đáng kể (昨日よりだいぶ暖かい). Nhiễu: 1 すっかり (hoàn toàn), 2 つねに (luôn luôn), 4 とにかく (dù sao đi nữa)."
+      "explanationVi": "だいぶ: khá nhiều, đáng kể (昨日[きのう]よりだいぶ暖[あたた]かい). Nhiễu: 1 すっかり (hoàn toàn), 2 つねに (luôn luôn), 4 とにかく (dù sao đi nữa)."
     },
     {
       "id": "dn3-bun-016",
@@ -3543,7 +3543,7 @@
         "捨てないで"
       ],
       "answerIndex": 3,
-      "explanationVi": "捨てる: vứt bỏ (ごみを捨てる). Nhiễu: 1 投げる (ném), 2 拾う (nhặt), 3 使う (sử dụng)."
+      "explanationVi": "捨[す]てる: vứt bỏ (ごみを捨[す]てる). Nhiễu: 1 投[な]げる (ném), 2 拾[ひろ]う (nhặt), 3 使[つか]う (sử dụng)."
     },
     {
       "id": "dn3-bun-017",
@@ -3562,7 +3562,7 @@
         "カラー"
       ],
       "answerIndex": 1,
-      "explanationVi": "センス: gu thẩm mỹ (服装のセンスがいい). Nhiễu: 1 ファッション (thời trang), 3 スーツ (bộ vest), 4 カラー (màu sắc)."
+      "explanationVi": "センス: gu thẩm mỹ (服装[ふくそう]のセンスがいい). Nhiễu: 1 ファッション (thời trang), 3 スーツ (bộ vest), 4 カラー (màu sắc)."
     },
     {
       "id": "dn3-bun-018",
@@ -3581,7 +3581,7 @@
         "ならいました"
       ],
       "answerIndex": 0,
-      "explanationVi": "なれる（慣れる）: quen với (新しい生活に慣れる). Nhiễu: 2 はなれる (rời xa), 3 なる (trở thành), 4 ならう (học)."
+      "explanationVi": "なれる（慣[な]れる）: quen với (新[あたら]しい生活[せいかつ]に慣[な]れる). Nhiễu: 2 はなれる (rời xa), 3 なる (trở thành), 4 ならう (học)."
     },
     {
       "id": "dn3-bun-019",
@@ -3600,7 +3600,7 @@
         "学習"
       ],
       "answerIndex": 1,
-      "explanationVi": "しつけ: sự dạy dỗ, giáo dục gia đình (しつけがきびしい家庭). Nhiễu: 1 規則 (quy tắc), 3 約束 (lời hứa), 4 学習 (học tập)."
+      "explanationVi": "しつけ: sự dạy dỗ, giáo dục gia đình (しつけがきびしい家庭[かてい]). Nhiễu: 1 規則[きそく] (quy tắc), 3 約束[やくそく] (lời hứa), 4 学習[がくしゅう] (học tập)."
     },
     {
       "id": "dn3-bun-020",
@@ -3619,7 +3619,7 @@
         "または"
       ],
       "answerIndex": 0,
-      "explanationVi": "たびたび: nhiều lần, thường xuyên (たびたび来る). Nhiễu: 2 たえず (không ngừng), 3 すでに (đã), 4 または (hoặc là)."
+      "explanationVi": "たびたび: nhiều lần, thường xuyên (たびたび来[く]る). Nhiễu: 2 たえず (không ngừng), 3 すでに (đã), 4 または (hoặc là)."
     },
     {
       "id": "dn3-bun-021",
@@ -3638,7 +3638,7 @@
         "単位"
       ],
       "answerIndex": 3,
-      "explanationVi": "単位: tín chỉ (単位が不足する). Nhiễu: 1 講義 (bài giảng), 2 課題 (đề tài, bài tập), 3 論文 (luận văn)."
+      "explanationVi": "単位[たんい]: tín chỉ (単位[たんい]が不足[ふそく]する). Nhiễu: 1 講義[こうぎ] (bài giảng), 2 課題[かだい] (đề tài, bài tập), 3 論文[ろんぶん] (luận văn)."
     },
     {
       "id": "dn3-bun-022",
@@ -3657,7 +3657,7 @@
         "消していた"
       ],
       "answerIndex": 2,
-      "explanationVi": "探す: tìm kiếm (探していた本を見つけた). Nhiễu: 1 迷う (do dự, lạc), 2 選ぶ (chọn), 4 消す (xóa, tắt)."
+      "explanationVi": "探[さが]す: tìm kiếm (探[さが]していた本[ほん]を見[み]つけた). Nhiễu: 1 迷[まよ]う (do dự, lạc), 2 選[えら]ぶ (chọn), 4 消[け]す (xóa, tắt)."
     },
     {
       "id": "dn3-bun-023",
@@ -3676,7 +3676,7 @@
         "さっき"
       ],
       "answerIndex": 1,
-      "explanationVi": "これから: từ nay trở đi (これから暖かくなる). Nhiễu: 1 あとで (sau đó), 3 ただちに (ngay lập tức), 4 さっき (vừa nãy)."
+      "explanationVi": "これから: từ nay trở đi (これから暖[あたた]かくなる). Nhiễu: 1 あとで (sau đó), 3 ただちに (ngay lập tức), 4 さっき (vừa nãy)."
     },
     {
       "id": "dn3-bun-024",
@@ -3695,7 +3695,7 @@
         "つれて"
       ],
       "answerIndex": 2,
-      "explanationVi": "かれる（枯れる）: khô héo, chết cây (植物が枯れる). Nhiễu: 1 死ぬ (chết - dùng cho người/động vật), 2 あきる (chán), 4 つれる (dẫn theo)."
+      "explanationVi": "かれる（枯[か]れる）: khô héo, chết cây (植物[しょくぶつ]が枯[か]れる). Nhiễu: 1 死[し]ぬ (chết - dùng cho người/động vật), 2 あきる (chán), 4 つれる (dẫn theo)."
     },
     {
       "id": "dn3-bun-025",
@@ -3714,7 +3714,7 @@
         "痛み"
       ],
       "answerIndex": 2,
-      "explanationVi": "めいわく（迷惑）: sự phiền phức (人にめいわくをかける). Nhiễu: 1 苦しみ (nỗi khổ), 2 失礼 (thất lễ), 4 痛み (cơn đau)."
+      "explanationVi": "めいわく（迷惑[めいわく]）: sự phiền phức (人[ひと]にめいわくをかける). Nhiễu: 1 苦[くる]しみ (nỗi khổ), 2 失礼[しつれい] (thất lễ), 4 痛[いた]み (cơn đau)."
     },
     {
       "id": "dn3-bun-026",
@@ -3733,7 +3733,7 @@
         "ねっしん"
       ],
       "answerIndex": 2,
-      "explanationVi": "りこう（利口）: thông minh, lanh lợi (知能が高くて利口な動物). Nhiễu: 1 ふくざつ (phức tạp), 2 ていねい (lịch sự, cẩn thận), 4 ねっしん (nhiệt tình)."
+      "explanationVi": "りこう（利口[りこう]）: thông minh, lanh lợi (知能[ちのう]が高[たか]くて利口[りこう]な動物[どうぶつ]). Nhiễu: 1 ふくざつ (phức tạp), 2 ていねい (lịch sự, cẩn thận), 4 ねっしん (nhiệt tình)."
     },
     {
       "id": "dn3-bun-027",
@@ -3752,7 +3752,7 @@
         "費用"
       ],
       "answerIndex": 0,
-      "explanationVi": "景気: tình hình kinh tế (景気がよくなる). Nhiễu: 2 物価 (vật giá), 3 活気 (sự sôi nổi), 4 費用 (chi phí)."
+      "explanationVi": "景気[けいき]: tình hình kinh tế (景気[けいき]がよくなる). Nhiễu: 2 物価[ぶっか] (vật giá), 3 活気[かっき] (sự sôi nổi), 4 費用[ひよう] (chi phí)."
     },
     {
       "id": "dn3-bun-028",
@@ -3771,7 +3771,7 @@
         "支えて"
       ],
       "answerIndex": 3,
-      "explanationVi": "支える: nâng đỡ, ủng hộ (父をしっかり支えてきた). Nhiễu: 1 運ぶ (vận chuyển), 2 広げる (mở rộng), 3 持つ (cầm, mang)."
+      "explanationVi": "支[ささ]える: nâng đỡ, ủng hộ (父[ちち]をしっかり支[ささ]えてきた). Nhiễu: 1 運[はこ]ぶ (vận chuyển), 2 広[ひろ]げる (mở rộng), 3 持[も]つ (cầm, mang)."
     },
     {
       "id": "dn3-bun-029",
@@ -3809,7 +3809,7 @@
         "エネルギー"
       ],
       "answerIndex": 3,
-      "explanationVi": "エネルギー: năng lượng (太陽のエネルギー). Nhiễu: 1 ステージ (sân khấu), 2 プログラム (chương trình), 3 プラス (cộng, điểm cộng)."
+      "explanationVi": "エネルギー: năng lượng (太陽[たいよう]のエネルギー). Nhiễu: 1 ステージ (sân khấu), 2 プログラム (chương trình), 3 プラス (cộng, điểm cộng)."
     },
     {
       "id": "dn3-bun-031",
@@ -3828,7 +3828,7 @@
         "警察官"
       ],
       "answerIndex": 1,
-      "explanationVi": "看護師: y tá, điều dưỡng (病院で働く). Nhiễu: 1 教師 (giáo viên), 3 消防士 (lính cứu hỏa), 4 警察官 (cảnh sát)."
+      "explanationVi": "看護師[かんごし]: y tá, điều dưỡng (病院[びょういん]で働[はたら]く). Nhiễu: 1 教師[きょうし] (giáo viên), 3 消防士[しょうぼうし] (lính cứu hỏa), 4 警察官[けいさつかん] (cảnh sát)."
     },
     {
       "id": "dn3-bun-032",
@@ -3847,7 +3847,7 @@
         "たまに"
       ],
       "answerIndex": 1,
-      "explanationVi": "ぜひ: nhất định (ぜひ来てください). Nhiễu: 1 さっさと (nhanh chóng, mau lẹ), 3 けっこう (khá là, đủ rồi), 4 たまに (thỉnh thoảng)."
+      "explanationVi": "ぜひ: nhất định (ぜひ来[き]てください). Nhiễu: 1 さっさと (nhanh chóng, mau lẹ), 3 けっこう (khá là, đủ rồi), 4 たまに (thỉnh thoảng)."
     },
     {
       "id": "dn3-bun-033",
@@ -3866,7 +3866,7 @@
         "活躍"
       ],
       "answerIndex": 3,
-      "explanationVi": "活躍（する）: hoạt động nổi bật, tỏa sáng (海外で活躍する). Nhiễu: 1 営業 (kinh doanh), 2 労働 (lao động), 3 転勤 (chuyển công tác)."
+      "explanationVi": "活躍[かつやく]（する）: hoạt động nổi bật, tỏa sáng (海外[かいがい]で活躍[かつやく]する). Nhiễu: 1 営業[えいぎょう] (kinh doanh), 2 労働[ろうどう] (lao động), 3 転勤[てんきん] (chuyển công tác)."
     },
     {
       "id": "dn3-bun-034",
@@ -3885,7 +3885,7 @@
         "予定"
       ],
       "answerIndex": 1,
-      "explanationVi": "献立: thực đơn (晩ごはんの献立). Nhiễu: 1 計画 (kế hoạch), 3 種類 (chủng loại), 4 予定 (dự định)."
+      "explanationVi": "献立[こんだて]: thực đơn (晩[ばん]ごはんの献立[こんだて]). Nhiễu: 1 計画[けいかく] (kế hoạch), 3 種類[しゅるい] (chủng loại), 4 予定[よてい] (dự định)."
     },
     {
       "id": "dn3-bun-035",
@@ -3904,7 +3904,7 @@
         "とっくに"
       ],
       "answerIndex": 3,
-      "explanationVi": "とっくに: từ lâu rồi (お金はとっくに払いました). Nhiễu: 1 さっぱり (hoàn toàn không/sảng khoái), 2 しだいに (dần dần), 3 がっかり (thất vọng)."
+      "explanationVi": "とっくに: từ lâu rồi (お金[かね]はとっくに払[はら]いました). Nhiễu: 1 さっぱり (hoàn toàn không/sảng khoái), 2 しだいに (dần dần), 3 がっかり (thất vọng)."
     },
     {
       "id": "dn3-bun-036",
@@ -3923,7 +3923,7 @@
         "寄り道"
       ],
       "answerIndex": 2,
-      "explanationVi": "往復: khứ hồi, cả đi lẫn về (片道 ↔ 往復). Nhiễu: 1 日帰り (đi về trong ngày), 2 通り道 (lối đi qua), 4 寄り道 (rẽ ngang, tạt qua)."
+      "explanationVi": "往復[おうふく]: khứ hồi, cả đi lẫn về (片道[かたみち] ↔ 往復[おうふく]). Nhiễu: 1 日帰[ひがえ]り (đi về trong ngày), 2 通[とお]り道[みち] (lối đi qua), 4 寄[よ]り道[みち] (rẽ ngang, tạt qua)."
     },
     {
       "id": "dn3-bun-037",
@@ -3942,7 +3942,7 @@
         "まとめて"
       ],
       "answerIndex": 3,
-      "explanationVi": "まとめる: tổng hợp, gom lại (意見をまとめる). Nhiễu: 1 ねらう (nhắm tới), 2 たたむ (gấp lại), 3 ちぢめる (thu nhỏ, co lại)."
+      "explanationVi": "まとめる: tổng hợp, gom lại (意見[いけん]をまとめる). Nhiễu: 1 ねらう (nhắm tới), 2 たたむ (gấp lại), 3 ちぢめる (thu nhỏ, co lại)."
     },
     {
       "id": "dn3-bun-038",
@@ -3980,7 +3980,7 @@
         "とどけに"
       ],
       "answerIndex": 1,
-      "explanationVi": "むかえる（迎える）: đón (駅までむかえに行く). Nhiễu: 1 運ぶ (vận chuyển), 3 送る (tiễn, đưa đi), 4 とどける (giao đến)."
+      "explanationVi": "むかえる（迎[むか]える）: đón (駅[えき]までむかえに行[い]く). Nhiễu: 1 運[はこ]ぶ (vận chuyển), 3 送[おく]る (tiễn, đưa đi), 4 とどける (giao đến)."
     },
     {
       "id": "dn3-bun-040",
@@ -3999,7 +3999,7 @@
         "あやしい"
       ],
       "answerIndex": 3,
-      "explanationVi": "あやしい（怪しい）: khả nghi, đáng ngờ (あやしい人). Nhiễu: 1 はげしい (dữ dội), 2 けわしい (hiểm trở, dốc), 3 ひとしい (bằng nhau)."
+      "explanationVi": "あやしい（怪[あや]しい）: khả nghi, đáng ngờ (あやしい人[ひと]). Nhiễu: 1 はげしい (dữ dội), 2 けわしい (hiểm trở, dốc), 3 ひとしい (bằng nhau)."
     },
     {
       "id": "dn3-bun-041",
@@ -4018,7 +4018,7 @@
         "出席"
       ],
       "answerIndex": 1,
-      "explanationVi": "出身: quê quán, xuất thân (ご出身はどちらですか). Nhiễu: 1 出場 (ra sân, tham gia thi đấu), 3 出勤 (đi làm), 4 出席 (tham dự)."
+      "explanationVi": "出身[しゅっしん]: quê quán, xuất thân (ご出身[しゅっしん]はどちらですか). Nhiễu: 1 出場[しゅつじょう] (ra sân, tham gia thi đấu), 3 出勤[しゅっきん] (đi làm), 4 出席[しゅっせき] (tham dự)."
     },
     {
       "id": "dn3-bun-042",
@@ -4037,7 +4037,7 @@
         "少なくとも"
       ],
       "answerIndex": 2,
-      "explanationVi": "思いっきり: thỏa thích, hết sức (思いっきり遊ぼう). Nhiễu: 1 思わず (bất giác, vô thức), 2 ちょうど (vừa đúng), 4 少なくとも (ít nhất)."
+      "explanationVi": "思[おも]いっきり: thỏa thích, hết sức (思[おも]いっきり遊[あそ]ぼう). Nhiễu: 1 思[おも]わず (bất giác, vô thức), 2 ちょうど (vừa đúng), 4 少[すく]なくとも (ít nhất)."
     },
     {
       "id": "dn3-bun-043",
@@ -4056,7 +4056,7 @@
         "趣味"
       ],
       "answerIndex": 3,
-      "explanationVi": "趣味: sở thích (私の趣味は〜です). Nhiễu: 1 夢中 (mê mải, đắm chìm), 2 関心 (sự quan tâm), 3 熱中 (say mê)."
+      "explanationVi": "趣味[しゅみ]: sở thích (私[わたし]の趣味[しゅみ]は〜です). Nhiễu: 1 夢中[むちゅう] (mê mải, đắm chìm), 2 関心[かんしん] (sự quan tâm), 3 熱中[ねっちゅう] (say mê)."
     },
     {
       "id": "dn3-bun-044",
@@ -4075,7 +4075,7 @@
         "社会的"
       ],
       "answerIndex": 0,
-      "explanationVi": "国際的（な）: mang tính quốc tế (国際的な都市). Nhiễu: 2 国民的 (mang tính toàn dân), 3 個人的 (mang tính cá nhân), 4 社会的 (mang tính xã hội)."
+      "explanationVi": "国際的[こくさいてき]（な）: mang tính quốc tế (国際的[こくさいてき]な都市[とし]). Nhiễu: 2 国民的[こくみんてき] (mang tính toàn dân), 3 個人的[こじんてき] (mang tính cá nhân), 4 社会的[しゃかいてき] (mang tính xã hội)."
     },
     {
       "id": "dn3-bun-045",
@@ -4094,7 +4094,7 @@
         "真剣"
       ],
       "answerIndex": 0,
-      "explanationVi": "勝手（な）: tự ý, tùy tiện (相談しないで勝手にやめる). Nhiễu: 2 慎重 (thận trọng), 3 奇妙 (kỳ lạ), 4 真剣 (nghiêm túc)."
+      "explanationVi": "勝手[かって]（な）: tự ý, tùy tiện (相談[そうだん]しないで勝手[かって]にやめる). Nhiễu: 2 慎重[しんちょう] (thận trọng), 3 奇妙[きみょう] (kỳ lạ), 4 真剣[しんけん] (nghiêm túc)."
     },
     {
       "id": "dn3-bun-046",
@@ -4113,7 +4113,7 @@
         "メニュー"
       ],
       "answerIndex": 2,
-      "explanationVi": "バランス: sự cân bằng (栄養のバランス). Nhiễu: 1 プラン (kế hoạch), 2 エネルギー (năng lượng), 4 メニュー (thực đơn)."
+      "explanationVi": "バランス: sự cân bằng (栄養[えいよう]のバランス). Nhiễu: 1 プラン (kế hoạch), 2 エネルギー (năng lượng), 4 メニュー (thực đơn)."
     },
     {
       "id": "dn3-bun-047",
@@ -4132,7 +4132,7 @@
         "休憩"
       ],
       "answerIndex": 1,
-      "explanationVi": "中止: hủy bỏ sự kiện/kế hoạch (花火大会は中止になった). Nhiễu: 1 停止 (ngừng hoạt động, dừng xe), 3 休息 (nghỉ ngơi phục hồi), 4 休憩 (giải lao)."
+      "explanationVi": "中止[ちゅうし]: hủy bỏ sự kiện/kế hoạch (花火大会[はなびたいかい]は中止[ちゅうし]になった). Nhiễu: 1 停止[ていし] (ngừng hoạt động, dừng xe), 3 休息[きゅうそく] (nghỉ ngơi phục hồi), 4 休憩[きゅうけい] (giải lao)."
     },
     {
       "id": "dn3-bun-048",
@@ -4151,7 +4151,7 @@
         "とつぜん"
       ],
       "answerIndex": 1,
-      "explanationVi": "しきゅう（至急）: khẩn cấp, ngay lập tức (しきゅう会議室にお集まりください). Nhiễu: 1 きちんと (chỉnh tề, đàng hoàng), 3 さきほど (vừa nãy), 4 とつぜん (đột nhiên)."
+      "explanationVi": "しきゅう（至急[しきゅう]）: khẩn cấp, ngay lập tức (しきゅう会議室[かいぎしつ]にお集[あつ]まりください). Nhiễu: 1 きちんと (chỉnh tề, đàng hoàng), 3 さきほど (vừa nãy), 4 とつぜん (đột nhiên)."
     },
     {
       "id": "dn3-bun-049",
@@ -4170,7 +4170,7 @@
         "そろっている"
       ],
       "answerIndex": 3,
-      "explanationVi": "そろう: đầy đủ, có đủ bộ (なんでもそろっている). Nhiễu: 1 まとまる (gọn gàng, thống nhất), 2 たまる (tích tụ), 3 集中する (tập trung)."
+      "explanationVi": "そろう: đầy đủ, có đủ bộ (なんでもそろっている). Nhiễu: 1 まとまる (gọn gàng, thống nhất), 2 たまる (tích tụ), 3 集中[しゅうちゅう]する (tập trung)."
     },
     {
       "id": "dn3-bun-050",
@@ -4189,7 +4189,7 @@
         "お礼"
       ],
       "answerIndex": 3,
-      "explanationVi": "お礼: lời cảm ơn (お礼を言う). Nhiễu: 1 お辞儀 (cúi chào), 2 お世話 (sự chăm sóc, giúp đỡ), 3 お祝い (lời/quà chúc mừng)."
+      "explanationVi": "お礼[れい]: lời cảm ơn (お礼[れい]を言[い]う). Nhiễu: 1 お辞儀[じぎ] (cúi chào), 2 お世話[せわ] (sự chăm sóc, giúp đỡ), 3 お祝[いわ]い (lời/quà chúc mừng)."
     },
     {
       "id": "dn3-bun-051",
@@ -4208,7 +4208,7 @@
         "むすぶ"
       ],
       "answerIndex": 1,
-      "explanationVi": "かわく（乾く）: khô (洗ったものがよく乾く). Nhiễu: 1 かくす (giấu), 3 ぬれる (bị ướt), 4 むすぶ (buộc, thắt)."
+      "explanationVi": "かわく（乾[かわ]く）: khô (洗[あら]ったものがよく乾[かわ]く). Nhiễu: 1 かくす (giấu), 3 ぬれる (bị ướt), 4 むすぶ (buộc, thắt)."
     },
     {
       "id": "dn3-bun-052",
@@ -4227,7 +4227,7 @@
         "のろい"
       ],
       "answerIndex": 2,
-      "explanationVi": "ぬるい: âm ấm, hơi nguội (熱い ↔ ぬるい). Nhiễu: 1 くどい (dài dòng, ngấy), 2 つらい (vất vả, đau khổ), 4 のろい (chậm chạp)."
+      "explanationVi": "ぬるい: âm ấm, hơi nguội (熱[あつ]い ↔ ぬるい). Nhiễu: 1 くどい (dài dòng, ngấy), 2 つらい (vất vả, đau khổ), 4 のろい (chậm chạp)."
     },
     {
       "id": "dn3-bun-053",
@@ -4246,7 +4246,7 @@
         "日程"
       ],
       "answerIndex": 0,
-      "explanationVi": "日常: thường nhật, hằng ngày (日常の習慣). Nhiễu: 2 平日 (ngày thường trong tuần), 3 翌日 (ngày hôm sau), 4 日程 (lịch trình)."
+      "explanationVi": "日常[にちじょう]: thường nhật, hằng ngày (日常[にちじょう]の習慣[しゅうかん]). Nhiễu: 2 平日[へいじつ] (ngày thường trong tuần), 3 翌日[よくじつ] (ngày hôm sau), 4 日程[にってい] (lịch trình)."
     },
     {
       "id": "dn3-bun-054",
@@ -4284,7 +4284,7 @@
         "心"
       ],
       "answerIndex": 0,
-      "explanationVi": "仲: mối quan hệ (仲がいい = thân thiết). Nhiễu: 2 友 (bạn bè), 3 愛 (tình yêu), 4 心 (trái tim, tấm lòng)."
+      "explanationVi": "仲[なか]: mối quan hệ (仲[なか]がいい = thân thiết). Nhiễu: 2 友[とも] (bạn bè), 3 愛[あい] (tình yêu), 4 心[こころ] (trái tim, tấm lòng)."
     },
     {
       "id": "dn3-bun-056",
@@ -4303,7 +4303,7 @@
         "記入した"
       ],
       "answerIndex": 0,
-      "explanationVi": "暗記する: học thuộc lòng (単語を暗記する). Nhiễu: 2 記録する (ghi chép lại), 3 清書する (viết lại cho sạch đẹp), 4 記入する (điền vào mẫu đơn)."
+      "explanationVi": "暗記[あんき]する: học thuộc lòng (単語[たんご]を暗記[あんき]する). Nhiễu: 2 記録[きろく]する (ghi chép lại), 3 清書[せいしょ]する (viết lại cho sạch đẹp), 4 記入[きにゅう]する (điền vào mẫu đơn)."
     },
     {
       "id": "dn3-bun-057",
@@ -4322,7 +4322,7 @@
         "来日"
       ],
       "answerIndex": 1,
-      "explanationVi": "将来: tương lai (子どもの将来). Nhiễu: 1 過去 (quá khứ), 3 現実 (hiện thực), 4 来日 (đến Nhật Bản)."
+      "explanationVi": "将来[しょうらい]: tương lai (子[こ]どもの将来[しょうらい]). Nhiễu: 1 過去[かこ] (quá khứ), 3 現実[げんじつ] (hiện thực), 4 来日[らいにち] (đến Nhật Bản)."
     },
     {
       "id": "dn3-bun-058",
@@ -4341,7 +4341,7 @@
         "わずか"
       ],
       "answerIndex": 2,
-      "explanationVi": "たしか（な）（確かな）: chắc chắn, xác thực (確かな情報). Nhiễu: 1 けち (keo kiệt), 2 むり (vô lý, không thể), 4 わずか (ít ỏi)."
+      "explanationVi": "たしか（な）（確[たし]かな）: chắc chắn, xác thực (確[たし]かな情報[じょうほう]). Nhiễu: 1 けち (keo kiệt), 2 むり (vô lý, không thể), 4 わずか (ít ỏi)."
     },
     {
       "id": "dn3-bun-059",
@@ -4360,7 +4360,7 @@
         "にっこり"
       ],
       "answerIndex": 3,
-      "explanationVi": "にっこり: mỉm cười tươi (にっこり笑う). Nhiễu: 1 しっかり (vững chắc, kỹ càng), 2 はっきり (rõ ràng), 3 ぴったり (vừa vặn)."
+      "explanationVi": "にっこり: mỉm cười tươi (にっこり笑[わら]う). Nhiễu: 1 しっかり (vững chắc, kỹ càng), 2 はっきり (rõ ràng), 3 ぴったり (vừa vặn)."
     },
     {
       "id": "dn3-bun-060",
@@ -4398,7 +4398,7 @@
         "一瞬"
       ],
       "answerIndex": 3,
-      "explanationVi": "一瞬: trong nháy mắt, khoảnh khắc (一瞬の出来事). Nhiễu: 1 一回 (một lần), 2 一日 (một ngày), 3 一度 (một lượt/một lần)."
+      "explanationVi": "一瞬[いっしゅん]: trong nháy mắt, khoảnh khắc (一瞬[いっしゅん]の出来事[できごと]). Nhiễu: 1 一回[いっかい] (một lần), 2 一日[いちにち] (một ngày), 3 一度[いちど] (một lượt/một lần)."
     },
     {
       "id": "dn3-bun-062",
@@ -4417,7 +4417,7 @@
         "エアコン"
       ],
       "answerIndex": 3,
-      "explanationVi": "エアコン: máy điều hòa (エアコンを入れる = bật điều hòa). Nhiễu: 1 ガソリン (xăng), 2 チェック (kiểm tra), 3 スピード (tốc độ)."
+      "explanationVi": "エアコン: máy điều hòa (エアコンを入[い]れる = bật điều hòa). Nhiễu: 1 ガソリン (xăng), 2 チェック (kiểm tra), 3 スピード (tốc độ)."
     },
     {
       "id": "dn3-bun-063",
@@ -4436,7 +4436,7 @@
         "無し"
       ],
       "answerIndex": 2,
-      "explanationVi": "空（から）: rỗng, không có gì bên trong (箱が空だった). Nhiễu: 1 無 (vô, không), 2 空気 (không khí), 4 無し (không có)."
+      "explanationVi": "空[から]（から）: rỗng, không có gì bên trong (箱[はこ]が空[から]だった). Nhiễu: 1 無[む] (vô, không), 2 空気[くうき] (không khí), 4 無[な]し (không có)."
     },
     {
       "id": "dn3-bun-064",
@@ -4455,7 +4455,7 @@
         "およそ"
       ],
       "answerIndex": 0,
-      "explanationVi": "しばらく: một thời gian, một chốc (しばらく外国に住んでいた). Nhiễu: 2 今後 (từ nay về sau), 3 しだいに (dần dần), 4 およそ (khoảng chừng)."
+      "explanationVi": "しばらく: một thời gian, một chốc (しばらく外国[がいこく]に住[す]んでいた). Nhiễu: 2 今後[こんご] (từ nay về sau), 3 しだいに (dần dần), 4 およそ (khoảng chừng)."
     },
     {
       "id": "dn3-bun-065",
@@ -4474,7 +4474,7 @@
         "包まれて"
       ],
       "answerIndex": 1,
-      "explanationVi": "囲む: bao quanh (海に囲まれている). Nhiễu: 1 近づく (đến gần), 3 回る (xoay quanh), 4 包む (gói, bọc)."
+      "explanationVi": "囲[かこ]む: bao quanh (海[うみ]に囲[かこ]まれている). Nhiễu: 1 近[ちか]づく (đến gần), 3 回[まわ]る (xoay quanh), 4 包[つつ]む (gói, bọc)."
     },
     {
       "id": "dn3-bun-066",
@@ -4493,7 +4493,7 @@
         "社会"
       ],
       "answerIndex": 2,
-      "explanationVi": "田舎: nông thôn, vùng quê (田舎で暮らす). Nhiễu: 1 住所 (địa chỉ), 2 会場 (địa điểm tổ chức), 4 社会 (xã hội)."
+      "explanationVi": "田舎[いなか]: nông thôn, vùng quê (田舎[いなか]で暮[く]らす). Nhiễu: 1 住所[じゅうしょ] (địa chỉ), 2 会場[かいじょう] (địa điểm tổ chức), 4 社会[しゃかい] (xã hội)."
     },
     {
       "id": "dn3-bun-067",
@@ -4512,7 +4512,7 @@
         "的確"
       ],
       "answerIndex": 1,
-      "explanationVi": "適当（な）: thích hợp, phù hợp (その仕事をするのに適当な人). Nhiễu: 1 正直 (trung thực), 3 正確 (chính xác), 4 的確 (xác đáng, trúng đích)."
+      "explanationVi": "適当[てきとう]（な）: thích hợp, phù hợp (その仕事[しごと]をするのに適当[てきとう]な人[ひと]). Nhiễu: 1 正直[しょうじき] (trung thực), 3 正確[せいかく] (chính xác), 4 的確[てきかく] (xác đáng, trúng đích)."
     },
     {
       "id": "dn3-bun-068",
@@ -4531,7 +4531,7 @@
         "サイズ"
       ],
       "answerIndex": 2,
-      "explanationVi": "柄: họa tiết, hoa văn trên vải/quần áo (シャツの柄). Nhiễu: 1 絵画 (hội họa, tranh vẽ), 2 図 (hình vẽ, sơ đồ), 4 サイズ (kích cỡ)."
+      "explanationVi": "柄[がら]: họa tiết, hoa văn trên vải/quần áo (シャツの柄[がら]). Nhiễu: 1 絵画[かいが] (hội họa, tranh vẽ), 2 図[ず] (hình vẽ, sơ đồ), 4 サイズ (kích cỡ)."
     },
     {
       "id": "dn3-bun-069",
@@ -4550,7 +4550,7 @@
         "もっと"
       ],
       "answerIndex": 0,
-      "explanationVi": "ずっと: suốt, liên tục trong thời gian dài (朝からずっと待っていた). Nhiễu: 2 やっと (cuối cùng cũng), 3 さっと (nhanh thoăn thoắt), 4 もっと (hơn nữa)."
+      "explanationVi": "ずっと: suốt, liên tục trong thời gian dài (朝[あさ]からずっと待[ま]っていた). Nhiễu: 2 やっと (cuối cùng cũng), 3 さっと (nhanh thoăn thoắt), 4 もっと (hơn nữa)."
     },
     {
       "id": "dn3-bun-070",
@@ -4569,7 +4569,7 @@
         "カロリー"
       ],
       "answerIndex": 3,
-      "explanationVi": "カロリー: calo (カロリーが高い). Nhiễu: 1 マナー (phép lịch sự), 2 レジャー (giải trí), 3 メンバー (thành viên)."
+      "explanationVi": "カロリー: calo (カロリーが高[たか]い). Nhiễu: 1 マナー (phép lịch sự), 2 レジャー (giải trí), 3 メンバー (thành viên)."
     },
     {
       "id": "dn3-bun-071",
@@ -4588,7 +4588,7 @@
         "よみがえった"
       ],
       "answerIndex": 1,
-      "explanationVi": "ととのう（整う）: hoàn tất, sẵn sàng (準備が整う). Nhiễu: 1 とどまる (dừng lại, lưu lại), 3 かがやく (tỏa sáng), 4 よみがえる (hồi sinh)."
+      "explanationVi": "ととのう（整[ととの]う）: hoàn tất, sẵn sàng (準備[じゅんび]が整[ととの]う). Nhiễu: 1 とどまる (dừng lại, lưu lại), 3 かがやく (tỏa sáng), 4 よみがえる (hồi sinh)."
     },
     {
       "id": "dn3-bun-072",
@@ -4607,7 +4607,7 @@
         "結局"
       ],
       "answerIndex": 1,
-      "explanationVi": "案外: không ngờ, ngoài dự đoán (やせているけど案外力が強い). Nhiễu: 1 それに (hơn nữa), 3 ただし (tuy nhiên, với điều kiện), 4 結局 (rốt cuộc)."
+      "explanationVi": "案外[あんがい]: không ngờ, ngoài dự đoán (やせているけど案外[あんがい]力[ちから]が強[つよ]い). Nhiễu: 1 それに (hơn nữa), 3 ただし (tuy nhiên, với điều kiện), 4 結局[けっきょく] (rốt cuộc)."
     },
     {
       "id": "dn3-bun-073",
@@ -4626,7 +4626,7 @@
         "夢中"
       ],
       "answerIndex": 0,
-      "explanationVi": "熱中（する）: say mê (サッカーに熱中する; các từ còn lại không dùng với する trong cấu trúc に〜している). Nhiễu: 2 関心 (quan tâm: 関心がある), 3 熱心 (nhiệt tình: 熱心だ), 4 夢中 (mê mẩn: 夢中だ)."
+      "explanationVi": "熱中[ねっちゅう]（する）: say mê (サッカーに熱中[ねっちゅう]する; các từ còn lại không dùng với する trong cấu trúc に〜している). Nhiễu: 2 関心[かんしん] (quan tâm: 関心[かんしん]がある), 3 熱心[ねっしん] (nhiệt tình: 熱心[ねっしん]だ), 4 夢中[むちゅう] (mê mẩn: 夢中[むちゅう]だ)."
     },
     {
       "id": "dn3-bun-074",
@@ -4645,7 +4645,7 @@
         "落ち着いた"
       ],
       "answerIndex": 2,
-      "explanationVi": "取り消す: hủy bỏ (予約を取り消す). Nhiễu: 1 取り替える (thay thế), 2 張り切る (hăng hái), 4 落ち着く (bình tĩnh lại)."
+      "explanationVi": "取[と]り消[け]す: hủy bỏ (予約[よやく]を取[と]り消[け]す). Nhiễu: 1 取[と]り替[か]える (thay thế), 2 張[は]り切[き]る (hăng hái), 4 落[お]ち着[つ]く (bình tĩnh lại)."
     },
     {
       "id": "dn3-bun-075",
@@ -4664,7 +4664,7 @@
         "ずるい"
       ],
       "answerIndex": 3,
-      "explanationVi": "ずるい: gian xảo, chơi xấu (ずるい人). Nhiễu: 1 うるさい (ồn ào, lắm lời), 2 きびしい (nghiêm khắc), 3 しつこい (dai dẳng, lì lợm)."
+      "explanationVi": "ずるい: gian xảo, chơi xấu (ずるい人[ひと]). Nhiễu: 1 うるさい (ồn ào, lắm lời), 2 きびしい (nghiêm khắc), 3 しつこい (dai dẳng, lì lợm)."
     },
     {
       "id": "dn3-bun-076",
@@ -4683,7 +4683,7 @@
         "休暇"
       ],
       "answerIndex": 2,
-      "explanationVi": "定休日: ngày nghỉ định kỳ của cửa hàng/công ty (店の定休日). Nhiễu: 1 休日 (ngày nghỉ nói chung), 2 祝日 (ngày lễ quốc gia), 4 休暇 (kỳ nghỉ phép)."
+      "explanationVi": "定休日[ていきゅうび]: ngày nghỉ định kỳ của cửa hàng/công ty (店[みせ]の定休日[ていきゅうび]). Nhiễu: 1 休日[きゅうじつ] (ngày nghỉ nói chung), 2 祝日[しゅくじつ] (ngày lễ quốc gia), 4 休暇[きゅうか] (kỳ nghỉ phép)."
     },
     {
       "id": "dn3-bun-077",
@@ -4702,7 +4702,7 @@
         "習慣"
       ],
       "answerIndex": 3,
-      "explanationVi": "習慣: thói quen (祖父の習慣だ). Nhiễu: 1 普通 (bình thường), 2 実行 (thực hiện), 3 一般 (phổ biến, nói chung)."
+      "explanationVi": "習慣[しゅうかん]: thói quen (祖父[そふ]の習慣[しゅうかん]だ). Nhiễu: 1 普通[ふつう] (bình thường), 2 実行[じっこう] (thực hiện), 3 一般[いっぱん] (phổ biến, nói chung)."
     },
     {
       "id": "dn3-bun-078",
@@ -4721,7 +4721,7 @@
         "話"
       ],
       "answerIndex": 1,
-      "explanationVi": "息: hơi thở (息が苦しい = khó thở). Nhiễu: 1 声 (giọng nói), 3 ことば (ngôn từ), 4 話 (câu chuyện)."
+      "explanationVi": "息[いき]: hơi thở (息[いき]が苦[くる]しい = khó thở). Nhiễu: 1 声[こえ] (giọng nói), 3 ことば (ngôn từ), 4 話[はなし] (câu chuyện)."
     },
     {
       "id": "dn3-bun-079",
@@ -4740,7 +4740,7 @@
         "ちゃんと"
       ],
       "answerIndex": 2,
-      "explanationVi": "たいてい: thường, phần lớn (休みの日はたいてい〜). Nhiễu: 1 こっそり (lén lút), 2 ぐっすり (ngủ say), 4 ちゃんと (đàng hoàng, nghiêm chỉnh)."
+      "explanationVi": "たいてい: thường, phần lớn (休[やす]みの日[ひ]はたいてい〜). Nhiễu: 1 こっそり (lén lút), 2 ぐっすり (ngủ say), 4 ちゃんと (đàng hoàng, nghiêm chỉnh)."
     },
     {
       "id": "dn3-bun-080",
@@ -4759,7 +4759,7 @@
         "投書"
       ],
       "answerIndex": 0,
-      "explanationVi": "連絡: liên lạc (メールで連絡をする). Nhiễu: 2 予報 (dự báo), 3 命令 (mệnh lệnh), 4 投書 (gửi thư góp ý/tòa soạn)."
+      "explanationVi": "連絡[れんらく]: liên lạc (メールで連絡[れんらく]をする). Nhiễu: 2 予報[よほう] (dự báo), 3 命令[めいれい] (mệnh lệnh), 4 投書[とうしょ] (gửi thư góp ý/tòa soạn)."
     },
     {
       "id": "dn3-bun-081",
@@ -4778,7 +4778,7 @@
         "現れた"
       ],
       "answerIndex": 0,
-      "explanationVi": "子どもができる: có thai, có con (vì câu sau nói dự kiến sinh tháng 10 nên chưa sinh). Nhiễu: 2 生まれた (đã sinh ra), 3 来た (đến), 4 現れた (xuất hiện)."
+      "explanationVi": "子[こ]どもができる: có thai, có con (vì câu sau nói dự kiến sinh tháng 10 nên chưa sinh). Nhiễu: 2 生[う]まれた (đã sinh ra), 3 来[き]た (đến), 4 現[あらわ]れた (xuất hiện)."
     },
     {
       "id": "dn3-bun-082",
@@ -4797,7 +4797,7 @@
         "かならず"
       ],
       "answerIndex": 1,
-      "explanationVi": "ずいぶん: rất nhiều, đáng kể (ずいぶん上手になった). Nhiễu: 1 もともと (vốn dĩ), 3 きっと (chắc chắn), 4 かならず (nhất định)."
+      "explanationVi": "ずいぶん: rất nhiều, đáng kể (ずいぶん上手[じょうず]になった). Nhiễu: 1 もともと (vốn dĩ), 3 きっと (chắc chắn), 4 かならず (nhất định)."
     },
     {
       "id": "dn3-bun-083",
@@ -4816,7 +4816,7 @@
         "かゆくて"
       ],
       "answerIndex": 0,
-      "explanationVi": "するどい（鋭い）: sắc bén, sắc sảo (鋭い批評). Nhiễu: 2 さわがしい (ồn ào), 3 だらしない (luộm thuộm, cẩu thả), 4 かゆい (ngứa)."
+      "explanationVi": "するどい（鋭[するど]い）: sắc bén, sắc sảo (鋭[するど]い批評[ひひょう]). Nhiễu: 2 さわがしい (ồn ào), 3 だらしない (luộm thuộm, cẩu thả), 4 かゆい (ngứa)."
     },
     {
       "id": "dn3-bun-084",
@@ -4835,7 +4835,7 @@
         "家事"
       ],
       "answerIndex": 3,
-      "explanationVi": "家事: việc nhà (家事を手伝う). Nhiễu: 1 行事 (sự kiện, nghi lễ), 2 食事 (bữa ăn), 3 事故 (tai nạn)."
+      "explanationVi": "家事[かじ]: việc nhà (家事[かじ]を手伝[てつだ]う). Nhiễu: 1 行事[ぎょうじ] (sự kiện, nghi lễ), 2 食事[しょくじ] (bữa ăn), 3 事故[じこ] (tai nạn)."
     },
     {
       "id": "dn3-bun-085",
@@ -4854,7 +4854,7 @@
         "トップ"
       ],
       "answerIndex": 1,
-      "explanationVi": "プロ: chuyên nghiệp (プロの選手). Nhiễu: 1 ベテラン (lão luyện, kỳ cựu), 3 スター (ngôi sao), 4 トップ (hàng đầu)."
+      "explanationVi": "プロ: chuyên nghiệp (プロの選手[せんしゅ]). Nhiễu: 1 ベテラン (lão luyện, kỳ cựu), 3 スター (ngôi sao), 4 トップ (hàng đầu)."
     },
     {
       "id": "dn3-bun-086",
@@ -4873,7 +4873,7 @@
         "わずか"
       ],
       "answerIndex": 3,
-      "explanationVi": "わずか（な）: ít ỏi, chỉ còn chút ít (残りはわずかだ). Nhiễu: 1 あらた (mới mẻ), 2 余分 (dư thừa), 3 にわか (đột ngột)."
+      "explanationVi": "わずか（な）: ít ỏi, chỉ còn chút ít (残[のこ]りはわずかだ). Nhiễu: 1 あらた (mới mẻ), 2 余分[よぶん] (dư thừa), 3 にわか (đột ngột)."
     },
     {
       "id": "dn3-bun-087",
@@ -4892,7 +4892,7 @@
         "駐車場"
       ],
       "answerIndex": 3,
-      "explanationVi": "駐車場: bãi đỗ xe (会場には駐車場がない). Nhiễu: 1 道路 (đường xá), 2 車庫 (nhà để xe, gara), 3 停留所 (trạm dừng xe buýt)."
+      "explanationVi": "駐車場[ちゅうしゃじょう]: bãi đỗ xe (会場[かいじょう]には駐車場[ちゅうしゃじょう]がない). Nhiễu: 1 道路[どうろ] (đường xá), 2 車庫[しゃこ] (nhà để xe, gara), 3 停留所[ていりゅうじょ] (trạm dừng xe buýt)."
     },
     {
       "id": "dn3-bun-088",
@@ -4911,7 +4911,7 @@
         "引き止めないで"
       ],
       "answerIndex": 2,
-      "explanationVi": "断る: từ chối (断らないで引き受ける/やる). Nhiễu: 1 許す (tha thứ, cho phép), 2 やめる (dừng, nghỉ), 4 引き止める (giữ chân, níu lại)."
+      "explanationVi": "断[ことわ]る: từ chối (断[ことわ]らないで引[ひ]き受[う]ける/やる). Nhiễu: 1 許[ゆる]す (tha thứ, cho phép), 2 やめる (dừng, nghỉ), 4 引[ひ]き止[と]める (giữ chân, níu lại)."
     },
     {
       "id": "dn3-bun-089",
@@ -4930,7 +4930,7 @@
         "さっそく"
       ],
       "answerIndex": 0,
-      "explanationVi": "突然: đột nhiên (突然母に呼ばれた). Nhiễu: 2 至急 (khẩn cấp), 3 ときどき (thỉnh thoảng), 4 さっそく (ngay lập tức)."
+      "explanationVi": "突然[とつぜん]: đột nhiên (突然[とつぜん]母[はは]に呼[よ]ばれた). Nhiễu: 2 至急[しきゅう] (khẩn cấp), 3 ときどき (thỉnh thoảng), 4 さっそく (ngay lập tức)."
     },
     {
       "id": "dn3-bun-090",
@@ -4949,7 +4949,7 @@
         "報告"
       ],
       "answerIndex": 0,
-      "explanationVi": "合図: tín hiệu, ra hiệu (「通ってもいい」という合図). Nhiễu: 2 予報 (dự báo), 3 案内 (hướng dẫn), 4 報告 (báo cáo)."
+      "explanationVi": "合図[あいず]: tín hiệu, ra hiệu (「通[とお]ってもいい」という合図[あいず]). Nhiễu: 2 予報[よほう] (dự báo), 3 案内[あんない] (hướng dẫn), 4 報告[ほうこく] (báo cáo)."
     },
     {
       "id": "dn3-bun-091",
@@ -4968,7 +4968,7 @@
         "つもっている"
       ],
       "answerIndex": 3,
-      "explanationVi": "つもる（積もる）: chất dày, phủ dày (雪が積もる). Nhiễu: 1 つどう (tụ họp), 2 かさなる (chồng chéo), 3 たまる (tích tụ)."
+      "explanationVi": "つもる（積[つ]もる）: chất dày, phủ dày (雪[ゆき]が積[つ]もる). Nhiễu: 1 つどう (tụ họp), 2 かさなる (chồng chéo), 3 たまる (tích tụ)."
     },
     {
       "id": "dn3-bun-092",
@@ -4987,7 +4987,7 @@
         "中古"
       ],
       "answerIndex": 3,
-      "explanationVi": "中古: đồ đã qua sử dụng (中古の車 / 中古車). Nhiễu: 1 古風 (cổ phong, cổ điển), 2 稽古 (tập luyện), 3 古典 (cổ điển)."
+      "explanationVi": "中古[ちゅうこ]: đồ đã qua sử dụng (中古[ちゅうこ]の車[くるま] / 中古車[ちゅうこしゃ]). Nhiễu: 1 古風[こふう] (cổ phong, cổ điển), 2 稽古[けいこ] (tập luyện), 3 古典[こてん] (cổ điển)."
     },
     {
       "id": "dn3-bun-093",
@@ -5006,7 +5006,7 @@
         "熱心"
       ],
       "answerIndex": 1,
-      "explanationVi": "さかん（な）（盛んな）: thịnh hành, phát triển sôi nổi (ボランティア活動がさかんだ). Nhiễu: 1 主要 (chủ yếu), 3 にぎやか (náo nhiệt), 4 熱心 (nhiệt tình - dùng cho người)."
+      "explanationVi": "さかん（な）（盛[さか]んな）: thịnh hành, phát triển sôi nổi (ボランティア活動[かつどう]がさかんだ). Nhiễu: 1 主要[しゅよう] (chủ yếu), 3 にぎやか (náo nhiệt), 4 熱心[ねっしん] (nhiệt tình - dùng cho người)."
     },
     {
       "id": "dn3-bun-094",
@@ -5025,7 +5025,7 @@
         "小包"
       ],
       "answerIndex": 2,
-      "explanationVi": "書留: thư bảo đảm (現金を書留で送る). Nhiễu: 1 特急 (tốc hành đặc biệt), 2 配達 (giao hàng, phát thư), 4 小包 (bưu kiện)."
+      "explanationVi": "書留[かきとめ]: thư bảo đảm (現金[げんきん]を書留[かきとめ]で送[おく]る). Nhiễu: 1 特急[とっきゅう] (tốc hành đặc biệt), 2 配達[はいたつ] (giao hàng, phát thư), 4 小包[こづつみ] (bưu kiện)."
     },
     {
       "id": "dn3-bun-095",
@@ -5044,7 +5044,7 @@
         "おそらく"
       ],
       "answerIndex": 0,
-      "explanationVi": "ちっとも（〜ない）: chút nào cũng không (ちっとも成績が上がらない). Nhiễu: 2 ざっと (sơ qua, đại khái), 3 さらに (hơn nữa), 4 おそらく (có lẽ)."
+      "explanationVi": "ちっとも（〜ない）: chút nào cũng không (ちっとも成績[せいせき]が上[あ]がらない). Nhiễu: 2 ざっと (sơ qua, đại khái), 3 さらに (hơn nữa), 4 おそらく (có lẽ)."
     },
     {
       "id": "dn3-bun-096",
@@ -5063,7 +5063,7 @@
         "うえる"
       ],
       "answerIndex": 2,
-      "explanationVi": "はえる（生える）: mọc (草が生える). Nhiễu: 1 みのる (kết trái, chín), 2 さく (nở hoa), 4 うえる (trồng cây)."
+      "explanationVi": "はえる（生[は]える）: mọc (草[くさ]が生[は]える). Nhiễu: 1 みのる (kết trái, chín), 2 さく (nở hoa), 4 うえる (trồng cây)."
     },
     {
       "id": "dn3-bun-097",
@@ -5082,7 +5082,7 @@
         "運転"
       ],
       "answerIndex": 0,
-      "explanationVi": "電池: pin (電池が切れる = hết pin). Nhiễu: 2 発電 (phát điện), 3 電力 (điện lực), 4 運転 (lái xe, vận hành)."
+      "explanationVi": "電池[でんち]: pin (電池[でんち]が切[き]れる = hết pin). Nhiễu: 2 発電[はつでん] (phát điện), 3 電力[でんりょく] (điện lực), 4 運転[うんてん] (lái xe, vận hành)."
     },
     {
       "id": "dn3-bun-098",
@@ -5101,7 +5101,7 @@
         "ドラマ"
       ],
       "answerIndex": 3,
-      "explanationVi": "ドラマ: phim truyền hình (テレビドラマを見る). Nhiễu: 1 マスコミ (truyền thông đại chúng), 2 ゲーム (trò chơi), 3 リズム (nhịp điệu)."
+      "explanationVi": "ドラマ: phim truyền hình (テレビドラマを見[み]る). Nhiễu: 1 マスコミ (truyền thông đại chúng), 2 ゲーム (trò chơi), 3 リズム (nhịp điệu)."
     },
     {
       "id": "dn3-bun-099",
@@ -5120,7 +5120,7 @@
         "めざして"
       ],
       "answerIndex": 3,
-      "explanationVi": "めざす（目指す）: hướng tới mục tiêu (合格を目指す). Nhiễu: 1 ささえる (nâng đỡ), 2 かせぐ (kiếm tiền), 3 めだつ (nổi bật)."
+      "explanationVi": "めざす（目指[めざ]す）: hướng tới mục tiêu (合格[ごうかく]を目指[めざ]す). Nhiễu: 1 ささえる (nâng đỡ), 2 かせぐ (kiếm tiền), 3 めだつ (nổi bật)."
     },
     {
       "id": "dn3-bun-100",
@@ -5139,7 +5139,7 @@
         "はっている"
       ],
       "answerIndex": 0,
-      "explanationVi": "にる（似る）: giống (母の声に似ている). Nhiễu: 2 あう (hợp, gặp), 3 よる (ghé qua, say), 4 はる (dán, căng) / はう (bò)."
+      "explanationVi": "にる（似[に]る）: giống (母[はは]の声[こえ]に似[に]ている). Nhiễu: 2 あう (hợp, gặp), 3 よる (ghé qua, say), 4 はる (dán, căng) / はう (bò)."
     },
     {
       "id": "dn3-bun-101",
@@ -5158,7 +5158,7 @@
         "日記"
       ],
       "answerIndex": 0,
-      "explanationVi": "見出し: tiêu đề bài báo (新聞の見出し). Nhiễu: 2 宛名 (tên người nhận thư), 3 題 (nhan đề tác phẩm/bài luận), 4 日記 (nhật ký)."
+      "explanationVi": "見出[みだ]し: tiêu đề bài báo (新聞[しんぶん]の見出[みだ]し). Nhiễu: 2 宛名[あてな] (tên người nhận thư), 3 題[だい] (nhan đề tác phẩm/bài luận), 4 日記[にっき] (nhật ký)."
     },
     {
       "id": "dn3-bun-102",
@@ -5177,7 +5177,7 @@
         "ぜいたく"
       ],
       "answerIndex": 3,
-      "explanationVi": "ぜいたく（な）: xa xỉ, phung phí (ぜいたくな生活). Nhiễu: 1 豊富 (phong phú), 2 見事 (xuất sắc, tuyệt đẹp), 3 有利 (có lợi)."
+      "explanationVi": "ぜいたく（な）: xa xỉ, phung phí (ぜいたくな生活[せいかつ]). Nhiễu: 1 豊富[ほうふ] (phong phú), 2 見事[みごと] (xuất sắc, tuyệt đẹp), 3 有利[ゆうり] (có lợi)."
     },
     {
       "id": "dn3-bun-103",
@@ -5196,7 +5196,7 @@
         "ぽかぽか"
       ],
       "answerIndex": 0,
-      "explanationVi": "ぴかぴか: sáng loáng, bóng lộn (新車でぴかぴか). Nhiễu: 2 ほかほか (nóng hổi), 3 ぎりぎり (sát nút, vừa kịp), 4 ぽかぽか (ấm áp kiểu nắng xuân)."
+      "explanationVi": "ぴかぴか: sáng loáng, bóng lộn (新車[しんしゃ]でぴかぴか). Nhiễu: 2 ほかほか (nóng hổi), 3 ぎりぎり (sát nút, vừa kịp), 4 ぽかぽか (ấm áp kiểu nắng xuân)."
     },
     {
       "id": "dn3-bun-104",
@@ -5215,7 +5215,7 @@
         "頼った"
       ],
       "answerIndex": 1,
-      "explanationVi": "助かる: được giúp đỡ rất nhiều, đỡ vất vả (手伝ってもらって助かった). Nhiễu: 1 喜ぶ (vui mừng), 3 敬う (kính trọng), 4 頼る (dựa dẫm)."
+      "explanationVi": "助[たす]かる: được giúp đỡ rất nhiều, đỡ vất vả (手伝[てつだ]ってもらって助[たす]かった). Nhiễu: 1 喜[よろこ]ぶ (vui mừng), 3 敬[うやま]う (kính trọng), 4 頼[たよ]る (dựa dẫm)."
     },
     {
       "id": "dn3-bun-105",
@@ -5234,7 +5234,7 @@
         "センス"
       ],
       "answerIndex": 2,
-      "explanationVi": "サイン: chữ ký (判子かサイン). Nhiễu: 1 タイプ (kiểu, loại), 2 ページ (trang), 4 センス (gu thẩm mỹ)."
+      "explanationVi": "サイン: chữ ký (判子[はんこ]かサイン). Nhiễu: 1 タイプ (kiểu, loại), 2 ページ (trang), 4 センス (gu thẩm mỹ)."
     },
     {
       "id": "dn3-bun-106",
@@ -5253,7 +5253,7 @@
         "今日"
       ],
       "answerIndex": 2,
-      "explanationVi": "おととい（一昨日）: hôm kia (〜からずっと降り続いている chỉ thời điểm quá khứ). Nhiễu: 1 翌日 (ngày hôm sau), 2 あさって (ngày kia - tương lai), 4 今日 (hôm nay - không hợp với ずっと降り続いている)."
+      "explanationVi": "おととい（一昨日[おととい]）: hôm kia (〜からずっと降[ふ]り続[つづ]いている chỉ thời điểm quá khứ). Nhiễu: 1 翌日[よくじつ] (ngày hôm sau), 2 あさって (ngày kia - tương lai), 4 今日[きょう] (hôm nay - không hợp với ずっと降[ふ]り続[つづ]いている)."
     },
     {
       "id": "dn3-bun-107",
@@ -5272,7 +5272,7 @@
         "いっせいに"
       ],
       "answerIndex": 3,
-      "explanationVi": "いっせいに（一斉に）: đồng loạt, cùng lúc (花がいっせいに咲き始めた). Nhiễu: 1 自由に (tự do), 2 いっぱいに (đầy ắp), 3 合わせて (hòa theo, kết hợp với)."
+      "explanationVi": "いっせいに（一斉[いっせい]に）: đồng loạt, cùng lúc (花[はな]がいっせいに咲[さ]き始[はじ]めた). Nhiễu: 1 自由[じゆう]に (tự do), 2 いっぱいに (đầy ắp), 3 合[あ]わせて (hòa theo, kết hợp với)."
     },
     {
       "id": "dn3-bun-108",
@@ -5291,7 +5291,7 @@
         "行き帰り"
       ],
       "answerIndex": 1,
-      "explanationVi": "日帰り: đi về trong ngày (日帰りで温泉に行く). Nhiễu: 1 往復 (khứ hồi), 3 宿泊 (lưu trú qua đêm), 4 行き帰り (lúc đi và lúc về)."
+      "explanationVi": "日帰[ひがえ]り: đi về trong ngày (日帰[ひがえ]りで温泉[おんせん]に行[い]く). Nhiễu: 1 往復[おうふく] (khứ hồi), 3 宿泊[しゅくはく] (lưu trú qua đêm), 4 行[い]き帰[かえ]り (lúc đi và lúc về)."
     },
     {
       "id": "dn3-bun-109",
@@ -5310,7 +5310,7 @@
         "しまっている"
       ],
       "answerIndex": 0,
-      "explanationVi": "ふくむ（含む）: chứa đựng (ビタミンを多く含んでいる). Nhiễu: 2 はさむ (kẹp giữa), 3 のべる (trình bày), 4 しまう (cất đi)."
+      "explanationVi": "ふくむ（含[ふく]む）: chứa đựng (ビタミンを多[おお]く含[ふく]んでいる). Nhiễu: 2 はさむ (kẹp giữa), 3 のべる (trình bày), 4 しまう (cất đi)."
     },
     {
       "id": "dn3-bun-110",
@@ -5329,7 +5329,7 @@
         "当番"
       ],
       "answerIndex": 3,
-      "explanationVi": "当番: phiên trực, trực nhật (掃除当番がまわってくる). Nhiễu: 1 担任 (giáo viên chủ nhiệm), 2 受け持ち (phụ trách), 3 順番 (thứ tự)."
+      "explanationVi": "当番[とうばん]: phiên trực, trực nhật (掃除当番[そうじとうばん]がまわってくる). Nhiễu: 1 担任[たんにん] (giáo viên chủ nhiệm), 2 受[う]け持[も]ち (phụ trách), 3 順番[じゅんばん] (thứ tự)."
     },
     {
       "id": "dn3-iikae-001",
@@ -5348,7 +5348,7 @@
         "リーダー"
       ],
       "answerIndex": 0,
-      "explanationVi": "メンバー = 会員 (hội viên/thành viên). Nhiễu: 2 会長 (hội trưởng), 3 新会員 (hội viên mới), 4 リーダー (trưởng nhóm)."
+      "explanationVi": "メンバー = 会員[かいいん] (hội viên/thành viên). Nhiễu: 2 会長[かいちょう] (hội trưởng), 3 新会員[しんかいいん] (hội viên mới), 4 リーダー (trưởng nhóm)."
     },
     {
       "id": "dn3-iikae-002",
@@ -5367,7 +5367,7 @@
         "だめだ"
       ],
       "answerIndex": 2,
-      "explanationVi": "おしい (惜しい) = 残念だ (đáng tiếc, suýt nữa thì được). Nhiễu: 1 びっくりした (giật mình/ngạc nhiên), 2 あぶなかった (nguy hiểm), 4 だめだ (không được/hỏng rồi)."
+      "explanationVi": "おしい (惜[お]しい) = 残念[ざんねん]だ (đáng tiếc, suýt nữa thì được). Nhiễu: 1 びっくりした (giật mình/ngạc nhiên), 2 あぶなかった (nguy hiểm), 4 だめだ (không được/hỏng rồi)."
     },
     {
       "id": "dn3-iikae-003",
@@ -5386,7 +5386,7 @@
         "一部"
       ],
       "answerIndex": 0,
-      "explanationVi": "残らず = 全部 (toàn bộ, không sót lại gì). Nhiễu: 2 大部分 (đại bộ phận), 3 だいたい (đại khái/khoảng), 4 一部 (một phần)."
+      "explanationVi": "残[のこ]らず = 全部[ぜんぶ] (toàn bộ, không sót lại gì). Nhiễu: 2 大部分[だいぶぶん] (đại bộ phận), 3 だいたい (đại khái/khoảng), 4 一部[いちぶ] (một phần)."
     },
     {
       "id": "dn3-iikae-004",
@@ -5405,7 +5405,7 @@
         "学者"
       ],
       "answerIndex": 2,
-      "explanationVi": "公務員 = 役人 (công chức, nhân viên cơ quan nhà nước). Nhiễu: 1 教師 (giáo viên), 2 政治家 (chính trị gia), 4 学者 (học giả)."
+      "explanationVi": "公務員[こうむいん] = 役人[やくにん] (công chức, nhân viên cơ quan nhà nước). Nhiễu: 1 教師[きょうし] (giáo viên), 2 政治家[せいじか] (chính trị gia), 4 学者[がくしゃ] (học giả)."
     },
     {
       "id": "dn3-iikae-005",
@@ -5424,7 +5424,7 @@
         "注目される"
       ],
       "answerIndex": 1,
-      "explanationVi": "はやる (流行る) = 流行する (thịnh hành, thành mốt). Nhiễu: 1 売れる (bán chạy), 3 増える (tăng lên), 4 注目される (được chú ý)."
+      "explanationVi": "はやる (流行[はや]る) = 流行[りゅうこう]する (thịnh hành, thành mốt). Nhiễu: 1 売[う]れる (bán chạy), 3 増[ふ]える (tăng lên), 4 注目[ちゅうもく]される (được chú ý)."
     },
     {
       "id": "dn3-iikae-006",
@@ -5443,7 +5443,7 @@
         "申し込む"
       ],
       "answerIndex": 2,
-      "explanationVi": "キャンセルする = 取り消す (hủy bỏ). Nhiễu: 1 追加する (bổ sung/thêm vào), 2 予約する (đặt trước), 4 申し込む (đăng ký)."
+      "explanationVi": "キャンセルする = 取[と]り消[け]す (hủy bỏ). Nhiễu: 1 追加[ついか]する (bổ sung/thêm vào), 2 予約[よやく]する (đặt trước), 4 申[もう]し込[こ]む (đăng ký)."
     },
     {
       "id": "dn3-iikae-007",
@@ -5462,7 +5462,7 @@
         "最近"
       ],
       "answerIndex": 2,
-      "explanationVi": "先日 = この間 (hôm nọ, vài ngày trước). Nhiễu: 1 翌日 (ngày hôm sau), 2 さっき (vừa nãy), 4 最近 (gần đây)."
+      "explanationVi": "先日[せんじつ] = この間[あいだ] (hôm nọ, vài ngày trước). Nhiễu: 1 翌日[よくじつ] (ngày hôm sau), 2 さっき (vừa nãy), 4 最近[さいきん] (gần đây)."
     },
     {
       "id": "dn3-iikae-008",
@@ -5481,7 +5481,7 @@
         "びっくりさせる"
       ],
       "answerIndex": 3,
-      "explanationVi": "おどかす (脅かす) = びっくりさせる (hù dọa, làm giật mình hoảng sợ). Nhiễu: 1 いじめる (bắt nạt), 2 泣かせる (làm khóc), 3 困らせる (làm khó xử)."
+      "explanationVi": "おどかす (脅[おど]かす) = びっくりさせる (hù dọa, làm giật mình hoảng sợ). Nhiễu: 1 いじめる (bắt nạt), 2 泣[な]かせる (làm khóc), 3 困[こま]らせる (làm khó xử)."
     },
     {
       "id": "dn3-iikae-009",
@@ -5500,7 +5500,7 @@
         "よくない"
       ],
       "answerIndex": 3,
-      "explanationVi": "いけない = よくない (không tốt, không ổn). Nhiễu: 1 大変だ (vất vả/nghiêm trọng), 2 変だ (kỳ lạ), 3 残念だ (đáng tiếc)."
+      "explanationVi": "いけない = よくない (không tốt, không ổn). Nhiễu: 1 大変[たいへん]だ (vất vả/nghiêm trọng), 2 変[へん]だ (kỳ lạ), 3 残念[ざんねん]だ (đáng tiếc)."
     },
     {
       "id": "dn3-iikae-010",
@@ -5519,7 +5519,7 @@
         "出席"
       ],
       "answerIndex": 0,
-      "explanationVi": "用意 = 準備 (chuẩn bị). Nhiễu: 2 外出 (ra ngoài), 3 出発 (xuất phát), 4 出席 (tham dự)."
+      "explanationVi": "用意[ようい] = 準備[じゅんび] (chuẩn bị). Nhiễu: 2 外出[がいしゅつ] (ra ngoài), 3 出発[しゅっぱつ] (xuất phát), 4 出席[しゅっせき] (tham dự)."
     },
     {
       "id": "dn3-iikae-011",
@@ -5538,7 +5538,7 @@
         "増やした"
       ],
       "answerIndex": 1,
-      "explanationVi": "うしなう (失う) = なくす (đánh mất). Nhiễu: 1 手に入れた (có được), 3 減らした (làm giảm), 4 増やした (làm tăng)."
+      "explanationVi": "うしなう (失[うしな]う) = なくす (đánh mất). Nhiễu: 1 手[て]に入[い]れた (có được), 3 減[へ]らした (làm giảm), 4 増[ふ]やした (làm tăng)."
     },
     {
       "id": "dn3-iikae-012",
@@ -5557,7 +5557,7 @@
         "変だ"
       ],
       "answerIndex": 2,
-      "explanationVi": "さわがしい (騒がしい) = うるさい (ồn ào, náo động). Nhiễu: 1 明るい (sáng sủa), 2 静かだ (yên tĩnh), 4 変だ (kỳ lạ)."
+      "explanationVi": "さわがしい (騒[さわ]がしい) = うるさい (ồn ào, náo động). Nhiễu: 1 明[あか]るい (sáng sủa), 2 静[しず]かだ (yên tĩnh), 4 変[へん]だ (kỳ lạ)."
     },
     {
       "id": "dn3-iikae-013",
@@ -5576,7 +5576,7 @@
         "外国"
       ],
       "answerIndex": 3,
-      "explanationVi": "海外 = 外国 (nước ngoài). Nhiễu: 1 世界中 (khắp thế giới), 2 都会 (thành phố lớn), 3 大企業 (doanh nghiệp lớn)."
+      "explanationVi": "海外[かいがい] = 外国[がいこく] (nước ngoài). Nhiễu: 1 世界中[せかいじゅう] (khắp thế giới), 2 都会[とかい] (thành phố lớn), 3 大企業[だいきぎょう] (doanh nghiệp lớn)."
     },
     {
       "id": "dn3-iikae-014",
@@ -5595,7 +5595,7 @@
         "付近"
       ],
       "answerIndex": 2,
-      "explanationVi": "このごろ = 最近 (dạo này, gần đây). Nhiễu: 1 今ごろ (tầm giờ này), 2 日ごろ (ngày thường/thường ngày), 4 付近 (vùng lân cận)."
+      "explanationVi": "このごろ = 最近[さいきん] (dạo này, gần đây). Nhiễu: 1 今[いま]ごろ (tầm giờ này), 2 日[ひ]ごろ (ngày thường/thường ngày), 4 付近[ふきん] (vùng lân cận)."
     },
     {
       "id": "dn3-iikae-015",
@@ -5614,7 +5614,7 @@
         "選ぶ"
       ],
       "answerIndex": 1,
-      "explanationVi": "加える = 入れる (thêm vào, cho vào nhóm). Nhiễu: 1 誘う (rủ rê/mời), 3 除く (loại trừ), 4 選ぶ (chọn lựa)."
+      "explanationVi": "加[くわ]える = 入[い]れる (thêm vào, cho vào nhóm). Nhiễu: 1 誘[さそ]う (rủ rê/mời), 3 除[のぞ]く (loại trừ), 4 選[えら]ぶ (chọn lựa)."
     },
     {
       "id": "dn3-iikae-016",
@@ -5633,7 +5633,7 @@
         "いつも"
       ],
       "answerIndex": 3,
-      "explanationVi": "年中 = いつも (quanh năm suốt tháng, lúc nào cũng). Nhiễu: 1 ときどき (thỉnh thoảng), 2 たまに (hiếm khi/đôi lúc), 3 一年間 (trong suốt một năm)."
+      "explanationVi": "年中[ねんじゅう] = いつも (quanh năm suốt tháng, lúc nào cũng). Nhiễu: 1 ときどき (thỉnh thoảng), 2 たまに (hiếm khi/đôi lúc), 3 一年間[いちねんかん] (trong suốt một năm)."
     },
     {
       "id": "dn3-iikae-017",
@@ -5652,7 +5652,7 @@
         "苦手"
       ],
       "answerIndex": 2,
-      "explanationVi": "欠点 = 短所 (khuyết điểm, sở đoản). Nhiễu: 1 不安 (bất an/lo lắng), 2 苦労 (vất vả/gian khổ), 4 苦手 (kém/không giỏi)."
+      "explanationVi": "欠点[けってん] = 短所[たんしょ] (khuyết điểm, sở đoản). Nhiễu: 1 不安[ふあん] (bất an/lo lắng), 2 苦労[くろう] (vất vả/gian khổ), 4 苦手[にがて] (kém/không giỏi)."
     },
     {
       "id": "dn3-iikae-018",
@@ -5671,7 +5671,7 @@
         "つんで"
       ],
       "answerIndex": 0,
-      "explanationVi": "つめる (詰める) = 入れる (nhét vào, bỏ vào đầy). Nhiễu: 2 おいて (đặt để), 3 ならべて (xếp hàng), 4 つんで (chất đống/xếp chồng)."
+      "explanationVi": "つめる (詰[つ]める) = 入[い]れる (nhét vào, bỏ vào đầy). Nhiễu: 2 おいて (đặt để), 3 ならべて (xếp hàng), 4 つんで (chất đống/xếp chồng)."
     },
     {
       "id": "dn3-iikae-019",
@@ -5690,7 +5690,7 @@
         "全部"
       ],
       "answerIndex": 1,
-      "explanationVi": "おしまい = 終わり (kết thúc, phần cuối). Nhiễu: 1 始め (bắt đầu), 3 途中 (giữa chừng), 4 全部 (toàn bộ)."
+      "explanationVi": "おしまい = 終[お]わり (kết thúc, phần cuối). Nhiễu: 1 始[はじ]め (bắt đầu), 3 途中[とちゅう] (giữa chừng), 4 全部[ぜんぶ] (toàn bộ)."
     },
     {
       "id": "dn3-iikae-020",
@@ -5709,7 +5709,7 @@
         "会えて"
       ],
       "answerIndex": 3,
-      "explanationVi": "お目にかかる là khiêm nhường ngữ của 会う (gặp mặt) → お目にかかれて = 会えて. Nhiễu: 1 お世話になって (được giúp đỡ), 2 見てもらって (được xem giúp), 3 聞けて (nghe được)."
+      "explanationVi": "お目[め]にかかる là khiêm nhường ngữ của 会[あ]う (gặp mặt) → お目[め]にかかれて = 会[あ]えて. Nhiễu: 1 お世話[せわ]になって (được giúp đỡ), 2 見[み]てもらって (được xem giúp), 3 聞[き]けて (nghe được)."
     },
     {
       "id": "dn3-iikae-021",
@@ -5728,7 +5728,7 @@
         "変だ"
       ],
       "answerIndex": 3,
-      "explanationVi": "おかしい = 変だ (kỳ lạ, không bình thường). Nhiễu: 1 おもしろい (thú vị), 2 いい (tốt), 3 心配だ (lo lắng)."
+      "explanationVi": "おかしい = 変[へん]だ (kỳ lạ, không bình thường). Nhiễu: 1 おもしろい (thú vị), 2 いい (tốt), 3 心配[しんぱい]だ (lo lắng)."
     },
     {
       "id": "dn3-iikae-022",
@@ -5747,7 +5747,7 @@
         "持った"
       ],
       "answerIndex": 2,
-      "explanationVi": "うばう (奪う) = 取る (cướp đoạt, lấy mất). Nhiễu: 1 もらった (đã nhận), 2 つかまえた (đã bắt giữ), 4 持った (đã cầm)."
+      "explanationVi": "うばう (奪[うば]う) = 取[と]る (cướp đoạt, lấy mất). Nhiễu: 1 もらった (đã nhận), 2 つかまえた (đã bắt giữ), 4 持[も]った (đã cầm)."
     },
     {
       "id": "dn3-iikae-023",
@@ -5766,7 +5766,7 @@
         "商店"
       ],
       "answerIndex": 2,
-      "explanationVi": "企業 = 会社 (doanh nghiệp, công ty). Nhiễu: 1 大学 (đại học), 2 グループ (nhóm), 4 商店 (cửa hàng)."
+      "explanationVi": "企業[きぎょう] = 会社[かいしゃ] (doanh nghiệp, công ty). Nhiễu: 1 大学[だいがく] (đại học), 2 グループ (nhóm), 4 商店[しょうてん] (cửa hàng)."
     },
     {
       "id": "dn3-iikae-024",
@@ -5804,7 +5804,7 @@
         "働いた"
       ],
       "answerIndex": 0,
-      "explanationVi": "くたびれる = 疲れる (mệt mỏi, thấm mệt). Nhiễu: 2 がんばった (đã cố gắng), 3 楽しかった (đã vui), 4 働いた (đã làm việc)."
+      "explanationVi": "くたびれる = 疲[つか]れる (mệt mỏi, thấm mệt). Nhiễu: 2 がんばった (đã cố gắng), 3 楽[たの]しかった (đã vui), 4 働[はたら]いた (đã làm việc)."
     },
     {
       "id": "dn3-iikae-026",
@@ -5823,7 +5823,7 @@
         "直前"
       ],
       "answerIndex": 1,
-      "explanationVi": "先 (trong ngữ cảnh thời gian) = 将来 (tương lai, sau này). Nhiễu: 1 過去 (quá khứ), 3 予定 (dự định), 4 直前 (ngay trước đó)."
+      "explanationVi": "先[さき] (trong ngữ cảnh thời gian) = 将来[しょうらい] (tương lai, sau này). Nhiễu: 1 過去[かこ] (quá khứ), 3 予定[よてい] (dự định), 4 直前[ちょくぜん] (ngay trước đó)."
     },
     {
       "id": "dn3-iikae-027",
@@ -5842,7 +5842,7 @@
         "りっぱに"
       ],
       "answerIndex": 2,
-      "explanationVi": "うまい = 上手な (giỏi, khéo léo) → うまく = 上手に. Nhiễu: 1 きれいに (đẹp/sạch), 2 やさしく (hiền lành/dễ), 4 りっぱに (xuất sắc/đàng hoàng)."
+      "explanationVi": "うまい = 上手[じょうず]な (giỏi, khéo léo) → うまく = 上手[じょうず]に. Nhiễu: 1 きれいに (đẹp/sạch), 2 やさしく (hiền lành/dễ), 4 りっぱに (xuất sắc/đàng hoàng)."
     },
     {
       "id": "dn3-iikae-028",
@@ -5861,7 +5861,7 @@
         "だんだん"
       ],
       "answerIndex": 3,
-      "explanationVi": "しだいに (次第に) = だんだん (dần dần). Nhiễu: 1 そろそろ (sắp đến lúc), 2 ますます (ngày càng), 3 どんどん (liên tiếp/nhanh chóng)."
+      "explanationVi": "しだいに (次第[しだい]に) = だんだん (dần dần). Nhiễu: 1 そろそろ (sắp đến lúc), 2 ますます (ngày càng), 3 どんどん (liên tiếp/nhanh chóng)."
     },
     {
       "id": "dn3-iikae-029",
@@ -5880,7 +5880,7 @@
         "修理する"
       ],
       "answerIndex": 0,
-      "explanationVi": "片付ける = 元の所に戻す (dọn dẹp, trả về chỗ cũ). Nhiễu: 2 洗ってきれいにする (rửa sạch), 3 捨てる (vứt bỏ), 4 修理する (sửa chữa)."
+      "explanationVi": "片付[かたづ]ける = 元[もと]の所[ところ]に戻[もど]す (dọn dẹp, trả về chỗ cũ). Nhiễu: 2 洗[あら]ってきれいにする (rửa sạch), 3 捨[す]てる (vứt bỏ), 4 修理[しゅうり]する (sửa chữa)."
     },
     {
       "id": "dn3-iikae-030",
@@ -5899,7 +5899,7 @@
         "体の調子"
       ],
       "answerIndex": 3,
-      "explanationVi": "健康 = 体の調子 (sức khỏe, tình trạng cơ thể). Nhiễu: 1 元気 (khỏe khoắn/tinh thần tốt), 2 病気 (bệnh tật), 3 体力 (thể lực)."
+      "explanationVi": "健康[けんこう] = 体[からだ]の調子[ちょうし] (sức khỏe, tình trạng cơ thể). Nhiễu: 1 元気[げんき] (khỏe khoắn/tinh thần tốt), 2 病気[びょうき] (bệnh tật), 3 体力[たいりょく] (thể lực)."
     },
     {
       "id": "dn3-iikae-031",
@@ -5918,7 +5918,7 @@
         "うるさい"
       ],
       "answerIndex": 0,
-      "explanationVi": "まずい = よくない (không ổn, không hay, bất tiện). Nhiễu: 2 聞こえない (không nghe thấy), 3 心配だ (lo lắng), 4 うるさい (ồn ào)."
+      "explanationVi": "まずい = よくない (không ổn, không hay, bất tiện). Nhiễu: 2 聞[き]こえない (không nghe thấy), 3 心配[しんぱい]だ (lo lắng), 4 うるさい (ồn ào)."
     },
     {
       "id": "dn3-iikae-032",
@@ -5937,7 +5937,7 @@
         "授業"
       ],
       "answerIndex": 2,
-      "explanationVi": "演説 = スピーチ (diễn thuyết, phát biểu). Nhiễu: 1 説明 (giải thích), 2 論文 (luận văn), 4 授業 (giờ học)."
+      "explanationVi": "演説[えんぜつ] = スピーチ (diễn thuyết, phát biểu). Nhiễu: 1 説明[せつめい] (giải thích), 2 論文[ろんぶん] (luận văn), 4 授業[じゅぎょう] (giờ học)."
     },
     {
       "id": "dn3-iikae-033",
@@ -5956,7 +5956,7 @@
         "すぐに"
       ],
       "answerIndex": 0,
-      "explanationVi": "ほぼ = だいたい (hầu như, đại khái gần hết). Nhiễu: 2 全部 (toàn bộ), 3 やっと (cuối cùng cũng), 4 すぐに (ngay lập tức)."
+      "explanationVi": "ほぼ = だいたい (hầu như, đại khái gần hết). Nhiễu: 2 全部[ぜんぶ] (toàn bộ), 3 やっと (cuối cùng cũng), 4 すぐに (ngay lập tức)."
     },
     {
       "id": "dn3-iikae-034",
@@ -5975,7 +5975,7 @@
         "選択して"
       ],
       "answerIndex": 0,
-      "explanationVi": "めざす (目指す) = 目標にする (hướng tới, đặt làm mục tiêu). Nhiễu: 2 参考にして (tham khảo), 3 期待して (kỳ vọng), 4 選択して (lựa chọn)."
+      "explanationVi": "めざす (目指[めざ]す) = 目標[もくひょう]にする (hướng tới, đặt làm mục tiêu). Nhiễu: 2 参考[さんこう]にして (tham khảo), 3 期待[きたい]して (kỳ vọng), 4 選択[せんたく]して (lựa chọn)."
     },
     {
       "id": "dn3-iikae-035",
@@ -5994,7 +5994,7 @@
         "裏"
       ],
       "answerIndex": 1,
-      "explanationVi": "逆 = 反対 (ngược lại, ngược chiều). Nhiễu: 1 向かい (đối diện), 3 さかさま (lộn ngược trên dưới), 4 裏 (mặt sau)."
+      "explanationVi": "逆[ぎゃく] = 反対[はんたい] (ngược lại, ngược chiều). Nhiễu: 1 向[む]かい (đối diện), 3 さかさま (lộn ngược trên dưới), 4 裏[うら] (mặt sau)."
     },
     {
       "id": "dn3-iikae-036",
@@ -6013,7 +6013,7 @@
         "チーム"
       ],
       "answerIndex": 1,
-      "explanationVi": "機会 = チャンス (cơ hội). Nhiễu: 1 状況 (tình hình), 3 出来事 (sự việc/biến cố), 4 チーム (đội/nhóm)."
+      "explanationVi": "機会[きかい] = チャンス (cơ hội). Nhiễu: 1 状況[じょうきょう] (tình hình), 3 出来事[できごと] (sự việc/biến cố), 4 チーム (đội/nhóm)."
     },
     {
       "id": "dn3-iikae-037",
@@ -6032,7 +6032,7 @@
         "活発な"
       ],
       "answerIndex": 2,
-      "explanationVi": "おとなしい = 静かな (hiền lành, ít nói, trầm tĩnh). Nhiễu: 1 明るい (vui vẻ/tươi sáng), 2 うるさい (ồn ào), 4 活発な (hoạt bát)."
+      "explanationVi": "おとなしい = 静[しず]かな (hiền lành, ít nói, trầm tĩnh). Nhiễu: 1 明[あか]るい (vui vẻ/tươi sáng), 2 うるさい (ồn ào), 4 活発[かっぱつ]な (hoạt bát)."
     },
     {
       "id": "dn3-iikae-038",
@@ -6051,7 +6051,7 @@
         "決まり"
       ],
       "answerIndex": 3,
-      "explanationVi": "規則 = 決まり (quy tắc, quy định). Nhiễu: 1 例外 (ngoại lệ), 2 意味 (ý nghĩa), 3 変わり (sự thay đổi)."
+      "explanationVi": "規則[きそく] = 決[き]まり (quy tắc, quy định). Nhiễu: 1 例外[れいがい] (ngoại lệ), 2 意味[いみ] (ý nghĩa), 3 変[か]わり (sự thay đổi)."
     },
     {
       "id": "dn3-iikae-039",
@@ -6070,7 +6070,7 @@
         "かなり"
       ],
       "answerIndex": 1,
-      "explanationVi": "案外 = 思ったより (ngoài dự đoán, hơn mình tưởng). Nhiễu: 1 思った通り (đúng như đã nghĩ), 3 非常に (vô cùng), 4 かなり (khá là)."
+      "explanationVi": "案外[あんがい] = 思[おも]ったより (ngoài dự đoán, hơn mình tưởng). Nhiễu: 1 思[おも]った通[とお]り (đúng như đã nghĩ), 3 非常[ひじょう]に (vô cùng), 4 かなり (khá là)."
     },
     {
       "id": "dn3-iikae-040",
@@ -6089,7 +6089,7 @@
         "直して"
       ],
       "answerIndex": 3,
-      "explanationVi": "修理する = 直す (sửa chữa). Nhiễu: 1 貸して (cho mượn), 2 買って (mua), 3 運転して (lái xe)."
+      "explanationVi": "修理[しゅうり]する = 直[なお]す (sửa chữa). Nhiễu: 1 貸[か]して (cho mượn), 2 買[か]って (mua), 3 運転[うんてん]して (lái xe)."
     },
     {
       "id": "dn3-iikae-041",
@@ -6108,7 +6108,7 @@
         "大きすぎる"
       ],
       "answerIndex": 3,
-      "explanationVi": "だぶだぶだ = 大きすぎる (rộng thùng thình, quá cỡ). Nhiễu: 1 短すぎる (quá ngắn), 2 長すぎる (quá dài), 3 小さすぎる (quá nhỏ)."
+      "explanationVi": "だぶだぶだ = 大[おお]きすぎる (rộng thùng thình, quá cỡ). Nhiễu: 1 短[みじか]すぎる (quá ngắn), 2 長[なが]すぎる (quá dài), 3 小[ちい]さすぎる (quá nhỏ)."
     },
     {
       "id": "dn3-iikae-042",
@@ -6127,7 +6127,7 @@
         "様子"
       ],
       "answerIndex": 1,
-      "explanationVi": "加減 (お加減) = 具合 (tình trạng sức khỏe/cơ thể). Nhiễu: 1 病気 (bệnh tật), 3 けが (vết thương), 4 様子 (tình hình/dáng vẻ)."
+      "explanationVi": "加減[かげん] (お加減[かげん]) = 具合[ぐあい] (tình trạng sức khỏe/cơ thể). Nhiễu: 1 病気[びょうき] (bệnh tật), 3 けが (vết thương), 4 様子[ようす] (tình hình/dáng vẻ)."
     },
     {
       "id": "dn3-iikae-043",
@@ -6146,7 +6146,7 @@
         "冷たい"
       ],
       "answerIndex": 2,
-      "explanationVi": "はげしい (激しい) = 強い (dữ dội, mạnh mẽ). Nhiễu: 1 細かい (nhỏ/lất phất), 2 弱い (yếu), 4 冷たい (lạnh)."
+      "explanationVi": "はげしい (激[はげ]しい) = 強[つよ]い (dữ dội, mạnh mẽ). Nhiễu: 1 細[こま]かい (nhỏ/lất phất), 2 弱[よわ]い (yếu), 4 冷[つめ]たい (lạnh)."
     },
     {
       "id": "dn3-iikae-044",
@@ -6165,7 +6165,7 @@
         "いつも"
       ],
       "answerIndex": 1,
-      "explanationVi": "なるべく = できるだけ (cố gắng hết mức có thể). Nhiễu: 1 絶対に (tuyệt đối), 3 必ず (nhất định), 4 いつも (luôn luôn)."
+      "explanationVi": "なるべく = できるだけ (cố gắng hết mức có thể). Nhiễu: 1 絶対[ぜったい]に (tuyệt đối), 3 必[かなら]ず (nhất định), 4 いつも (luôn luôn)."
     },
     {
       "id": "dn3-iikae-045",
@@ -6184,7 +6184,7 @@
         "静かに"
       ],
       "answerIndex": 2,
-      "explanationVi": "あわてる (慌てる) → あわてて = 急いで (vội vàng, hấp tấp). Nhiễu: 1 ゆっくり (thong thả), 2 だまって (im lặng), 4 静かに (yên lặng)."
+      "explanationVi": "あわてる (慌[あわ]てる) → あわてて = 急[いそ]いで (vội vàng, hấp tấp). Nhiễu: 1 ゆっくり (thong thả), 2 だまって (im lặng), 4 静[しず]かに (yên lặng)."
     },
     {
       "id": "dn3-iikae-046",
@@ -6203,7 +6203,7 @@
         "委員"
       ],
       "answerIndex": 1,
-      "explanationVi": "首相 = 総理大臣 (Thủ tướng). Nhiễu: 1 大統領 (Tổng thống), 3 議長 (Chủ tịch hội nghị/nghị viện), 4 委員 (Ủy viên)."
+      "explanationVi": "首相[しゅしょう] = 総理大臣[そうりだいじん] (Thủ tướng). Nhiễu: 1 大統領[だいとうりょう] (Tổng thống), 3 議長[ぎちょう] (Chủ tịch hội nghị/nghị viện), 4 委員[いいん] (Ủy viên)."
     },
     {
       "id": "dn3-iikae-047",
@@ -6222,7 +6222,7 @@
         "始まったら"
       ],
       "answerIndex": 2,
-      "explanationVi": "済む = 終わる (xong, hoàn tất) → 済んだら = 終わったら. Nhiễu: 1 あったら (nếu có), 2 決まったら (nếu quyết định), 4 始まったら (nếu bắt đầu)."
+      "explanationVi": "済[す]む = 終[お]わる (xong, hoàn tất) → 済[す]んだら = 終[お]わったら. Nhiễu: 1 あったら (nếu có), 2 決[き]まったら (nếu quyết định), 4 始[はじ]まったら (nếu bắt đầu)."
     },
     {
       "id": "dn3-iikae-048",
@@ -6241,7 +6241,7 @@
         "少し悪かった"
       ],
       "answerIndex": 2,
-      "explanationVi": "ひどい = とても悪い (rất tệ, tồi tệ). Nhiễu: 1 とてもよかった (rất tốt), 2 少しよかった (hơi tốt), 4 少し悪かった (hơi tệ)."
+      "explanationVi": "ひどい = とても悪[わる]い (rất tệ, tồi tệ). Nhiễu: 1 とてもよかった (rất tốt), 2 少[すこ]しよかった (hơi tốt), 4 少[すこ]し悪[わる]かった (hơi tệ)."
     },
     {
       "id": "dn3-iikae-049",
@@ -6260,7 +6260,7 @@
         "少し"
       ],
       "answerIndex": 0,
-      "explanationVi": "すっかり = 全部 (hoàn toàn, toàn bộ). Nhiễu: 2 ほとんど (hầu hết), 3 半分ぐらい (khoảng một nửa), 4 少し (một chút)."
+      "explanationVi": "すっかり = 全部[ぜんぶ] (hoàn toàn, toàn bộ). Nhiễu: 2 ほとんど (hầu hết), 3 半分[はんぶん]ぐらい (khoảng một nửa), 4 少[すこ]し (một chút)."
     },
     {
       "id": "dn3-iikae-050",
@@ -6279,7 +6279,7 @@
         "話していた"
       ],
       "answerIndex": 3,
-      "explanationVi": "しゃべる = 話す (nói chuyện, trò chuyện). Nhiễu: 1 楽しんでいた (đã tận hưởng), 2 起きていた (đã thức), 3 飲んでいた (đã uống)."
+      "explanationVi": "しゃべる = 話[はな]す (nói chuyện, trò chuyện). Nhiễu: 1 楽[たの]しんでいた (đã tận hưởng), 2 起[お]きていた (đã thức), 3 飲[の]んでいた (đã uống)."
     },
     {
       "id": "dn3-iikae-051",
@@ -6298,7 +6298,7 @@
         "形"
       ],
       "answerIndex": 0,
-      "explanationVi": "生地 = 布 (vải). Nhiễu: 2 色 (màu sắc), 3 糸 (sợi chỉ), 4 形 (hình dáng)."
+      "explanationVi": "生地[きじ] = 布[ぬの] (vải). Nhiễu: 2 色[いろ] (màu sắc), 3 糸[いと] (sợi chỉ), 4 形[かたち] (hình dáng)."
     },
     {
       "id": "dn3-iikae-052",
@@ -6317,7 +6317,7 @@
         "ひまな"
       ],
       "answerIndex": 1,
-      "explanationVi": "あわただしい (慌ただしい) = 忙しい (bận rộn, tất bật không ngơi tay). Nhiễu: 1 楽しい (vui vẻ), 3 静かな (yên tĩnh), 4 ひまな (rảnh rỗi)."
+      "explanationVi": "あわただしい (慌[あわ]ただしい) = 忙[いそが]しい (bận rộn, tất bật không ngơi tay). Nhiễu: 1 楽[たの]しい (vui vẻ), 3 静[しず]かな (yên tĩnh), 4 ひまな (rảnh rỗi)."
     },
     {
       "id": "dn3-iikae-053",
@@ -6336,7 +6336,7 @@
         "雰囲気"
       ],
       "answerIndex": 2,
-      "explanationVi": "ながめ (眺め) = 景色 (phong cảnh, cảnh sắc). Nhiễu: 1 見かけ (vẻ bề ngoài), 2 方角 (phương hướng), 4 雰囲気 (bầu không khí)."
+      "explanationVi": "ながめ (眺[なが]め) = 景色[けしき] (phong cảnh, cảnh sắc). Nhiễu: 1 見[み]かけ (vẻ bề ngoài), 2 方角[ほうがく] (phương hướng), 4 雰囲気[ふんいき] (bầu không khí)."
     },
     {
       "id": "dn3-iikae-054",
@@ -6374,7 +6374,7 @@
         "変えた"
       ],
       "answerIndex": 0,
-      "explanationVi": "規則を破る = 規則を守らない (vi phạm quy tắc, không tuân thủ). Nhiễu: 2 間違えた (làm nhầm), 3 作った (đã tạo ra), 4 変えた (đã thay đổi)."
+      "explanationVi": "規則[きそく]を破[やぶ]る = 規則[きそく]を守[まも]らない (vi phạm quy tắc, không tuân thủ). Nhiễu: 2 間違[まちが]えた (làm nhầm), 3 作[つく]った (đã tạo ra), 4 変[か]えた (đã thay đổi)."
     },
     {
       "id": "dn3-iikae-056",
@@ -6393,7 +6393,7 @@
         "始まる"
       ],
       "answerIndex": 1,
-      "explanationVi": "雨があがる = 雨がやむ (tạnh mưa). Nhiễu: 1 休む (nghỉ ngơi), 3 降る (rơi/mưa rơi), 4 始まる (bắt đầu)."
+      "explanationVi": "雨[あめ]があがる = 雨[あめ]がやむ (tạnh mưa). Nhiễu: 1 休[やす]む (nghỉ ngơi), 3 降[ふ]る (rơi/mưa rơi), 4 始[はじ]まる (bắt đầu)."
     },
     {
       "id": "dn3-iikae-057",
@@ -6412,7 +6412,7 @@
         "鍋"
       ],
       "answerIndex": 2,
-      "explanationVi": "入れ物 = 容器 (vật đựng, hộp đựng). Nhiễu: 1 箱 (cái hộp/thùng), 2 皿 (cái đĩa), 4 鍋 (cái nồi)."
+      "explanationVi": "入[い]れ物[もの] = 容器[ようき] (vật đựng, hộp đựng). Nhiễu: 1 箱[はこ] (cái hộp/thùng), 2 皿[さら] (cái đĩa), 4 鍋[なべ] (cái nồi)."
     },
     {
       "id": "dn3-iikae-058",
@@ -6431,7 +6431,7 @@
         "取って"
       ],
       "answerIndex": 0,
-      "explanationVi": "勝手に (trong câu cho phép) = 自由に (tự do, tùy ý không cần hỏi). Nhiễu: 2 持っていって (mang đi), 3 すぐに (ngay lập tức), 4 取って (lấy)."
+      "explanationVi": "勝手[かって]に (trong câu cho phép) = 自由[じゆう]に (tự do, tùy ý không cần hỏi). Nhiễu: 2 持[も]っていって (mang đi), 3 すぐに (ngay lập tức), 4 取[と]って (lấy)."
     },
     {
       "id": "dn3-iikae-059",
@@ -6450,7 +6450,7 @@
         "もう一度"
       ],
       "answerIndex": 3,
-      "explanationVi": "あらためて (改めて) = もう一度 (lại một lần nữa, vào dịp khác). Nhiễu: 1 明日 (ngày mai), 2 先に (trước), 3 新しく (mới mẻ)."
+      "explanationVi": "あらためて (改[あらた]めて) = もう一度[いちど] (lại một lần nữa, vào dịp khác). Nhiễu: 1 明日[あした] (ngày mai), 2 先[さき]に (trước), 3 新[あたら]しく (mới mẻ)."
     },
     {
       "id": "dn3-iikae-060",
@@ -6469,7 +6469,7 @@
         "一緒に"
       ],
       "answerIndex": 2,
-      "explanationVi": "さかさまに (逆さまに) = 反対に (bị ngược, lộn ngược). Nhiễu: 1 順番に (theo thứ tự), 2 正確に (chính xác), 4 一緒に (cùng nhau)."
+      "explanationVi": "さかさまに (逆[さか]さまに) = 反対[はんたい]に (bị ngược, lộn ngược). Nhiễu: 1 順番[じゅんばん]に (theo thứ tự), 2 正確[せいかく]に (chính xác), 4 一緒[いっしょ]に (cùng nhau)."
     },
     {
       "id": "dn3-iikae-061",
@@ -6488,7 +6488,7 @@
         "上げながら"
       ],
       "answerIndex": 1,
-      "explanationVi": "かさをさす = 開いて使う (che ô, mở ô ra dùng). Nhiễu: 1 下げながら (vừa xách/rủ xuống), 3 抱えながら (vừa ôm), 4 上げながら (vừa giơ lên)."
+      "explanationVi": "かさをさす = 開[ひら]いて使[つか]う (che ô, mở ô ra dùng). Nhiễu: 1 下[さ]げながら (vừa xách/rủ xuống), 3 抱[かか]えながら (vừa ôm), 4 上[あ]げながら (vừa giơ lên)."
     },
     {
       "id": "dn3-iikae-062",
@@ -6507,7 +6507,7 @@
         "旅行"
       ],
       "answerIndex": 1,
-      "explanationVi": "おでかけ (お出かけ) = 外出 (ra ngoài). Nhiễu: 1 散歩 (đi dạo), 3 買い物 (mua sắm), 4 旅行 (du lịch)."
+      "explanationVi": "おでかけ (お出[で]かけ) = 外出[がいしゅつ] (ra ngoài). Nhiễu: 1 散歩[さんぽ] (đi dạo), 3 買[か]い物[もの] (mua sắm), 4 旅行[りょこう] (du lịch)."
     },
     {
       "id": "dn3-iikae-063",
@@ -6526,7 +6526,7 @@
         "ほんとうではない"
       ],
       "answerIndex": 0,
-      "explanationVi": "あきらかだ (明らかだ) = はっきりしている (rõ ràng, minh bạch). Nhiễu: 2 信じられない (không thể tin được), 3 わかっていない (chưa biết), 4 ほんとうではない (không phải sự thật)."
+      "explanationVi": "あきらかだ (明[あき]らかだ) = はっきりしている (rõ ràng, minh bạch). Nhiễu: 2 信[しん]じられない (không thể tin được), 3 わかっていない (chưa biết), 4 ほんとうではない (không phải sự thật)."
     },
     {
       "id": "dn3-iikae-064",
@@ -6545,7 +6545,7 @@
         "片道"
       ],
       "answerIndex": 0,
-      "explanationVi": "往復 = 行きと帰り (cả chiều đi và chiều về, khứ hồi). Nhiễu: 2 行き (chiều đi), 3 帰り (chiều về), 4 片道 (một chiều)."
+      "explanationVi": "往復[おうふく] = 行[い]きと帰[かえ]り (cả chiều đi và chiều về, khứ hồi). Nhiễu: 2 行[い]き (chiều đi), 3 帰[かえ]り (chiều về), 4 片道[かたみち] (một chiều)."
     },
     {
       "id": "dn3-iikae-065",
@@ -6564,7 +6564,7 @@
         "少し前に"
       ],
       "answerIndex": 3,
-      "explanationVi": "さきほど (先ほど) = 少し前に (vừa nãy, cách đây ít lâu). Nhiễu: 1 先日 (hôm nọ), 2 この間 (vừa rồi/mấy hôm trước), 3 先に (trước)."
+      "explanationVi": "さきほど (先[さき]ほど) = 少[すこ]し前[まえ]に (vừa nãy, cách đây ít lâu). Nhiễu: 1 先日[せんじつ] (hôm nọ), 2 この間[あいだ] (vừa rồi/mấy hôm trước), 3 先[さき]に (trước)."
     },
     {
       "id": "dn3-iikae-066",
@@ -6583,7 +6583,7 @@
         "予約"
       ],
       "answerIndex": 1,
-      "explanationVi": "支度 = 準備 (chuẩn bị). Nhiễu: 1 修理 (sửa chữa), 3 片付け (dọn dẹp), 4 予約 (đặt trước)."
+      "explanationVi": "支度[したく] = 準備[じゅんび] (chuẩn bị). Nhiễu: 1 修理[しゅうり] (sửa chữa), 3 片付[かたづ]け (dọn dẹp), 4 予約[よやく] (đặt trước)."
     },
     {
       "id": "dn3-iikae-067",
@@ -6602,7 +6602,7 @@
         "案外"
       ],
       "answerIndex": 0,
-      "explanationVi": "かえって = 反対に (ngược lại, trái lại với mong đợi). Nhiễu: 2 たぶん (có lẽ), 3 わりあいに (tương đối), 4 案外 (ngoài dự đoán)."
+      "explanationVi": "かえって = 反対[はんたい]に (ngược lại, trái lại với mong đợi). Nhiễu: 2 たぶん (có lẽ), 3 わりあいに (tương đối), 4 案外[あんがい] (ngoài dự đoán)."
     },
     {
       "id": "dn3-iikae-068",
@@ -6621,7 +6621,7 @@
         "危険だ"
       ],
       "answerIndex": 0,
-      "explanationVi": "おだやかだ (穏やかだ) = 静かだ (êm ả, yên bình, lặng sóng). Nhiễu: 2 美しい (đẹp đẽ), 3 はげしい (dữ dội), 4 危険だ (nguy hiểm)."
+      "explanationVi": "おだやかだ (穏[おだ]やかだ) = 静[しず]かだ (êm ả, yên bình, lặng sóng). Nhiễu: 2 美[うつく]しい (đẹp đẽ), 3 はげしい (dữ dội), 4 危険[きけん]だ (nguy hiểm)."
     },
     {
       "id": "dn3-iikae-069",
@@ -6640,7 +6640,7 @@
         "服装"
       ],
       "answerIndex": 3,
-      "explanationVi": "かっこう (格好) = 服装 (trang phục, vẻ ăn mặc). Nhiễu: 1 髪の色 (màu tóc), 2 表情 (biểu cảm), 3 声 (giọng nói)."
+      "explanationVi": "かっこう (格好[かっこう]) = 服装[ふくそう] (trang phục, vẻ ăn mặc). Nhiễu: 1 髪[かみ]の色[いろ] (màu tóc), 2 表情[ひょうじょう] (biểu cảm), 3 声[こえ] (giọng nói)."
     },
     {
       "id": "dn3-iikae-070",
@@ -6659,7 +6659,7 @@
         "家まで届けて"
       ],
       "answerIndex": 3,
-      "explanationVi": "配達する = 家まで届ける (giao hàng, chuyển phát đến nhà). Nhiễu: 1 取り寄せて (đặt mua từ xa gửi tới), 2 別のと取り換えて (đổi sang cái khác), 3 みんなに配って (phát cho mọi người)."
+      "explanationVi": "配達[はいたつ]する = 家[いえ]まで届[とど]ける (giao hàng, chuyển phát đến nhà). Nhiễu: 1 取[と]り寄[よ]せて (đặt mua từ xa gửi tới), 2 別[べつ]のと取[と]り換[か]えて (đổi sang cái khác), 3 みんなに配[くば]って (phát cho mọi người)."
     },
     {
       "id": "dn3-iikae-071",
@@ -6678,7 +6678,7 @@
         "自動"
       ],
       "answerIndex": 1,
-      "explanationVi": "ただ = 無料 (miễn phí, không mất tiền). Nhiễu: 1 割引 (giảm giá), 3 一人 (một mình), 4 自動 (tự động)."
+      "explanationVi": "ただ = 無料[むりょう] (miễn phí, không mất tiền). Nhiễu: 1 割引[わりびき] (giảm giá), 3 一人[ひとり] (một mình), 4 自動[じどう] (tự động)."
     },
     {
       "id": "dn3-iikae-072",
@@ -6697,7 +6697,7 @@
         "助けた"
       ],
       "answerIndex": 3,
-      "explanationVi": "救う = 助ける (cứu, cứu giúp). Nhiễu: 1 驚かせた (làm ngạc nhiên), 2 喜ばせた (làm vui mừng), 3 楽しませた (làm thích thú)."
+      "explanationVi": "救[すく]う = 助[たす]ける (cứu, cứu giúp). Nhiễu: 1 驚[おどろ]かせた (làm ngạc nhiên), 2 喜[よろこ]ばせた (làm vui mừng), 3 楽[たの]しませた (làm thích thú)."
     },
     {
       "id": "dn3-iikae-073",
@@ -6716,7 +6716,7 @@
         "難しくない"
       ],
       "answerIndex": 2,
-      "explanationVi": "確実な = 間違いない (chắc chắn, đáng tin cậy). Nhiễu: 1 可能な (khả thi), 2 やりやすい (dễ làm), 4 難しくない (không khó)."
+      "explanationVi": "確実[かくじつ]な = 間違[まちが]いない (chắc chắn, đáng tin cậy). Nhiễu: 1 可能[かのう]な (khả thi), 2 やりやすい (dễ làm), 4 難[むずか]しくない (không khó)."
     },
     {
       "id": "dn3-iikae-074",
@@ -6735,7 +6735,7 @@
         "静かに"
       ],
       "answerIndex": 3,
-      "explanationVi": "そっと = 静かに (nhẹ nhàng, khẽ khàng không gây tiếng động). Nhiễu: 1 すぐに (ngay lập tức), 2 いきなり (bất ngờ/đột ngột), 3 ゆっくり (chậm rãi)."
+      "explanationVi": "そっと = 静[しず]かに (nhẹ nhàng, khẽ khàng không gây tiếng động). Nhiễu: 1 すぐに (ngay lập tức), 2 いきなり (bất ngờ/đột ngột), 3 ゆっくり (chậm rãi)."
     },
     {
       "id": "dn3-iikae-075",
@@ -6754,7 +6754,7 @@
         "待っている"
       ],
       "answerIndex": 1,
-      "explanationVi": "こしかける (腰掛ける) = 座る (ngồi xuống ghế). Nhiễu: 1 立っている (đang đứng), 3 休んでいる (đang nghỉ), 4 待っている (đang đợi)."
+      "explanationVi": "こしかける (腰掛[こしか]ける) = 座[すわ]る (ngồi xuống ghế). Nhiễu: 1 立[た]っている (đang đứng), 3 休[やす]んでいる (đang nghỉ), 4 待[ま]っている (đang đợi)."
     },
     {
       "id": "dn3-youhou-001",
@@ -6773,7 +6773,7 @@
         "最近急に枯れた祖父の健康が心配だ。"
       ],
       "answerIndex": 1,
-      "explanationVi": "枯れる (かれる): héo, khô héo (dùng cho cây cối, hoa cỏ). Đáp án 2 đúng (Vì trời không mưa chút nào nên rau ngoài ruộng đã héo mất rồi). Các câu sai sửa lại: 1. 洗濯物がよく乾いた (quần áo khô); 3. すぐにしぼんでしまった (bóng bay bị xẹp); 4. 急にやせた (gầy đi)."
+      "explanationVi": "枯[か]れる (かれる): héo, khô héo (dùng cho cây cối, hoa cỏ). Đáp án 2 đúng (Vì trời không mưa chút nào nên rau ngoài ruộng đã héo mất rồi). Các câu sai sửa lại: 1. 洗濯物[せんたくもの]がよく乾[かわ]いた (quần áo khô); 3. すぐにしぼんでしまった (bóng bay bị xẹp); 4. 急[きゅう]にやせた (gầy đi)."
     },
     {
       "id": "dn3-youhou-002",
@@ -6792,7 +6792,7 @@
         "入学金の支払いの期限が近づいている。"
       ],
       "answerIndex": 3,
-      "explanationVi": "期限 (きげん): thời hạn, hạn chót. Đáp án 4 đúng (Hạn chót đóng tiền nhập học đang đến gần). Các câu sai sửa lại: 1. 1回に引き出せるお金の限度 (giới hạn rút tiền); 2. 時刻／時間通りに (đúng giờ); 3. 雨が降り続く時期／期間 (thời kỳ / khoảng thời gian)."
+      "explanationVi": "期限[きげん] (きげん): thời hạn, hạn chót. Đáp án 4 đúng (Hạn chót đóng tiền nhập học đang đến gần). Các câu sai sửa lại: 1. 1回[かい]に引[ひ]き出[だ]せるお金[かね]の限度[げんど] (giới hạn rút tiền); 2. 時刻[じこく]／時間通[じかんどお]りに (đúng giờ); 3. 雨[あめ]が降[ふ]り続[つづ]く時期[じき]／期間[きかん] (thời kỳ / khoảng thời gian)."
     },
     {
       "id": "dn3-youhou-003",
@@ -6811,7 +6811,7 @@
         "さあ、遠慮しないでうんと食べてね。"
       ],
       "answerIndex": 3,
-      "explanationVi": "うんと: nhiều, thật nhiều, dùng sức. Đáp án 4 đúng (Nào, đừng ngại, cứ ăn thật nhiều vào nhé). Các câu sai sửa lại: 1. ちょうど12時に (đúng 12 giờ); 2. そっと／こっそり教室に入った (lén lút / nhẹ nhàng vào lớp); 3. 今にも／もうすぐ倒れそうだ (sắp đổ đến nơi)."
+      "explanationVi": "うんと: nhiều, thật nhiều, dùng sức. Đáp án 4 đúng (Nào, đừng ngại, cứ ăn thật nhiều vào nhé). Các câu sai sửa lại: 1. ちょうど12時[じ]に (đúng 12 giờ); 2. そっと／こっそり教室[きょうしつ]に入[はい]った (lén lút / nhẹ nhàng vào lớp); 3. 今[いま]にも／もうすぐ倒[たお]れそうだ (sắp đổ đến nơi)."
     },
     {
       "id": "dn3-youhou-004",
@@ -6830,7 +6830,7 @@
         "店のレジでもらったレジャーは捨てないでとっておこう。"
       ],
       "answerIndex": 0,
-      "explanationVi": "レジャー (leisure): hoạt động giải trí, vui chơi lúc rảnh rỗi. Đáp án 1 đúng (Nói đến hoạt động giải trí mùa đông thì đúng là trượt tuyết nhỉ). Các câu sai sửa lại: 2. ジャー／ポットに入れておけば (bình giữ nhiệt); 3. メニューを見ながら (xem thực đơn); 4. レジでもらったレシートは (hóa đơn)."
+      "explanationVi": "レジャー (leisure): hoạt động giải trí, vui chơi lúc rảnh rỗi. Đáp án 1 đúng (Nói đến hoạt động giải trí mùa đông thì đúng là trượt tuyết nhỉ). Các câu sai sửa lại: 2. ジャー／ポットに入[い]れておけば (bình giữ nhiệt); 3. メニューを見[み]ながら (xem thực đơn); 4. レジでもらったレシートは (hóa đơn)."
     },
     {
       "id": "dn3-youhou-005",
@@ -6849,7 +6849,7 @@
         "もったいないのですが、お借りした本をなくしてしまったんです。"
       ],
       "answerIndex": 0,
-      "explanationVi": "もったいない: lãng phí, uổng phí. Đáp án 1 đúng (Hả? Vứt cái đó đi sao? Vẫn còn dùng được mà, lãng phí quá). Các câu sai sửa lại: 2. 遅刻したのも、しかたがない／やむをえない (đành chịu / không thể tránh khỏi); 3. そんなことはありえない／信じられない (không thể nào / không thể tin được); 4. 申しわけないのですが (xin lỗi nhưng...)."
+      "explanationVi": "もったいない: lãng phí, uổng phí. Đáp án 1 đúng (Hả? Vứt cái đó đi sao? Vẫn còn dùng được mà, lãng phí quá). Các câu sai sửa lại: 2. 遅刻[ちこく]したのも、しかたがない／やむをえない (đành chịu / không thể tránh khỏi); 3. そんなことはありえない／信[しん]じられない (không thể nào / không thể tin được); 4. 申[もう]しわけないのですが (xin lỗi nhưng...)."
     },
     {
       "id": "dn3-youhou-006",
@@ -6868,7 +6868,7 @@
         "大学に行くためには、かなり多少お金が必要だ。"
       ],
       "answerIndex": 2,
-      "explanationVi": "多少 (たしょう): ít nhiều, một chút. Đáp án 3 đúng (Tuy có đôi chút lỗi sai nhưng đây là một bài văn khá hay). Các câu sai sửa lại: 1. 絶対に言ってはいけない (tuyệt đối không được nói); 2. 席は十分あるから (có đủ chỗ ngồi); 4. かなり多くの／多額のお金が必要だ (cần khá nhiều tiền)."
+      "explanationVi": "多少[たしょう] (たしょう): ít nhiều, một chút. Đáp án 3 đúng (Tuy có đôi chút lỗi sai nhưng đây là một bài văn khá hay). Các câu sai sửa lại: 1. 絶対[ぜったい]に言[い]ってはいけない (tuyệt đối không được nói); 2. 席[せき]は十分[じゅうぶん]あるから (có đủ chỗ ngồi); 4. かなり多[おお]くの／多額[たがく]のお金[かね]が必要[ひつよう]だ (cần khá nhiều tiền)."
     },
     {
       "id": "dn3-youhou-007",
@@ -6887,7 +6887,7 @@
         "試験のために朝まで居眠りをして準備した。"
       ],
       "answerIndex": 0,
-      "explanationVi": "居眠り (いねむり): ngủ gật (ngồi ngủ gà ngủ gật). Đáp án 1 đúng (Tôi đã lỡ ngủ gật trong lúc nghe giảng). Các câu sai sửa lại: 2. 睡眠時間 (thời gian ngủ); 3. 寝坊をしてしまった (ngủ quên); 4. 徹夜をして準備した (thức trắng đêm)."
+      "explanationVi": "居眠[いねむ]り (いねむり): ngủ gật (ngồi ngủ gà ngủ gật). Đáp án 1 đúng (Tôi đã lỡ ngủ gật trong lúc nghe giảng). Các câu sai sửa lại: 2. 睡眠時間[すいみんじかん] (thời gian ngủ); 3. 寝坊[ねぼう]をしてしまった (ngủ quên); 4. 徹夜[てつや]をして準備[じゅんび]した (thức trắng đêm)."
     },
     {
       "id": "dn3-youhou-008",
@@ -6906,7 +6906,7 @@
         "地震で家が傾いてしまった。"
       ],
       "answerIndex": 3,
-      "explanationVi": "傾く (かたむく): bị nghiêng (vật thể nghiêng sang một bên). Đáp án 4 đúng (Ngôi nhà đã bị nghiêng do động đất). Các câu sai sửa lại: 1. 道路の右に寄って (đi sát về bên phải đường); 2. 栄養バランスが偏らないように (không bị mất cân bằng / thiên lệch); 3. 坂を下った／下りたところに (đi xuống con dốc)."
+      "explanationVi": "傾[かたむ]く (かたむく): bị nghiêng (vật thể nghiêng sang một bên). Đáp án 4 đúng (Ngôi nhà đã bị nghiêng do động đất). Các câu sai sửa lại: 1. 道路[どうろ]の右[みぎ]に寄[よ]って (đi sát về bên phải đường); 2. 栄養[えいよう]バランスが偏[かたよ]らないように (không bị mất cân bằng / thiên lệch); 3. 坂[さか]を下[くだ]った／下[お]りたところに (đi xuống con dốc)."
     },
     {
       "id": "dn3-youhou-009",
@@ -6925,7 +6925,7 @@
         "この電車のおしまいは、山本駅です。"
       ],
       "answerIndex": 1,
-      "explanationVi": "おしまい: kết thúc, xong (công việc, câu chuyện). Đáp án 2 đúng (Công việc hôm nay chúng ta kết thúc ở đây thôi). Các câu sai sửa lại: 1. レポートの締め切り／期限 (hạn nộp báo cáo); 3. 今月の末ごろ (khoảng cuối tháng); 4. この電車の終点 (ga cuối)."
+      "explanationVi": "おしまい: kết thúc, xong (công việc, câu chuyện). Đáp án 2 đúng (Công việc hôm nay chúng ta kết thúc ở đây thôi). Các câu sai sửa lại: 1. レポートの締[し]め切[き]り／期限[きげん] (hạn nộp báo cáo); 3. 今月[こんげつ]の末[すえ]ごろ (khoảng cuối tháng); 4. この電車[でんしゃ]の終点[しゅうてん] (ga cuối)."
     },
     {
       "id": "dn3-youhou-010",
@@ -6944,7 +6944,7 @@
         "楽な仕事ならいいですが、きつい仕事はいやです。"
       ],
       "answerIndex": 3,
-      "explanationVi": "きつい: nặng nhọc, vất vả (công việc); chật (quần áo/giày); gay gắt (lời nói). Đáp án 4 đúng (Công việc nhẹ nhàng thì được chứ công việc vất vả thì tôi không thích). Các câu sai sửa lại: 1. 珍しいことだ (chuyện hiếm thấy); 2. 厚かましい／ずうずうしい人だ (người mặt dày/trơ trẽn); 3. それはよかった／すごい (thật tốt quá / giỏi quá)."
+      "explanationVi": "きつい: nặng nhọc, vất vả (công việc); chật (quần áo/giày); gay gắt (lời nói). Đáp án 4 đúng (Công việc nhẹ nhàng thì được chứ công việc vất vả thì tôi không thích). Các câu sai sửa lại: 1. 珍[めずら]しいことだ (chuyện hiếm thấy); 2. 厚[あつ]かましい／ずうずうしい人[ひと]だ (người mặt dày/trơ trẽn); 3. それはよかった／すごい (thật tốt quá / giỏi quá)."
     },
     {
       "id": "dn3-youhou-011",
@@ -6963,7 +6963,7 @@
         "あの人は知識が豊富で、いろいろなことをよく知っている。"
       ],
       "answerIndex": 3,
-      "explanationVi": "豊富(な) (ほうふ): phong phú, dồi dào (kiến thức, kinh nghiệm, tài nguyên...). Đáp án 4 đúng (Người đó kiến thức phong phú, biết rõ rất nhiều thứ). Các câu sai sửa lại: 1. とても複雑で／難しくて (phức tạp / khó); 2. 人気がある／高い (được ưa chuộng); 3. スポーツが得意です (giỏi thể thao)."
+      "explanationVi": "豊富[ほうふ](な) (ほうふ): phong phú, dồi dào (kiến thức, kinh nghiệm, tài nguyên...). Đáp án 4 đúng (Người đó kiến thức phong phú, biết rõ rất nhiều thứ). Các câu sai sửa lại: 1. とても複雑[ふくざつ]で／難[むずか]しくて (phức tạp / khó); 2. 人気[にんき]がある／高[たか]い (được ưa chuộng); 3. スポーツが得意[とくい]です (giỏi thể thao)."
     },
     {
       "id": "dn3-youhou-012",
@@ -6982,7 +6982,7 @@
         "どこかながめのいいところで写真を撮りましょう。"
       ],
       "answerIndex": 3,
-      "explanationVi": "ながめ〈眺め〉: phong cảnh, quang cảnh nhìn thấy. Đáp án 4 đúng (Hãy chụp ảnh ở đâu đó có phong cảnh đẹp nhé). Các câu sai sửa lại: 1. 目が悪くなって (mắt kém đi); 2. スタイルがいい (dáng đẹp); 3. 見た目／見かけは悪いが (bề ngoài không đẹp)."
+      "explanationVi": "ながめ〈眺[なが]め〉: phong cảnh, quang cảnh nhìn thấy. Đáp án 4 đúng (Hãy chụp ảnh ở đâu đó có phong cảnh đẹp nhé). Các câu sai sửa lại: 1. 目[め]が悪[わる]くなって (mắt kém đi); 2. スタイルがいい (dáng đẹp); 3. 見[み]た目[め]／見[み]かけは悪[わる]いが (bề ngoài không đẹp)."
     },
     {
       "id": "dn3-youhou-013",
@@ -7001,7 +7001,7 @@
         "最近うちの娘は環境問題に感心するようになった。"
       ],
       "answerIndex": 2,
-      "explanationVi": "感心する (かんしんする): khâm phục, thán phục trước năng lực hay thái độ tốt của ai đó. Đáp án 3 đúng (Tôi thật sự khâm phục phép lịch sự tốt của học sinh trường này). Các câu sai sửa lại: 1. いつまでも気にして (để tâm); 2. 観客は感動して涙を流した (cảm động); 4. 環境問題に関心を持つ (quan tâm đến vấn đề môi trường)."
+      "explanationVi": "感心[かんしん]する (かんしんする): khâm phục, thán phục trước năng lực hay thái độ tốt của ai đó. Đáp án 3 đúng (Tôi thật sự khâm phục phép lịch sự tốt của học sinh trường này). Các câu sai sửa lại: 1. いつまでも気[き]にして (để tâm); 2. 観客[かんきゃく]は感動[かんどう]して涙[なみだ]を流[なが]した (cảm động); 4. 環境問題[かんきょうもんだい]に関心[かんしん]を持[も]つ (quan tâm đến vấn đề môi trường)."
     },
     {
       "id": "dn3-youhou-014",
@@ -7020,7 +7020,7 @@
         "彼は日曜日ずつ野球を見に出かける。"
       ],
       "answerIndex": 0,
-      "explanationVi": "～ずつ: mỗi..., từng... (chia đều số lượng). Đáp án 1 đúng (Quýt này mỗi người ăn 2 quả nhé). Các câu sai sửa lại: 2. 6時間おきに／ごとに (cứ mỗi 6 tiếng); 3. 一人きり／だけで過ごした (một mình); 4. 日曜日ごとに (vào mỗi chủ nhật)."
+      "explanationVi": "～ずつ: mỗi..., từng... (chia đều số lượng). Đáp án 1 đúng (Quýt này mỗi người ăn 2 quả nhé). Các câu sai sửa lại: 2. 6時間[じかん]おきに／ごとに (cứ mỗi 6 tiếng); 3. 一人[ひとり]きり／だけで過[す]ごした (một mình); 4. 日曜日[にちようび]ごとに (vào mỗi chủ nhật)."
     },
     {
       "id": "dn3-youhou-015",
@@ -7039,7 +7039,7 @@
         "ピアノをめざしているんでしょう？上手になりましたか。"
       ],
       "answerIndex": 1,
-      "explanationVi": "めざす〈目指す〉: hướng tới, đặt mục tiêu đạt được điều gì. Đáp án 2 đúng (Anh ấy đang học tập với mục tiêu đỗ đại học). Các câu sai sửa lại: 1. 社員を探して／求めている (tìm kiếm/tuyển nhân viên); 3. ずいぶん迷って (phân vân); 4. ピアノを習っているんでしょう？ (đang học piano)."
+      "explanationVi": "めざす〈目指[めざ]す〉: hướng tới, đặt mục tiêu đạt được điều gì. Đáp án 2 đúng (Anh ấy đang học tập với mục tiêu đỗ đại học). Các câu sai sửa lại: 1. 社員[しゃいん]を探[さが]して／求[もと]めている (tìm kiếm/tuyển nhân viên); 3. ずいぶん迷[まよ]って (phân vân); 4. ピアノを習[なら]っているんでしょう？ (đang học piano)."
     },
     {
       "id": "dn3-youhou-016",
@@ -7058,7 +7058,7 @@
         "駅で思いつかない人に会って、びっくりした。"
       ],
       "answerIndex": 1,
-      "explanationVi": "思いつく (おもいつく): nảy ra, nghĩ ra (ý tưởng, phương pháp). Đáp án 2 đúng (Tôi đã nghĩ ra một ý tưởng hay cho sản phẩm mới). Các câu sai sửa lại: 1. 用事を思い出した (nhớ ra việc bận); 3. 試験は来週だと思い込んでいた (đinh ninh/tưởng nhầm); 4. 思いがけない人に会って (người không ngờ tới)."
+      "explanationVi": "思[おも]いつく (おもいつく): nảy ra, nghĩ ra (ý tưởng, phương pháp). Đáp án 2 đúng (Tôi đã nghĩ ra một ý tưởng hay cho sản phẩm mới). Các câu sai sửa lại: 1. 用事[ようじ]を思[おも]い出[だ]した (nhớ ra việc bận); 3. 試験[しけん]は来週[らいしゅう]だと思[おも]い込[こ]んでいた (đinh ninh/tưởng nhầm); 4. 思[おも]いがけない人[ひと]に会[あ]って (người không ngờ tới)."
     },
     {
       "id": "dn3-youhou-017",
@@ -7077,7 +7077,7 @@
         "友人の家を訪ねたが、留守だった。"
       ],
       "answerIndex": 3,
-      "explanationVi": "留守 (るす): vắng nhà, không có ở nhà. Đáp án 4 đúng (Tôi đến thăm nhà bạn nhưng bạn ấy vắng nhà). Các câu sai sửa lại: 1. アメリカの大学への留学 (du học); 2. 結婚式への招待 (lời mời dự đám cưới); 3. 家で留守番をしていた (trông nhà)."
+      "explanationVi": "留守[るす] (るす): vắng nhà, không có ở nhà. Đáp án 4 đúng (Tôi đến thăm nhà bạn nhưng bạn ấy vắng nhà). Các câu sai sửa lại: 1. アメリカの大学[だいがく]への留学[りゅうがく] (du học); 2. 結婚式[けっこんしき]への招待[しょうたい] (lời mời dự đám cưới); 3. 家[いえ]で留守番[るすばん]をしていた (trông nhà)."
     },
     {
       "id": "dn3-youhou-018",
@@ -7096,7 +7096,7 @@
         "ホテルのラッシュアワーは午後3時からですから、もう入れます。"
       ],
       "answerIndex": 2,
-      "explanationVi": "ラッシュアワー (rush hour): giờ cao điểm (giao thông đông đúc sáng và tối). Đáp án 3 đúng (Vì là giờ cao điểm nên tàu điện rất đông). Các câu sai sửa lại: 1. 3日間の連休／休み／休暇 (kỳ nghỉ 3 ngày); 2. 昼休みには (giờ nghỉ trưa); 4. ホテルのチェックイン (giờ nhận phòng khách sạn)."
+      "explanationVi": "ラッシュアワー (rush hour): giờ cao điểm (giao thông đông đúc sáng và tối). Đáp án 3 đúng (Vì là giờ cao điểm nên tàu điện rất đông). Các câu sai sửa lại: 1. 3日間[かかん]の連休[れんきゅう]／休[やす]み／休暇[きゅうか] (kỳ nghỉ 3 ngày); 2. 昼休[ひるやす]みには (giờ nghỉ trưa); 4. ホテルのチェックイン (giờ nhận phòng khách sạn)."
     },
     {
       "id": "dn3-youhou-019",
@@ -7115,7 +7115,7 @@
         "入学したばかりで、まだ友だちがいないので、ちょっときびしい。"
       ],
       "answerIndex": 0,
-      "explanationVi": "きびしい〈厳しい〉: nghiêm khắc (người, quy tắc), khắc nghiệt (thời tiết, điều kiện). Đáp án 1 đúng (Bố tôi là người nghiêm khắc, cả chị gái và tôi lúc nào cũng bị mắng). Các câu sai sửa lại: 2. ひどいせきが出る (ho dữ dội); 3. 生活に不便だ (bất tiện); 4. ちょっとさびしい (hơi buồn/cô đơn)."
+      "explanationVi": "きびしい〈厳[きび]しい〉: nghiêm khắc (người, quy tắc), khắc nghiệt (thời tiết, điều kiện). Đáp án 1 đúng (Bố tôi là người nghiêm khắc, cả chị gái và tôi lúc nào cũng bị mắng). Các câu sai sửa lại: 2. ひどいせきが出[で]る (ho dữ dội); 3. 生活[せいかつ]に不便[ふべん]だ (bất tiện); 4. ちょっとさびしい (hơi buồn/cô đơn)."
     },
     {
       "id": "dn3-youhou-020",
@@ -7134,7 +7134,7 @@
         "80歳になる祖母は以前とたえず元気だ。"
       ],
       "answerIndex": 1,
-      "explanationVi": "たえず〈絶えず〉: liên tục, không ngừng nghỉ. Đáp án 2 đúng (Bò và cừu ăn cỏ không ngừng). Các câu sai sửa lại: 1. ただちに／すぐに火を消しなさい (ngay lập tức); 3. 残らず／全部／みんな食べてしまった (ăn sạch hết); 4. 以前と変わらず (không thay đổi so với trước)."
+      "explanationVi": "たえず〈絶[た]えず〉: liên tục, không ngừng nghỉ. Đáp án 2 đúng (Bò và cừu ăn cỏ không ngừng). Các câu sai sửa lại: 1. ただちに／すぐに火[ひ]を消[け]しなさい (ngay lập tức); 3. 残[のこ]らず／全部[ぜんぶ]／みんな食[た]べてしまった (ăn sạch hết); 4. 以前[いぜん]と変[か]わらず (không thay đổi so với trước)."
     },
     {
       "id": "dn3-youhou-021",
@@ -7153,7 +7153,7 @@
         "道の真ん中においてあるあの自転車、面倒だから、どけよう。"
       ],
       "answerIndex": 2,
-      "explanationVi": "面倒(な) (めんどう): phiền phức, rắc rối, mất công. Đáp án 3 đúng (Thủ tục vào câu lạc bộ này vô cùng phiền phức). Các câu sai sửa lại: 1. ストーリーが複雑でわかりにくい (cốt truyện phức tạp); 2. 残念だが (đáng tiếc là); 4. じゃまだから、どけよう (vướng đường/cản trở)."
+      "explanationVi": "面倒[めんどう](な) (めんどう): phiền phức, rắc rối, mất công. Đáp án 3 đúng (Thủ tục vào câu lạc bộ này vô cùng phiền phức). Các câu sai sửa lại: 1. ストーリーが複雑[ふくざつ]でわかりにくい (cốt truyện phức tạp); 2. 残念[ざんねん]だが (đáng tiếc là); 4. じゃまだから、どけよう (vướng đường/cản trở)."
     },
     {
       "id": "dn3-youhou-022",
@@ -7172,7 +7172,7 @@
         "スピーチの原稿はほぼ完成した。あとは題を決めるだけだ。"
       ],
       "answerIndex": 3,
-      "explanationVi": "ほぼ: gần như, hầu như, đại khái. Đáp án 4 đúng (Bản thảo bài phát biểu đã gần như hoàn thành. Chỉ còn đặt tiêu đề nữa thôi). Các câu sai sửa lại: 1. たぶん／おそらく／きっと間に合うでしょう (có lẽ/chắc chắn); 2. ちょうど6人 (đúng 6 người); 3. せめて／最低でも70点は取りたい (ít nhất cũng 70 điểm)."
+      "explanationVi": "ほぼ: gần như, hầu như, đại khái. Đáp án 4 đúng (Bản thảo bài phát biểu đã gần như hoàn thành. Chỉ còn đặt tiêu đề nữa thôi). Các câu sai sửa lại: 1. たぶん／おそらく／きっと間[ま]に合[あ]うでしょう (có lẽ/chắc chắn); 2. ちょうど6人[にん] (đúng 6 người); 3. せめて／最低[さいてい]でも70点[てん]は取[と]りたい (ít nhất cũng 70 điểm)."
     },
     {
       "id": "dn3-youhou-023",
@@ -7191,7 +7191,7 @@
         "夫は忙しくて家事をリードしてくれない。"
       ],
       "answerIndex": 0,
-      "explanationVi": "リードする (lead): dẫn đầu, dẫn trước (trong thi đấu, kinh doanh). Đáp án 1 đúng (Về doanh số bán sản phẩm, công ty A đang dẫn đầu các công ty khác). Các câu sai sửa lại: 2. 犬を連れて (dắt chó đi); 3. 急行電車に追い越される (bị tàu tốc hành vượt qua); 4. 家事を手伝ってくれない (không phụ giúp việc nhà)."
+      "explanationVi": "リードする (lead): dẫn đầu, dẫn trước (trong thi đấu, kinh doanh). Đáp án 1 đúng (Về doanh số bán sản phẩm, công ty A đang dẫn đầu các công ty khác). Các câu sai sửa lại: 2. 犬[いぬ]を連[つ]れて (dắt chó đi); 3. 急行電車[きゅうこうでんしゃ]に追[お]い越[こ]される (bị tàu tốc hành vượt qua); 4. 家事[かじ]を手伝[てつだ]ってくれない (không phụ giúp việc nhà)."
     },
     {
       "id": "dn3-youhou-024",
@@ -7210,7 +7210,7 @@
         "このケーキはどういう道順で作るのですか。"
       ],
       "answerIndex": 2,
-      "explanationVi": "道順 (みちじゅん): lộ trình, đường đi đến một địa điểm. Đáp án 3 đúng (Đường đi từ ga đến khách sạn, xin hãy xem bản đồ này). Các câu sai sửa lại: 1. 順番に並んで (xếp hàng theo thứ tự); 2. 学校から帰る途中で (trên đường về); 4. どういう手順で作るのですか (trình tự/các bước làm)."
+      "explanationVi": "道順[みちじゅん] (みちじゅん): lộ trình, đường đi đến một địa điểm. Đáp án 3 đúng (Đường đi từ ga đến khách sạn, xin hãy xem bản đồ này). Các câu sai sửa lại: 1. 順番[じゅんばん]に並[なら]んで (xếp hàng theo thứ tự); 2. 学校[がっこう]から帰[かえ]る途中[とちゅう]で (trên đường về); 4. どういう手順[てじゅん]で作[つく]るのですか (trình tự/các bước làm)."
     },
     {
       "id": "dn3-youhou-025",
@@ -7229,7 +7229,7 @@
         "A「何か飲み物はいかがですか。」 B「あ、どうぞ気にならないでください。」"
       ],
       "answerIndex": 1,
-      "explanationVi": "気になる (きになる): thấy bận tâm, lo lắng, vướng bận trong đầu. Đáp án 2 đúng (Tối qua tôi cứ bận tâm vì tiếng nói chuyện ở phòng bên cạnh nên không ngủ được). Các câu sai sửa lại: 1. セーターが気に入ってくれたようだ (yêu thích); 3. とても気が合うらしい (hợp tính nhau); 4. どうぞ気をつかわないでください (đừng khách sáo/bận tâm)."
+      "explanationVi": "気[き]になる (きになる): thấy bận tâm, lo lắng, vướng bận trong đầu. Đáp án 2 đúng (Tối qua tôi cứ bận tâm vì tiếng nói chuyện ở phòng bên cạnh nên không ngủ được). Các câu sai sửa lại: 1. セーターが気[き]に入[い]ってくれたようだ (yêu thích); 3. とても気[き]が合[あ]うらしい (hợp tính nhau); 4. どうぞ気[き]をつかわないでください (đừng khách sáo/bận tâm)."
     },
     {
       "id": "dn3-youhou-026",
@@ -7248,7 +7248,7 @@
         "彼女は女優になるために毎日歌とダンスの講演をしている。"
       ],
       "answerIndex": 2,
-      "explanationVi": "講演 (こうえん): bài diễn thuyết, thuyết giảng trước công chúng về một chủ đề chuyên môn. Đáp án 3 đúng (Cả thế giới đang chú ý đến bài diễn thuyết của giáo sư A, người vừa có phát hiện mới). Các câu sai sửa lại: 1. 商品について説明をしてもらった (giải thích); 2. こちらからあいさつをしたほうがいい (chào hỏi); 4. 歌とダンスの練習 (luyện tập)."
+      "explanationVi": "講演[こうえん] (こうえん): bài diễn thuyết, thuyết giảng trước công chúng về một chủ đề chuyên môn. Đáp án 3 đúng (Cả thế giới đang chú ý đến bài diễn thuyết của giáo sư A, người vừa có phát hiện mới). Các câu sai sửa lại: 1. 商品[しょうひん]について説明[せつめい]をしてもらった (giải thích); 2. こちらからあいさつをしたほうがいい (chào hỏi); 4. 歌[うた]とダンスの練習[れんしゅう] (luyện tập)."
     },
     {
       "id": "dn3-youhou-027",
@@ -7267,7 +7267,7 @@
         "お忙しいでしょうが、わざと来てください。"
       ],
       "answerIndex": 0,
-      "explanationVi": "わざと: cố ý, cố tình (biết rõ nhưng vẫn làm vậy). Đáp án 1 đúng (Khi chơi game với con, tôi thường cố tình thua cho nó). Các câu sai sửa lại: 2. わざわざ荷物を届けてくれて (cất công); 3. 池や林が人工的に作られている (được tạo ra một cách nhân tạo); 4. ぜひ来てください (nhất định hãy đến)."
+      "explanationVi": "わざと: cố ý, cố tình (biết rõ nhưng vẫn làm vậy). Đáp án 1 đúng (Khi chơi game với con, tôi thường cố tình thua cho nó). Các câu sai sửa lại: 2. わざわざ荷物[にもつ]を届[とど]けてくれて (cất công); 3. 池[いけ]や林[はやし]が人工的[じんこうてき]に作[つく]られている (được tạo ra một cách nhân tạo); 4. ぜひ来[き]てください (nhất định hãy đến)."
     },
     {
       "id": "dn3-youhou-028",
@@ -7286,7 +7286,7 @@
         "会社の面接試験に赤いシャツなど見事な服を着て行ってはいけません。"
       ],
       "answerIndex": 1,
-      "explanationVi": "見事(な) (みごと): tuyệt vời, xuất sắc, ngoạn mục (khiến người khác ngưỡng mộ). Đáp án 2 đúng (Bài phát biểu xuất sắc của anh ấy đã làm mọi người cảm động). Các câu sai sửa lại: 1. 激しい／強い雨が降っている (mưa lớn/dữ dội); 3. えらいね (ngoan/giỏi quá); 4. 派手な服 (quần áo lòe loẹt)."
+      "explanationVi": "見事[みごと](な) (みごと): tuyệt vời, xuất sắc, ngoạn mục (khiến người khác ngưỡng mộ). Đáp án 2 đúng (Bài phát biểu xuất sắc của anh ấy đã làm mọi người cảm động). Các câu sai sửa lại: 1. 激[はげ]しい／強[つよ]い雨[あめ]が降[ふ]っている (mưa lớn/dữ dội); 3. えらいね (ngoan/giỏi quá); 4. 派手[はで]な服[ふく] (quần áo lòe loẹt)."
     },
     {
       "id": "dn3-youhou-029",
@@ -7305,7 +7305,7 @@
         "昨日授業を欠席したきっかけを話してください。"
       ],
       "answerIndex": 2,
-      "explanationVi": "きっかけ: cơ hội, duyên cớ, động lực dẫn đến một hành động hay thay đổi mới. Đáp án 3 đúng (Nhân dịp có con, tôi đã quyết định bỏ thuốc lá). Các câu sai sửa lại: 1. 事故が原因で (nguyên nhân); 2. 授業のはじめに (lúc bắt đầu tiết học); 4. 昨日授業を欠席した理由 (lý do nghỉ học)."
+      "explanationVi": "きっかけ: cơ hội, duyên cớ, động lực dẫn đến một hành động hay thay đổi mới. Đáp án 3 đúng (Nhân dịp có con, tôi đã quyết định bỏ thuốc lá). Các câu sai sửa lại: 1. 事故[じこ]が原因[げんいん]で (nguyên nhân); 2. 授業[じゅぎょう]のはじめに (lúc bắt đầu tiết học); 4. 昨日[きのう]授業[じゅぎょう]を欠席[けっせき]した理由[りゆう] (lý do nghỉ học)."
     },
     {
       "id": "dn3-youhou-030",
@@ -7324,7 +7324,7 @@
         "6時に駅の前で出会う約束をした。"
       ],
       "answerIndex": 1,
-      "explanationVi": "出会う (であう): gặp gỡ (lần đầu hoặc tình cờ, thường mang ý nghĩa định mệnh/ấn tượng). Đáp án 2 đúng (Lần đầu tôi gặp anh ấy là hồi học cấp 3). Các câu sai sửa lại: 1. オリンピックに出る／出場する (tham gia Olympic); 3. 入院した先生を見舞う (đi thăm bệnh); 4. 駅の前で会う約束をした (hẹn gặp)."
+      "explanationVi": "出会[であ]う (であう): gặp gỡ (lần đầu hoặc tình cờ, thường mang ý nghĩa định mệnh/ấn tượng). Đáp án 2 đúng (Lần đầu tôi gặp anh ấy là hồi học cấp 3). Các câu sai sửa lại: 1. オリンピックに出[で]る／出場[しゅつじょう]する (tham gia Olympic); 3. 入院[にゅういん]した先生[せんせい]を見舞[みま]う (đi thăm bệnh); 4. 駅[えき]の前[まえ]で会[あ]う約束[やくそく]をした (hẹn gặp)."
     },
     {
       "id": "dn3-youhou-031",
@@ -7343,7 +7343,7 @@
         "食べ物も飲み物もすっかりありますから、どんどんめしあがってください。"
       ],
       "answerIndex": 2,
-      "explanationVi": "すっかり: hoàn toàn, hẳn (diễn tả trạng thái thay đổi triệt để). Đáp án 3 đúng (Trong lúc đang nói chuyện với bạn thì bên ngoài trời đã tối hẳn). Các câu sai sửa lại: 1. しっかり勉強しなきゃだめだよ (học chăm chỉ/nghiêm túc); 2. ぼんやりして、よく見えない (mờ ảo); 4. たくさん／十分ありますから (có rất nhiều / đầy đủ)."
+      "explanationVi": "すっかり: hoàn toàn, hẳn (diễn tả trạng thái thay đổi triệt để). Đáp án 3 đúng (Trong lúc đang nói chuyện với bạn thì bên ngoài trời đã tối hẳn). Các câu sai sửa lại: 1. しっかり勉強[べんきょう]しなきゃだめだよ (học chăm chỉ/nghiêm túc); 2. ぼんやりして、よく見[み]えない (mờ ảo); 4. たくさん／十分[じゅうぶん]ありますから (có rất nhiều / đầy đủ)."
     },
     {
       "id": "dn3-youhou-032",
@@ -7362,7 +7362,7 @@
         "娘はデパートのお嬢さん服売り場で働いている。"
       ],
       "answerIndex": 0,
-      "explanationVi": "お嬢さん (おじょうさん): con gái của người khác (cách gọi lịch sự), tiểu thư. Không dùng cho con gái mình. Đáp án 1 đúng (Nghe nói sắp tới con gái bác kết hôn. Xin chúc mừng). Các câu sai sửa lại: 2. 私の娘 (con gái tôi); 3. 女子学生 (nữ sinh); 4. 子ども服／婦人服 (quần áo trẻ em / phụ nữ)."
+      "explanationVi": "お嬢[じょう]さん (おじょうさん): con gái của người khác (cách gọi lịch sự), tiểu thư. Không dùng cho con gái mình. Đáp án 1 đúng (Nghe nói sắp tới con gái bác kết hôn. Xin chúc mừng). Các câu sai sửa lại: 2. 私[わたし]の娘[むすめ] (con gái tôi); 3. 女子学生[じょしがくせい] (nữ sinh); 4. 子[こ]ども服[ふく]／婦人服[ふじんふく] (quần áo trẻ em / phụ nữ)."
     },
     {
       "id": "dn3-youhou-033",
@@ -7381,7 +7381,7 @@
         "連休の間は高速道路が渋滞する。"
       ],
       "answerIndex": 3,
-      "explanationVi": "渋滞する (じゅうたいする): tắc nghẽn giao thông (dùng cho xe cộ, đường sá). Đáp án 4 đúng (Trong kỳ nghỉ lễ dài, đường cao tốc bị tắc nghẽn). Các câu sai sửa lại: 1. 駅が混雑して (nhà ga đông đúc); 2. 川の水があふれてしまった (nước sông tràn bờ); 3. タクシーが並んでいる (taxi xếp hàng)."
+      "explanationVi": "渋滞[じゅうたい]する (じゅうたいする): tắc nghẽn giao thông (dùng cho xe cộ, đường sá). Đáp án 4 đúng (Trong kỳ nghỉ lễ dài, đường cao tốc bị tắc nghẽn). Các câu sai sửa lại: 1. 駅[えき]が混雑[こんざつ]して (nhà ga đông đúc); 2. 川[かわ]の水[みず]があふれてしまった (nước sông tràn bờ); 3. タクシーが並[なら]んでいる (taxi xếp hàng)."
     },
     {
       "id": "dn3-youhou-034",
@@ -7400,7 +7400,7 @@
         "一人で旅行していた妹が無事に帰ってきた。"
       ],
       "answerIndex": 3,
-      "explanationVi": "無事(な) (ぶじ): bình an vô sự, không xảy ra tai nạn hay sự cố nào. Đáp án 4 đúng (Em gái tôi đi du lịch một mình đã trở về bình an). Các câu sai sửa lại: 1. この辺は安全なので (an toàn/an ninh); 2. 平和な世界になってほしい (thế giới hòa bình); 3. 祖父はとても元気／健康だ (khỏe mạnh)."
+      "explanationVi": "無事[ぶじ](な) (ぶじ): bình an vô sự, không xảy ra tai nạn hay sự cố nào. Đáp án 4 đúng (Em gái tôi đi du lịch một mình đã trở về bình an). Các câu sai sửa lại: 1. この辺[へん]は安全[あんぜん]なので (an toàn/an ninh); 2. 平和[へいわ]な世界[せかい]になってほしい (thế giới hòa bình); 3. 祖父[そふ]はとても元気[げんき]／健康[けんこう]だ (khỏe mạnh)."
     },
     {
       "id": "dn3-youhou-035",
@@ -7419,7 +7419,7 @@
         "スポーツ大会のポスターを壁にぬった。"
       ],
       "answerIndex": 0,
-      "explanationVi": "ぬる〈塗る〉: bôi (thuốc, bơ, mứt), sơn (tường), tô (màu). Đáp án 1 đúng (Vì bị côn trùng đốt ngứa quá nên tôi đã bôi thuốc). Các câu sai sửa lại: 2. 髪を茶色に染めた (nhuộm tóc); 3. 革靴をピカピカに磨いた (đánh bóng giày da); 4. ポスターを壁にはった (dán áp phích)."
+      "explanationVi": "ぬる〈塗[ぬ]る〉: bôi (thuốc, bơ, mứt), sơn (tường), tô (màu). Đáp án 1 đúng (Vì bị côn trùng đốt ngứa quá nên tôi đã bôi thuốc). Các câu sai sửa lại: 2. 髪[かみ]を茶色[ちゃいろ]に染[そ]めた (nhuộm tóc); 3. 革靴[かわぐつ]をピカピカに磨[みが]いた (đánh bóng giày da); 4. ポスターを壁[かべ]にはった (dán áp phích)."
     },
     {
       "id": "dn3-youhou-036",
@@ -7438,7 +7438,7 @@
         "この道は車がたくさん過ごすので、気をつけよう。"
       ],
       "answerIndex": 2,
-      "explanationVi": "過ごす (すごす): trải qua, dành thời gian sống/sinh hoạt. Đáp án 3 đúng (Kỳ nghỉ hè tôi đã trải qua những ngày thảnh thơi ở nhà ông nội dưới quê). Các câu sai sửa lại: 1. 6時を過ぎても (quá 6 giờ); 2. 横断歩道を渡ってください (băng qua vạch sang đường); 4. 車がたくさん通るので (nhiều xe đi qua)."
+      "explanationVi": "過[す]ごす (すごす): trải qua, dành thời gian sống/sinh hoạt. Đáp án 3 đúng (Kỳ nghỉ hè tôi đã trải qua những ngày thảnh thơi ở nhà ông nội dưới quê). Các câu sai sửa lại: 1. 6時[じ]を過[す]ぎても (quá 6 giờ); 2. 横断歩道[おうだんほどう]を渡[わた]ってください (băng qua vạch sang đường); 4. 車[くるま]がたくさん通[とお]るので (nhiều xe đi qua)."
     },
     {
       "id": "dn3-youhou-037",
@@ -7457,7 +7457,7 @@
         "駅のテーマではたくさんの人が電車を待っている。"
       ],
       "answerIndex": 1,
-      "explanationVi": "テーマ (theme): chủ đề, đề tài (tiểu thuyết, luận văn, cuộc thảo luận...). Đáp án 2 đúng (Chủ đề của hai cuốn tiểu thuyết này giống nhau). Các câu sai sửa lại: 1. ドラマ／映画に出ている俳優 (phim truyền hình / điện ảnh); 3. マナー／作法／礼儀を知らない人だ (phép lịch sự); 4. 駅のホーム (sân ga)."
+      "explanationVi": "テーマ (theme): chủ đề, đề tài (tiểu thuyết, luận văn, cuộc thảo luận...). Đáp án 2 đúng (Chủ đề của hai cuốn tiểu thuyết này giống nhau). Các câu sai sửa lại: 1. ドラマ／映画[えいが]に出[で]ている俳優[はいゆう] (phim truyền hình / điện ảnh); 3. マナー／作法[さほう]／礼儀[れいぎ]を知[し]らない人[ひと]だ (phép lịch sự); 4. 駅[えき]のホーム (sân ga)."
     },
     {
       "id": "dn3-youhou-038",
@@ -7476,7 +7476,7 @@
         "あんなに大きな失敗をした社員を許すなんて、社長は心がおおざっぱだ。"
       ],
       "answerIndex": 0,
-      "explanationVi": "おおざっぱ(な)〈大ざっぱ〉: đại khái, sơ lược, không chi tiết tỉ mỉ. Đáp án 1 đúng (Chi phí du lịch tính đại khái khoảng 50.000 yên). Các câu sai sửa lại: 2. あわてて／急いで／大急ぎで家を出ていった (vội vã); 3. とても立派だ (rất uy nghi/tráng lệ); 4. 心が広い／大きい (rộng lượng)."
+      "explanationVi": "おおざっぱ(な)〈大[おお]ざっぱ〉: đại khái, sơ lược, không chi tiết tỉ mỉ. Đáp án 1 đúng (Chi phí du lịch tính đại khái khoảng 50.000 yên). Các câu sai sửa lại: 2. あわてて／急[いそ]いで／大急[おおいそ]ぎで家[いえ]を出[で]ていった (vội vã); 3. とても立派[りっぱ]だ (rất uy nghi/tráng lệ); 4. 心[こころ]が広[ひろ]い／大[おお]きい (rộng lượng)."
     },
     {
       "id": "dn3-youhou-039",
@@ -7495,7 +7495,7 @@
         "新しく発売された車はいきいき売れて、あっという間に売り切れた。"
       ],
       "answerIndex": 0,
-      "explanationVi": "いきいき: sống động, hăng hái, tràn đầy sức sống. Đáp án 1 đúng (Khi chơi game, anh ấy trông tràn đầy sức sống và có vẻ rất vui). Các câu sai sửa lại: 2. 車がのろのろ動いている (di chuyển chậm chạp); 3. ぐずぐずしないで、早く準備をしなさい (đừng lề mề); 4. どんどん売れて (bán chạy liên tục)."
+      "explanationVi": "いきいき: sống động, hăng hái, tràn đầy sức sống. Đáp án 1 đúng (Khi chơi game, anh ấy trông tràn đầy sức sống và có vẻ rất vui). Các câu sai sửa lại: 2. 車[くるま]がのろのろ動[うご]いている (di chuyển chậm chạp); 3. ぐずぐずしないで、早[はや]く準備[じゅんび]をしなさい (đừng lề mề); 4. どんどん売[う]れて (bán chạy liên tục)."
     },
     {
       "id": "dn3-youhou-040",
@@ -7514,7 +7514,7 @@
         "いつも忙しいので、手間のかかる料理は作らない。"
       ],
       "answerIndex": 3,
-      "explanationVi": "手間 (てま): công sức và thời gian bỏ ra để làm việc gì (thường dùng 手間がかかる / 手間をかける). Đáp án 4 đúng (Vì lúc nào cũng bận nên tôi không nấu những món tốn nhiều công sức). Các câu sai sửa lại: 1. 部屋／居間のカーテンとソファー (phòng / phòng khách); 2. 長い時間がかかった (mất nhiều thời gian); 3. だれかの手伝い／助け (sự giúp đỡ)."
+      "explanationVi": "手間[てま] (てま): công sức và thời gian bỏ ra để làm việc gì (thường dùng 手間[てま]がかかる / 手間[てま]をかける). Đáp án 4 đúng (Vì lúc nào cũng bận nên tôi không nấu những món tốn nhiều công sức). Các câu sai sửa lại: 1. 部屋[へや]／居間[いま]のカーテンとソファー (phòng / phòng khách); 2. 長[なが]い時間[じかん]がかかった (mất nhiều thời gian); 3. だれかの手伝[てつだ]い／助[たす]け (sự giúp đỡ)."
     },
     {
       "id": "dn3-youhou-041",
@@ -7533,7 +7533,7 @@
         "動物の世界ではひどい者がリーダーになる。"
       ],
       "answerIndex": 1,
-      "explanationVi": "ひどい: tệ hại, kinh khủng, nghiêm trọng (luôn mang nghĩa tiêu cực). Đáp án 2 đúng (Thành tích kỳ thi lần này tệ quá. Tôi mất hết tự tin rồi). Các câu sai sửa lại: 1. オリンピックに出るなんてすごいね (thật tuyệt/giỏi quá); 3. だらしない人だと思われている (người cẩu thả/bừa bãi); 4. 強い者がリーダーになる (kẻ mạnh)."
+      "explanationVi": "ひどい: tệ hại, kinh khủng, nghiêm trọng (luôn mang nghĩa tiêu cực). Đáp án 2 đúng (Thành tích kỳ thi lần này tệ quá. Tôi mất hết tự tin rồi). Các câu sai sửa lại: 1. オリンピックに出[で]るなんてすごいね (thật tuyệt/giỏi quá); 3. だらしない人[ひと]だと思[おも]われている (người cẩu thả/bừa bãi); 4. 強[つよ]い者[もの]がリーダーになる (kẻ mạnh)."
     },
     {
       "id": "dn3-youhou-042",
@@ -7552,7 +7552,7 @@
         "テニスクラブに入会を申し込んだ。"
       ],
       "answerIndex": 3,
-      "explanationVi": "申し込む (もうしこむ): đăng ký (gia nhập, tham gia, đặt chỗ...), cầu hôn. Đáp án 4 đúng (Tôi đã đăng ký gia nhập câu lạc bộ tennis). Các câu sai sửa lại: 1. 料理を注文した (gọi món); 2. 意見を言った／述べた (phát biểu ý kiến); 3. 先生にお礼を申し上げたい (gửi lời cảm ơn - khiêm nhường ngữ)."
+      "explanationVi": "申[もう]し込[こ]む (もうしこむ): đăng ký (gia nhập, tham gia, đặt chỗ...), cầu hôn. Đáp án 4 đúng (Tôi đã đăng ký gia nhập câu lạc bộ tennis). Các câu sai sửa lại: 1. 料理[りょうり]を注文[ちゅうもん]した (gọi món); 2. 意見[いけん]を言[い]った／述[の]べた (phát biểu ý kiến); 3. 先生[せんせい]にお礼[れい]を申[もう]し上[あ]げたい (gửi lời cảm ơn - khiêm nhường ngữ)."
     },
     {
       "id": "dn3-youhou-043",
@@ -7571,7 +7571,7 @@
         "そのテストに合格するためには少なくとも70点必要だ。"
       ],
       "answerIndex": 3,
-      "explanationVi": "少なくとも (すくなくとも): ít nhất là, tối thiểu (thường đi kèm với con số mức tối thiểu). Đáp án 4 đúng (Để đỗ bài kiểm tra đó cần ít nhất 70 điểm). Các câu sai sửa lại: 1. 休みの日はふつう／ふだん／たいていうちにいます (thông thường/thường lệ); 2. ビールを少しでも飲むと (dù chỉ uống một chút); 3. 少なめ／少しでけっこうです (ít thôi là được)."
+      "explanationVi": "少[すく]なくとも (すくなくとも): ít nhất là, tối thiểu (thường đi kèm với con số mức tối thiểu). Đáp án 4 đúng (Để đỗ bài kiểm tra đó cần ít nhất 70 điểm). Các câu sai sửa lại: 1. 休[やす]みの日[ひ]はふつう／ふだん／たいていうちにいます (thông thường/thường lệ); 2. ビールを少[すこ]しでも飲[の]むと (dù chỉ uống một chút); 3. 少[すく]なめ／少[すこ]しでけっこうです (ít thôi là được)."
     },
     {
       "id": "dn3-youhou-044",
@@ -7590,7 +7590,7 @@
         "どうしたらいいのか、私一人では油断ができなかった。"
       ],
       "answerIndex": 0,
-      "explanationVi": "油断 (ゆだん): sự chủ quan, lơ là, mất cảnh giác. Đáp án 1 đúng (Chỉ vì một phút chủ quan mà đã thua trận đấu). Các câu sai sửa lại: 2. 注意が必要です (cần chú ý); 3. もうだいじょうぶ／安心だ (yên tâm / ổn rồi); 4. 私一人では判断ができなかった (không thể tự phán đoán/quyết định)."
+      "explanationVi": "油断[ゆだん] (ゆだん): sự chủ quan, lơ là, mất cảnh giác. Đáp án 1 đúng (Chỉ vì một phút chủ quan mà đã thua trận đấu). Các câu sai sửa lại: 2. 注意[ちゅうい]が必要[ひつよう]です (cần chú ý); 3. もうだいじょうぶ／安心[あんしん]だ (yên tâm / ổn rồi); 4. 私[わたし]一人[ひとり]では判断[はんだん]ができなかった (không thể tự phán đoán/quyết định)."
     },
     {
       "id": "dn3-youhou-045",
@@ -7609,7 +7609,7 @@
         "友だちが車で駅までゆずってくれた。"
       ],
       "answerIndex": 2,
-      "explanationVi": "ゆずる〈譲る〉: nhường (ghế, chức vụ, tài sản cho người khác). Đáp án 3 đúng (Tôi đã nhường ghế cho người lớn tuổi trên tàu điện). Các câu sai sửa lại: 1. 建物が激しくゆれた (tòa nhà rung lắc dữ dội); 2. 声をかけてくれる (bắt chuyện/chào hỏi); 4. 駅まで送ってくれた (đưa/tiễn đến ga)."
+      "explanationVi": "ゆずる〈譲[ゆず]る〉: nhường (ghế, chức vụ, tài sản cho người khác). Đáp án 3 đúng (Tôi đã nhường ghế cho người lớn tuổi trên tàu điện). Các câu sai sửa lại: 1. 建物[たてもの]が激[はげ]しくゆれた (tòa nhà rung lắc dữ dội); 2. 声[こえ]をかけてくれる (bắt chuyện/chào hỏi); 4. 駅[えき]まで送[おく]ってくれた (đưa/tiễn đến ga)."
     },
     {
       "id": "dn3-youhou-046",
@@ -7628,7 +7628,7 @@
         "許可なしに、ひとりでに中に入らないでください。"
       ],
       "answerIndex": 0,
-      "explanationVi": "ひとりでに: tự nó, tự nhiên, tự động (không có sự tác động của con người hay bên ngoài). Đáp án 1 đúng (Chẳng có ai ngồi trên xe mà chiếc xe tự nhiên bắt đầu chạy). Các câu sai sửa lại: 2. 全員がいっせいに走り出した (đồng loạt chạy); 3. 代わりに私が会議に出た (thay mặt); 4. 許可なしに、勝手に (tự ý)."
+      "explanationVi": "ひとりでに: tự nó, tự nhiên, tự động (không có sự tác động của con người hay bên ngoài). Đáp án 1 đúng (Chẳng có ai ngồi trên xe mà chiếc xe tự nhiên bắt đầu chạy). Các câu sai sửa lại: 2. 全員[ぜんいん]がいっせいに走[はし]り出[だ]した (đồng loạt chạy); 3. 代[か]わりに私[わたし]が会議[かいぎ]に出[で]た (thay mặt); 4. 許可[きょか]なしに、勝手[かって]に (tự ý)."
     },
     {
       "id": "dn3-youhou-047",
@@ -7647,7 +7647,7 @@
         "明け方と夕方、1日に2回、食事の後に薬を飲んでいる。"
       ],
       "answerIndex": 2,
-      "explanationVi": "明け方 (あけがた): lúc rạng sáng, khi trời sắp sáng. Đáp án 3 đúng (Chị gái tôi đang ôn thi nên ngày nào cũng học đến tận rạng sáng). Các câu sai sửa lại: 1. 夕方になると (chập tối/chiều tối); 2. 今朝の新聞によると (báo sáng nay); 4. 朝と夕方 (sáng và tối)."
+      "explanationVi": "明[あ]け方[がた] (あけがた): lúc rạng sáng, khi trời sắp sáng. Đáp án 3 đúng (Chị gái tôi đang ôn thi nên ngày nào cũng học đến tận rạng sáng). Các câu sai sửa lại: 1. 夕方[ゆうがた]になると (chập tối/chiều tối); 2. 今朝[けさ]の新聞[しんぶん]によると (báo sáng nay); 4. 朝[あさ]と夕方[ゆうがた] (sáng và tối)."
     },
     {
       "id": "dn3-youhou-048",
@@ -7666,7 +7666,7 @@
         "野菜を、やわらかくなるまでゆでてください。"
       ],
       "answerIndex": 3,
-      "explanationVi": "ゆでる: luộc (rau, trứng, mì... trong nước sôi). Đáp án 4 đúng (Hãy luộc rau cho đến khi mềm). Các câu sai sửa lại: 1. お湯をわかした (đun sôi nước); 2. 魚を煮て食べた (kho/ninh cá); 3. 油であげて (chiên trong dầu)."
+      "explanationVi": "ゆでる: luộc (rau, trứng, mì... trong nước sôi). Đáp án 4 đúng (Hãy luộc rau cho đến khi mềm). Các câu sai sửa lại: 1. お湯[ゆ]をわかした (đun sôi nước); 2. 魚[さかな]を煮[に]て食[た]べた (kho/ninh cá); 3. 油[あぶら]であげて (chiên trong dầu)."
     },
     {
       "id": "dn3-youhou-049",
@@ -7685,7 +7685,7 @@
         "運動した後でシャワーを浴びると、そっくりします。"
       ],
       "answerIndex": 1,
-      "explanationVi": "そっくり(な): giống hệt, giống như đúc. Đáp án 2 đúng (Anh trai tôi có khuôn mặt giống hệt bố). Các câu sai sửa lại: 1. はっきり答えなさい (trả lời rõ ràng); 3. クラスの代表にぴったりだ (rất phù hợp); 4. さっぱりします (sảng khoái)."
+      "explanationVi": "そっくり(な): giống hệt, giống như đúc. Đáp án 2 đúng (Anh trai tôi có khuôn mặt giống hệt bố). Các câu sai sửa lại: 1. はっきり答[こた]えなさい (trả lời rõ ràng); 3. クラスの代表[だいひょう]にぴったりだ (rất phù hợp); 4. さっぱりします (sảng khoái)."
     },
     {
       "id": "dn3-youhou-050",
@@ -7704,7 +7704,7 @@
         "祖父の趣味は世界中の切手を預かることです。"
       ],
       "answerIndex": 1,
-      "explanationVi": "預かる (あずかる): giữ hộ, trông hộ đồ đạc/con cái cho người khác. Đáp án 2 đúng (Anh có thể giữ hộ tôi hành lý này một lát được không?). Các câu sai sửa lại: 1. 友だちから借りた (mượn từ bạn); 3. 半分は使わずに貯金しよう (tiết kiệm/gửi tiết kiệm); 4. 切手を集める／収集する (sưu tầm tem)."
+      "explanationVi": "預[あず]かる (あずかる): giữ hộ, trông hộ đồ đạc/con cái cho người khác. Đáp án 2 đúng (Anh có thể giữ hộ tôi hành lý này một lát được không?). Các câu sai sửa lại: 1. 友[とも]だちから借[か]りた (mượn từ bạn); 3. 半分[はんぶん]は使[つか]わずに貯金[ちょきん]しよう (tiết kiệm/gửi tiết kiệm); 4. 切手[きって]を集[あつ]める／収集[しゅうしゅう]する (sưu tầm tem)."
     }
   ]
 }

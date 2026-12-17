@@ -28,6 +28,10 @@
       .replace(/'/g, '&#39;');
   }
 
+  function escRuby(str) {
+    return esc(str).replace(/([一-龯々ヶ]+)\[([ぁ-んァ-ヶー]+)\]/g, '<ruby>$1<rt>$2</rt></ruby>');
+  }
+
   function safeJs(str) {
     return JSON.stringify(String(str == null ? '' : str)).replace(/"/g, '&quot;');
   }
@@ -207,6 +211,10 @@
       }
       .dn3-fb.correct { border-color: #16A34A; background: rgba(22,163,74,0.06); }
       .dn3-fb.incorrect { border-color: #DC2626; background: rgba(220,38,38,0.05); }
+      .dn3-ruby-exp { font-family: 'Noto Sans JP', var(--font-sans, sans-serif); line-height: 2.15; }
+      .dn3-ruby-exp ruby { ruby-position: over; }
+      .dn3-ruby-exp rt { font-size: 0.64em; font-weight: 600; color: #B45309; letter-spacing: 0.01em; }
+      html[data-theme="dark"] .dn3-ruby-exp rt { color: #FCD34D; }
       .dn3-rounds { display: grid; grid-template-columns: repeat(auto-fill, minmax(175px, 1fr)); gap: 0.65rem; }
       .dn3-round-card {
         background: var(--surface, #fff); border: 2px solid #16161A; border-radius: 10px;
@@ -306,7 +314,7 @@
         const root = document.getElementById('dn3-root');
         if (root) root.innerHTML = '<div style="text-align:center; padding:3rem; color:var(--text-muted);">Đang tải dữ liệu Drill &amp; Drill N3...</div>';
         try {
-          const res = await fetch('/data/drill-n3-temp.json?v=1');
+          const res = await fetch('/data/drill-n3-temp.json?v=2');
           if (!res.ok) throw new Error('HTTP ' + res.status);
           this.data = await res.json();
         } catch (err) {
@@ -638,7 +646,7 @@
                   <div style="font-family:'Noto Sans JP',sans-serif; font-weight:600;">${esc(q.questionJa)}</div>
                   <div style="color:var(--text-muted); margin-top:0.2rem;">${esc(q.questionVi)}</div>
                 </div>
-                <div style="font-size:0.8rem; color:var(--text-muted); text-align:left; width:100%;">${esc(q.explanationVi)}</div>
+                <div class="dn3-ruby-exp" style="font-size:0.82rem; color:var(--text-muted); text-align:left; width:100%;">${escRuby(q.explanationVi)}</div>
               </div>
             </div>
           </div>
@@ -697,7 +705,7 @@
               <div id="dn3-fb-title" style="font-weight:800;"></div>
               <button class="dn3-btn primary" onclick="drillN3Temp._nextQ()">Câu tiếp theo →</button>
             </div>
-            <div style="font-size:0.88rem; line-height:1.6;">${esc(q.explanationVi)}</div>
+            <div class="dn3-ruby-exp" style="font-size:0.9rem;">${escRuby(q.explanationVi)}</div>
             ${q.questionVi ? `
               <div style="margin-top:0.55rem; padding-top:0.5rem; border-top:1px dashed var(--border-strong);">
                 <button class="dn3-btn" id="dn3-fb-trans-btn" onclick="drillN3Temp._toggleTrans()">Xem dịch tiếng Việt</button>
