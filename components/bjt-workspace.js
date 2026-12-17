@@ -898,7 +898,7 @@
       return escapeHtml(ex.slice(0, idx)) + '<span style="display:inline-block;padding:0.05rem 0.55rem;margin:0 0.15rem;border-radius:6px;background:var(--accent-soft);color:var(--accent);font-weight:700;border:1px dashed var(--accent);">＿＿＿</span>' + escapeHtml(ex.slice(idx + w.length));
     }
 
-    startVocabStudy(mode, mistakesOnly = false) {
+    startVocabStudy(mode, mistakesOnly = false, limit = 25) {
       if (!this.data || !this.data.businessVocab) return;
       const prog = this.getProgress();
       let pool = mistakesOnly
@@ -920,8 +920,9 @@
         return;
       }
       const shuffled = [...pool].sort(() => Math.random() - 0.5);
+      const cap = Math.max(1, Number(limit) || 25);
       const queue = (effectiveMode === 'quiz' || effectiveMode === 'cloze') && !mistakesOnly
-        ? shuffled.slice(0, Math.min(25, shuffled.length))
+        ? shuffled.slice(0, Math.min(cap, shuffled.length))
         : shuffled;
       this.vocabStudy = {
         mode: effectiveMode,
