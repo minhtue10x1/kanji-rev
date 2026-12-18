@@ -1,14 +1,17 @@
 <!DOCTYPE html>
 <html lang="ja">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>JitsumuJP — 漢字・IT・BJT・BrSE 実務日本語</title>
-  <meta name="description" content="JitsumuJP — Nền tảng học tiếng Nhật thực chiến toàn diện: JLPT Kanji N5–N1, IT Nihongo (しごとの日本語), BJT Business Japanese và Sổ tay Comtor / BrSE.">
+  <meta name="description"
+    content="JitsumuJP — Nền tảng học tiếng Nhật thực chiến toàn diện: JLPT Kanji N5–N1, IT Nihongo (しごとの日本語), BJT Business Japanese và Sổ tay Comtor / BrSE.">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="JitsumuJP">
   <meta property="og:title" content="JitsumuJP — 漢字・IT・BJT・BrSE 実務日本語">
-  <meta property="og:description" content="Nền tảng luyện tiếng Nhật thực chiến: Kanji N5–N1, IT Nihongo, BJT và Comtor / BrSE Handbook.">
+  <meta property="og:description"
+    content="Nền tảng luyện tiếng Nhật thực chiến: Kanji N5–N1, IT Nihongo, BJT và Comtor / BrSE Handbook.">
   <meta property="og:url" content="https://jitsumu-jp.vercel.app/">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=2">
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon.png?v=2">
@@ -16,7 +19,9 @@
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=2">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Noto+Serif+JP:wght@400;600;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Noto+Serif+JP:wght@400;600;700&family=Noto+Sans+JP:wght@400;500;700&display=swap"
+    rel="stylesheet">
   <link rel="stylesheet" href="/components/workspace-switcher.css?v=11">
   <link rel="stylesheet" href="/components/it-motion-polish.css?v=4">
   <link rel="stylesheet" href="/components/bjt-manga-polish.css?v=7">
@@ -255,11 +260,19 @@
     }
 
     @media (max-width: 768px) {
-      .level-cards-row { grid-template-columns: repeat(3, 1fr); }
-      .level-pills { display: none; }
+      .level-cards-row {
+        grid-template-columns: repeat(3, 1fr);
+      }
+
+      .level-pills {
+        display: none;
+      }
     }
+
     @media (max-width: 480px) {
-      .level-cards-row { grid-template-columns: repeat(2, 1fr); }
+      .level-cards-row {
+        grid-template-columns: repeat(2, 1fr);
+      }
     }
 
     nav {
@@ -338,8 +351,15 @@
     }
 
     @keyframes fadeIn {
-      from { opacity: 0; transform: translateY(4px); }
-      to { opacity: 1; transform: translateY(0); }
+      from {
+        opacity: 0;
+        transform: translateY(4px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
     }
 
     /* Buttons */
@@ -1083,9 +1103,17 @@
       right: 0.6rem;
     }
 
-    .status-new { background: var(--border-strong); }
-    .status-learning { background: var(--accent); }
-    .status-mastered { background: var(--success); }
+    .status-new {
+      background: var(--border-strong);
+    }
+
+    .status-learning {
+      background: var(--accent);
+    }
+
+    .status-mastered {
+      background: var(--success);
+    }
 
     /* Body scroll lock when any modal is open */
     body.modal-open {
@@ -1102,7 +1130,8 @@
       align-items: center;
       justify-content: center;
       padding: 1.25rem;
-      overflow: hidden; /* Avoid conflicting scroll containers with .modal-card */
+      overflow: hidden;
+      /* Avoid conflicting scroll containers with .modal-card */
     }
 
     .modal-overlay.active {
@@ -1127,18 +1156,31 @@
       padding: 1.75rem;
       position: relative;
       box-shadow: 0 16px 40px rgba(0, 0, 0, 0.28);
-      transform: translateZ(0); /* Promote to dedicated GPU compositor layer */
+      transform: translateZ(0);
+      /* Promote to dedicated GPU compositor layer */
       will-change: transform;
     }
 
     @keyframes overlayFadeIn {
-      from { opacity: 0; }
-      to { opacity: 1; }
+      from {
+        opacity: 0;
+      }
+
+      to {
+        opacity: 1;
+      }
     }
 
     @keyframes modalPopIn {
-      from { opacity: 0; transform: scale(0.96) translateY(8px); }
-      to { opacity: 1; transform: scale(1) translateY(0); }
+      from {
+        opacity: 0;
+        transform: scale(0.96) translateY(8px);
+      }
+
+      to {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+      }
     }
 
     .modal-close {
@@ -1185,7 +1227,8 @@
       border: 1px solid var(--border);
     }
 
-    .special-table th, .special-table td {
+    .special-table th,
+    .special-table td {
       padding: 0.75rem 1rem;
       border-bottom: 1px solid var(--border);
       text-align: left;
@@ -1201,8 +1244,13 @@
 
 
     /* Helper display classes */
-    .desktop-only { display: inline; }
-    .mobile-only { display: none; }
+    .desktop-only {
+      display: inline;
+    }
+
+    .mobile-only {
+      display: none;
+    }
 
     /* Mobile Bottom Navigation (Hidden on desktop) */
     .mobile-bottom-nav {
@@ -1256,8 +1304,13 @@
     /* COMPREHENSIVE RESPONSIVE STYLES (Tablets & Mobile <= 768px)   */
     /* ============================================================= */
     @media (max-width: 768px) {
-      .desktop-only { display: none !important; }
-      .mobile-only { display: inline !important; }
+      .desktop-only {
+        display: none !important;
+      }
+
+      .mobile-only {
+        display: inline !important;
+      }
 
       /* Show mobile bottom navigation */
       .mobile-bottom-nav {
@@ -1293,9 +1346,11 @@
         gap: 0 !important;
         flex-shrink: 0 !important;
       }
+
       .brand-title {
         display: none !important;
       }
+
       .brand-mark {
         width: 2.05rem !important;
         height: 2.05rem !important;
@@ -1327,6 +1382,7 @@
         max-width: 140px !important;
         gap: 0.35rem !important;
       }
+
       .user-pill span:first-of-type {
         max-width: 90px !important;
         overflow: hidden !important;
@@ -1346,12 +1402,15 @@
         gap: 0.6rem !important;
         margin-bottom: 1.25rem !important;
       }
+
       .stat-box {
         padding: 0.75rem 0.85rem !important;
       }
+
       .stat-label {
         font-size: 0.68rem !important;
       }
+
       .stat-value {
         font-size: 1.35rem !important;
       }
@@ -1362,6 +1421,7 @@
         gap: 0.75rem !important;
         margin-bottom: 1.75rem !important;
       }
+
       .launch-card {
         padding: 1rem !important;
       }
@@ -1373,10 +1433,12 @@
         gap: 0.75rem !important;
         padding: 1rem !important;
       }
+
       .resume-actions {
         width: 100% !important;
         display: flex !important;
       }
+
       .resume-actions .btn-primary {
         flex: 1 !important;
         justify-content: center !important;
@@ -1425,9 +1487,11 @@
       .kanji-header-back {
         margin-bottom: 0.75rem !important;
       }
+
       .kanji-back-char {
         font-size: 2.2rem !important;
       }
+
       .kanji-back-meaning {
         font-size: 1.05rem !important;
       }
@@ -1443,12 +1507,15 @@
         gap: 0.5rem !important;
         margin-bottom: 0.75rem !important;
       }
+
       .reading-item {
         padding: 0.5rem 0.6rem !important;
       }
+
       .reading-item .label {
         font-size: 0.68rem !important;
       }
+
       .reading-item .value {
         font-size: 0.95rem !important;
       }
@@ -1469,9 +1536,11 @@
         min-height: 56px !important;
         border-radius: 10px !important;
       }
+
       .action-main-text {
         font-size: 0.9rem !important;
       }
+
       .action-sub-text {
         display: none !important;
       }
@@ -1486,13 +1555,16 @@
         padding: 1.5rem 1rem !important;
         margin-bottom: 1rem !important;
       }
+
       .quiz-prompt {
         font-size: 3.8rem !important;
       }
+
       .quiz-options {
         grid-template-columns: 1fr !important;
         gap: 0.6rem !important;
       }
+
       .quiz-option-btn {
         padding: 0.85rem 1rem !important;
         font-size: 0.95rem !important;
@@ -1505,24 +1577,31 @@
         align-items: stretch !important;
         gap: 0.6rem !important;
       }
+
       .search-input {
         width: 100% !important;
-        font-size: 16px !important; /* Prevents auto-zoom in iOS Safari */
+        font-size: 16px !important;
+        /* Prevents auto-zoom in iOS Safari */
         box-sizing: border-box !important;
       }
+
       .select-dropdown {
         width: 100% !important;
-        font-size: 16px !important; /* Prevents auto-zoom in iOS Safari */
+        font-size: 16px !important;
+        /* Prevents auto-zoom in iOS Safari */
         box-sizing: border-box !important;
       }
+
       .kanji-grid {
         grid-template-columns: repeat(3, 1fr) !important;
         gap: 0.5rem !important;
       }
+
       .grid-card {
         padding: 0.75rem 0.4rem !important;
         min-height: 95px !important;
       }
+
       .grid-kanji {
         font-size: 1.85rem !important;
       }
@@ -1535,6 +1614,7 @@
         padding: 1.25rem 1rem !important;
         border-radius: 14px !important;
       }
+
       .modal-close {
         top: 0.75rem !important;
         right: 0.75rem !important;
@@ -1548,7 +1628,9 @@
         overflow-x: auto;
         -webkit-overflow-scrolling: touch;
       }
-      .special-table th, .special-table td {
+
+      .special-table th,
+      .special-table td {
         padding: 0.6rem 0.75rem !important;
         font-size: 0.85rem !important;
         white-space: nowrap;
@@ -1559,38 +1641,45 @@
       .kanji-grid {
         grid-template-columns: repeat(2, 1fr) !important;
       }
+
       .kanji-display {
         font-size: 4rem !important;
       }
+
       .brand-title {
         display: none !important;
       }
     }
-
   </style>
   <!-- Google Identity Services (GIS) for Google OAuth2 -->
   <script src="https://accounts.google.com/gsi/client" async defer></script>
 </head>
+
 <body>
 
   <!-- Top Header Navigation -->
   <header>
     <div class="header-inner">
       <div class="header-left">
-        <a class="jitsumu-brand" href="#portal" onclick="app.workspace.openPortal(); return false;" title="Trang chủ JitsumuJP">
+        <a class="jitsumu-brand" href="#portal" onclick="app.workspace.openPortal(); return false;"
+          title="Trang chủ JitsumuJP">
           <img src="/favicon.svg?v=2" alt="JitsumuJP" class="jitsumu-brand-icon" width="26" height="26">
           <span class="jitsumu-brand-name">Jitsumu<span>JP</span></span>
         </a>
         <span class="jitsumu-brand-sep" aria-hidden="true">/</span>
         <!-- Notion/Linear-style Workspace Switcher -->
         <div class="ws-switcher" id="workspace-switcher">
-          <button type="button" class="ws-trigger" onclick="app.workspace.toggleMenu(event)" title="Chuyển không gian học tập">
+          <button type="button" class="ws-trigger" onclick="app.workspace.toggleMenu(event)"
+            title="Chuyển không gian học tập">
             <span class="ws-badge-icon kanji" id="ws-trigger-icon">漢</span>
             <span class="ws-trigger-text">
               <span class="ws-trigger-title" id="ws-trigger-title">漢字マスター</span>
               <span class="ws-trigger-sub" id="ws-trigger-sub">JLPT Kanji N5–N1</span>
             </span>
-            <svg class="ws-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+            <svg class="ws-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"
+              stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="6 9 12 15 18 9" />
+            </svg>
           </button>
 
           <div class="ws-menu" role="menu">
@@ -1651,7 +1740,8 @@
 
         <!-- Level Selector ComboBox (Visible ONLY in Kanji Workspace) -->
         <div class="level-select-wrapper kanji-only">
-          <select id="level-combo-select" class="level-combo-select" onchange="app.handleLevelSelectChange(this.value)" title="Chọn trình độ JLPT">
+          <select id="level-combo-select" class="level-combo-select" onchange="app.handleLevelSelectChange(this.value)"
+            title="Chọn trình độ JLPT">
             <option value="N5">JLPT N5</option>
             <option value="N4">JLPT N4</option>
             <option value="N3" selected>JLPT N3</option>
@@ -1664,45 +1754,110 @@
       <!-- Desktop Nav: Kanji Workspace -->
       <nav class="kanji-only">
         <button class="nav-btn active" data-view="home" onclick="app.navigate('home')">Trang chủ</button>
-        <button class="nav-btn" data-view="browse" onclick="app.navigate('browse')" id="nav-browse-btn">Danh sách (376)</button>
+        <button class="nav-btn" data-view="browse" onclick="app.navigate('browse')" id="nav-browse-btn">Danh sách
+          (376)</button>
         <button class="nav-btn" data-view="special" onclick="app.navigate('special')">Đọc đặc biệt</button>
       </nav>
 
       <!-- Desktop Nav: IT Nihongo Workspace -->
       <nav class="it-only">
-        <button class="nav-btn it-nav-btn active" data-itsub="units" onclick="app.itWorkspace.navigateSubView('units')"><svg class="it-svg" viewBox="0 0 24 24"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg><span>23 Bài học</span></button>
-        <button class="nav-btn it-nav-btn" data-itsub="dict" onclick="app.itWorkspace.navigateSubView('dict')"><svg class="it-svg" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg><span>Từ điển IT (848)</span></button>
-        <button class="nav-btn it-nav-btn" data-itsub="practice" onclick="app.itWorkspace.navigateSubView('practice')"><svg class="it-svg" viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg><span>Luyện tập</span></button>
+        <button class="nav-btn it-nav-btn active" data-itsub="units"
+          onclick="app.itWorkspace.navigateSubView('units')"><svg class="it-svg" viewBox="0 0 24 24">
+            <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20" />
+          </svg><span>23 Bài học</span></button>
+        <button class="nav-btn it-nav-btn" data-itsub="dict" onclick="app.itWorkspace.navigateSubView('dict')"><svg
+            class="it-svg" viewBox="0 0 24 24">
+            <circle cx="11" cy="11" r="8" />
+            <path d="m21 21-4.3-4.3" />
+          </svg><span>Từ điển IT (848)</span></button>
+        <button class="nav-btn it-nav-btn" data-itsub="practice"
+          onclick="app.itWorkspace.navigateSubView('practice')"><svg class="it-svg" viewBox="0 0 24 24">
+            <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+          </svg><span>Luyện tập</span></button>
       </nav>
 
       <!-- Desktop Nav: BJT Prep Workspace -->
       <nav class="bjt-only">
-        <button class="nav-btn bjt-nav-btn active" data-bjtsub="keigo" onclick="app.bjtWorkspace.navigateSubView('keigo')"><svg class="bjt-svg" viewBox="0 0 24 24"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg><span>Kính ngữ</span></button>
-        <button class="nav-btn bjt-nav-btn" data-bjtsub="vocab" onclick="app.bjtWorkspace.navigateSubView('vocab')"><svg class="bjt-svg" viewBox="0 0 24 24"><rect width="20" height="14" x="2" y="7" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg><span>Từ vựng</span></button>
-        <button class="nav-btn bjt-nav-btn" data-bjtsub="email" onclick="app.bjtWorkspace.navigateSubView('email')"><svg class="bjt-svg" viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg><span>Email</span></button>
-        <button class="nav-btn bjt-nav-btn" data-bjtsub="dokkai" onclick="app.bjtWorkspace.navigateSubView('dokkai')"><svg class="bjt-svg" viewBox="0 0 24 24"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg><span>Đọc hiểu</span></button>
-        <button class="nav-btn bjt-nav-btn" data-bjtsub="choukai" onclick="app.bjtWorkspace.navigateSubView('choukai')"><svg class="bjt-svg" viewBox="0 0 24 24"><path d="M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 18 0v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3"/></svg><span>Nghe hiểu</span></button>
+        <button class="nav-btn bjt-nav-btn active" data-bjtsub="keigo"
+          onclick="app.bjtWorkspace.navigateSubView('keigo')"><svg class="bjt-svg" viewBox="0 0 24 24">
+            <circle cx="12" cy="8" r="6" />
+            <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11" />
+          </svg><span>Kính ngữ</span></button>
+        <button class="nav-btn bjt-nav-btn" data-bjtsub="vocab" onclick="app.bjtWorkspace.navigateSubView('vocab')"><svg
+            class="bjt-svg" viewBox="0 0 24 24">
+            <rect width="20" height="14" x="2" y="7" rx="2" ry="2" />
+            <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" />
+          </svg><span>Từ vựng</span></button>
+        <button class="nav-btn bjt-nav-btn" data-bjtsub="email" onclick="app.bjtWorkspace.navigateSubView('email')"><svg
+            class="bjt-svg" viewBox="0 0 24 24">
+            <rect width="20" height="16" x="2" y="4" rx="2" />
+            <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+          </svg><span>Email</span></button>
+        <button class="nav-btn bjt-nav-btn" data-bjtsub="dokkai"
+          onclick="app.bjtWorkspace.navigateSubView('dokkai')"><svg class="bjt-svg" viewBox="0 0 24 24">
+            <path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" />
+            <path d="M14 2v4a2 2 0 0 0 2 2h4" />
+            <path d="M10 9H8" />
+            <path d="M16 13H8" />
+            <path d="M16 17H8" />
+          </svg><span>Đọc hiểu</span></button>
+        <button class="nav-btn bjt-nav-btn" data-bjtsub="choukai"
+          onclick="app.bjtWorkspace.navigateSubView('choukai')"><svg class="bjt-svg" viewBox="0 0 24 24">
+            <path
+              d="M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 18 0v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3" />
+          </svg><span>Nghe hiểu</span></button>
       </nav>
 
       <!-- Desktop Nav: Comtor / BrSE Handbook Workspace -->
       <nav class="brse-only" id="brse-nav">
-        <button class="nav-btn brse-nav-btn active" data-brsesub="daily" onclick="app.brseWorkspace.navigateSubView('daily')"><svg class="brse-svg" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><span>5 từ IT mỗi ngày</span></button>
-        <button class="nav-btn brse-nav-btn" data-brsesub="dict" onclick="app.brseWorkspace.navigateSubView('dict')"><svg class="brse-svg" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg><span>Từ điển On-job</span></button>
-        <button class="nav-btn brse-nav-btn" data-brsesub="phrases" onclick="app.brseWorkspace.navigateSubView('phrases')"><svg class="brse-svg" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg><span>Mẫu câu &amp; Mail</span></button>
+        <button class="nav-btn brse-nav-btn active" data-brsesub="daily"
+          onclick="app.brseWorkspace.navigateSubView('daily')"><svg class="brse-svg" viewBox="0 0 24 24">
+            <polygon
+              points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+          </svg><span>5 từ IT mỗi ngày</span></button>
+        <button class="nav-btn brse-nav-btn" data-brsesub="dict"
+          onclick="app.brseWorkspace.navigateSubView('dict')"><svg class="brse-svg" viewBox="0 0 24 24">
+            <circle cx="11" cy="11" r="8" />
+            <path d="m21 21-4.3-4.3" />
+          </svg><span>Từ điển On-job</span></button>
+        <button class="nav-btn brse-nav-btn" data-brsesub="phrases"
+          onclick="app.brseWorkspace.navigateSubView('phrases')"><svg class="brse-svg" viewBox="0 0 24 24">
+            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+          </svg><span>Mẫu câu &amp; Mail</span></button>
       </nav>
 
       <!-- Desktop Nav: IT Passport Workspace -->
       <nav class="itpp-only" id="itpp-nav">
-        <button class="nav-btn itpp-nav-btn active" data-itppsub="chapters" onclick="app.itppWorkspace.navigateSubView('chapters')"><svg class="itpp-svg" viewBox="0 0 24 24"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg><span>15 Chương</span></button>
-        <button class="nav-btn itpp-nav-btn" data-itppsub="glossary" onclick="app.itppWorkspace.navigateSubView('glossary')"><svg class="itpp-svg" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg><span>Thuật ngữ</span></button>
-        <button class="nav-btn itpp-nav-btn" data-itppsub="exam" onclick="app.itppWorkspace.navigateSubView('exam')"><svg class="itpp-svg" viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg><span>Đề thi 過去問</span></button>
+        <button class="nav-btn itpp-nav-btn active" data-itppsub="chapters"
+          onclick="app.itppWorkspace.navigateSubView('chapters')"><svg class="itpp-svg" viewBox="0 0 24 24">
+            <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20" />
+          </svg><span>15 Chương</span></button>
+        <button class="nav-btn itpp-nav-btn" data-itppsub="glossary"
+          onclick="app.itppWorkspace.navigateSubView('glossary')"><svg class="itpp-svg" viewBox="0 0 24 24">
+            <circle cx="11" cy="11" r="8" />
+            <path d="m21 21-4.3-4.3" />
+          </svg><span>Thuật ngữ</span></button>
+        <button class="nav-btn itpp-nav-btn" data-itppsub="exam"
+          onclick="app.itppWorkspace.navigateSubView('exam')"><svg class="itpp-svg" viewBox="0 0 24 24">
+            <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+          </svg><span>Đề thi 過去問</span></button>
       </nav>
 
       <!-- Desktop Nav: Mimikara & Shinkanzen Workspace -->
       <nav class="mimi-only" id="mimi-nav">
-        <button class="nav-btn mimi-nav-btn active" data-mimisub="vocab" onclick="app.mimiWorkspace.navigateSubView('vocab')"><svg class="mimi-svg" viewBox="0 0 24 24"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg><span>Từ vựng Mimikara</span></button>
-        <button class="nav-btn mimi-nav-btn" data-mimisub="grammar" onclick="app.mimiWorkspace.navigateSubView('grammar')"><svg class="mimi-svg" viewBox="0 0 24 24"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 1 1 3 3L7 19l-4 1 1-4Z"/></svg><span>Ngữ pháp Shinkanzen</span></button>
-        <button class="nav-btn mimi-nav-btn" data-mimisub="exam" onclick="app.mimiWorkspace.navigateSubView('exam')"><svg class="mimi-svg" viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg><span>Luyện đề JLPT</span></button>
+        <button class="nav-btn mimi-nav-btn active" data-mimisub="vocab"
+          onclick="app.mimiWorkspace.navigateSubView('vocab')"><svg class="mimi-svg" viewBox="0 0 24 24">
+            <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20" />
+          </svg><span>Từ vựng Mimikara</span></button>
+        <button class="nav-btn mimi-nav-btn" data-mimisub="grammar"
+          onclick="app.mimiWorkspace.navigateSubView('grammar')"><svg class="mimi-svg" viewBox="0 0 24 24">
+            <path d="M12 20h9" />
+            <path d="M16.5 3.5a2.121 2.121 0 1 1 3 3L7 19l-4 1 1-4Z" />
+          </svg><span>Ngữ pháp Shinkanzen</span></button>
+        <button class="nav-btn mimi-nav-btn" data-mimisub="exam"
+          onclick="app.mimiWorkspace.navigateSubView('exam')"><svg class="mimi-svg" viewBox="0 0 24 24">
+            <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+          </svg><span>Luyện đề JLPT</span></button>
       </nav>
 
       <div class="header-actions">
@@ -1728,8 +1883,10 @@
             </div>
           </div>
           <p class="jp-portal-lead">
-            Nền tảng luyện tiếng Nhật từ nền tảng <strong>JLPT Kanji (N5–N1)</strong> đến môi trường làm việc thực chiến:
-            <strong>IT Nihongo</strong>, luyện thi <strong>BJT Business</strong> và sổ tay tác nghiệp <strong>Comtor / BrSE</strong>.
+            Nền tảng luyện tiếng Nhật từ nền tảng <strong>JLPT Kanji (N5–N1)</strong> đến môi trường làm việc thực
+            chiến:
+            <strong>IT Nihongo</strong>, luyện thi <strong>BJT Business</strong> và sổ tay tác nghiệp <strong>Comtor /
+              BrSE</strong>.
             Chọn không gian học tập bạn muốn bắt đầu bên dưới.
           </p>
         </div>
@@ -1741,7 +1898,8 @@
               <span class="jp-portal-jp-tag">漢字道場</span>
             </div>
             <div class="jp-portal-card-title">Kanji Master (N5–N1)</div>
-            <div class="jp-portal-card-desc">Hệ thống học và ôn tập Kanji theo lộ trình JLPT N5 – N1 với Flashcard SRS, trắc nghiệm, từ vựng kèm âm Hán Việt và bảng cách đọc đặc biệt.</div>
+            <div class="jp-portal-card-desc">Hệ thống học và ôn tập Kanji theo lộ trình JLPT N5 – N1 với Flashcard SRS,
+              trắc nghiệm, từ vựng kèm âm Hán Việt và bảng cách đọc đặc biệt.</div>
             <div class="jp-portal-card-meta">5 cấp độ JLPT · SRS thông minh · Đồng bộ Gmail</div>
             <div class="jp-portal-card-cta">Vào học →</div>
           </button>
@@ -1752,7 +1910,8 @@
               <span class="jp-portal-jp-tag">IT現場編</span>
             </div>
             <div class="jp-portal-card-title">IT Nihongo Studio</div>
-            <div class="jp-portal-card-desc">Giáo trình しごとの日本語 chuyên ngành IT: 23 bài học hội thoại hiện trường phát triển phần mềm kèm Audio, Quiz tình huống và từ điển IT.</div>
+            <div class="jp-portal-card-desc">Giáo trình しごとの日本語 chuyên ngành IT: 23 bài học hội thoại hiện trường phát
+              triển phần mềm kèm Audio, Quiz tình huống và từ điển IT.</div>
             <div class="jp-portal-card-meta">23 bài học · 848 thuật ngữ IT · Quiz đọc/nghe</div>
             <div class="jp-portal-card-cta">Vào học →</div>
           </button>
@@ -1763,8 +1922,10 @@
               <span class="jp-portal-jp-tag">商務検定</span>
             </div>
             <div class="jp-portal-card-title">BJT Business Prep</div>
-            <div class="jp-portal-card-desc">Luyện thi Năng lực Tiếng Nhật Thương mại BJT toàn diện: Kính ngữ đối ngoại, từ vựng kinh doanh, mẫu Email, Đọc hiểu và Nghe hiểu CBT.</div>
-            <div class="jp-portal-card-meta">80 Kính ngữ · 48 Tình huống · 65 Email · 1.053 Từ · 160 Đọc · 257 Nghe</div>
+            <div class="jp-portal-card-desc">Luyện thi Năng lực Tiếng Nhật Thương mại BJT toàn diện: Kính ngữ đối ngoại,
+              từ vựng kinh doanh, mẫu Email, Đọc hiểu và Nghe hiểu CBT.</div>
+            <div class="jp-portal-card-meta">80 Kính ngữ · 48 Tình huống · 65 Email · 1.053 Từ · 160 Đọc · 257 Nghe
+            </div>
             <div class="jp-portal-card-cta">Vào học →</div>
           </button>
 
@@ -1774,7 +1935,8 @@
               <span class="jp-portal-jp-tag">実務現場編</span>
             </div>
             <div class="jp-portal-card-title">Comtor / BrSE Handbook</div>
-            <div class="jp-portal-card-desc">Sổ tay thực chiến cho Comtor và Kỹ sư cầu nối: thuật ngữ IT mỗi ngày, từ điển On-job thực tế cùng bộ mẫu câu họp và Email khách Nhật.</div>
+            <div class="jp-portal-card-desc">Sổ tay thực chiến cho Comtor và Kỹ sư cầu nối: thuật ngữ IT mỗi ngày, từ
+              điển On-job thực tế cùng bộ mẫu câu họp và Email khách Nhật.</div>
             <div class="jp-portal-card-meta">287 từ IT · 2.370 Từ điển On-job · 534 Mẫu câu &amp; Mail</div>
             <div class="jp-portal-card-cta">Vào học →</div>
           </button>
@@ -1785,8 +1947,11 @@
               <span class="jp-portal-jp-tag">国家試験</span>
             </div>
             <div class="jp-portal-card-title">IT Passport (ITパスポート 絶対合格)</div>
-            <div class="jp-portal-card-desc">Chứng chỉ quốc gia CNTT Nhật Bản toàn diện 3 mảng Strategy · Management · Technology: lý thuyết cô đọng 15 chương, công thức hay thi, kho thuật ngữ Flashcard và bộ đề thật 出る順！過去問 có giải thích tiếng Việt.</div>
-            <div class="jp-portal-card-meta">15 Chương · Công thức trọng tâm · Flashcard thuật ngữ · Thi thử CBT 過去問</div>
+            <div class="jp-portal-card-desc">Chứng chỉ quốc gia CNTT Nhật Bản toàn diện 3 mảng Strategy · Management ·
+              Technology: lý thuyết cô đọng 15 chương, công thức hay thi, kho thuật ngữ Flashcard và bộ đề thật 出る順！過去問
+              có giải thích tiếng Việt.</div>
+            <div class="jp-portal-card-meta">15 Chương · Công thức trọng tâm · Flashcard thuật ngữ · Thi thử CBT 過去問
+            </div>
             <div class="jp-portal-card-cta">Vào học →</div>
           </button>
 
@@ -1796,7 +1961,9 @@
               <span class="jp-portal-jp-tag">耳から・新完全 N2–N1 · MỚI</span>
             </div>
             <div class="jp-portal-card-title">Mimikara &amp; Shinkanzen (JLPT N2 · N1)</div>
-            <div class="jp-portal-card-desc">Tổng hợp trọn bộ Từ vựng Mimikara Oboeru &amp; Ngữ pháp Shinkanzen Master N2–N1: Hán Việt, Pitch Accent, Liên ngữ (連), Hợp thành (合), 49 コラム, 7 Bảng đối chiếu IV A–G và luyện đề JLPT chuẩn sách.</div>
+            <div class="jp-portal-card-desc">Tổng hợp trọn bộ Từ vựng Mimikara Oboeru &amp; Ngữ pháp Shinkanzen Master
+              N2–N1: Hán Việt, Pitch Accent, Liên ngữ (連), Hợp thành (合), 49 コラム, 7 Bảng đối chiếu IV A–G và luyện đề
+              JLPT chuẩn sách.</div>
             <div class="jp-portal-card-meta">2.330 Từ vựng · 282 Mẫu ngữ pháp · 49 コラム · Thi thử chuẩn JLPT</div>
             <div class="jp-portal-card-cta">Vào học →</div>
           </button>
@@ -1806,7 +1973,7 @@
 
     <!-- 1. DASHBOARD VIEW -->
     <section id="view-home" class="view active">
-      
+
       <!-- Resume Session Banner (Hiển thị khi có bài học đang dở) -->
       <div id="resume-container"></div>
 
@@ -1834,27 +2001,31 @@
       <div class="info-banner" id="user-sync-banner">
         <span style="font-size:1.1rem;">💡</span>
         <div id="user-sync-banner-text">
-          <strong>Học tập tự do & Đồng bộ tài khoản:</strong> Bạn có thể tự ôn tập theo thứ tự giáo trình, luyện thi trắc nghiệm hoặc chọn từng bài học cụ thể. Hãy đăng nhập Gmail để lưu vĩnh viễn tiến trình học, đánh dấu từ khó và đồng bộ trên mọi thiết bị.
+          <strong>Học tập tự do & Đồng bộ tài khoản:</strong> Bạn có thể tự ôn tập theo thứ tự giáo trình, luyện thi
+          trắc nghiệm hoặc chọn từng bài học cụ thể. Hãy đăng nhập Gmail để lưu vĩnh viễn tiến trình học, đánh dấu từ
+          khó và đồng bộ trên mọi thiết bị.
         </div>
       </div>
 
       <!-- Start Study Session -->
       <div class="section-title">
         <span>Chọn chế độ học tập</span>
-        <label style="font-size:0.8rem; font-weight:normal; text-transform:none; cursor:pointer; display:flex; align-items:center; gap:0.35rem;">
+        <label
+          style="font-size:0.8rem; font-weight:normal; text-transform:none; cursor:pointer; display:flex; align-items:center; gap:0.35rem;">
           <input type="checkbox" id="setting-shuffle" onchange="app.toggleShuffleSetting(this.checked)">
           <span>Xáo trộn ngẫu nhiên (Mặc định: Tuần tự chuẩn sách)</span>
         </label>
       </div>
 
       <div class="study-launcher-grid" style="grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));">
-        
+
         <!-- Standard Order Study -->
         <div class="launch-card highlight" onclick="app.startSession('flashcard', 'all', null, false)">
           <div>
             <div class="launch-icon">📚</div>
             <div class="launch-name" id="launch-name-sequential">Học tuần tự chuẩn sách</div>
-            <div class="launch-desc" id="launch-desc-sequential">Học lần lượt từng chữ Hán theo thứ tự giáo trình Kanji Master, không xáo trộn.</div>
+            <div class="launch-desc" id="launch-desc-sequential">Học lần lượt từng chữ Hán theo thứ tự giáo trình Kanji
+              Master, không xáo trộn.</div>
           </div>
           <button class="btn btn-sm btn-primary">Bắt đầu học tuần tự →</button>
         </div>
@@ -1864,7 +2035,8 @@
           <div>
             <div class="launch-icon">⚡</div>
             <div class="launch-name" id="launch-name-quiz">Luyện tập Trắc nghiệm JLPT</div>
-            <div class="launch-desc" id="launch-desc-quiz">Mô phỏng sát đề thi JLPT: Mondai 1 (Đọc từ ghép Kanji → Hiragana), Mondai 2 (Viết Hiragana → Từ ghép Kanji).</div>
+            <div class="launch-desc" id="launch-desc-quiz">Mô phỏng sát đề thi JLPT: Mondai 1 (Đọc từ ghép Kanji →
+              Hiragana), Mondai 2 (Viết Hiragana → Từ ghép Kanji).</div>
           </div>
           <button class="btn btn-sm btn-accent">Bắt đầu Luyện tập →</button>
         </div>
@@ -1874,7 +2046,8 @@
           <div>
             <div class="launch-icon">📖</div>
             <div class="launch-name" id="launch-name-chapters">Học theo từng Chương</div>
-            <div class="launch-desc" id="launch-desc-chapters">Tập trung học theo chủ đề các bài học trong giáo trình.</div>
+            <div class="launch-desc" id="launch-desc-chapters">Tập trung học theo chủ đề các bài học trong giáo trình.
+            </div>
           </div>
           <button class="btn btn-sm">Chọn chương cụ thể →</button>
         </div>
@@ -1884,7 +2057,8 @@
           <div>
             <div class="launch-icon">🔖</div>
             <div class="launch-name">Chữ Hán đã đánh dấu</div>
-            <div class="launch-desc" id="launch-desc-bookmarks">Ôn lại riêng những chữ Hán khó mà bạn đã chủ động gắn cờ bookmark trong cấp độ này.</div>
+            <div class="launch-desc" id="launch-desc-bookmarks">Ôn lại riêng những chữ Hán khó mà bạn đã chủ động gắn cờ
+              bookmark trong cấp độ này.</div>
           </div>
           <button class="btn btn-sm" id="btn-start-bookmarks">Ôn chữ đã đánh dấu (0) →</button>
         </div>
@@ -1892,9 +2066,11 @@
       </div>
 
       <!-- Database Info Footer -->
-      <div style="display:flex; justify-content:space-between; align-items:center; border-top:1px solid var(--border); padding-top:1rem; font-size:0.8rem; color:var(--text-muted);">
+      <div
+        style="display:flex; justify-content:space-between; align-items:center; border-top:1px solid var(--border); padding-top:1rem; font-size:0.8rem; color:var(--text-muted);">
         <span id="db-status-text">Cơ sở dữ liệu: đã đồng bộ</span>
-        <button class="btn btn-sm" onclick="app.resetProgress()" style="color:var(--danger); border-color:transparent;">Đặt lại toàn bộ tiến độ</button>
+        <button class="btn btn-sm" onclick="app.resetProgress()"
+          style="color:var(--danger); border-color:transparent;">Đặt lại toàn bộ tiến độ</button>
       </div>
 
     </section>
@@ -1902,7 +2078,7 @@
     <!-- 2. STUDY VIEW (Flashcard & Multiple Choice) -->
     <section id="view-study" class="view">
       <div class="study-container">
-        
+
         <div class="study-topbar">
           <button class="btn btn-sm" onclick="app.exitStudy()">← Tạm dừng & Lưu</button>
           <span id="study-progress-text">Thẻ 1 / 20</span>
@@ -1917,13 +2093,15 @@
         <div id="study-flashcard-mode">
           <div class="flashcard-wrapper">
             <div class="flashcard" id="active-card" onclick="app.flipCard()">
-              
+
               <!-- Front Face -->
               <div class="card-face card-front">
                 <div class="card-badge" id="card-chapter-tag">1章 生活</div>
                 <div class="kanji-display" id="card-kanji-char">起</div>
                 <div class="card-badge" id="card-stroke-tag">10 nét · Trang 8</div>
-                <div class="flip-hint"><span class="desktop-only">Nhấp chuột hoặc phím <span class="kbd">Space</span></span><span class="mobile-only">Chạm vào thẻ</span> để xem Hán Việt, nghĩa & bộ thủ</div>
+                <div class="flip-hint"><span class="desktop-only">Nhấp chuột hoặc phím <span
+                      class="kbd">Space</span></span><span class="mobile-only">Chạm vào thẻ</span> để xem Hán Việt,
+                  nghĩa & bộ thủ</div>
               </div>
 
               <!-- Back Face -->
@@ -1934,7 +2112,8 @@
                       <div class="kanji-back-char" id="back-kanji-char">起</div>
                       <div class="kanji-back-hv" id="back-kanji-hv">[KHỞI]</div>
                     </div>
-                    <div style="font-size:0.75rem; color:var(--text-muted); margin-top:0.2rem;" id="back-chapter-name">1章 生活 · 生活1</div>
+                    <div style="font-size:0.75rem; color:var(--text-muted); margin-top:0.2rem;" id="back-chapter-name">
+                      1章 生活 · 生活1</div>
                   </div>
                   <div class="kanji-back-meaning" id="back-kanji-meaning">thức dậy, xảy ra, bắt đầu</div>
                 </div>
@@ -1965,7 +2144,8 @@
 
                 <div class="section-title" style="margin-top:0.5rem;">
                   <span>Ví dụ & Từ ghép trong sách (例文・語彙)</span>
-                  <button class="icon-btn" title="Phát âm" onclick="event.stopPropagation(); app.speakCurrent();" style="width:1.6rem;height:1.6rem;font-size:0.75rem;">🔊</button>
+                  <button class="icon-btn" title="Phát âm" onclick="event.stopPropagation(); app.speakCurrent();"
+                    style="width:1.6rem;height:1.6rem;font-size:0.75rem;">🔊</button>
                 </div>
                 <div class="examples-list" id="back-examples-list">
                   <!-- Injected via JS with ruby -->
@@ -2024,10 +2204,11 @@
 
     <!-- 3. BROWSE / REFERENCE VIEW -->
     <section id="view-browse" class="view">
-      
+
       <div class="filter-bar">
-        <input type="text" class="search-input" id="browse-search" placeholder="Tìm chữ Hán, cách đọc, ý nghĩa..." oninput="app.renderBrowseGrid()">
-        
+        <input type="text" class="search-input" id="browse-search" placeholder="Tìm chữ Hán, cách đọc, ý nghĩa..."
+          oninput="app.renderBrowseGrid()">
+
         <div style="display:flex; gap:0.5rem;">
           <select class="select-dropdown" id="browse-chapter-filter" onchange="app.renderBrowseGrid()">
             <option value="all">Tất cả các chương (1–20)</option>
@@ -2058,22 +2239,25 @@
           <span style="font-size:0.75rem; color:var(--text-muted);">36 Từ vựng đọc đặc biệt</span>
         </div>
         <p style="font-size:0.9rem; color:var(--text-muted); margin-bottom:1.5rem;">
-          Đây là các từ ghép chữ Hán có cách đọc biến âm đặc biệt (熟字訓 - jukujikun) xuất hiện trực tiếp trong đề thi JLPT N3.
+          Đây là các từ ghép chữ Hán có cách đọc biến âm đặc biệt (熟字訓 - jukujikun) xuất hiện trực tiếp trong đề thi
+          JLPT N3.
         </p>
 
-        <div class="special-table-wrapper"><table class="special-table">
-          <thead>
-            <tr>
-              <th>Từ vựng</th>
-              <th>Cách đọc (ふりがな)</th>
-              <th>Ý nghĩa</th>
-              <th>Phát âm</th>
-            </tr>
-          </thead>
-          <tbody id="special-readings-tbody">
-            <!-- Injected via JS -->
-          </tbody>
-        </table></div>
+        <div class="special-table-wrapper">
+          <table class="special-table">
+            <thead>
+              <tr>
+                <th>Từ vựng</th>
+                <th>Cách đọc (ふりがな)</th>
+                <th>Ý nghĩa</th>
+                <th>Phát âm</th>
+              </tr>
+            </thead>
+            <tbody id="special-readings-tbody">
+              <!-- Injected via JS -->
+            </tbody>
+          </table>
+        </div>
       </div>
     </section>
 
@@ -2086,13 +2270,15 @@
           <div>
             <div class="it-hero-eyebrow">SHIGOTO NO NIHONGO · IT 業務編</div>
             <div class="it-hero-title">しごとの日本語 IT業務編</div>
-            <div class="it-hero-sub">Tiếng Nhật chuyên ngành IT & giao tiếp thực chiến xuyên suốt vòng đời dự án phần mềm.</div>
+            <div class="it-hero-sub">Tiếng Nhật chuyên ngành IT & giao tiếp thực chiến xuyên suốt vòng đời dự án phần
+              mềm.</div>
           </div>
           <div class="it-hero-right">
             <div class="it-ring-card" id="it-progress-summary">
               <svg class="it-ring-svg" viewBox="0 0 44 44">
                 <circle class="it-ring-track" cx="22" cy="22" r="18"></circle>
-                <circle class="it-ring-fill" id="it-ring-fill" cx="22" cy="22" r="18" stroke-dasharray="113.1" stroke-dashoffset="113.1"></circle>
+                <circle class="it-ring-fill" id="it-ring-fill" cx="22" cy="22" r="18" stroke-dasharray="113.1"
+                  stroke-dashoffset="113.1"></circle>
               </svg>
               <div class="it-ring-meta">
                 <span class="it-ring-num" id="it-ring-pct">0%</span>
@@ -2100,18 +2286,46 @@
               </div>
             </div>
             <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
-              <button class="btn btn-primary" onclick="app.itWorkspace.startStudy('flashcard', 'filtered')"><svg class="it-svg" viewBox="0 0 24 24"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg><span>Flashcard 3D</span></button>
-              <button class="btn" onclick="app.itWorkspace.startStudy('cloze', 'filtered', 20)"><svg class="it-svg" viewBox="0 0 24 24"><path d="M19.439 7.85c-.049.322.059.648.289.878l1.568 1.568c.47.47.706 1.087.706 1.704s-.235 1.233-.706 1.704l-1.611 1.611a.98.98 0 0 1-.837.276c-.47-.07-.802-.48-.968-.925a2.501 2.501 0 1 0-3.214 3.214c.446.166.855.497.925.968a.979.979 0 0 1-.276.837l-1.61 1.61a2.404 2.404 0 0 1-1.705.707 2.402 2.402 0 0 1-1.704-.706l-1.568-1.568a1.026 1.026 0 0 0-.877-.29c-.493.074-.84.504-1.02.968a2.5 2.5 0 1 1-3.237-3.237c.464-.18.894-.527.967-1.02a1.026 1.026 0 0 0-.289-.877l-1.568-1.568A2.402 2.402 0 0 1 1.998 12c0-.617.236-1.234.706-1.704L4.23 8.77c.24-.24.581-.353.917-.303.515.077.877.528 1.073 1.01a2.5 2.5 0 1 0 3.259-3.259c-.482-.196-.933-.558-1.01-1.073-.05-.336.062-.676.303-.917l1.525-1.525A2.402 2.402 0 0 1 12 1.998c.617 0 1.234.236 1.704.706l1.568 1.568c.23.23.556.338.877.29.493-.074.84-.504 1.02-.968a2.5 2.5 0 1 1 3.237 3.237c-.464.18-.894.527-.967 1.02Z"/></svg><span>Điền từ Cloze</span></button>
-              <button class="btn" onclick="app.itWorkspace.startStudy('quiz', 'filtered')" style="border-color:var(--accent); color:var(--accent);"><svg class="it-svg" viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg><span>Trắc nghiệm</span></button>
+              <button class="btn btn-primary" onclick="app.itWorkspace.startStudy('flashcard', 'filtered')"><svg
+                  class="it-svg" viewBox="0 0 24 24">
+                  <polygon points="12 2 2 7 12 12 22 7 12 2" />
+                  <polyline points="2 17 12 22 22 17" />
+                  <polyline points="2 12 12 17 22 12" />
+                </svg><span>Flashcard 3D</span></button>
+              <button class="btn" onclick="app.itWorkspace.startStudy('cloze', 'filtered', 20)"><svg class="it-svg"
+                  viewBox="0 0 24 24">
+                  <path
+                    d="M19.439 7.85c-.049.322.059.648.289.878l1.568 1.568c.47.47.706 1.087.706 1.704s-.235 1.233-.706 1.704l-1.611 1.611a.98.98 0 0 1-.837.276c-.47-.07-.802-.48-.968-.925a2.501 2.501 0 1 0-3.214 3.214c.446.166.855.497.925.968a.979.979 0 0 1-.276.837l-1.61 1.61a2.404 2.404 0 0 1-1.705.707 2.402 2.402 0 0 1-1.704-.706l-1.568-1.568a1.026 1.026 0 0 0-.877-.29c-.493.074-.84.504-1.02.968a2.5 2.5 0 1 1-3.237-3.237c.464-.18.894-.527.967-1.02a1.026 1.026 0 0 0-.289-.877l-1.568-1.568A2.402 2.402 0 0 1 1.998 12c0-.617.236-1.234.706-1.704L4.23 8.77c.24-.24.581-.353.917-.303.515.077.877.528 1.073 1.01a2.5 2.5 0 1 0 3.259-3.259c-.482-.196-.933-.558-1.01-1.073-.05-.336.062-.676.303-.917l1.525-1.525A2.402 2.402 0 0 1 12 1.998c.617 0 1.234.236 1.704.706l1.568 1.568c.23.23.556.338.877.29.493-.074.84-.504 1.02-.968a2.5 2.5 0 1 1 3.237 3.237c-.464.18-.894.527-.967 1.02Z" />
+                </svg><span>Điền từ Cloze</span></button>
+              <button class="btn" onclick="app.itWorkspace.startStudy('quiz', 'filtered')"
+                style="border-color:var(--accent); color:var(--accent);"><svg class="it-svg" viewBox="0 0 24 24">
+                  <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+                </svg><span>Trắc nghiệm</span></button>
             </div>
           </div>
         </div>
 
         <div class="it-filter-pills" id="it-chapter-pills">
-          <button class="it-pill-btn active" data-ch="all" onclick="app.itWorkspace.setChapterFilter('all')"><span>Tất cả (23)</span></button>
-          <button class="it-pill-btn" data-ch="1" onclick="app.itWorkspace.setChapterFilter(1)"><svg class="it-svg it-svg-sm" viewBox="0 0 24 24"><rect width="20" height="14" x="2" y="7" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg><span>Ch.1 · Tìm việc IT (5)</span></button>
-          <button class="it-pill-btn" data-ch="2" onclick="app.itWorkspace.setChapterFilter(2)"><svg class="it-svg it-svg-sm" viewBox="0 0 24 24"><polyline points="4 17 10 11 4 5"/><line x1="12" x2="20" y1="19" y2="19"/></svg><span>Ch.2 · Dự án phần mềm (15)</span></button>
-          <button class="it-pill-btn" data-ch="3" onclick="app.itWorkspace.setChapterFilter(3)"><svg class="it-svg it-svg-sm" viewBox="0 0 24 24"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg><span>Ch.3 · Đọc Spec (3)</span></button>
+          <button class="it-pill-btn active" data-ch="all" onclick="app.itWorkspace.setChapterFilter('all')"><span>Tất
+              cả (23)</span></button>
+          <button class="it-pill-btn" data-ch="1" onclick="app.itWorkspace.setChapterFilter(1)"><svg
+              class="it-svg it-svg-sm" viewBox="0 0 24 24">
+              <rect width="20" height="14" x="2" y="7" rx="2" ry="2" />
+              <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" />
+            </svg><span>Ch.1 · Tìm việc IT (5)</span></button>
+          <button class="it-pill-btn" data-ch="2" onclick="app.itWorkspace.setChapterFilter(2)"><svg
+              class="it-svg it-svg-sm" viewBox="0 0 24 24">
+              <polyline points="4 17 10 11 4 5" />
+              <line x1="12" x2="20" y1="19" y2="19" />
+            </svg><span>Ch.2 · Dự án phần mềm (15)</span></button>
+          <button class="it-pill-btn" data-ch="3" onclick="app.itWorkspace.setChapterFilter(3)"><svg
+              class="it-svg it-svg-sm" viewBox="0 0 24 24">
+              <path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" />
+              <path d="M14 2v4a2 2 0 0 0 2 2h4" />
+              <path d="M10 9H8" />
+              <path d="M16 13H8" />
+              <path d="M16 17H8" />
+            </svg><span>Ch.3 · Đọc Spec (3)</span></button>
         </div>
 
         <div class="it-units-grid" id="it-units-grid"></div>
@@ -2119,38 +2333,64 @@
 
       <!-- 5B. IT Unit Detail Panel -->
       <div id="it-unit-panel" style="display:none; max-width:860px; margin:0 auto;">
-        <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:0.6rem; margin-bottom:1rem;">
+        <div
+          style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:0.6rem; margin-bottom:1rem;">
           <button class="btn btn-sm" onclick="app.itWorkspace.closeUnit()">← Danh sách bài</button>
-          <button class="btn btn-sm" id="it-btn-toggle-done" onclick="app.itWorkspace.toggleUnitDone()">✓ Đánh dấu đã học</button>
+          <button class="btn btn-sm" id="it-btn-toggle-done" onclick="app.itWorkspace.toggleUnitDone()">✓ Đánh dấu đã
+            học</button>
         </div>
 
-        <div style="background:var(--surface); border:1px solid var(--border); border-radius:16px; padding:1.25rem 1.4rem; margin-bottom:1rem; box-shadow:var(--it-card-shadow);">
-          <div style="font-family:var(--font-mono); font-size:0.74rem; font-weight:600; letter-spacing:0.06em; color:var(--accent);" id="it-unit-detail-meta"></div>
-          <div style="font-family:var(--font-display-jp); font-size:1.55rem; font-weight:700; color:var(--text); margin-top:0.2rem;" id="it-unit-detail-ja"></div>
+        <div
+          style="background:var(--surface); border:1px solid var(--border); border-radius:16px; padding:1.25rem 1.4rem; margin-bottom:1rem; box-shadow:var(--it-card-shadow);">
+          <div
+            style="font-family:var(--font-mono); font-size:0.74rem; font-weight:600; letter-spacing:0.06em; color:var(--accent);"
+            id="it-unit-detail-meta"></div>
+          <div
+            style="font-family:var(--font-display-jp); font-size:1.55rem; font-weight:700; color:var(--text); margin-top:0.2rem;"
+            id="it-unit-detail-ja"></div>
           <div style="font-size:0.96rem; font-weight:600; color:var(--text-muted);" id="it-unit-detail-vi"></div>
-          <div style="font-size:0.84rem; color:var(--text-subtle); margin-top:0.4rem; line-height:1.55;" id="it-unit-detail-summary"></div>
+          <div style="font-size:0.84rem; color:var(--text-subtle); margin-top:0.4rem; line-height:1.55;"
+            id="it-unit-detail-summary"></div>
         </div>
 
         <div class="it-subtabs">
-          <button class="it-subtab active" data-tab="context" onclick="app.itWorkspace.switchUnitTab('context')"><svg class="it-svg it-svg-sm" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg><span>Hội thoại & Ngữ cảnh</span></button>
-          <button class="it-subtab" data-tab="vocab" onclick="app.itWorkspace.switchUnitTab('vocab')" id="it-subtab-vocab-btn"><svg class="it-svg it-svg-sm" viewBox="0 0 24 24"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg><span>Từ vựng IT</span></button>
-          <button class="it-subtab" data-tab="practice" onclick="app.itWorkspace.switchUnitTab('practice')" id="it-subtab-practice-btn"><svg class="it-svg it-svg-sm" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg><span>Tình huống</span></button>
+          <button class="it-subtab active" data-tab="context" onclick="app.itWorkspace.switchUnitTab('context')"><svg
+              class="it-svg it-svg-sm" viewBox="0 0 24 24">
+              <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+            </svg><span>Hội thoại & Ngữ cảnh</span></button>
+          <button class="it-subtab" data-tab="vocab" onclick="app.itWorkspace.switchUnitTab('vocab')"
+            id="it-subtab-vocab-btn"><svg class="it-svg it-svg-sm" viewBox="0 0 24 24">
+              <polygon points="12 2 2 7 12 12 22 7 12 2" />
+              <polyline points="2 17 12 22 22 17" />
+              <polyline points="2 12 12 17 22 12" />
+            </svg><span>Từ vựng IT</span></button>
+          <button class="it-subtab" data-tab="practice" onclick="app.itWorkspace.switchUnitTab('practice')"
+            id="it-subtab-practice-btn"><svg class="it-svg it-svg-sm" viewBox="0 0 24 24">
+              <circle cx="12" cy="12" r="10" />
+              <circle cx="12" cy="12" r="6" />
+              <circle cx="12" cy="12" r="2" />
+            </svg><span>Tình huống</span></button>
         </div>
 
         <div id="it-tab-context"></div>
         <div id="it-tab-vocab" style="display:none;"></div>
         <div id="it-tab-practice" style="display:none;"></div>
 
-        <div style="display:flex; justify-content:space-between; gap:0.75rem; margin-top:1.5rem; padding-top:1rem; border-top:1px solid var(--border);">
-          <button class="btn btn-sm" id="it-btn-prev-unit" onclick="app.itWorkspace.navigateUnit(-1)">← Bài trước</button>
-          <button class="btn btn-sm btn-primary" id="it-btn-next-unit" onclick="app.itWorkspace.navigateUnit(1)">Bài tiếp theo →</button>
+        <div
+          style="display:flex; justify-content:space-between; gap:0.75rem; margin-top:1.5rem; padding-top:1rem; border-top:1px solid var(--border);">
+          <button class="btn btn-sm" id="it-btn-prev-unit" onclick="app.itWorkspace.navigateUnit(-1)">← Bài
+            trước</button>
+          <button class="btn btn-sm btn-primary" id="it-btn-next-unit" onclick="app.itWorkspace.navigateUnit(1)">Bài
+            tiếp theo →</button>
         </div>
       </div>
 
       <!-- 5C. Dedicated IT Dictionary (848 Terms) -->
       <div id="it-dict-panel" style="display:none;">
         <div class="filter-bar">
-          <input type="text" class="search-input" id="it-dict-search" placeholder="Tìm thuật ngữ IT (Kanji, Hiragana, tiếng Việt, tiếng Anh)..." oninput="app.itWorkspace.renderDictionary()">
+          <input type="text" class="search-input" id="it-dict-search"
+            placeholder="Tìm thuật ngữ IT (Kanji, Hiragana, tiếng Việt, tiếng Anh)..."
+            oninput="app.itWorkspace.renderDictionary()">
           <div style="display:flex; gap:0.5rem;">
             <select class="select-dropdown" id="it-dict-ch-filter" onchange="app.itWorkspace.renderDictionary()">
               <option value="all">Tất cả 3 chương</option>
@@ -2167,14 +2407,17 @@
             </select>
           </div>
         </div>
-        <div style="font-size:0.82rem; font-weight:600; color:var(--text-muted); margin-bottom:0.75rem;" id="it-dict-count"></div>
+        <div style="font-size:0.82rem; font-weight:600; color:var(--text-muted); margin-bottom:0.75rem;"
+          id="it-dict-count"></div>
         <div class="it-vocab-list" id="it-dict-list"></div>
       </div>
 
       <!-- 5D. Dedicated IT Practice Hub -->
       <div id="it-practice-hub-panel" style="display:none;">
         <div class="section-title" style="margin-bottom:1.1rem; display:flex; align-items:center; gap:0.5rem;">
-          <svg class="it-svg it-svg-lg" style="color:var(--accent);" viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+          <svg class="it-svg it-svg-lg" style="color:var(--accent);" viewBox="0 0 24 24">
+            <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+          </svg>
           <span style="font-family:var(--font-display-jp); font-size:1.3rem;">Trung tâm Luyện tập IT</span>
         </div>
         <div class="it-practice-hub-grid" id="it-practice-hub-grid"></div>
@@ -2182,11 +2425,13 @@
 
       <!-- 5E. IT Vocab Flashcard / Quiz Study Runner -->
       <div id="it-study-panel" style="display:none; max-width:660px; margin:0 auto;">
-        <div style="display:flex; align-items:center; justify-content:space-between; gap:0.5rem; margin-bottom:0.85rem;">
+        <div
+          style="display:flex; align-items:center; justify-content:space-between; gap:0.5rem; margin-bottom:0.85rem;">
           <button class="btn btn-sm" onclick="app.itWorkspace.exitStudy()">← Quay lại</button>
           <div style="display:flex; align-items:center; gap:0.65rem;">
             <span id="it-study-combo"></span>
-            <span style="font-family:var(--font-mono); font-size:0.82rem; font-weight:600; color:var(--text-muted);" id="it-study-progress-text">1 / 20</span>
+            <span style="font-family:var(--font-mono); font-size:0.82rem; font-weight:600; color:var(--text-muted);"
+              id="it-study-progress-text">1 / 20</span>
           </div>
         </div>
         <div class="progress-bar" style="margin-bottom:1.25rem;">
@@ -2204,21 +2449,38 @@
           <span class="bjt-manga-ribbon" aria-hidden="true">敬語道場</span>
           <div>
             <div class="it-hero-title">Kính ngữ Công sở Nhật — 敬語マスター</div>
-            <div class="it-hero-sub">80 động từ 尊敬語 / 謙譲語 chuẩn Bộ Văn hóa Nhật & 48 tình huống giao tiếp thương mại thực tế (kèm Mini-Quiz).</div>
+            <div class="it-hero-sub">80 động từ 尊敬語 / 謙譲語 chuẩn Bộ Văn hóa Nhật & 48 tình huống giao tiếp thương mại
+              thực tế (kèm Mini-Quiz).</div>
             <div class="it-progress-pill" id="bjt-keigo-stats">Đang tải dữ liệu...</div>
           </div>
           <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
-            <button class="btn btn-primary" onclick="app.bjtWorkspace.setKeigoMode('flashcard')"><svg class="bjt-svg" viewBox="0 0 24 24"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg><span>Flashcard 3D</span></button>
-            <button class="btn" onclick="app.bjtWorkspace.setKeigoMode('roleplay')"><svg class="bjt-svg" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg><span>Phản xạ vai vế</span></button>
-            <button class="btn" id="bjt-keigo-mistake-btn" onclick="app.bjtWorkspace.startKeigoRoleplay(true)" style="display:none; border-color:var(--danger); color:var(--danger);">Ôn câu hay sai</button>
+            <button class="btn btn-primary" onclick="app.bjtWorkspace.setKeigoMode('flashcard')"><svg class="bjt-svg"
+                viewBox="0 0 24 24">
+                <polygon points="12 2 2 7 12 12 22 7 12 2" />
+                <polyline points="2 17 12 22 22 17" />
+                <polyline points="2 12 12 17 22 12" />
+              </svg><span>Flashcard 3D</span></button>
+            <button class="btn" onclick="app.bjtWorkspace.setKeigoMode('roleplay')"><svg class="bjt-svg"
+                viewBox="0 0 24 24">
+                <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+                <circle cx="9" cy="7" r="4" />
+                <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
+                <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+              </svg><span>Phản xạ vai vế</span></button>
+            <button class="btn" id="bjt-keigo-mistake-btn" onclick="app.bjtWorkspace.startKeigoRoleplay(true)"
+              style="display:none; border-color:var(--danger); color:var(--danger);">Ôn câu hay sai</button>
           </div>
         </div>
 
         <div class="it-filter-pills" id="bjt-keigo-pills">
-          <button class="it-pill-btn active" data-kmode="table" onclick="app.bjtWorkspace.setKeigoMode('table')">Bảng chuyển đổi (80)</button>
-          <button class="it-pill-btn" data-kmode="flashcard" onclick="app.bjtWorkspace.setKeigoMode('flashcard')">Flashcard 3D</button>
-          <button class="it-pill-btn" data-kmode="situations" onclick="app.bjtWorkspace.setKeigoMode('situations')">48 Tình huống</button>
-          <button class="it-pill-btn" data-kmode="roleplay" onclick="app.bjtWorkspace.setKeigoMode('roleplay')">Phản xạ vai vế</button>
+          <button class="it-pill-btn active" data-kmode="table" onclick="app.bjtWorkspace.setKeigoMode('table')">Bảng
+            chuyển đổi (80)</button>
+          <button class="it-pill-btn" data-kmode="flashcard"
+            onclick="app.bjtWorkspace.setKeigoMode('flashcard')">Flashcard 3D</button>
+          <button class="it-pill-btn" data-kmode="situations" onclick="app.bjtWorkspace.setKeigoMode('situations')">48
+            Tình huống</button>
+          <button class="it-pill-btn" data-kmode="roleplay" onclick="app.bjtWorkspace.setKeigoMode('roleplay')">Phản xạ
+            vai vế</button>
         </div>
 
         <div id="bjt-keigo-body"></div>
@@ -2234,34 +2496,63 @@
             <div class="it-progress-pill" id="bjt-vocab-stats">Đang tải dữ liệu...</div>
           </div>
           <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
-            <button class="btn btn-primary" onclick="app.bjtWorkspace.startVocabStudy('flashcard')"><svg class="bjt-svg" viewBox="0 0 24 24"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg><span>Flashcard 3D</span></button>
-            <button class="btn" onclick="app.bjtWorkspace.startVocabStudy('cloze')"><svg class="bjt-svg" viewBox="0 0 24 24"><path d="M19.439 7.85c-.049.322.059.648.289.878l1.568 1.568c.47.47.706 1.087.706 1.704s-.235 1.233-.706 1.704l-1.611 1.611a.98.98 0 0 1-.837.276c-.47-.07-.802-.48-.968-.925a2.501 2.501 0 1 0-3.214 3.214c.446.166.855.497.925.968a.979.979 0 0 1-.276.837l-1.61 1.61a2.404 2.404 0 0 1-1.705.707 2.402 2.402 0 0 1-1.704-.706l-1.568-1.568a1.026 1.026 0 0 0-.877-.29c-.493.074-.84.504-1.02.968a2.5 2.5 0 1 1-3.237-3.237c.464-.18.894-.527.967-1.02a1.026 1.026 0 0 0-.289-.877l-1.568-1.568A2.402 2.402 0 0 1 1.998 12c0-.617.236-1.234.706-1.704L4.23 8.77c.24-.24.581-.353.917-.303.515.077.877.528 1.073 1.01a2.5 2.5 0 1 0 3.259-3.259c-.482-.196-.933-.558-1.01-1.073-.05-.336.062-.676.303-.917l1.525-1.525A2.402 2.402 0 0 1 12 1.998c.617 0 1.234.236 1.704.706l1.568 1.568c.23.23.556.338.877.29.493-.074.84-.504 1.02-.968a2.5 2.5 0 1 1 3.237 3.237c-.464.18-.894.527-.967 1.02Z"/></svg><span>Điền từ Cloze</span></button>
-            <button class="btn" onclick="app.bjtWorkspace.startVocabStudy('quiz', false, 25)"><svg class="bjt-svg" viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg><span>Trắc nghiệm 25</span></button>
-            <button class="btn" onclick="app.bjtWorkspace.startVocabStudy('quiz', false, 50)"><svg class="bjt-svg" viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg><span>Trắc nghiệm 50</span></button>
-            <button class="btn" id="bjt-vocab-mistake-btn" onclick="app.bjtWorkspace.startVocabStudy('cloze', true)" style="display:none; border-color:var(--danger); color:var(--danger);">Ôn từ hay sai</button>
+            <button class="btn btn-primary" onclick="app.bjtWorkspace.startVocabStudy('flashcard')"><svg class="bjt-svg"
+                viewBox="0 0 24 24">
+                <polygon points="12 2 2 7 12 12 22 7 12 2" />
+                <polyline points="2 17 12 22 22 17" />
+                <polyline points="2 12 12 17 22 12" />
+              </svg><span>Flashcard 3D</span></button>
+            <button class="btn" onclick="app.bjtWorkspace.startVocabStudy('cloze')"><svg class="bjt-svg"
+                viewBox="0 0 24 24">
+                <path
+                  d="M19.439 7.85c-.049.322.059.648.289.878l1.568 1.568c.47.47.706 1.087.706 1.704s-.235 1.233-.706 1.704l-1.611 1.611a.98.98 0 0 1-.837.276c-.47-.07-.802-.48-.968-.925a2.501 2.501 0 1 0-3.214 3.214c.446.166.855.497.925.968a.979.979 0 0 1-.276.837l-1.61 1.61a2.404 2.404 0 0 1-1.705.707 2.402 2.402 0 0 1-1.704-.706l-1.568-1.568a1.026 1.026 0 0 0-.877-.29c-.493.074-.84.504-1.02.968a2.5 2.5 0 1 1-3.237-3.237c.464-.18.894-.527.967-1.02a1.026 1.026 0 0 0-.289-.877l-1.568-1.568A2.402 2.402 0 0 1 1.998 12c0-.617.236-1.234.706-1.704L4.23 8.77c.24-.24.581-.353.917-.303.515.077.877.528 1.073 1.01a2.5 2.5 0 1 0 3.259-3.259c-.482-.196-.933-.558-1.01-1.073-.05-.336.062-.676.303-.917l1.525-1.525A2.402 2.402 0 0 1 12 1.998c.617 0 1.234.236 1.704.706l1.568 1.568c.23.23.556.338.877.29.493-.074.84-.504 1.02-.968a2.5 2.5 0 1 1 3.237 3.237c-.464.18-.894.527-.967 1.02Z" />
+              </svg><span>Điền từ Cloze</span></button>
+            <button class="btn" onclick="app.bjtWorkspace.startVocabStudy('quiz', false, 25)"><svg class="bjt-svg"
+                viewBox="0 0 24 24">
+                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+              </svg><span>Trắc nghiệm 25</span></button>
+            <button class="btn" onclick="app.bjtWorkspace.startVocabStudy('quiz', false, 50)"><svg class="bjt-svg"
+                viewBox="0 0 24 24">
+                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+              </svg><span>Trắc nghiệm 50</span></button>
+            <button class="btn" id="bjt-vocab-mistake-btn" onclick="app.bjtWorkspace.startVocabStudy('cloze', true)"
+              style="display:none; border-color:var(--danger); color:var(--danger);">Ôn từ hay sai</button>
           </div>
         </div>
 
         <div class="it-filter-pills" id="bjt-vocab-source-pills" style="margin-bottom:0.55rem;">
-          <button class="it-pill-btn active" data-vsrc="all" onclick="app.bjtWorkspace.setVocabSource('all')">Tất cả (1053)</button>
-          <button class="it-pill-btn" data-vsrc="core" onclick="app.bjtWorkspace.setVocabSource('core')">Giáo trình (228)</button>
-          <button class="it-pill-btn" data-vsrc="comtor" onclick="app.bjtWorkspace.setVocabSource('comtor')">Mở rộng Comtor-BrSE (825)</button>
+          <button class="it-pill-btn active" data-vsrc="all" onclick="app.bjtWorkspace.setVocabSource('all')">Tất cả
+            (1053)</button>
+          <button class="it-pill-btn" data-vsrc="core" onclick="app.bjtWorkspace.setVocabSource('core')">Giáo trình
+            (228)</button>
+          <button class="it-pill-btn" data-vsrc="comtor" onclick="app.bjtWorkspace.setVocabSource('comtor')">Mở rộng
+            Comtor-BrSE (825)</button>
         </div>
 
         <div class="it-filter-pills" id="bjt-vocab-cat-pills">
-          <button class="it-pill-btn active" data-vcat="all" onclick="app.bjtWorkspace.setVocabCategory('all')">Tất cả</button>
-          <button class="it-pill-btn" data-vcat="office" onclick="app.bjtWorkspace.setVocabCategory('office')">Công sở</button>
-          <button class="it-pill-btn" data-vcat="meeting" onclick="app.bjtWorkspace.setVocabCategory('meeting')">Họp & Đàm phán</button>
-          <button class="it-pill-btn" data-vcat="sales" onclick="app.bjtWorkspace.setVocabCategory('sales')">Kinh doanh</button>
-          <button class="it-pill-btn" data-vcat="finance" onclick="app.bjtWorkspace.setVocabCategory('finance')">Tài chính</button>
+          <button class="it-pill-btn active" data-vcat="all" onclick="app.bjtWorkspace.setVocabCategory('all')">Tất
+            cả</button>
+          <button class="it-pill-btn" data-vcat="office" onclick="app.bjtWorkspace.setVocabCategory('office')">Công
+            sở</button>
+          <button class="it-pill-btn" data-vcat="meeting" onclick="app.bjtWorkspace.setVocabCategory('meeting')">Họp &
+            Đàm phán</button>
+          <button class="it-pill-btn" data-vcat="sales" onclick="app.bjtWorkspace.setVocabCategory('sales')">Kinh
+            doanh</button>
+          <button class="it-pill-btn" data-vcat="finance" onclick="app.bjtWorkspace.setVocabCategory('finance')">Tài
+            chính</button>
           <button class="it-pill-btn" data-vcat="hr" onclick="app.bjtWorkspace.setVocabCategory('hr')">Nhân sự</button>
-          <button class="it-pill-btn" data-vcat="phone" onclick="app.bjtWorkspace.setVocabCategory('phone')">Điện thoại</button>
-          <button class="it-pill-btn" data-vcat="email_phrase" onclick="app.bjtWorkspace.setVocabCategory('email_phrase')">Cụm Email</button>
-          <button class="it-pill-btn" data-vcat="manner" onclick="app.bjtWorkspace.setVocabCategory('manner')">Tác phong</button>
+          <button class="it-pill-btn" data-vcat="phone" onclick="app.bjtWorkspace.setVocabCategory('phone')">Điện
+            thoại</button>
+          <button class="it-pill-btn" data-vcat="email_phrase"
+            onclick="app.bjtWorkspace.setVocabCategory('email_phrase')">Cụm Email</button>
+          <button class="it-pill-btn" data-vcat="manner" onclick="app.bjtWorkspace.setVocabCategory('manner')">Tác
+            phong</button>
         </div>
 
         <div style="margin-bottom:1rem;" id="bjt-vocab-search-wrap">
-          <input type="text" class="search-input" id="bjt-vocab-search" placeholder="Tìm từ vựng / cụm câu (VD: 稟議書, 報連相, báo giá, hợp đồng)..." oninput="app.bjtWorkspace.renderVocab()" style="width:100%;">
+          <input type="text" class="search-input" id="bjt-vocab-search"
+            placeholder="Tìm từ vựng / cụm câu (VD: 稟議書, 報連相, báo giá, hợp đồng)..."
+            oninput="app.bjtWorkspace.renderVocab()" style="width:100%;">
         </div>
 
         <div id="bjt-vocab-body"></div>
@@ -2273,24 +2564,37 @@
           <span class="bjt-manga-ribbon" aria-hidden="true">実務メール</span>
           <div>
             <div class="it-hero-title">65 Mẫu Email Thương mại — ビジネスメール</div>
-            <div class="it-hero-sub">Thư viện Email chuẩn Nhật dùng cho cả bài Đọc hiểu BJT và công việc hàng ngày (có nút Copy & Nghe).</div>
+            <div class="it-hero-sub">Thư viện Email chuẩn Nhật dùng cho cả bài Đọc hiểu BJT và công việc hàng ngày (có
+              nút Copy & Nghe).</div>
           </div>
           <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
-            <button class="btn btn-primary" onclick="app.bjtWorkspace.startEmailSkim()"><svg class="bjt-svg" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg><span>Đọc lướt 30s</span></button>
+            <button class="btn btn-primary" onclick="app.bjtWorkspace.startEmailSkim()"><svg class="bjt-svg"
+                viewBox="0 0 24 24">
+                <circle cx="12" cy="12" r="10" />
+                <polyline points="12 6 12 12 16 14" />
+              </svg><span>Đọc lướt 30s</span></button>
           </div>
         </div>
 
         <div class="it-filter-pills" id="bjt-email-pills">
-          <button class="it-pill-btn active" data-ecat="all" onclick="app.bjtWorkspace.setEmailCategory('all')">Tất cả (65)</button>
-          <button class="it-pill-btn" data-ecat="internal" onclick="app.bjtWorkspace.setEmailCategory('internal')">Nội bộ (社内)</button>
-          <button class="it-pill-btn" data-ecat="external" onclick="app.bjtWorkspace.setEmailCategory('external')">Đối tác (社外)</button>
-          <button class="it-pill-btn" data-ecat="apology" onclick="app.bjtWorkspace.setEmailCategory('apology')">Xin lỗi / Từ chối</button>
-          <button class="it-pill-btn" data-ecat="greeting" onclick="app.bjtWorkspace.setEmailCategory('greeting')">Chào hỏi / Cảm ơn</button>
-          <button class="it-pill-btn" data-ecat="general" onclick="app.bjtWorkspace.setEmailCategory('general')">Chung (一般)</button>
+          <button class="it-pill-btn active" data-ecat="all" onclick="app.bjtWorkspace.setEmailCategory('all')">Tất cả
+            (65)</button>
+          <button class="it-pill-btn" data-ecat="internal" onclick="app.bjtWorkspace.setEmailCategory('internal')">Nội
+            bộ (社内)</button>
+          <button class="it-pill-btn" data-ecat="external" onclick="app.bjtWorkspace.setEmailCategory('external')">Đối
+            tác (社外)</button>
+          <button class="it-pill-btn" data-ecat="apology" onclick="app.bjtWorkspace.setEmailCategory('apology')">Xin lỗi
+            / Từ chối</button>
+          <button class="it-pill-btn" data-ecat="greeting" onclick="app.bjtWorkspace.setEmailCategory('greeting')">Chào
+            hỏi / Cảm ơn</button>
+          <button class="it-pill-btn" data-ecat="general" onclick="app.bjtWorkspace.setEmailCategory('general')">Chung
+            (一般)</button>
         </div>
 
         <div style="margin-bottom:1rem;">
-          <input type="text" class="search-input" id="bjt-email-search" placeholder="Tìm mẫu Email (VD: 報告, 謝罪, hẹn họp, gửi tài liệu, xin lỗi)..." oninput="app.bjtWorkspace.renderEmails()" style="width:100%;">
+          <input type="text" class="search-input" id="bjt-email-search"
+            placeholder="Tìm mẫu Email (VD: 報告, 謝罪, hẹn họp, gửi tài liệu, xin lỗi)..."
+            oninput="app.bjtWorkspace.renderEmails()" style="width:100%;">
         </div>
 
         <div id="bjt-email-body"></div>
@@ -2299,17 +2603,25 @@
       <!-- 6C. BJT Reading CBT Panel -->
       <div id="bjt-dokkai-panel" style="display:none;">
         <div class="it-filter-pills" id="bjt-dokkai-source-pills" style="margin-bottom:0.55rem;">
-          <button class="it-pill-btn active" data-dsrc="all" onclick="app.bjtWorkspace.setDokkaiSource('all')">Tất cả</button>
-          <button class="it-pill-btn" data-dsrc="mcbooks" onclick="app.bjtWorkspace.setDokkaiSource('mcbooks')">📘 Đề 1: MCBooks</button>
-          <button class="it-pill-btn" data-dsrc="jitsuryoku" onclick="app.bjtWorkspace.setDokkaiSource('jitsuryoku')">📗 実力養成</button>
-          <button class="it-pill-btn" data-dsrc="redbook" onclick="app.bjtWorkspace.setDokkaiSource('redbook')">📕 Quyển đỏ</button>
+          <button class="it-pill-btn active" data-dsrc="all" onclick="app.bjtWorkspace.setDokkaiSource('all')">Tất
+            cả</button>
+          <button class="it-pill-btn" data-dsrc="mcbooks" onclick="app.bjtWorkspace.setDokkaiSource('mcbooks')">📘 Đề 1:
+            MCBooks</button>
+          <button class="it-pill-btn" data-dsrc="jitsuryoku" onclick="app.bjtWorkspace.setDokkaiSource('jitsuryoku')">📗
+            実力養成</button>
+          <button class="it-pill-btn" data-dsrc="redbook" onclick="app.bjtWorkspace.setDokkaiSource('redbook')">📕 Quyển
+            đỏ</button>
         </div>
 
         <div class="it-filter-pills" id="bjt-dokkai-pills">
-          <button class="it-pill-btn active" data-dsec="all" onclick="app.bjtWorkspace.setDokkaiSection('all')">Tất cả dạng đề</button>
-          <button class="it-pill-btn" data-dsec="vocab" onclick="app.bjtWorkspace.setDokkaiSection('vocab')">🔤 語彙・表現</button>
-          <button class="it-pill-btn" data-dsec="expression" onclick="app.bjtWorkspace.setDokkaiSection('expression')">🙇 表現・敬語</button>
-          <button class="it-pill-btn" data-dsec="document" onclick="app.bjtWorkspace.setDokkaiSection('document')">📄 文書・メール</button>
+          <button class="it-pill-btn active" data-dsec="all" onclick="app.bjtWorkspace.setDokkaiSection('all')">Tất cả
+            dạng đề</button>
+          <button class="it-pill-btn" data-dsec="vocab" onclick="app.bjtWorkspace.setDokkaiSection('vocab')">🔤
+            語彙・表現</button>
+          <button class="it-pill-btn" data-dsec="expression"
+            onclick="app.bjtWorkspace.setDokkaiSection('expression')">🙇 表現・敬語</button>
+          <button class="it-pill-btn" data-dsec="document" onclick="app.bjtWorkspace.setDokkaiSection('document')">📄
+            文書・メール</button>
         </div>
 
         <div id="bjt-dokkai-body"></div>
@@ -2318,15 +2630,22 @@
       <!-- 6E. BJT Listening & Listening-Reading CBT Panel (聴解・聴読解) -->
       <div id="bjt-choukai-panel" style="display:none;">
         <div class="it-filter-pills" id="bjt-choukai-source-pills" style="margin-bottom:0.55rem;">
-          <button class="it-pill-btn active" data-csrc="all" onclick="app.bjtWorkspace.setChoukaiSource('all')">Tất cả đề (257)</button>
-          <button class="it-pill-btn" data-csrc="mcbooks" onclick="app.bjtWorkspace.setChoukaiSource('mcbooks')">Đề 1: MCBooks (65)</button>
-          <button class="it-pill-btn" data-csrc="redbook" onclick="app.bjtWorkspace.setChoukaiSource('redbook')">Đề 2: Quyển đỏ (65)</button>
-          <button class="it-pill-btn" data-csrc="yellowbook" onclick="app.bjtWorkspace.setChoukaiSource('yellowbook')">Đề 3: Quyển vàng (127)</button>
+          <button class="it-pill-btn active" data-csrc="all" onclick="app.bjtWorkspace.setChoukaiSource('all')">Tất cả
+            đề (257)</button>
+          <button class="it-pill-btn" data-csrc="mcbooks" onclick="app.bjtWorkspace.setChoukaiSource('mcbooks')">Đề 1:
+            MCBooks (65)</button>
+          <button class="it-pill-btn" data-csrc="redbook" onclick="app.bjtWorkspace.setChoukaiSource('redbook')">Đề 2:
+            Quyển đỏ (65)</button>
+          <button class="it-pill-btn" data-csrc="yellowbook"
+            onclick="app.bjtWorkspace.setChoukaiSource('yellowbook')">Đề 3: Quyển vàng (127)</button>
         </div>
         <div class="it-filter-pills" id="bjt-choukai-part-pills" style="margin-bottom:0.85rem;">
-          <button class="it-pill-btn active" data-cpart="all" onclick="app.bjtWorkspace.setChoukaiPart('all')">Tất cả (257)</button>
-          <button class="it-pill-btn" data-cpart="1" onclick="app.bjtWorkspace.setChoukaiPart('1')">第1部 · 聴解 (121)</button>
-          <button class="it-pill-btn" data-cpart="2" onclick="app.bjtWorkspace.setChoukaiPart('2')">第2部 · 聴読解 (136)</button>
+          <button class="it-pill-btn active" data-cpart="all" onclick="app.bjtWorkspace.setChoukaiPart('all')">Tất cả
+            (257)</button>
+          <button class="it-pill-btn" data-cpart="1" onclick="app.bjtWorkspace.setChoukaiPart('1')">第1部 · 聴解
+            (121)</button>
+          <button class="it-pill-btn" data-cpart="2" onclick="app.bjtWorkspace.setChoukaiPart('2')">第2部 · 聴読解
+            (136)</button>
         </div>
         <div id="bjt-choukai-body"></div>
       </div>
@@ -2340,20 +2659,31 @@
           <span class="bjt-manga-ribbon" aria-hidden="true">実務五選</span>
           <div>
             <div class="it-hero-title">5 từ vựng IT thực chiến mỗi ngày — IT実務語彙</div>
-            <div class="it-hero-sub">287 từ vựng BrSE/Comtor kèm hoàn cảnh sử dụng thực tế, ví dụ công việc &amp; lưu ý khi dịch cho Dev.</div>
+            <div class="it-hero-sub">287 từ vựng BrSE/Comtor kèm hoàn cảnh sử dụng thực tế, ví dụ công việc &amp; lưu ý
+              khi dịch cho Dev.</div>
             <div class="it-progress-pill" id="brse-daily-progress">Đang tải dữ liệu...</div>
           </div>
           <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
-            <button class="btn btn-primary" onclick="app.brseWorkspace.startDailyStudy('flashcard')"><svg class="brse-svg" viewBox="0 0 24 24"><rect width="14" height="18" x="7" y="4" rx="2"/><path d="M3 8v10a2 2 0 0 0 2 2h10"/></svg><span>Flashcard 3D</span></button>
-            <button class="btn" onclick="app.brseWorkspace.startDailyStudy('quiz')"><svg class="brse-svg" viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg><span>Trắc nghiệm 15</span></button>
-            <button class="btn" id="brse-daily-mistake-btn" onclick="app.brseWorkspace.startDailyStudy('quiz', true)" style="display:none; border-color:var(--danger); color:var(--danger);">Ôn từ hay sai</button>
+            <button class="btn btn-primary" onclick="app.brseWorkspace.startDailyStudy('flashcard')"><svg
+                class="brse-svg" viewBox="0 0 24 24">
+                <rect width="14" height="18" x="7" y="4" rx="2" />
+                <path d="M3 8v10a2 2 0 0 0 2 2h10" />
+              </svg><span>Flashcard 3D</span></button>
+            <button class="btn" onclick="app.brseWorkspace.startDailyStudy('quiz')"><svg class="brse-svg"
+                viewBox="0 0 24 24">
+                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+              </svg><span>Trắc nghiệm 15</span></button>
+            <button class="btn" id="brse-daily-mistake-btn" onclick="app.brseWorkspace.startDailyStudy('quiz', true)"
+              style="display:none; border-color:var(--danger); color:var(--danger);">Ôn từ hay sai</button>
           </div>
         </div>
 
         <div class="it-filter-pills" id="brse-daily-set-pills"></div>
 
         <div id="brse-daily-search-wrap" style="margin-bottom:1rem;">
-          <input type="text" class="search-input" id="brse-daily-search" placeholder="Tìm từ vựng 5 từ IT (VD: 洗い出す, 整合, Scope Creep, spec, deploy)..." oninput="app.brseWorkspace.renderDaily()" style="width:100%;">
+          <input type="text" class="search-input" id="brse-daily-search"
+            placeholder="Tìm từ vựng 5 từ IT (VD: 洗い出す, 整合, Scope Creep, spec, deploy)..."
+            oninput="app.brseWorkspace.renderDaily()" style="width:100%;">
         </div>
 
         <div id="brse-daily-body"></div>
@@ -2365,21 +2695,29 @@
           <span class="bjt-manga-ribbon" aria-hidden="true">現場辞書</span>
           <div>
             <div class="it-hero-title">Từ điển IT On-job — 現場用語辞書</div>
-            <div class="it-hero-sub">Tổng hợp 2.370 thuật ngữ JP–EN–VI đã lọc trùng từ tài liệu đi làm thực tế của Comtor / BrSE.</div>
+            <div class="it-hero-sub">Tổng hợp 2.370 thuật ngữ JP–EN–VI đã lọc trùng từ tài liệu đi làm thực tế của
+              Comtor / BrSE.</div>
             <div class="it-progress-pill" id="brse-dict-count">Đang tải dữ liệu...</div>
           </div>
         </div>
 
         <div class="it-filter-pills" id="brse-dict-source-pills">
-          <button class="it-pill-btn active" data-dsrc="all" onclick="app.brseWorkspace.setDictSource('all')">Tất cả (2.370)</button>
-          <button class="it-pill-btn" data-dsrc="onjob" onclick="app.brseWorkspace.setDictSource('onjob')">On-job IT (1.775)</button>
-          <button class="it-pill-btn" data-dsrc="jp_en_vi" onclick="app.brseWorkspace.setDictSource('jp_en_vi')">Song ngữ JP–EN–VI (563)</button>
-          <button class="it-pill-btn" data-dsrc="glossary" onclick="app.brseWorkspace.setDictSource('glossary')">Thuật ngữ IT (32)</button>
-          <button class="it-pill-btn" data-dsrc="starred" onclick="app.brseWorkspace.setDictSource('starred')">Đã lưu</button>
+          <button class="it-pill-btn active" data-dsrc="all" onclick="app.brseWorkspace.setDictSource('all')">Tất cả
+            (2.370)</button>
+          <button class="it-pill-btn" data-dsrc="onjob" onclick="app.brseWorkspace.setDictSource('onjob')">On-job IT
+            (1.775)</button>
+          <button class="it-pill-btn" data-dsrc="jp_en_vi" onclick="app.brseWorkspace.setDictSource('jp_en_vi')">Song
+            ngữ JP–EN–VI (563)</button>
+          <button class="it-pill-btn" data-dsrc="glossary" onclick="app.brseWorkspace.setDictSource('glossary')">Thuật
+            ngữ IT (32)</button>
+          <button class="it-pill-btn" data-dsrc="starred" onclick="app.brseWorkspace.setDictSource('starred')">Đã
+            lưu</button>
         </div>
 
         <div style="margin-bottom:1rem;">
-          <input type="text" class="search-input" id="brse-dict-search" placeholder="Tra từ nhanh theo Nhật, Kana, Hán Việt, Anh hoặc Việt (VD: 集約, deploy, API, tồn đọng)..." oninput="app.brseWorkspace.dictLimit=50; app.brseWorkspace.renderDict()" style="width:100%;">
+          <input type="text" class="search-input" id="brse-dict-search"
+            placeholder="Tra từ nhanh theo Nhật, Kana, Hán Việt, Anh hoặc Việt (VD: 集約, deploy, API, tồn đọng)..."
+            oninput="app.brseWorkspace.dictLimit=50; app.brseWorkspace.renderDict()" style="width:100%;">
         </div>
 
         <div id="brse-dict-body"></div>
@@ -2391,21 +2729,29 @@
           <span class="bjt-manga-ribbon" aria-hidden="true">実務文例</span>
           <div>
             <div class="it-hero-title">Mẫu câu Chat, Review Spec &amp; Mail — 実務表現集</div>
-            <div class="it-hero-sub">534 mẫu câu Slack/Teams, phân biệt kính ngữ thuyết trình, thuật ngữ Coding/DB/API &amp; Email hoàn chỉnh.</div>
+            <div class="it-hero-sub">534 mẫu câu Slack/Teams, phân biệt kính ngữ thuyết trình, thuật ngữ Coding/DB/API
+              &amp; Email hoàn chỉnh.</div>
             <div class="it-progress-pill" id="brse-phrases-count">Đang tải dữ liệu...</div>
           </div>
         </div>
 
         <div class="it-filter-pills" id="brse-phrase-pills">
-          <button class="it-pill-btn active" data-pcat="all" onclick="app.brseWorkspace.setPhraseCat('all')">Tất cả (534)</button>
-          <button class="it-pill-btn" data-pcat="short_thread" onclick="app.brseWorkspace.setPhraseCat('short_thread')">Chat / Short thread (415)</button>
-          <button class="it-pill-btn" data-pcat="mail_pres" onclick="app.brseWorkspace.setPhraseCat('mail_pres')">Mail &amp; Thuyết trình (61)</button>
-          <button class="it-pill-btn" data-pcat="coding_api" onclick="app.brseWorkspace.setPhraseCat('coding_api')">Coding / DB / API (32)</button>
-          <button class="it-pill-btn" data-pcat="sample_mail" onclick="app.brseWorkspace.setPhraseCat('sample_mail')">Email mẫu &amp; Bố cục (26)</button>
+          <button class="it-pill-btn active" data-pcat="all" onclick="app.brseWorkspace.setPhraseCat('all')">Tất cả
+            (534)</button>
+          <button class="it-pill-btn" data-pcat="short_thread"
+            onclick="app.brseWorkspace.setPhraseCat('short_thread')">Chat / Short thread (415)</button>
+          <button class="it-pill-btn" data-pcat="mail_pres" onclick="app.brseWorkspace.setPhraseCat('mail_pres')">Mail
+            &amp; Thuyết trình (61)</button>
+          <button class="it-pill-btn" data-pcat="coding_api"
+            onclick="app.brseWorkspace.setPhraseCat('coding_api')">Coding / DB / API (32)</button>
+          <button class="it-pill-btn" data-pcat="sample_mail"
+            onclick="app.brseWorkspace.setPhraseCat('sample_mail')">Email mẫu &amp; Bố cục (26)</button>
         </div>
 
         <div style="margin-bottom:1rem;">
-          <input type="text" class="search-input" id="brse-phrases-search" placeholder="Tìm mẫu câu chat, mail, từ khóa review DB/API (VD: 確認, 申し訳, 論理削除, 納期)..." oninput="app.brseWorkspace.phraseLimit=40; app.brseWorkspace.renderPhrases()" style="width:100%;">
+          <input type="text" class="search-input" id="brse-phrases-search"
+            placeholder="Tìm mẫu câu chat, mail, từ khóa review DB/API (VD: 確認, 申し訳, 論理削除, 納期)..."
+            oninput="app.brseWorkspace.phraseLimit=40; app.brseWorkspace.renderPhrases()" style="width:100%;">
         </div>
 
         <div id="brse-phrases-body"></div>
@@ -2419,7 +2765,8 @@
         <div class="itpp-sub-header">
           <div>
             <div class="itpp-sub-title">ITパスポート 15 Chương — Strategy · Management · Technology</div>
-            <div class="itpp-sub-desc">Lộ trình chuẩn giáo trình いちばんやさしいITパスポート kèm công thức trọng tâm và bài tập thực chiến từng chương.</div>
+            <div class="itpp-sub-desc">Lộ trình chuẩn giáo trình いちばんやさしいITパスポート kèm công thức trọng tâm và bài tập thực
+              chiến từng chương.</div>
           </div>
           <div class="itpp-progress-pill" id="itpp-chapters-progress">Đã học 0/15 chương</div>
         </div>
@@ -2432,16 +2779,23 @@
         <div class="itpp-sub-header">
           <div>
             <div class="itpp-sub-title">Kho Thuật ngữ &amp; Viết tắt IT Passport — 索引用語</div>
-            <div class="itpp-sub-desc">Tra cứu nhanh thuật ngữ 3 mảng kèm ví dụ và lưu ý phân biệt khi làm bài thi.</div>
+            <div class="itpp-sub-desc">Tra cứu nhanh thuật ngữ 3 mảng kèm ví dụ và lưu ý phân biệt khi làm bài thi.
+            </div>
           </div>
           <div style="display:flex; gap:0.55rem; align-items:center; flex-wrap:wrap;">
             <span class="itpp-progress-pill" id="itpp-glossary-progress">Đã thuộc 0 từ</span>
-            <button class="btn btn-primary" onclick="app.itppWorkspace.startGlossaryFlashcard()"><svg class="itpp-svg" viewBox="0 0 24 24"><rect width="14" height="18" x="7" y="4" rx="2"/><path d="M3 8v10a2 2 0 0 0 2 2h10"/></svg><span>Flashcard 3D</span></button>
+            <button class="btn btn-primary" onclick="app.itppWorkspace.startGlossaryFlashcard()"><svg class="itpp-svg"
+                viewBox="0 0 24 24">
+                <rect width="14" height="18" x="7" y="4" rx="2" />
+                <path d="M3 8v10a2 2 0 0 0 2 2h10" />
+              </svg><span>Flashcard 3D</span></button>
           </div>
         </div>
         <div class="it-filter-pills" id="itpp-glossary-domain-pills"></div>
         <div id="itpp-glossary-search-wrap" style="margin-bottom:1rem;">
-          <input type="text" class="search-input" id="itpp-glossary-search" placeholder="Tìm thuật ngữ, từ viết tắt (VD: ROE, SWOT, PDCA, ERP, DMZ, RAID, SQL)..." oninput="app.itppWorkspace.renderGlossary()" style="width:100%;">
+          <input type="text" class="search-input" id="itpp-glossary-search"
+            placeholder="Tìm thuật ngữ, từ viết tắt (VD: ROE, SWOT, PDCA, ERP, DMZ, RAID, SQL)..."
+            oninput="app.itppWorkspace.renderGlossary()" style="width:100%;">
         </div>
         <div id="itpp-glossary-body"></div>
       </div>
@@ -2451,7 +2805,8 @@
         <div class="itpp-sub-header">
           <div>
             <div class="itpp-sub-title">Luyện đề thi thật IT Passport — 出る順！過去問</div>
-            <div class="itpp-sub-desc">Đề gốc trích từ 22 cụm bài tập trong sách, hỗ trợ dịch đề tiếng Việt và giải thích chi tiết từng phương án.</div>
+            <div class="itpp-sub-desc">Đề gốc trích từ 22 cụm bài tập trong sách, hỗ trợ dịch đề tiếng Việt và giải
+              thích chi tiết từng phương án.</div>
           </div>
           <div class="itpp-progress-pill" id="itpp-exam-progress">Đã làm 0 câu</div>
         </div>
@@ -2469,7 +2824,8 @@
             <span class="mimi-level-dock-hint">Chuyển nhanh toàn bộ giáo trình N2 / N1</span>
           </div>
           <div class="mimi-level-switch" role="group" aria-label="Chọn cấp độ JLPT">
-            <button type="button" class="mimi-level-btn active" data-mlevel="N2" onclick="app.mimiWorkspace.setLevel('N2')">
+            <button type="button" class="mimi-level-btn active" data-mlevel="N2"
+              onclick="app.mimiWorkspace.setLevel('N2')">
               <span class="mimi-lvl-code">JLPT N2</span>
               <span class="mimi-lvl-sub">1.160 từ · 185 ngữ pháp</span>
             </button>
@@ -2485,21 +2841,35 @@
           <div class="mimi-sub-header">
             <div>
               <div class="mimi-sub-title">Từ vựng Mimikara Oboeru — 耳から覚える語彙</div>
-              <div class="mimi-sub-desc" id="mimi-vocab-subtitle">Trọn bộ từ vựng N2 &amp; N1 kèm Hán Việt, trọng âm, liên ngữ (連), hợp thành (合), đồng/trái nghĩa &amp; 26 コラム.</div>
+              <div class="mimi-sub-desc" id="mimi-vocab-subtitle">Trọn bộ từ vựng N2 &amp; N1 kèm Hán Việt, trọng âm,
+                liên ngữ (連), hợp thành (合), đồng/trái nghĩa &amp; 26 コラム.</div>
             </div>
             <div class="mimi-sub-actions">
               <span class="mimi-progress-pill" id="mimi-vocab-progress">Đã thuộc 0 từ</span>
               <div class="mimi-sub-actions-right">
-                <button class="btn" id="mimi-vocab-unit-test-btn" onclick="app.mimiWorkspace.handleVocabUnitTestClick()"><svg class="mimi-svg" viewBox="0 0 24 24"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg><span id="mimi-vocab-unit-test-label">Test từng Unit</span></button>
-                <button class="btn" onclick="app.mimiWorkspace.startVocabRandomTest()"><svg class="mimi-svg" viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg><span>Test ngẫu nhiên</span></button>
-                <button class="btn btn-primary" onclick="app.mimiWorkspace.startVocabFlashcard()"><svg class="mimi-svg" viewBox="0 0 24 24"><rect width="14" height="18" x="7" y="4" rx="2"/><path d="M3 8v10a2 2 0 0 0 2 2h10"/></svg><span>Flashcard 3D</span></button>
+                <button class="btn" id="mimi-vocab-unit-test-btn"
+                  onclick="app.mimiWorkspace.handleVocabUnitTestClick()"><svg class="mimi-svg" viewBox="0 0 24 24">
+                    <path d="M9 11l3 3L22 4" />
+                    <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11" />
+                  </svg><span id="mimi-vocab-unit-test-label">Test từng Unit</span></button>
+                <button class="btn" onclick="app.mimiWorkspace.startVocabRandomTest()"><svg class="mimi-svg"
+                    viewBox="0 0 24 24">
+                    <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+                  </svg><span>Test ngẫu nhiên</span></button>
+                <button class="btn btn-primary" onclick="app.mimiWorkspace.startVocabFlashcard()"><svg class="mimi-svg"
+                    viewBox="0 0 24 24">
+                    <rect width="14" height="18" x="7" y="4" rx="2" />
+                    <path d="M3 8v10a2 2 0 0 0 2 2h10" />
+                  </svg><span>Flashcard 3D</span></button>
               </div>
             </div>
           </div>
           <div class="it-filter-pills" id="mimi-vocab-unit-pills"></div>
           <div class="it-filter-pills" id="mimi-vocab-status-pills"></div>
           <div id="mimi-vocab-search-wrap" style="margin-bottom:1rem;">
-            <input type="text" class="search-input" id="mimi-vocab-search" placeholder="Tra từ nhanh theo Kanji, Kana, Hán Việt, nghĩa Việt hoặc từ ghép/liên ngữ..." oninput="app.mimiWorkspace.renderVocab()" style="width:100%;">
+            <input type="text" class="search-input" id="mimi-vocab-search"
+              placeholder="Tra từ nhanh theo Kanji, Kana, Hán Việt, nghĩa Việt hoặc từ ghép/liên ngữ..."
+              oninput="app.mimiWorkspace.renderVocab()" style="width:100%;">
           </div>
           <div id="mimi-vocab-body"></div>
         </div>
@@ -2509,18 +2879,25 @@
           <div class="mimi-sub-header">
             <div>
               <div class="mimi-sub-title">Ngữ pháp Shinkanzen Master — 新完全マスター文法</div>
-              <div class="mimi-sub-desc" id="mimi-grammar-subtitle">Hệ thống bài bản từng bài kèm cấu trúc kết hợp, phân biệt sắc thái (!) và ví dụ đối chiếu.</div>
+              <div class="mimi-sub-desc" id="mimi-grammar-subtitle">Hệ thống bài bản từng bài kèm cấu trúc kết hợp, phân
+                biệt sắc thái (!) và ví dụ đối chiếu.</div>
             </div>
             <div class="mimi-sub-actions">
               <span class="mimi-progress-pill" id="mimi-grammar-progress">Đã thuộc 0 mẫu</span>
               <div class="mimi-sub-actions-right">
-                <button class="btn btn-primary" onclick="app.mimiWorkspace.startGrammarFlashcard()"><svg class="mimi-svg" viewBox="0 0 24 24"><rect width="14" height="18" x="7" y="4" rx="2"/><path d="M3 8v10a2 2 0 0 0 2 2h10"/></svg><span>Flashcard 3D</span></button>
+                <button class="btn btn-primary" onclick="app.mimiWorkspace.startGrammarFlashcard()"><svg
+                    class="mimi-svg" viewBox="0 0 24 24">
+                    <rect width="14" height="18" x="7" y="4" rx="2" />
+                    <path d="M3 8v10a2 2 0 0 0 2 2h10" />
+                  </svg><span>Flashcard 3D</span></button>
               </div>
             </div>
           </div>
           <div class="it-filter-pills" id="mimi-grammar-lesson-pills"></div>
           <div id="mimi-grammar-search-wrap" style="margin-bottom:1rem;">
-            <input type="text" class="search-input" id="mimi-grammar-search" placeholder="Tìm mẫu ngữ pháp, cách kết hợp hoặc ý nghĩa tiếng Việt (VD: 〜にあたって, nhượng bộ)..." oninput="app.mimiWorkspace.renderGrammar()" style="width:100%;">
+            <input type="text" class="search-input" id="mimi-grammar-search"
+              placeholder="Tìm mẫu ngữ pháp, cách kết hợp hoặc ý nghĩa tiếng Việt (VD: 〜にあたって, nhượng bộ)..."
+              oninput="app.mimiWorkspace.renderGrammar()" style="width:100%;">
           </div>
           <div id="mimi-grammar-body"></div>
         </div>
@@ -2530,7 +2907,8 @@
           <div class="mimi-sub-header">
             <div>
               <div class="mimi-sub-title">Luyện đề JLPT — Mimikara 練習問題 &amp; Shinkanzen 模擬試験</div>
-              <div class="mimi-sub-desc">Đề chuẩn kỳ thi thật (không hiện furigana hay tiếng Việt trước khi chọn đáp án), kèm nút mở bản dịch sau khi trả lời.</div>
+              <div class="mimi-sub-desc">Đề chuẩn kỳ thi thật (không hiện furigana hay tiếng Việt trước khi chọn đáp
+                án), kèm nút mở bản dịch sau khi trả lời.</div>
             </div>
             <div class="mimi-sub-actions">
               <span class="mimi-progress-pill" id="mimi-exam-progress">Đã làm 0 câu</span>
@@ -2550,7 +2928,9 @@
       <div class="mimi-curtain-kicker">JLPT LEVEL</div>
       <div class="mimi-curtain-code" id="mimi-curtain-code">N1</div>
       <div class="mimi-curtain-sub" id="mimi-curtain-sub">耳から覚える N1 · 新完全マスター N1</div>
-      <div class="mimi-curtain-bar"><div class="mimi-curtain-bar-fill"></div></div>
+      <div class="mimi-curtain-bar">
+        <div class="mimi-curtain-bar-fill"></div>
+      </div>
     </div>
   </div>
 
@@ -2561,7 +2941,9 @@
       <div class="kanji-curtain-kicker" id="kanji-curtain-kicker">漢字マスター · 漢字道場</div>
       <div class="kanji-curtain-code" id="kanji-curtain-code">N3</div>
       <div class="kanji-curtain-sub" id="kanji-curtain-sub">JLPT N3 · 376 chữ Kanji</div>
-      <div class="kanji-curtain-bar"><div class="kanji-curtain-bar-fill"></div></div>
+      <div class="kanji-curtain-bar">
+        <div class="kanji-curtain-bar-fill"></div>
+      </div>
     </div>
   </div>
 
@@ -2572,22 +2954,28 @@
         <strong>JitsumuJP</strong>
       </span>
       <span class="jitsumu-footer-sep" aria-hidden="true">·</span>
-      <span class="jitsumu-footer-sub">実務日本語 — Kanji N5–N1 · IT Nihongo · BJT · Comtor / BrSE · IT Passport · Mimikara &amp; Shinkanzen</span>
+      <span class="jitsumu-footer-sub">実務日本語 — Kanji N5–N1 · IT Nihongo · BJT · Comtor / BrSE · IT Passport · Mimikara
+        &amp; Shinkanzen</span>
     </div>
   </footer>
 
   <!-- Cinematic Manga Eyecatch Workspace Switch Overlay -->
   <div class="ws-transition-backdrop" id="ws-transition-backdrop" aria-hidden="true">
-    <svg class="ws-eyecatch-rays" id="ws-eyecatch-rays" viewBox="0 0 1200 700" preserveAspectRatio="xMidYMid slice"></svg>
+    <svg class="ws-eyecatch-rays" id="ws-eyecatch-rays" viewBox="0 0 1200 700"
+      preserveAspectRatio="xMidYMid slice"></svg>
   </div>
   <div class="ws-transition-toast" id="ws-transition-toast" aria-hidden="true">
     <span class="ws-badge-icon it">IT</span>
     <div>
-      <div style="font-weight:800; font-size:1.05rem; color:var(--text); letter-spacing:-0.01em;" id="ws-transition-label">IT Nihongo Studio</div>
-      <div style="font-size:0.78rem; color:var(--text-muted); margin-top:0.15rem;" id="ws-transition-sub">23 bài · 848 thuật ngữ IT thực chiến</div>
+      <div style="font-weight:800; font-size:1.05rem; color:var(--text); letter-spacing:-0.01em;"
+        id="ws-transition-label">IT Nihongo Studio</div>
+      <div style="font-size:0.78rem; color:var(--text-muted); margin-top:0.15rem;" id="ws-transition-sub">23 bài · 848
+        thuật ngữ IT thực chiến</div>
     </div>
     <span class="ws-transition-jp-tag" id="ws-transition-jp-tag">IT現場編</span>
-    <div class="ws-transition-bar"><div class="ws-transition-bar-fill"></div></div>
+    <div class="ws-transition-bar">
+      <div class="ws-transition-bar-fill"></div>
+    </div>
   </div>
 
   <!-- Mobile Bottom Navigation Bar: Kanji Workspace -->
@@ -2608,88 +2996,152 @@
 
   <!-- Mobile Bottom Navigation Bar: IT Nihongo Workspace -->
   <nav class="mobile-bottom-nav it-only" id="mobile-nav-it">
-    <button class="mobile-nav-item it-mobile-nav-item active" data-itsub="units" onclick="app.itWorkspace.navigateSubView('units')">
-      <span class="mobile-nav-icon"><svg class="it-svg it-svg-lg" viewBox="0 0 24 24"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg></span>
+    <button class="mobile-nav-item it-mobile-nav-item active" data-itsub="units"
+      onclick="app.itWorkspace.navigateSubView('units')">
+      <span class="mobile-nav-icon"><svg class="it-svg it-svg-lg" viewBox="0 0 24 24">
+          <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20" />
+        </svg></span>
       <span class="mobile-nav-label">Bài học</span>
     </button>
-    <button class="mobile-nav-item it-mobile-nav-item" data-itsub="dict" onclick="app.itWorkspace.navigateSubView('dict')">
-      <span class="mobile-nav-icon"><svg class="it-svg it-svg-lg" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg></span>
+    <button class="mobile-nav-item it-mobile-nav-item" data-itsub="dict"
+      onclick="app.itWorkspace.navigateSubView('dict')">
+      <span class="mobile-nav-icon"><svg class="it-svg it-svg-lg" viewBox="0 0 24 24">
+          <circle cx="11" cy="11" r="8" />
+          <path d="m21 21-4.3-4.3" />
+        </svg></span>
       <span class="mobile-nav-label">Từ điển IT</span>
     </button>
-    <button class="mobile-nav-item it-mobile-nav-item" data-itsub="practice" onclick="app.itWorkspace.navigateSubView('practice')">
-      <span class="mobile-nav-icon"><svg class="it-svg it-svg-lg" viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></span>
+    <button class="mobile-nav-item it-mobile-nav-item" data-itsub="practice"
+      onclick="app.itWorkspace.navigateSubView('practice')">
+      <span class="mobile-nav-icon"><svg class="it-svg it-svg-lg" viewBox="0 0 24 24">
+          <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+        </svg></span>
       <span class="mobile-nav-label">Luyện tập</span>
     </button>
   </nav>
 
   <!-- Mobile Bottom Navigation Bar: BJT Prep Workspace -->
   <nav class="mobile-bottom-nav bjt-only" id="mobile-nav-bjt">
-    <button class="mobile-nav-item bjt-mobile-nav-item active" data-bjtsub="keigo" onclick="app.bjtWorkspace.navigateSubView('keigo')">
-      <span class="mobile-nav-icon"><svg class="bjt-svg bjt-svg-lg" viewBox="0 0 24 24"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg></span>
+    <button class="mobile-nav-item bjt-mobile-nav-item active" data-bjtsub="keigo"
+      onclick="app.bjtWorkspace.navigateSubView('keigo')">
+      <span class="mobile-nav-icon"><svg class="bjt-svg bjt-svg-lg" viewBox="0 0 24 24">
+          <circle cx="12" cy="8" r="6" />
+          <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11" />
+        </svg></span>
       <span class="mobile-nav-label">Kính ngữ</span>
     </button>
-    <button class="mobile-nav-item bjt-mobile-nav-item" data-bjtsub="vocab" onclick="app.bjtWorkspace.navigateSubView('vocab')">
-      <span class="mobile-nav-icon"><svg class="bjt-svg bjt-svg-lg" viewBox="0 0 24 24"><rect width="20" height="14" x="2" y="7" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg></span>
+    <button class="mobile-nav-item bjt-mobile-nav-item" data-bjtsub="vocab"
+      onclick="app.bjtWorkspace.navigateSubView('vocab')">
+      <span class="mobile-nav-icon"><svg class="bjt-svg bjt-svg-lg" viewBox="0 0 24 24">
+          <rect width="20" height="14" x="2" y="7" rx="2" ry="2" />
+          <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" />
+        </svg></span>
       <span class="mobile-nav-label">Từ vựng</span>
     </button>
-    <button class="mobile-nav-item bjt-mobile-nav-item" data-bjtsub="email" onclick="app.bjtWorkspace.navigateSubView('email')">
-      <span class="mobile-nav-icon"><svg class="bjt-svg bjt-svg-lg" viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg></span>
+    <button class="mobile-nav-item bjt-mobile-nav-item" data-bjtsub="email"
+      onclick="app.bjtWorkspace.navigateSubView('email')">
+      <span class="mobile-nav-icon"><svg class="bjt-svg bjt-svg-lg" viewBox="0 0 24 24">
+          <rect width="20" height="16" x="2" y="4" rx="2" />
+          <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+        </svg></span>
       <span class="mobile-nav-label">Email</span>
     </button>
-    <button class="mobile-nav-item bjt-mobile-nav-item" data-bjtsub="dokkai" onclick="app.bjtWorkspace.navigateSubView('dokkai')">
-      <span class="mobile-nav-icon"><svg class="bjt-svg bjt-svg-lg" viewBox="0 0 24 24"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg></span>
+    <button class="mobile-nav-item bjt-mobile-nav-item" data-bjtsub="dokkai"
+      onclick="app.bjtWorkspace.navigateSubView('dokkai')">
+      <span class="mobile-nav-icon"><svg class="bjt-svg bjt-svg-lg" viewBox="0 0 24 24">
+          <path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" />
+          <path d="M14 2v4a2 2 0 0 0 2 2h4" />
+          <path d="M10 9H8" />
+          <path d="M16 13H8" />
+          <path d="M16 17H8" />
+        </svg></span>
       <span class="mobile-nav-label">Đọc hiểu</span>
     </button>
-    <button class="mobile-nav-item bjt-mobile-nav-item" data-bjtsub="choukai" onclick="app.bjtWorkspace.navigateSubView('choukai')">
-      <span class="mobile-nav-icon"><svg class="bjt-svg bjt-svg-lg" viewBox="0 0 24 24"><path d="M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 18 0v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3"/></svg></span>
+    <button class="mobile-nav-item bjt-mobile-nav-item" data-bjtsub="choukai"
+      onclick="app.bjtWorkspace.navigateSubView('choukai')">
+      <span class="mobile-nav-icon"><svg class="bjt-svg bjt-svg-lg" viewBox="0 0 24 24">
+          <path
+            d="M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 18 0v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3" />
+        </svg></span>
       <span class="mobile-nav-label">Nghe hiểu</span>
     </button>
   </nav>
 
   <!-- Mobile Bottom Navigation Bar: Comtor / BrSE Handbook Workspace -->
   <nav class="mobile-bottom-nav brse-only" id="mobile-nav-brse">
-    <button class="mobile-nav-item brse-mobile-nav-item active" data-brsesub="daily" onclick="app.brseWorkspace.navigateSubView('daily')">
-      <span class="mobile-nav-icon"><svg class="brse-svg" style="width:20px;height:20px;" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></span>
+    <button class="mobile-nav-item brse-mobile-nav-item active" data-brsesub="daily"
+      onclick="app.brseWorkspace.navigateSubView('daily')">
+      <span class="mobile-nav-icon"><svg class="brse-svg" style="width:20px;height:20px;" viewBox="0 0 24 24">
+          <polygon
+            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+        </svg></span>
       <span class="mobile-nav-label">5 từ IT</span>
     </button>
-    <button class="mobile-nav-item brse-mobile-nav-item" data-brsesub="dict" onclick="app.brseWorkspace.navigateSubView('dict')">
-      <span class="mobile-nav-icon"><svg class="brse-svg" style="width:20px;height:20px;" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg></span>
+    <button class="mobile-nav-item brse-mobile-nav-item" data-brsesub="dict"
+      onclick="app.brseWorkspace.navigateSubView('dict')">
+      <span class="mobile-nav-icon"><svg class="brse-svg" style="width:20px;height:20px;" viewBox="0 0 24 24">
+          <circle cx="11" cy="11" r="8" />
+          <path d="m21 21-4.3-4.3" />
+        </svg></span>
       <span class="mobile-nav-label">Từ điển</span>
     </button>
-    <button class="mobile-nav-item brse-mobile-nav-item" data-brsesub="phrases" onclick="app.brseWorkspace.navigateSubView('phrases')">
-      <span class="mobile-nav-icon"><svg class="brse-svg" style="width:20px;height:20px;" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span>
+    <button class="mobile-nav-item brse-mobile-nav-item" data-brsesub="phrases"
+      onclick="app.brseWorkspace.navigateSubView('phrases')">
+      <span class="mobile-nav-icon"><svg class="brse-svg" style="width:20px;height:20px;" viewBox="0 0 24 24">
+          <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+        </svg></span>
       <span class="mobile-nav-label">Mẫu câu</span>
     </button>
   </nav>
 
   <!-- Mobile Bottom Navigation Bar: IT Passport Workspace -->
   <nav class="mobile-bottom-nav itpp-only" id="mobile-nav-itpp">
-    <button class="mobile-nav-item itpp-mobile-nav-item active" data-itppsub="chapters" onclick="app.itppWorkspace.navigateSubView('chapters')">
-      <span class="mobile-nav-icon"><svg class="itpp-svg" style="width:20px;height:20px;" viewBox="0 0 24 24"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg></span>
+    <button class="mobile-nav-item itpp-mobile-nav-item active" data-itppsub="chapters"
+      onclick="app.itppWorkspace.navigateSubView('chapters')">
+      <span class="mobile-nav-icon"><svg class="itpp-svg" style="width:20px;height:20px;" viewBox="0 0 24 24">
+          <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20" />
+        </svg></span>
       <span class="mobile-nav-label">15 Chương</span>
     </button>
-    <button class="mobile-nav-item itpp-mobile-nav-item" data-itppsub="glossary" onclick="app.itppWorkspace.navigateSubView('glossary')">
-      <span class="mobile-nav-icon"><svg class="itpp-svg" style="width:20px;height:20px;" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg></span>
+    <button class="mobile-nav-item itpp-mobile-nav-item" data-itppsub="glossary"
+      onclick="app.itppWorkspace.navigateSubView('glossary')">
+      <span class="mobile-nav-icon"><svg class="itpp-svg" style="width:20px;height:20px;" viewBox="0 0 24 24">
+          <circle cx="11" cy="11" r="8" />
+          <path d="m21 21-4.3-4.3" />
+        </svg></span>
       <span class="mobile-nav-label">Thuật ngữ</span>
     </button>
-    <button class="mobile-nav-item itpp-mobile-nav-item" data-itppsub="exam" onclick="app.itppWorkspace.navigateSubView('exam')">
-      <span class="mobile-nav-icon"><svg class="itpp-svg" style="width:20px;height:20px;" viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></span>
+    <button class="mobile-nav-item itpp-mobile-nav-item" data-itppsub="exam"
+      onclick="app.itppWorkspace.navigateSubView('exam')">
+      <span class="mobile-nav-icon"><svg class="itpp-svg" style="width:20px;height:20px;" viewBox="0 0 24 24">
+          <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+        </svg></span>
       <span class="mobile-nav-label">Đề thi</span>
     </button>
   </nav>
 
   <!-- Mobile Bottom Navigation Bar: Mimikara & Shinkanzen Workspace -->
   <nav class="mobile-bottom-nav mimi-only" id="mobile-nav-mimi">
-    <button class="mobile-nav-item mimi-mobile-nav-item active" data-mimisub="vocab" onclick="app.mimiWorkspace.navigateSubView('vocab')">
-      <span class="mobile-nav-icon"><svg class="mimi-svg" style="width:20px;height:20px;" viewBox="0 0 24 24"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg></span>
+    <button class="mobile-nav-item mimi-mobile-nav-item active" data-mimisub="vocab"
+      onclick="app.mimiWorkspace.navigateSubView('vocab')">
+      <span class="mobile-nav-icon"><svg class="mimi-svg" style="width:20px;height:20px;" viewBox="0 0 24 24">
+          <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20" />
+        </svg></span>
       <span class="mobile-nav-label">Từ vựng</span>
     </button>
-    <button class="mobile-nav-item mimi-mobile-nav-item" data-mimisub="grammar" onclick="app.mimiWorkspace.navigateSubView('grammar')">
-      <span class="mobile-nav-icon"><svg class="mimi-svg" style="width:20px;height:20px;" viewBox="0 0 24 24"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 1 1 3 3L7 19l-4 1 1-4Z"/></svg></span>
+    <button class="mobile-nav-item mimi-mobile-nav-item" data-mimisub="grammar"
+      onclick="app.mimiWorkspace.navigateSubView('grammar')">
+      <span class="mobile-nav-icon"><svg class="mimi-svg" style="width:20px;height:20px;" viewBox="0 0 24 24">
+          <path d="M12 20h9" />
+          <path d="M16.5 3.5a2.121 2.121 0 1 1 3 3L7 19l-4 1 1-4Z" />
+        </svg></span>
       <span class="mobile-nav-label">Ngữ pháp</span>
     </button>
-    <button class="mobile-nav-item mimi-mobile-nav-item" data-mimisub="exam" onclick="app.mimiWorkspace.navigateSubView('exam')">
-      <span class="mobile-nav-icon"><svg class="mimi-svg" style="width:20px;height:20px;" viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></span>
+    <button class="mobile-nav-item mimi-mobile-nav-item" data-mimisub="exam"
+      onclick="app.mimiWorkspace.navigateSubView('exam')">
+      <span class="mobile-nav-icon"><svg class="mimi-svg" style="width:20px;height:20px;" viewBox="0 0 24 24">
+          <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+        </svg></span>
       <span class="mobile-nav-label">Luyện đề</span>
     </button>
   </nav>
@@ -2710,7 +3162,8 @@
     <div class="modal-card" style="max-width: 600px;">
       <button class="modal-close" onclick="app.closeChapterModal()">✕</button>
       <div class="section-title" style="margin-bottom:1.25rem;">Chọn chương để học Flashcard</div>
-      <div style="display:grid; grid-template-columns:1fr 1fr; gap:0.6rem; max-height:60vh; overflow-y:auto;" id="chapter-selection-list">
+      <div style="display:grid; grid-template-columns:1fr 1fr; gap:0.6rem; max-height:60vh; overflow-y:auto;"
+        id="chapter-selection-list">
         <!-- Injected via JS -->
       </div>
     </div>
@@ -2726,22 +3179,30 @@
       </div>
 
       <!-- Mode 1: Random All -->
-      <div style="background:var(--surface-elevated); border:1px solid var(--border); border-radius:10px; padding:0.9rem 1rem; margin-bottom:1.15rem;">
+      <div
+        style="background:var(--surface-elevated); border:1px solid var(--border); border-radius:10px; padding:0.9rem 1rem; margin-bottom:1.15rem;">
         <div style="display:flex; align-items:center; gap:0.75rem; margin-bottom:0.75rem;">
-          <div style="font-size:1.75rem; background:var(--accent-soft); width:44px; height:44px; border-radius:10px; display:flex; align-items:center; justify-content:center; flex-shrink:0;">⚡</div>
+          <div
+            style="font-size:1.75rem; background:var(--accent-soft); width:44px; height:44px; border-radius:10px; display:flex; align-items:center; justify-content:center; flex-shrink:0;">
+            ⚡</div>
           <div style="flex:1;">
-            <div style="font-weight:700; font-size:1rem; color:var(--text); margin-bottom:0.15rem;">Chế độ 1: Ngẫu nhiên Tất cả (Random All)</div>
-            <div style="font-size:0.8rem; color:var(--text-muted); line-height:1.4;" id="quiz-random-all-desc">Xáo trộn câu hỏi từ tất cả các chương, bao quát đầy đủ âm On và âm Kun.</div>
+            <div style="font-weight:700; font-size:1rem; color:var(--text); margin-bottom:0.15rem;">Chế độ 1: Ngẫu nhiên
+              Tất cả (Random All)</div>
+            <div style="font-size:0.8rem; color:var(--text-muted); line-height:1.4;" id="quiz-random-all-desc">Xáo trộn
+              câu hỏi từ tất cả các chương, bao quát đầy đủ âm On và âm Kun.</div>
           </div>
         </div>
         <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
-          <button class="btn btn-sm btn-accent" onclick="app.startQuizAll(40)" style="flex:1; justify-content:center; min-width:130px; font-weight:600;">
+          <button class="btn btn-sm btn-accent" onclick="app.startQuizAll(40)"
+            style="flex:1; justify-content:center; min-width:130px; font-weight:600;">
             ⚡ 40 câu (Chuẩn JLPT)
           </button>
-          <button class="btn btn-sm" onclick="app.startQuizAll(60)" style="flex:1; justify-content:center; min-width:130px; font-weight:600;">
+          <button class="btn btn-sm" onclick="app.startQuizAll(60)"
+            style="flex:1; justify-content:center; min-width:130px; font-weight:600;">
             🎯 60 câu (Chuyên sâu)
           </button>
-          <button class="btn btn-sm" onclick="app.startQuizAll(null)" style="justify-content:center; color:var(--text-muted);">
+          <button class="btn btn-sm" onclick="app.startQuizAll(null)"
+            style="justify-content:center; color:var(--text-muted);">
             Tất cả
           </button>
         </div>
@@ -2750,14 +3211,16 @@
       <!-- Mode 2: By Chapter -->
       <div style="border-top:1px solid var(--border); padding-top:1rem;">
         <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.65rem;">
-          <div style="font-weight:700; font-size:0.95rem; color:var(--text); display:flex; align-items:center; gap:0.4rem;">
+          <div
+            style="font-weight:700; font-size:0.95rem; color:var(--text); display:flex; align-items:center; gap:0.4rem;">
             <span>📖</span>
             <span>Chế độ 2: Luyện tập theo từng Chương cụ thể</span>
           </div>
           <span style="font-size:0.75rem; color:var(--text-muted);" id="quiz-ch-count-badge"></span>
         </div>
 
-        <div style="display:grid; grid-template-columns:1fr 1fr; gap:0.55rem; max-height:42vh; overflow-y:auto;" id="quiz-chapter-selection-list">
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:0.55rem; max-height:42vh; overflow-y:auto;"
+          id="quiz-chapter-selection-list">
           <!-- Injected via JS -->
         </div>
       </div>
@@ -2769,16 +3232,30 @@
     <div class="modal-card" style="max-width: 420px; text-align:center;">
       <button class="modal-close" onclick="app.closeAuthPromptModal()">✕</button>
       <div style="font-size:2.5rem; margin-bottom:0.5rem;">🔒</div>
-      <div style="font-size:1.15rem; font-weight:700; color:var(--text); margin-bottom:0.4rem;" id="auth-prompt-title">Tính năng dành cho thành viên</div>
-      <div style="font-size:0.875rem; color:var(--text-muted); line-height:1.5; margin-bottom:1.5rem;" id="auth-prompt-desc">
-        Đăng nhập Gmail để lưu vĩnh viễn tiến trình học tập, mở khóa đánh dấu chữ khó (★) và đồng bộ trên mọi thiết bị máy tính & điện thoại.
+      <div style="font-size:1.15rem; font-weight:700; color:var(--text); margin-bottom:0.4rem;" id="auth-prompt-title">
+        Tính năng dành cho thành viên</div>
+      <div style="font-size:0.875rem; color:var(--text-muted); line-height:1.5; margin-bottom:1.5rem;"
+        id="auth-prompt-desc">
+        Đăng nhập Gmail để lưu vĩnh viễn tiến trình học tập, mở khóa đánh dấu chữ khó (★) và đồng bộ trên mọi thiết bị
+        máy tính & điện thoại.
       </div>
       <div style="display:flex; flex-direction:column; gap:0.6rem;">
-        <button class="btn btn-primary" onclick="app.closeAuthPromptModal(); app.promptGoogleLogin();" style="justify-content:center; padding:0.75rem; font-size:0.9rem;">
-          <svg width="16" height="16" viewBox="0 0 24 24" style="margin-right:6px;"><path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/><path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/><path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.06H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.94l2.85-2.22.81-.63z"/><path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.06l3.66 2.84c.87-2.6 3.3-4.52 6.16-4.52z"/></svg>
+        <button class="btn btn-primary" onclick="app.closeAuthPromptModal(); app.promptGoogleLogin();"
+          style="justify-content:center; padding:0.75rem; font-size:0.9rem;">
+          <svg width="16" height="16" viewBox="0 0 24 24" style="margin-right:6px;">
+            <path fill="#4285F4"
+              d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" />
+            <path fill="#34A853"
+              d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" />
+            <path fill="#FBBC05"
+              d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.06H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.94l2.85-2.22.81-.63z" />
+            <path fill="#EA4335"
+              d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.06l3.66 2.84c.87-2.6 3.3-4.52 6.16-4.52z" />
+          </svg>
           Đăng nhập bằng Gmail
         </button>
-        <button class="btn" onclick="app.closeAuthPromptModal()" style="justify-content:center; color:var(--text-muted);">
+        <button class="btn" onclick="app.closeAuthPromptModal()"
+          style="justify-content:center; color:var(--text-muted);">
           Tiếp tục học ở chế độ khách
         </button>
       </div>
@@ -2790,15 +3267,18 @@
     <div class="modal-card" style="max-width: 420px; text-align:center;">
       <button class="modal-close" onclick="app.cancelExitStudy()">✕</button>
       <div style="font-size:2.4rem; margin-bottom:0.5rem;">⚠️</div>
-      <div style="font-size:1.15rem; font-weight:700; color:var(--text); margin-bottom:0.4rem;">Thoát tiến trình học?</div>
+      <div style="font-size:1.15rem; font-weight:700; color:var(--text); margin-bottom:0.4rem;">Thoát tiến trình học?
+      </div>
       <div style="font-size:0.875rem; color:var(--text-muted); line-height:1.5; margin-bottom:1.5rem;">
-        Bạn đang trong quá trình học hoặc luyện tập. Bạn có muốn thoát tiến trình học hiện tại để chuyển sang cấp độ <strong id="confirm-target-level-text" style="color:var(--text);">N2</strong> không?
+        Bạn đang trong quá trình học hoặc luyện tập. Bạn có muốn thoát tiến trình học hiện tại để chuyển sang cấp độ
+        <strong id="confirm-target-level-text" style="color:var(--text);">N2</strong> không?
       </div>
       <div style="display:flex; gap:0.75rem; justify-content:center;">
         <button class="btn" onclick="app.cancelExitStudy()" style="flex:1; justify-content:center;">
           Hủy
         </button>
-        <button class="btn btn-primary" onclick="app.confirmExitStudyAndSwitch()" style="flex:1; justify-content:center; background:var(--danger); border-color:var(--danger);">
+        <button class="btn btn-primary" onclick="app.confirmExitStudyAndSwitch()"
+          style="flex:1; justify-content:center; background:var(--danger); border-color:var(--danger);">
           Thoát
         </button>
       </div>
@@ -2809,22 +3289,29 @@
   <div class="modal-overlay" id="auth-login-modal" onclick="if(event.target === this) app.closeLoginModal()">
     <div class="modal-card" style="max-width: 420px; text-align: center;">
       <button class="modal-close" onclick="app.closeLoginModal()">✕</button>
-      
-      <!-- Brand & Icon -->
-      <img src="/favicon.svg?v=2" alt="JitsumuJP" width="48" height="48" style="display:block; margin: 0 auto 0.75rem auto;">
 
-      <div style="font-size: 1.25rem; font-weight: 700; color: var(--text); margin-bottom: 0.35rem;">Đăng nhập JitsumuJP</div>
+      <!-- Brand & Icon -->
+      <img src="/favicon.svg?v=2" alt="JitsumuJP" width="48" height="48"
+        style="display:block; margin: 0 auto 0.75rem auto;">
+
+      <div style="font-size: 1.25rem; font-weight: 700; color: var(--text); margin-bottom: 0.35rem;">Đăng nhập JitsumuJP
+      </div>
       <div style="font-size: 0.85rem; color: var(--text-muted); line-height: 1.5; margin-bottom: 1.25rem;">
         Đồng bộ hóa dữ liệu học tập cá nhân, lưu từ vựng yêu thích (★) và tiếp tục buổi học trên mọi thiết bị.
       </div>
 
       <!-- 1-Click Google OAuth button inside modal -->
-      <button type="button" class="btn" onclick="app.requestGoogleOAuthPopup()" style="width: 100%; justify-content: center; padding: 0.75rem; font-weight: 600; gap: 0.6rem; font-size: 0.95rem; margin-bottom: 0.85rem; background: var(--surface-elevated); border: 1px solid var(--border); color: var(--text); border-radius: var(--radius);">
+      <button type="button" class="btn" onclick="app.requestGoogleOAuthPopup()"
+        style="width: 100%; justify-content: center; padding: 0.75rem; font-weight: 600; gap: 0.6rem; font-size: 0.95rem; margin-bottom: 0.85rem; background: var(--surface-elevated); border: 1px solid var(--border); color: var(--text); border-radius: var(--radius);">
         <svg width="18" height="18" viewBox="0 0 24 24">
-          <path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/>
-          <path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/>
-          <path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.06H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.94l2.85-2.22.81-.63z"/>
-          <path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.06l3.66 2.84c.87-2.6 3.3-4.52 6.16-4.52z"/>
+          <path fill="#4285F4"
+            d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" />
+          <path fill="#34A853"
+            d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" />
+          <path fill="#FBBC05"
+            d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.06H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.94l2.85-2.22.81-.63z" />
+          <path fill="#EA4335"
+            d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.06l3.66 2.84c.87-2.6 3.3-4.52 6.16-4.52z" />
         </svg>
         <span>Mở cửa sổ Google OAuth2</span>
       </button>
@@ -2844,15 +3331,22 @@
     <div class="modal-card" style="max-width: 360px; text-align: center;">
       <button class="modal-close" onclick="app.closeUserAccountModal()">✕</button>
       <div style="padding: 0.75rem 0 1.25rem 0;">
-        <img id="acc-modal-avatar" src="" style="width:72px; height:72px; border-radius:50%; margin:0 auto 0.75rem auto; border:2px solid var(--accent); object-fit:cover; display:block;" onerror="this.src='https://www.gravatar.com/avatar/?d=mp'" />
+        <img id="acc-modal-avatar" src=""
+          style="width:72px; height:72px; border-radius:50%; margin:0 auto 0.75rem auto; border:2px solid var(--accent); object-fit:cover; display:block;"
+          onerror="this.src='https://www.gravatar.com/avatar/?d=mp'" />
         <div id="acc-modal-name" style="font-size:1.2rem; font-weight:700; color:var(--text);"></div>
         <div id="acc-modal-email" style="font-size:0.85rem; color:var(--text-muted); margin-top:0.25rem;"></div>
         <div id="acc-modal-created" style="font-size:0.8rem; color:var(--text-subtle); margin-top:0.4rem;"></div>
       </div>
 
       <div style="margin-top: 0.25rem;">
-        <button class="btn" onclick="app.closeUserAccountModal(); app.confirmLogout();" style="color:var(--danger); border-color:var(--danger); width:100%; display:inline-flex; align-items:center; justify-content:center; gap:0.4rem; padding:0.6rem 1rem; font-weight:600; border-radius:8px;">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg>
+        <button class="btn" onclick="app.closeUserAccountModal(); app.confirmLogout();"
+          style="color:var(--danger); border-color:var(--danger); width:100%; display:inline-flex; align-items:center; justify-content:center; gap:0.4rem; padding:0.6rem 1rem; font-weight:600; border-radius:8px;">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4" />
+            <polyline points="16 17 21 12 16 7" />
+            <line x1="21" y1="12" x2="9" y2="12" />
+          </svg>
           <span>Đăng xuất</span>
         </button>
       </div>
@@ -2861,17 +3355,22 @@
 
 
   <!-- Confirm Logout Modal -->
-  <div class="modal-overlay" id="confirm-logout-modal" onclick="if(event.target === this) app.closeConfirmLogoutModal()">
+  <div class="modal-overlay" id="confirm-logout-modal"
+    onclick="if(event.target === this) app.closeConfirmLogoutModal()">
     <div class="modal-card" style="max-width: 380px; text-align: center;">
       <button class="modal-close" onclick="app.closeConfirmLogoutModal()">✕</button>
       <div style="font-size: 2.2rem; margin-bottom: 0.5rem;">🚪</div>
-      <div style="font-size: 1.15rem; font-weight: 700; color: var(--text); margin-bottom: 0.4rem;">Xác nhận đăng xuất</div>
+      <div style="font-size: 1.15rem; font-weight: 700; color: var(--text); margin-bottom: 0.4rem;">Xác nhận đăng xuất
+      </div>
       <div style="font-size: 0.85rem; color: var(--text-muted); line-height: 1.5; margin-bottom: 1.25rem;">
         Tiến trình học của bạn đã được tự động sao lưu an toàn trên đám mây. Bạn có muốn đăng xuất trên thiết bị này?
       </div>
       <div style="display: flex; gap: 0.75rem; justify-content: center;">
-        <button class="btn" onclick="app.closeConfirmLogoutModal()" style="flex: 1; justify-content: center; font-weight: 600;">Hủy</button>
-        <button class="btn" onclick="app.performLogout()" style="flex: 1; justify-content: center; background: #ef4444; border-color: #ef4444; color: #fff; font-weight: 600;">Đăng xuất</button>
+        <button class="btn" onclick="app.closeConfirmLogoutModal()"
+          style="flex: 1; justify-content: center; font-weight: 600;">Hủy</button>
+        <button class="btn" onclick="app.performLogout()"
+          style="flex: 1; justify-content: center; background: #ef4444; border-color: #ef4444; color: #fff; font-weight: 600;">Đăng
+          xuất</button>
       </div>
     </div>
   </div>
@@ -2886,7 +3385,7 @@
   <script src="/components/it-motion-polish.js?v=2"></script>
   <script src="/components/it-workspace.js?v=20"></script>
   <script src="/components/bjt-manga-polish.js?v=2"></script>
-  <script src="/components/bjt-workspace.js?v=19"></script>
+  <script src="/components/bjt-workspace.js?v=20"></script>
   <script src="/components/brse-workspace.js?v=4"></script>
   <script src="/components/itpp-workspace.js?v=3"></script>
   <script src="/components/mimi-workspace.js?v=5"></script>
@@ -3123,7 +3622,7 @@
 
         // Cancel any pending network fetch from previous level switch
         if (this.levelAbortController) {
-          try { this.levelAbortController.abort(); } catch (e) {}
+          try { this.levelAbortController.abort(); } catch (e) { }
         }
         this.levelAbortController = new AbortController();
         const signal = this.levelAbortController.signal;
@@ -3220,7 +3719,7 @@
             try {
               const localRaw = localStorage.getItem(this.getLocalDbKey(targetLevel));
               if (localRaw) localMirror = JSON.parse(localRaw);
-            } catch (e) {}
+            } catch (e) { }
 
             const progRes = await fetch(`/api/progress?level=${targetLevel}`, {
               headers: { 'Authorization': `Bearer ${token}` },
@@ -3294,7 +3793,7 @@
                 };
               } else if (localMirror && localMirror.session && localMirror.session.active && (localMirror.session.currentIndex > 0 || localMirror.session.completed > 0)) {
                 this.db.session = localMirror.session;
-                this.syncSessionSaveToCloud().catch(() => {});
+                this.syncSessionSaveToCloud().catch(() => { });
               } else {
                 this.db.session = {
                   active: false,
@@ -3366,7 +3865,7 @@
                 window.GOOGLE_CLIENT_ID = cfg.google_client_id;
               }
             }
-          } catch (e) {}
+          } catch (e) { }
         }
 
         const setupServices = () => {
@@ -3574,7 +4073,7 @@
           try {
             const localRaw = localStorage.getItem(this.getLocalDbKey());
             if (localRaw) localMirror = JSON.parse(localRaw);
-          } catch (e) {}
+          } catch (e) { }
 
           if (data.progress) {
             this.db.cards = data.progress.cards || {};
@@ -3668,7 +4167,7 @@
                     localStorage.removeItem(guestKey);
                     localStorage.removeItem(legacyKey);
                   }
-                } catch (e) {}
+                } catch (e) { }
               }
             }
           } catch (err) {
@@ -3728,7 +4227,7 @@
         if (!this.currentUser) return;
         const modal = document.getElementById('account-modal');
         if (!modal) return;
-        
+
         document.getElementById('acc-modal-avatar').src = this.currentUser.avatar_url || 'https://www.gravatar.com/avatar/?d=mp';
         document.getElementById('acc-modal-name').textContent = this.currentUser.name || 'Người học Kanji';
         document.getElementById('acc-modal-email').textContent = this.currentUser.email;
@@ -3887,7 +4386,7 @@
               'Authorization': `Bearer ${token}`
             }
           });
-        } catch (e) {}
+        } catch (e) { }
       }
 
       async syncBulkToCloud(level = this.currentLevel, dbData = this.db) {
@@ -3932,7 +4431,7 @@
               try {
                 const localRaw = localStorage.getItem(this.getLocalDbKey());
                 if (localRaw) localMirror = JSON.parse(localRaw);
-              } catch (e) {}
+              } catch (e) { }
 
               this.db = this.createDefaultDb();
 
@@ -3974,7 +4473,7 @@
                 };
               } else if (localMirror && localMirror.session && localMirror.session.active && (localMirror.session.currentIndex > 0 || localMirror.session.completed > 0)) {
                 this.db.session = localMirror.session;
-                this.syncSessionSaveToCloud().catch(() => {});
+                this.syncSessionSaveToCloud().catch(() => { });
               }
 
               if (meData.stats) {
@@ -4885,10 +5384,10 @@
           qType = types[Math.floor(Math.random() * types.length)];
 
           const exList = targetKanji.examples || [];
-          const targetEx = exList.length > 0 
-            ? exList[Math.floor(Math.random() * exList.length)] 
+          const targetEx = exList.length > 0
+            ? exList[Math.floor(Math.random() * exList.length)]
             : { word: targetKanji.kanji, reading: (targetKanji.kun[0] || targetKanji.on[0] || '').replace(/\./g, ''), meaning: targetKanji.meaning };
-          
+
           targetWord = targetEx.word || targetEx.w || targetKanji.kanji;
           targetReading = targetEx.reading || targetEx.r || '';
           targetMeaning = targetEx.meaning || targetEx.m || targetKanji.meaning;
@@ -4961,17 +5460,17 @@
 
       generateFuriganaDistractors(correct, targetWord) {
         const distractors = new Set();
-        
+
         // 1. Phonetic mutations (Dakuten, Choon, Sokuon)
         const daku = {
-          'か':'が','き':'ぎ','く':'ぐ','け':'げ','こ':'ご',
-          'が':'か','ぎ':'き','ぐ':'く','げ':'け','ご':'こ',
-          'さ':'ざ','し':'じ','す':'ず','せ':'ぜ','そ':'ぞ',
-          'ざ':'さ','じ':'し','ず':'す','ぜ':'せ','ぞ':'そ',
-          'た':'だ','ち':'ぢ','つ':'づ','て':'で','と':'ど',
-          'だ':'た','ぢ':'ち','づ':'つ','で':'て','ど':'と',
-          'は':'ば','ひ':'び','ふ':'ぶ','へ':'べ','ほ':'ぼ',
-          'ば':'は','び':'ひ','ぶ':'ふ','べ':'へ','ぼ':'ほ'
+          'か': 'が', 'き': 'ぎ', 'く': 'ぐ', 'け': 'げ', 'こ': 'ご',
+          'が': 'か', 'ぎ': 'き', 'ぐ': 'く', 'げ': 'け', 'ご': 'こ',
+          'さ': 'ざ', 'し': 'じ', 'す': 'ず', 'せ': 'ぜ', 'そ': 'ぞ',
+          'ざ': 'さ', 'じ': 'し', 'ず': 'す', 'ぜ': 'せ', 'ぞ': 'そ',
+          'た': 'だ', 'ち': 'ぢ', 'つ': 'づ', 'て': 'で', 'と': 'ど',
+          'だ': 'た', 'ぢ': 'ち', 'づ': 'つ', 'で': 'て', 'ど': 'と',
+          'は': 'ば', 'ひ': 'び', 'ふ': 'ぶ', 'へ': 'べ', 'ほ': 'ぼ',
+          'ば': 'は', 'び': 'ひ', 'ぶ': 'ふ', 'べ': 'へ', 'ぼ': 'ほ'
         };
 
         // Mutate dakuten
@@ -5441,16 +5940,16 @@
           </div>
           <div class="examples-list" style="margin-bottom:1.5rem;">
             ${(k.examples || []).map(ex => {
-              const word = ex.word || ex.w || '';
-              const reading = ex.reading || ex.r || '';
-              const meaning = ex.meaning || ex.m || '';
-              return `
+          const word = ex.word || ex.w || '';
+          const reading = ex.reading || ex.r || '';
+          const meaning = ex.meaning || ex.m || '';
+          return `
                 <div class="example-row">
                   <span class="example-word"><ruby>${word}<rt>${reading}</rt></ruby></span>
                   <span class="example-meaning">${meaning}</span>
                 </div>
               `;
-            }).join('')}
+        }).join('')}
           </div>
 
           <div style="display:flex; gap:0.5rem;">
@@ -5621,4 +6120,5 @@
     });
   </script>
 </body>
+
 </html>
