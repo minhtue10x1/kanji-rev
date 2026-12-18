@@ -8392,7 +8392,7 @@
     {
       "id": "bvc3",
       "word": "決算報告",
-      "reading": "",
+      "reading": "けっさんほうこく",
       "vi": "Báo cáo tài chính",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -8404,7 +8404,7 @@
     {
       "id": "bvc4",
       "word": "社長補佐",
-      "reading": "",
+      "reading": "しゃちょうほさ",
       "vi": "Trợ lí giám đốc",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -8416,7 +8416,7 @@
     {
       "id": "bvc5",
       "word": "常に苦情を言う人",
-      "reading": "",
+      "reading": "つねにくじょうをいうひと",
       "vi": "Người hay càu nhàu",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -8428,7 +8428,7 @@
     {
       "id": "bvc6",
       "word": "契約を結ぶ",
-      "reading": "",
+      "reading": "けいやくをむすぶ",
       "vi": "Kí hợp đồng",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -8488,7 +8488,7 @@
     {
       "id": "bvc11",
       "word": "歓談",
-      "reading": "",
+      "reading": "かんだん",
       "vi": "Trò chuyện, tán gẫu",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -8500,7 +8500,7 @@
     {
       "id": "bvc12",
       "word": "ウェブ閲覧",
-      "reading": "",
+      "reading": "ウェブえつらん",
       "vi": "View web",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -8512,7 +8512,7 @@
     {
       "id": "bvc13",
       "word": "精査",
-      "reading": "",
+      "reading": "せいさ",
       "vi": "Sự điều tra cẩn thận, sự xem xét kỹ lưỡng",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -8536,7 +8536,7 @@
     {
       "id": "bvc15",
       "word": "人事考課",
-      "reading": "",
+      "reading": "じんじこうか",
       "vi": "Đánh giá hiệu quả làm việc của nhân viên",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -8560,7 +8560,7 @@
     {
       "id": "bvc17",
       "word": "出迎え",
-      "reading": "",
+      "reading": "でむかえ",
       "vi": "Sự đi đón, việc ra đón",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -8584,7 +8584,7 @@
     {
       "id": "bvc19",
       "word": "便乗",
-      "reading": "",
+      "reading": "びんじょう",
       "vi": "1. quá giang\n2. lợi dụng thời cơ",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -8596,7 +8596,7 @@
     {
       "id": "bvc20",
       "word": "配付",
-      "reading": "",
+      "reading": "はいふ",
       "vi": "Phân phối, phân phát tài liệu",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -8608,7 +8608,7 @@
     {
       "id": "bvc21",
       "word": "解体",
-      "reading": "",
+      "reading": "かいたい",
       "vi": "Sự giải thể, việc tháo rời các bộ phận",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -8644,7 +8644,7 @@
     {
       "id": "bvc24",
       "word": "期日",
-      "reading": "",
+      "reading": "きじつ",
       "vi": "Kì hạn, deadline",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -8680,7 +8680,7 @@
     {
       "id": "bvc27",
       "word": "一両日",
-      "reading": "",
+      "reading": "いちりょうじつ",
       "vi": "Một hoặc hai ngày",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -8716,7 +8716,7 @@
     {
       "id": "bvc30",
       "word": "免税店",
-      "reading": "",
+      "reading": "めんぜいてん",
       "vi": "Cửa hàng miễn thuế",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -8728,7 +8728,7 @@
     {
       "id": "bvc31",
       "word": "折り返し",
-      "reading": "",
+      "reading": "おりかえし",
       "vi": "sự nhắc lại",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -8764,7 +8764,7 @@
     {
       "id": "bvc34",
       "word": "社葬",
-      "reading": "",
+      "reading": "しゃそう",
       "vi": "Tang lễ công ty",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -8800,7 +8800,7 @@
     {
       "id": "bvc37",
       "word": "3対2",
-      "reading": "",
+      "reading": "さんたいに",
       "vi": "(tỉ số 3:2)",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -8812,7 +8812,7 @@
     {
       "id": "bvc38",
       "word": "参列",
-      "reading": "",
+      "reading": "さんれつ",
       "vi": "Sự hiện diện, sự tham dự",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -8848,7 +8848,7 @@
     {
       "id": "bvc41",
       "word": "長引く",
-      "reading": "",
+      "reading": "ながびく",
       "vi": "Kéo dài",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -8860,7 +8860,7 @@
     {
       "id": "bvc42",
       "word": "来期",
-      "reading": "",
+      "reading": "らいき",
       "vi": "Sắp sửa tới đây",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -8872,7 +8872,7 @@
     {
       "id": "bvc43",
       "word": "見込み",
-      "reading": "",
+      "reading": "みこみ",
       "vi": "Triển vọng, tiềm năng",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -8884,7 +8884,7 @@
     {
       "id": "bvc44",
       "word": "手直し",
-      "reading": "",
+      "reading": "てなおし",
       "vi": "Chỉnh sửa",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -8896,7 +8896,7 @@
     {
       "id": "bvc45",
       "word": "隣り合わせ",
-      "reading": "",
+      "reading": "となりあわせ",
       "vi": "Cận kề với gì đó",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -8908,7 +8908,7 @@
     {
       "id": "bvc46",
       "word": "決済",
-      "reading": "",
+      "reading": "けっさい",
       "vi": "Quyết toán, thanh toán",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -8932,7 +8932,7 @@
     {
       "id": "bvc48",
       "word": "一括請求",
-      "reading": "",
+      "reading": "いっかつせいきゅう",
       "vi": "yêu cầu thanh toán 1 lần",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -8968,7 +8968,7 @@
     {
       "id": "bvc51",
       "word": "話が通る",
-      "reading": "",
+      "reading": "はなしがとおる",
       "vi": "Giải thích cho",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -8980,7 +8980,7 @@
     {
       "id": "bvc52",
       "word": "決裁印",
-      "reading": "",
+      "reading": "けっさいいん",
       "vi": "Con dấu phê duyệt",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -8992,7 +8992,7 @@
     {
       "id": "bvc53",
       "word": "仮免許書",
-      "reading": "",
+      "reading": "かりめんきょしょ",
       "vi": "bằng lái xe tạm thời",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -9004,7 +9004,7 @@
     {
       "id": "bvc54",
       "word": "労災保険",
-      "reading": "",
+      "reading": "ろうさいほけん",
       "vi": "bảo hiểm tai nạn lao động",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -9016,7 +9016,7 @@
     {
       "id": "bvc55",
       "word": "目が腫れるほど泣く",
-      "reading": "",
+      "reading": "めがはれるほどなく",
       "vi": "khóc đến sưng mắt",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -9040,7 +9040,7 @@
     {
       "id": "bvc57",
       "word": "構図",
-      "reading": "",
+      "reading": "こうず",
       "vi": "Bố cục tổng thể",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -9052,7 +9052,7 @@
     {
       "id": "bvc58",
       "word": "強度が高い",
-      "reading": "",
+      "reading": "きょうどがたかい",
       "vi": "Cường độ cao",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -9088,7 +9088,7 @@
     {
       "id": "bvc61",
       "word": "フル稼働",
-      "reading": "",
+      "reading": "フルかどう",
       "vi": "Hoạt động hết công suất",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -9100,7 +9100,7 @@
     {
       "id": "bvc62",
       "word": "全力を挙げる",
-      "reading": "",
+      "reading": "ぜんりょくをあげる",
       "vi": "Thể hiện hết sức",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -9112,7 +9112,7 @@
     {
       "id": "bvc63",
       "word": "見通し",
-      "reading": "",
+      "reading": "みとおし",
       "vi": "Sự suy đoán, tầm nhìn, Triển vọng",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -9136,7 +9136,7 @@
     {
       "id": "bvc65",
       "word": "支障をきたす",
-      "reading": "",
+      "reading": "ししょうをきたす",
       "vi": "Gây trở ngại",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -9172,7 +9172,7 @@
     {
       "id": "bvc68",
       "word": "死活問題",
-      "reading": "",
+      "reading": "しかつもんだい",
       "vi": "Vấn đề sống còn",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -9196,7 +9196,7 @@
     {
       "id": "bvc70",
       "word": "減収",
-      "reading": "",
+      "reading": "げんしゅう",
       "vi": "Sự sụt giảm thu nhập",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -9208,7 +9208,7 @@
     {
       "id": "bvc71",
       "word": "節税",
-      "reading": "",
+      "reading": "せつぜい",
       "vi": "Tiết kiệm thuế (cách giảm thuế)",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -9220,7 +9220,7 @@
     {
       "id": "bvc72",
       "word": "満期",
-      "reading": "",
+      "reading": "まんき",
       "vi": "Hết hạn",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -9232,7 +9232,7 @@
     {
       "id": "bvc73",
       "word": "退職金",
-      "reading": "",
+      "reading": "たいしょくきん",
       "vi": "Lương hưu, Tiền hưu trí",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -9244,7 +9244,7 @@
     {
       "id": "bvc74",
       "word": "潤沢な資金",
-      "reading": "",
+      "reading": "じゅんたくなしきん",
       "vi": "Tiền vốn lưu động dồi dào",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -9256,7 +9256,7 @@
     {
       "id": "bvc75",
       "word": "投資ビザ",
-      "reading": "",
+      "reading": "とうしビザ",
       "vi": "visa kinh doanh",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -9268,7 +9268,7 @@
     {
       "id": "bvc76",
       "word": "月一",
-      "reading": "",
+      "reading": "つきいち",
       "vi": "1 tháng 1 lần",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -9304,7 +9304,7 @@
     {
       "id": "bvc79",
       "word": "支出を削る",
-      "reading": "",
+      "reading": "ししゅつをけずる",
       "vi": "cắt giảm ngân sách",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -9328,7 +9328,7 @@
     {
       "id": "bvc81",
       "word": "ルールを破棄する",
-      "reading": "",
+      "reading": "ルールをはきする",
       "vi": "Hủy bỏ luật lệ, quy tắc",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -9364,7 +9364,7 @@
     {
       "id": "bvc84",
       "word": "暫定的",
-      "reading": "",
+      "reading": "ざんていてき",
       "vi": "Tạm thời, lâm thời",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -9376,7 +9376,7 @@
     {
       "id": "bvc85",
       "word": "要請",
-      "reading": "",
+      "reading": "ようせい",
       "vi": "yêu cầu; sự kêu gọi; Kiến nghị",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -9388,7 +9388,7 @@
     {
       "id": "bvc86",
       "word": "収益",
-      "reading": "",
+      "reading": "しゅうえき",
       "vi": "Doanh thu (gồm cả lãi + vốn gốc)",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -9400,7 +9400,7 @@
     {
       "id": "bvc87",
       "word": "出店",
-      "reading": "",
+      "reading": "しゅってん",
       "vi": "Mở chi nhánh kinh doanh",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -9412,7 +9412,7 @@
     {
       "id": "bvc88",
       "word": "役員会",
-      "reading": "",
+      "reading": "やくいんかい",
       "vi": "Họp hội đồng, họp ban giám đốc",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -9424,7 +9424,7 @@
     {
       "id": "bvc89",
       "word": "期末",
-      "reading": "",
+      "reading": "きまつ",
       "vi": "Cuối kỳ, hết thời kỳ",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -9436,7 +9436,7 @@
     {
       "id": "bvc90",
       "word": "しわ寄せ",
-      "reading": "",
+      "reading": "しわよせ",
       "vi": "suy thoái, bế tắc",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -9448,7 +9448,7 @@
     {
       "id": "bvc91",
       "word": "両立",
-      "reading": "",
+      "reading": "りょうりつ",
       "vi": "Tồn tại song song",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -9460,7 +9460,7 @@
     {
       "id": "bvc92",
       "word": "方針=方策=政策",
-      "reading": "",
+      "reading": "ほうしん=ほうさく=せいさく",
       "vi": "phương châm, chính sách",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -9472,7 +9472,7 @@
     {
       "id": "bvc93",
       "word": "染みつく",
-      "reading": "",
+      "reading": "しみつく",
       "vi": "vấy bẩn",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -9484,7 +9484,7 @@
     {
       "id": "bvc94",
       "word": "賞与",
-      "reading": "",
+      "reading": "しょうよ",
       "vi": "Tiền thưởng (bonus)",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -9496,7 +9496,7 @@
     {
       "id": "bvc95",
       "word": "還元",
-      "reading": "",
+      "reading": "かんげん",
       "vi": "Trả lại trạng thái ban đầu",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -9532,7 +9532,7 @@
     {
       "id": "bvc98",
       "word": "入念",
-      "reading": "",
+      "reading": "にゅうねん",
       "vi": "Tỉ mỉ, kỹ càng",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -9544,7 +9544,7 @@
     {
       "id": "bvc99",
       "word": "詰める",
-      "reading": "",
+      "reading": "つめる",
       "vi": "Nhồi nhét, tích lũy",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -9556,7 +9556,7 @@
     {
       "id": "bvc100",
       "word": "意識改革",
-      "reading": "",
+      "reading": "いしきかいかく",
       "vi": "Có ý thức, tư tưởng cải cách",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -9568,7 +9568,7 @@
     {
       "id": "bvc101",
       "word": "立て替え",
-      "reading": "",
+      "reading": "たてかえ",
       "vi": "Ưng trước(tiền), Trả tiền thay cho người khác",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -9580,7 +9580,7 @@
     {
       "id": "bvc102",
       "word": "精算書",
-      "reading": "",
+      "reading": "せいさんしょ",
       "vi": "Hóa đơn chi phí",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -9604,7 +9604,7 @@
     {
       "id": "bvc104",
       "word": "浮かない顔",
-      "reading": "",
+      "reading": "うかないかお",
       "vi": "Khuôn mặt thất vọng",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -9616,7 +9616,7 @@
     {
       "id": "bvc105",
       "word": "掛け合う",
-      "reading": "",
+      "reading": "かけあう",
       "vi": "Đàm phán",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -9628,7 +9628,7 @@
     {
       "id": "bvc106",
       "word": "打開策",
-      "reading": "",
+      "reading": "だかいさく",
       "vi": "Giải pháp đột phá",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -9652,7 +9652,7 @@
     {
       "id": "bvc108",
       "word": "絶好調",
-      "reading": "",
+      "reading": "ぜっこうちょう",
       "vi": "trên cả tuyệt vời",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -9664,7 +9664,7 @@
     {
       "id": "bvc109",
       "word": "相談料",
-      "reading": "",
+      "reading": "そうだんりょう",
       "vi": "Phí tư vấn",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -9688,7 +9688,7 @@
     {
       "id": "bvc111",
       "word": "整理整頓",
-      "reading": "",
+      "reading": "せいりせいとん",
       "vi": "Sự sắp xếp ngăn nắp",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -9712,7 +9712,7 @@
     {
       "id": "bvc113",
       "word": "同業他社",
-      "reading": "",
+      "reading": "どうぎょうたしゃ",
       "vi": "Công ty đối thủ (cty khác nhưng cùng ngành nghề)",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -9724,7 +9724,7 @@
     {
       "id": "bvc114",
       "word": "業績",
-      "reading": "",
+      "reading": "ぎょうせき",
       "vi": "Thành tích kinh doanh",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -9736,7 +9736,7 @@
     {
       "id": "bvc115",
       "word": "委託手数料",
-      "reading": "",
+      "reading": "いたくてすうりょう",
       "vi": "Phí hoa hồng",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -9748,7 +9748,7 @@
     {
       "id": "bvc116",
       "word": "投資信託",
-      "reading": "",
+      "reading": "とうししんたく",
       "vi": "Sự ủy thác đầu tư",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -9760,7 +9760,7 @@
     {
       "id": "bvc117",
       "word": "コア収益",
-      "reading": "",
+      "reading": "コアしゅうえき",
       "vi": "Doanh thu cốt lõi",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -9772,7 +9772,7 @@
     {
       "id": "bvc118",
       "word": "持続的発展",
-      "reading": "",
+      "reading": "じぞくてきはってん",
       "vi": "Phát triển bền vững",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -9784,7 +9784,7 @@
     {
       "id": "bvc119",
       "word": "生き残る",
-      "reading": "",
+      "reading": "いきのこる",
       "vi": "Tồn tại, sống sót",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -9796,7 +9796,7 @@
     {
       "id": "bvc120",
       "word": "株を保有する",
-      "reading": "",
+      "reading": "かぶをほゆうする",
       "vi": "nắm giữ cổ phiếu",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -9808,7 +9808,7 @@
     {
       "id": "bvc121",
       "word": "注意を促す",
-      "reading": "",
+      "reading": "ちゅういをうながす",
       "vi": "lưu ý, nhắc nhở",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -9820,7 +9820,7 @@
     {
       "id": "bvc122",
       "word": "不況になる",
-      "reading": "",
+      "reading": "ふきょうになる",
       "vi": "khủng hoảng kinh tế",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -9832,7 +9832,7 @@
     {
       "id": "bvc123",
       "word": "概況",
-      "reading": "",
+      "reading": "がいきょう",
       "vi": "Cái nhìn bao quát, tình hình chung",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -9844,7 +9844,7 @@
     {
       "id": "bvc124",
       "word": "設備投資",
-      "reading": "",
+      "reading": "せつびとうし",
       "vi": "Đầu tư trang thiết bị",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -9856,7 +9856,7 @@
     {
       "id": "bvc125",
       "word": "基調",
-      "reading": "",
+      "reading": "きちょう",
       "vi": "Chủ yếu, chủ đạo",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -9868,7 +9868,7 @@
     {
       "id": "bvc126",
       "word": "低調",
-      "reading": "",
+      "reading": "ていちょう",
       "vi": "Chậm chạp (tăng trưởng chậm)",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -10012,7 +10012,7 @@
     {
       "id": "bvc138",
       "word": "注意を払う",
-      "reading": "",
+      "reading": "ちゅういをはらう",
       "vi": "Chú ý tới",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -10024,7 +10024,7 @@
     {
       "id": "bvc139",
       "word": "気を遣う",
-      "reading": "",
+      "reading": "きをつかう",
       "vi": "Quan tâm chú ý",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -10036,7 +10036,7 @@
     {
       "id": "bvc140",
       "word": "創業",
-      "reading": "",
+      "reading": "そうぎょう",
       "vi": "Sự thành lập",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -10048,7 +10048,7 @@
     {
       "id": "bvc141",
       "word": "段取り",
-      "reading": "",
+      "reading": "だんどり",
       "vi": "Việc lên kế hoạch theo từng bước",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -10060,7 +10060,7 @@
     {
       "id": "bvc142",
       "word": "販売戦略",
-      "reading": "",
+      "reading": "はんばいせんりゃく",
       "vi": "Chiến lược bán hàng",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -10072,7 +10072,7 @@
     {
       "id": "bvc143",
       "word": "コンピューターを立ち上げる",
-      "reading": "",
+      "reading": "コンピューターをたちあげる",
       "vi": "Khởi động máy tính",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -10108,7 +10108,7 @@
     {
       "id": "bvc146",
       "word": "採算が取れない",
-      "reading": "",
+      "reading": "さいさんがとれない",
       "vi": "Không có lợi nhuận",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -10120,7 +10120,7 @@
     {
       "id": "bvc147",
       "word": "24時間稼働",
-      "reading": "",
+      "reading": "にじゅうよじかんかどう",
       "vi": "hoạt động 24 giờ",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -10132,7 +10132,7 @@
     {
       "id": "bvc148",
       "word": "思いもしなかった",
-      "reading": "",
+      "reading": "おもいもしなかった",
       "vi": "Không bao giờ nghĩ tới",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -10144,7 +10144,7 @@
     {
       "id": "bvc149",
       "word": "投げ出す",
-      "reading": "",
+      "reading": "なげだす",
       "vi": "Từ bỏ",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -10156,7 +10156,7 @@
     {
       "id": "bvc150",
       "word": "辞表",
-      "reading": "",
+      "reading": "じひょう",
       "vi": "Đơn nghỉ việc, từ chức",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -10168,7 +10168,7 @@
     {
       "id": "bvc151",
       "word": "甘い",
-      "reading": "",
+      "reading": "あまい",
       "vi": "Nửa vời, chưa hoàn thành.",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -10204,7 +10204,7 @@
     {
       "id": "bvc154",
       "word": "そこを何とか",
-      "reading": "",
+      "reading": "そこをなんとか",
       "vi": "Có thể làm gì đó?",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -10216,7 +10216,7 @@
     {
       "id": "bvc155",
       "word": "無理は承知の上で",
-      "reading": "",
+      "reading": "むりはしょうちのうえで",
       "vi": "Tôi biết điều này là vô lý nhưng mà....",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -10228,7 +10228,7 @@
     {
       "id": "bvc156",
       "word": "決裂",
-      "reading": "",
+      "reading": "けつれつ",
       "vi": "Sự tan vỡ; sự thất bại; sụp đổ",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -10240,7 +10240,7 @@
     {
       "id": "bvc157",
       "word": "契約が成立しました",
-      "reading": "",
+      "reading": "けいやくがせいりつしました",
       "vi": "bản hợp đồng được thành lập",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -10264,7 +10264,7 @@
     {
       "id": "bvc159",
       "word": "駆け込み購入",
-      "reading": "",
+      "reading": "かけこみこうにゅう",
       "vi": "Mua vào phút cuối",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -10276,7 +10276,7 @@
     {
       "id": "bvc160",
       "word": "肯定的",
-      "reading": "",
+      "reading": "こうていてき",
       "vi": "Tính khẳng định, quả quyết",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -10288,7 +10288,7 @@
     {
       "id": "bvc161",
       "word": "預貯金",
-      "reading": "",
+      "reading": "よちょきん",
       "vi": "Tài khoản ngân hàng",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -10300,7 +10300,7 @@
     {
       "id": "bvc162",
       "word": "カー用品",
-      "reading": "",
+      "reading": "カーようひん",
       "vi": "Dụng cụ xe hơi",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -10312,7 +10312,7 @@
     {
       "id": "bvc163",
       "word": "増減率",
-      "reading": "",
+      "reading": "ぞうげんりつ",
       "vi": "Tỉ lệ thay đổi (tăng giảm)",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -10360,7 +10360,7 @@
     {
       "id": "bvc167",
       "word": "時間帯",
-      "reading": "",
+      "reading": "じかんたい",
       "vi": "Múi giờ (Time zone)",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -10372,7 +10372,7 @@
     {
       "id": "bvc168",
       "word": "すり合わせる",
-      "reading": "",
+      "reading": "すりあわせる",
       "vi": "tham chiếu, đối chiếu",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -10384,7 +10384,7 @@
     {
       "id": "bvc169",
       "word": "会館",
-      "reading": "",
+      "reading": "かいかん",
       "vi": "Hội quán; trung tâm",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -10408,7 +10408,7 @@
     {
       "id": "bvc171",
       "word": "優待",
-      "reading": "",
+      "reading": "ゆうたい",
       "vi": "Ưu đãi",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -10420,7 +10420,7 @@
     {
       "id": "bvc172",
       "word": "技能教習",
-      "reading": "",
+      "reading": "ぎのうきょうしゅう",
       "vi": "Đào tạo kỹ năng",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -10432,7 +10432,7 @@
     {
       "id": "bvc173",
       "word": "控え",
-      "reading": "",
+      "reading": "ひかえ",
       "vi": "Bản sao, bản copy",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -10444,7 +10444,7 @@
     {
       "id": "bvc174",
       "word": "損益計算書",
-      "reading": "",
+      "reading": "そんえきけいさんしょ",
       "vi": "Báo cáo kết quả hoạt động kinh doanh (Profit and Loss Statement - PL)",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -10456,7 +10456,7 @@
     {
       "id": "bvc175",
       "word": "営業利益",
-      "reading": "",
+      "reading": "えいぎょうりえき",
       "vi": "Lợi nhuận thuần",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -10468,7 +10468,7 @@
     {
       "id": "bvc176",
       "word": "営業外損益",
-      "reading": "",
+      "reading": "えいぎょうがいそんえき",
       "vi": "Lợi nhuận từ những hoạt động khác",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -10480,7 +10480,7 @@
     {
       "id": "bvc177",
       "word": "経常利益",
-      "reading": "",
+      "reading": "けいじょうりえき",
       "vi": "Lợi nhuận thường xuyên",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -10504,7 +10504,7 @@
     {
       "id": "bvc179",
       "word": "受講料",
-      "reading": "",
+      "reading": "じゅこうりょう",
       "vi": "Học phí",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -10516,7 +10516,7 @@
     {
       "id": "bvc180",
       "word": "税抜",
-      "reading": "",
+      "reading": "ぜいぬき",
       "vi": "Giá chưa bao gồm thuế",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -10528,7 +10528,7 @@
     {
       "id": "bvc181",
       "word": "税込み",
-      "reading": "",
+      "reading": "ぜいこみ",
       "vi": "Giá đã bao gồm thuế",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -10540,7 +10540,7 @@
     {
       "id": "bvc182",
       "word": "即戦力",
-      "reading": "",
+      "reading": "そくせんりょく",
       "vi": "Khả năng sẵn sàng tác chiến",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -10552,7 +10552,7 @@
     {
       "id": "bvc183",
       "word": "建て売り",
-      "reading": "",
+      "reading": "たてうり",
       "vi": "Nhà xây để bán",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -10564,7 +10564,7 @@
     {
       "id": "bvc184",
       "word": "単身赴任",
-      "reading": "",
+      "reading": "たんしんふにん",
       "vi": "Một mình đi làm xa nhà, tha hương",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -10576,7 +10576,7 @@
     {
       "id": "bvc185",
       "word": "個人事業主",
-      "reading": "",
+      "reading": "こじんじぎょうぬし",
       "vi": "Người kinh doanh tự do",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -10588,7 +10588,7 @@
     {
       "id": "bvc186",
       "word": "官公庁",
-      "reading": "",
+      "reading": "かんこうちょう",
       "vi": "Văn phòng Chính Phủ",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -10600,7 +10600,7 @@
     {
       "id": "bvc187",
       "word": "迅速",
-      "reading": "",
+      "reading": "じんそく",
       "vi": "Mau lẹ; nhanh chóng",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -10612,7 +10612,7 @@
     {
       "id": "bvc188",
       "word": "買取",
-      "reading": "",
+      "reading": "かいとり",
       "vi": "Thu mua, mua lại",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -10636,7 +10636,7 @@
     {
       "id": "bvc190",
       "word": "処分",
-      "reading": "",
+      "reading": "しょぶん",
       "vi": "Sự trừng phạt,thanh lí vứt bỏ (tội phạm,đồ vật..)",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -10648,7 +10648,7 @@
     {
       "id": "bvc191",
       "word": "試乗",
-      "reading": "",
+      "reading": "しじょう",
       "vi": "Ngồi thử, lái thử xe",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -10684,7 +10684,7 @@
     {
       "id": "bvc194",
       "word": "業務拡大",
-      "reading": "",
+      "reading": "ぎょうむかくだい",
       "vi": "Mở rộng kinh doanh",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -10696,7 +10696,7 @@
     {
       "id": "bvc195",
       "word": "完備",
-      "reading": "",
+      "reading": "かんび",
       "vi": "Trang bị đầy đủ",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -10720,7 +10720,7 @@
     {
       "id": "bvc197",
       "word": "参考書",
-      "reading": "",
+      "reading": "さんこうしょ",
       "vi": "Sách tham khảo",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -10744,7 +10744,7 @@
     {
       "id": "bvc199",
       "word": "特記事項",
-      "reading": "",
+      "reading": "とっきじこう",
       "vi": "Các điều khoản đặc biệt",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -10756,7 +10756,7 @@
     {
       "id": "bvc200",
       "word": "返送",
-      "reading": "",
+      "reading": "へんそう",
       "vi": "gửi trả lại, trả về",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -10768,7 +10768,7 @@
     {
       "id": "bvc201",
       "word": "取扱い説明書",
-      "reading": "",
+      "reading": "とりあつかいせつめいしょ",
       "vi": "Sách hướng dẫn sử dụng",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -10780,7 +10780,7 @@
     {
       "id": "bvc202",
       "word": "同封物",
-      "reading": "",
+      "reading": "どうふうぶつ",
       "vi": "Đồ gửi kèm trong phong bì (thư)",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -10792,7 +10792,7 @@
     {
       "id": "bvc203",
       "word": "本音を洩らす",
-      "reading": "",
+      "reading": "ほんねをもらす",
       "vi": "Để lộ ý định, động cơ",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -10804,7 +10804,7 @@
     {
       "id": "bvc204",
       "word": "送料",
-      "reading": "",
+      "reading": "そうりょう",
       "vi": "phí ship",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -10816,7 +10816,7 @@
     {
       "id": "bvc205",
       "word": "代引き",
-      "reading": "",
+      "reading": "だいびき",
       "vi": "COD: Trả tiền khi nhận hàng",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -10828,7 +10828,7 @@
     {
       "id": "bvc206",
       "word": "動向",
-      "reading": "",
+      "reading": "どうこう",
       "vi": "Xu hướng, Trend",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -10840,7 +10840,7 @@
     {
       "id": "bvc207",
       "word": "見定める",
-      "reading": "",
+      "reading": "みさだめる",
       "vi": "Xem xét",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -10852,7 +10852,7 @@
     {
       "id": "bvc208",
       "word": "推移",
-      "reading": "",
+      "reading": "すいい",
       "vi": "chuyển tiếp; thay đổi",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -10876,7 +10876,7 @@
     {
       "id": "bvc210",
       "word": "当面",
-      "reading": "",
+      "reading": "とうめん",
       "vi": "Hiện tại",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -10888,7 +10888,7 @@
     {
       "id": "bvc211",
       "word": "見当たらない",
-      "reading": "",
+      "reading": "みあたらない",
       "vi": "Không nhìn thấy",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -10900,7 +10900,7 @@
     {
       "id": "bvc212",
       "word": "利回り",
-      "reading": "",
+      "reading": "りまわり",
       "vi": "Lãi xuất; lợi tức",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -10912,7 +10912,7 @@
     {
       "id": "bvc213",
       "word": "金利",
-      "reading": "",
+      "reading": "きんり",
       "vi": "Tiền lãi",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -10924,7 +10924,7 @@
     {
       "id": "bvc214",
       "word": "為替相場",
-      "reading": "",
+      "reading": "かわせそうば",
       "vi": "Tỷ giá hối đoái",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -10936,7 +10936,7 @@
     {
       "id": "bvc215",
       "word": "同行",
-      "reading": "",
+      "reading": "どうこう",
       "vi": "Đi cùng nhau",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -10948,7 +10948,7 @@
     {
       "id": "bvc216",
       "word": "日頃",
-      "reading": "",
+      "reading": "ひごろ",
       "vi": "Hàng ngày (thể trang trọng của 毎日 )",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -10960,7 +10960,7 @@
     {
       "id": "bvc217",
       "word": "ご愛顧賜りますよう",
-      "reading": "",
+      "reading": "ごあいこたまわりますよう",
       "vi": "Cảm ơn bạn đã tin dùng, ưu ái chúng tôi",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -10972,7 +10972,7 @@
     {
       "id": "bvc218",
       "word": "車線閉鎖",
-      "reading": "",
+      "reading": "しゃせんへいさ",
       "vi": "Phong tỏa tuyến đường",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -10984,7 +10984,7 @@
     {
       "id": "bvc219",
       "word": "移転",
-      "reading": "",
+      "reading": "いてん",
       "vi": "Sự di dời, Thay đổi địa chỉ",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -10996,7 +10996,7 @@
     {
       "id": "bvc220",
       "word": "避難訓練",
-      "reading": "",
+      "reading": "ひなんくんれん",
       "vi": "Cuộc huấn luyện tránh nạn",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -11008,7 +11008,7 @@
     {
       "id": "bvc221",
       "word": "一斉　＝　~同時に",
-      "reading": "",
+      "reading": "いっせい　＝　~どうじに",
       "vi": "Cùng một lúc; đồng loạt",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -11020,7 +11020,7 @@
     {
       "id": "bvc222",
       "word": "要領",
-      "reading": "",
+      "reading": "ようりょう",
       "vi": "Điểm, ý chính",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -11032,7 +11032,7 @@
     {
       "id": "bvc223",
       "word": "非常階段",
-      "reading": "",
+      "reading": "ひじょうかいだん",
       "vi": "Cầu thang thoát hiểm",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -11044,7 +11044,7 @@
     {
       "id": "bvc224",
       "word": "退避",
-      "reading": "",
+      "reading": "たいひ",
       "vi": "Sự di tản; sự di cư tránh nạn",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -11056,7 +11056,7 @@
     {
       "id": "bvc225",
       "word": "着用",
-      "reading": "",
+      "reading": "ちゃくよう",
       "vi": "Đeo, mặc",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -11068,7 +11068,7 @@
     {
       "id": "bvc226",
       "word": "点呼",
-      "reading": "",
+      "reading": "てんこ",
       "vi": "Sự điểm danh",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -11080,7 +11080,7 @@
     {
       "id": "bvc227",
       "word": "所定",
-      "reading": "",
+      "reading": "しょてい",
       "vi": "Đã được cố định, đã được quy định",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -11092,7 +11092,7 @@
     {
       "id": "bvc228",
       "word": "中途採用",
-      "reading": "",
+      "reading": "ちゅうとさいよう",
       "vi": "Tuyển dụng những người đã có kinh nghiệm",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -11104,7 +11104,7 @@
     {
       "id": "bvc229",
       "word": "....と認識でいいですか？",
-      "reading": "",
+      "reading": "....とにんしきでいいですか？",
       "vi": "Tôi đang hiểu là...đúng ko?",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -11116,7 +11116,7 @@
     {
       "id": "bvc230",
       "word": "第一歩",
-      "reading": "",
+      "reading": "だいいっぽ",
       "vi": "Bước đầu tiên, bước đầu",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -11128,7 +11128,7 @@
     {
       "id": "bvc231",
       "word": "口先よりも実践が大事",
-      "reading": "",
+      "reading": "くちさきよりもじっせんがだいじ",
       "vi": "Hành động quan trọng hơn lời nói.",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -11140,7 +11140,7 @@
     {
       "id": "bvc232",
       "word": "売掛金",
-      "reading": "",
+      "reading": "うりかけきん",
       "vi": "Các khoản phải thu",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -11152,7 +11152,7 @@
     {
       "id": "bvc233",
       "word": "買掛金",
-      "reading": "",
+      "reading": "かいかけきん",
       "vi": "Khoản nợ phải trả",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -11176,7 +11176,7 @@
     {
       "id": "bvc235",
       "word": "仕入れ",
-      "reading": "",
+      "reading": "しいれ",
       "vi": "Mua vào (giá sỉ )",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -11188,7 +11188,7 @@
     {
       "id": "bvc236",
       "word": "軽自動車",
-      "reading": "",
+      "reading": "けいじどうしゃ",
       "vi": "Xe ô tô hạng nhẹ",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -11200,7 +11200,7 @@
     {
       "id": "bvc237",
       "word": "手配",
-      "reading": "",
+      "reading": "てはい",
       "vi": "chuẩn bị; sự sắp xếp",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -11212,7 +11212,7 @@
     {
       "id": "bvc238",
       "word": "代行運転",
-      "reading": "",
+      "reading": "だいこううんてん",
       "vi": "Lái xe bởi tài xế (người khác lái cho)",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -11224,7 +11224,7 @@
     {
       "id": "bvc239",
       "word": "シニア層",
-      "reading": "",
+      "reading": "シニアそう",
       "vi": "Senior class",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -11236,7 +11236,7 @@
     {
       "id": "bvc240",
       "word": "本場",
-      "reading": "",
+      "reading": "ほんば",
       "vi": "Chính hãng, hàng thật, authentic",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -11248,7 +11248,7 @@
     {
       "id": "bvc241",
       "word": "伸び率",
-      "reading": "",
+      "reading": "のびりつ",
       "vi": "Tỉ lệ tăng trưởng",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -11260,7 +11260,7 @@
     {
       "id": "bvc242",
       "word": "中間決算",
-      "reading": "",
+      "reading": "ちゅうかんけっさん",
       "vi": "Kết quả tạm thời",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -11272,7 +11272,7 @@
     {
       "id": "bvc243",
       "word": "購買力",
-      "reading": "",
+      "reading": "こうばいりょく",
       "vi": "Sức mua",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -11284,7 +11284,7 @@
     {
       "id": "bvc244",
       "word": "栄養補助食品",
-      "reading": "",
+      "reading": "えいようほじょしょくひん",
       "vi": "thực phẩm bổ sung dinh dưỡng",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -11296,7 +11296,7 @@
     {
       "id": "bvc245",
       "word": "前向き",
-      "reading": "",
+      "reading": "まえむき",
       "vi": "Cầu tiến, Lạc quan, tích cực",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -11320,7 +11320,7 @@
     {
       "id": "bvc247",
       "word": "仕事のやりがい",
-      "reading": "",
+      "reading": "しごとのやりがい",
       "vi": "Công việc đáng làm",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -11332,7 +11332,7 @@
     {
       "id": "bvc248",
       "word": "社会貢献活動",
-      "reading": "",
+      "reading": "しゃかいこうけんかつどう",
       "vi": "Hoạt động công hiến cho xã hội",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -11344,7 +11344,7 @@
     {
       "id": "bvc249",
       "word": "会社概要",
-      "reading": "",
+      "reading": "かいしゃがいよう",
       "vi": "Tổng quan về công ty",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -11356,7 +11356,7 @@
     {
       "id": "bvc250",
       "word": "社史",
-      "reading": "",
+      "reading": "しゃし",
       "vi": "Lịch sử hình thành và phát triển của công ty",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -11368,7 +11368,7 @@
     {
       "id": "bvc251",
       "word": "社員像",
-      "reading": "",
+      "reading": "しゃいんぞう",
       "vi": "Hình ảnh nhân viên",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -11392,7 +11392,7 @@
     {
       "id": "bvc253",
       "word": "募集要項",
-      "reading": "",
+      "reading": "ぼしゅうようこう",
       "vi": "Yêu cầu tuyển dụng",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -11404,7 +11404,7 @@
     {
       "id": "bvc254",
       "word": "質疑応答",
-      "reading": "",
+      "reading": "しつぎおうとう",
       "vi": "Giải đáp thắc mắc, Q&A",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -11416,7 +11416,7 @@
     {
       "id": "bvc255",
       "word": "直納",
-      "reading": "",
+      "reading": "ちょくのう",
       "vi": "Giao hàng trực tiếp",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -11428,7 +11428,7 @@
     {
       "id": "bvc256",
       "word": "強風を伴った雷雨",
-      "reading": "",
+      "reading": "きょうふうをともなったらいう",
       "vi": "Mưa giông kèo theo gió lớn",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -11440,7 +11440,7 @@
     {
       "id": "bvc257",
       "word": "原価率",
-      "reading": "",
+      "reading": "げんかりつ",
       "vi": "Tỷ lệ chi phí",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -11452,7 +11452,7 @@
     {
       "id": "bvc258",
       "word": "下げ幅",
-      "reading": "",
+      "reading": "さげはば",
       "vi": "Phạm vi giảm, mức độ giảm",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -11464,7 +11464,7 @@
     {
       "id": "bvc259",
       "word": "不備",
-      "reading": "",
+      "reading": "ふび",
       "vi": "Không hoàn chỉnh; không vẹn toàn",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -11476,7 +11476,7 @@
     {
       "id": "bvc260",
       "word": "照合",
-      "reading": "",
+      "reading": "しょうごう",
       "vi": "Đối chiếu",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -11488,7 +11488,7 @@
     {
       "id": "bvc261",
       "word": "受講者",
-      "reading": "",
+      "reading": "じゅこうしゃ",
       "vi": "Học sinh (người tham gia khóa học)",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -11512,7 +11512,7 @@
     {
       "id": "bvc263",
       "word": "開拓",
-      "reading": "",
+      "reading": "かいたく",
       "vi": "Khai thác, khai phá",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -11524,7 +11524,7 @@
     {
       "id": "bvc264",
       "word": "検索範囲を絞る",
-      "reading": "",
+      "reading": "けんさくはんいをしぼる",
       "vi": "Thu hẹp phạm vi tìm kiếm",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -11548,7 +11548,7 @@
     {
       "id": "bvc266",
       "word": "初校",
-      "reading": "",
+      "reading": "しょこう",
       "vi": "Trước hết",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -11572,7 +11572,7 @@
     {
       "id": "bvc268",
       "word": "切り上げる",
-      "reading": "",
+      "reading": "きりあげる",
       "vi": "Kết thúc, đưa ra kết luận",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -11584,7 +11584,7 @@
     {
       "id": "bvc269",
       "word": "休診",
-      "reading": "",
+      "reading": "きゅうしん",
       "vi": "Ngày không khám bệnh",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -11596,7 +11596,7 @@
     {
       "id": "bvc270",
       "word": "右端",
-      "reading": "",
+      "reading": "みぎはし",
       "vi": "Ngoài cùng bên phải",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -11608,7 +11608,7 @@
     {
       "id": "bvc271",
       "word": "浸透",
-      "reading": "",
+      "reading": "しんとう",
       "vi": "Thẩm thấu",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -11620,7 +11620,7 @@
     {
       "id": "bvc272",
       "word": "踏まえる",
-      "reading": "",
+      "reading": "ふまえる",
       "vi": "Dựa trên",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -11632,7 +11632,7 @@
     {
       "id": "bvc273",
       "word": "常務",
-      "reading": "",
+      "reading": "じょうむ",
       "vi": "Giám đốc điều hành",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -11644,7 +11644,7 @@
     {
       "id": "bvc274",
       "word": "大盛況",
-      "reading": "",
+      "reading": "だいせいきょう",
       "vi": "Thành công tốt đẹp (event, concept, party...)",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -11656,7 +11656,7 @@
     {
       "id": "bvc275",
       "word": "取材",
-      "reading": "",
+      "reading": "しゅざい",
       "vi": "Thu thập tài liệu, thông tin, phỏng vấn",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -11668,7 +11668,7 @@
     {
       "id": "bvc276",
       "word": "外せない",
-      "reading": "",
+      "reading": "はずせない",
       "vi": "Không thể xóa",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -11692,7 +11692,7 @@
     {
       "id": "bvc278",
       "word": "共同開発",
-      "reading": "",
+      "reading": "きょうどうかいはつ",
       "vi": "Phát triển chung",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -11704,7 +11704,7 @@
     {
       "id": "bvc279",
       "word": "結論に達する",
-      "reading": "",
+      "reading": "けつろんにたっする",
       "vi": "Đưa ra kết luận",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -11716,7 +11716,7 @@
     {
       "id": "bvc280",
       "word": "位置付け",
-      "reading": "",
+      "reading": "いちづけ",
       "vi": "Định vị, xác định vị trí (sản phẩm trên thị trường)",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -11728,7 +11728,7 @@
     {
       "id": "bvc281",
       "word": "持ち越す",
-      "reading": "",
+      "reading": "もちこす",
       "vi": "Trì hoãn, còn dang dở",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -11740,7 +11740,7 @@
     {
       "id": "bvc282",
       "word": "上から待ったがかかる",
-      "reading": "",
+      "reading": "うえからまったがかかる",
       "vi": "Có lệnh tạm dừng từ cấp trên",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -11752,7 +11752,7 @@
     {
       "id": "bvc283",
       "word": "突出",
-      "reading": "",
+      "reading": "とっしゅつ",
       "vi": "Nhô ra, trồi ra",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -11764,7 +11764,7 @@
     {
       "id": "bvc284",
       "word": "立て続け",
-      "reading": "",
+      "reading": "たてつづけ",
       "vi": "Sự liên tục không ngừng",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -11776,7 +11776,7 @@
     {
       "id": "bvc285",
       "word": "招集",
-      "reading": "",
+      "reading": "しょうしゅう",
       "vi": "Triệu tập, gọi lên họp",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -11788,7 +11788,7 @@
     {
       "id": "bvc286",
       "word": "業務用",
-      "reading": "",
+      "reading": "ぎょうむよう",
       "vi": "Dùng cho kinh doanh",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -11800,7 +11800,7 @@
     {
       "id": "bvc287",
       "word": "現段階",
-      "reading": "",
+      "reading": "げんだんかい",
       "vi": "giai đoạn hiện tại",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -11812,7 +11812,7 @@
     {
       "id": "bvc288",
       "word": "経緯報告書",
-      "reading": "",
+      "reading": "けいいほうこくしょ",
       "vi": "Bản tường trình",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -11824,7 +11824,7 @@
     {
       "id": "bvc289",
       "word": "納品書",
-      "reading": "",
+      "reading": "のうひんしょ",
       "vi": "Hoá đơn giao hàng (invoice)",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -11836,7 +11836,7 @@
     {
       "id": "bvc290",
       "word": "手違い",
-      "reading": "",
+      "reading": "てちがい",
       "vi": "Sai lầm; lỗi lầm",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -11848,7 +11848,7 @@
     {
       "id": "bvc291",
       "word": "お中元",
-      "reading": "",
+      "reading": "おちゅうげん",
       "vi": "Quà hay vật phẩm trong lễ obon (Trung Thu)",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -11860,7 +11860,7 @@
     {
       "id": "bvc292",
       "word": "二重線",
-      "reading": "",
+      "reading": "にじゅうせん",
       "vi": "Đường đôi",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -11872,7 +11872,7 @@
     {
       "id": "bvc293",
       "word": "備考欄",
-      "reading": "",
+      "reading": "びこうらん",
       "vi": "Côt ghi chú",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -11884,7 +11884,7 @@
     {
       "id": "bvc294",
       "word": "保存年限",
-      "reading": "",
+      "reading": "ほぞんねんげん",
       "vi": "Thời hạn lưu trữ",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -11896,7 +11896,7 @@
     {
       "id": "bvc295",
       "word": "法務部",
-      "reading": "",
+      "reading": "ほうむぶ",
       "vi": "Văn Phòng Luật, Bộ Tư pháp",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -11908,7 +11908,7 @@
     {
       "id": "bvc296",
       "word": "差し替える",
-      "reading": "",
+      "reading": "さしかえる",
       "vi": "thay thế",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -11920,7 +11920,7 @@
     {
       "id": "bvc297",
       "word": "打ち間違える",
-      "reading": "",
+      "reading": "うちまちがえる",
       "vi": "Gõ sai (lỗi đánh máy)",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -11932,7 +11932,7 @@
     {
       "id": "bvc298",
       "word": "セキュリティー監査",
-      "reading": "",
+      "reading": "セキュリティーかんさ",
       "vi": "kiểm tra an ninh",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -11956,7 +11956,7 @@
     {
       "id": "bvc300",
       "word": "念書",
-      "reading": "",
+      "reading": "ねんしょ",
       "vi": "Bản cam kết (từ 1 phía)",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -11968,7 +11968,7 @@
     {
       "id": "bvc301",
       "word": "協定書",
-      "reading": "",
+      "reading": "きょうていしょ",
       "vi": "Bản thỏa thuận, hiệp định",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -11980,7 +11980,7 @@
     {
       "id": "bvc302",
       "word": "区間",
-      "reading": "",
+      "reading": "くかん",
       "vi": "Phân đoạn; khoảng cách",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -11992,7 +11992,7 @@
     {
       "id": "bvc303",
       "word": "朝刊新聞",
-      "reading": "",
+      "reading": "ちょうかんしんぶん",
       "vi": "Báo buổi sáng",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -12004,7 +12004,7 @@
     {
       "id": "bvc304",
       "word": "原油",
-      "reading": "",
+      "reading": "げんゆ",
       "vi": "Dầu thô",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -12016,7 +12016,7 @@
     {
       "id": "bvc305",
       "word": "運賃",
-      "reading": "",
+      "reading": "うんちん",
       "vi": "Cước phí vận chuyển(taxi, xe ôm)",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -12028,7 +12028,7 @@
     {
       "id": "bvc306",
       "word": "料金を改定する",
-      "reading": "",
+      "reading": "りょうきんをかいていする",
       "vi": "sửa đổi mức phí",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -12040,7 +12040,7 @@
     {
       "id": "bvc307",
       "word": "終身雇用",
-      "reading": "",
+      "reading": "しゅうしんこよう",
       "vi": "cơ chế tuyển dụng trọn đời",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -12052,7 +12052,7 @@
     {
       "id": "bvc308",
       "word": "魅力のある人",
-      "reading": "",
+      "reading": "みりょくのあるひと",
       "vi": "người có sức hút",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -12064,7 +12064,7 @@
     {
       "id": "bvc309",
       "word": "従来",
-      "reading": "",
+      "reading": "じゅうらい",
       "vi": "Từ trước đến giờ",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -12076,7 +12076,7 @@
     {
       "id": "bvc310",
       "word": "商工会議所",
-      "reading": "",
+      "reading": "しょうこうかいぎしょ",
       "vi": "Phòng thương mại và công nghiệp",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -12088,7 +12088,7 @@
     {
       "id": "bvc311",
       "word": "主催",
-      "reading": "",
+      "reading": "しゅさい",
       "vi": "Đăng cai, tổ chức",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -12100,7 +12100,7 @@
     {
       "id": "bvc312",
       "word": "クビが飛ぶ",
-      "reading": "",
+      "reading": "クビがとぶ",
       "vi": "Bị sa thải",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -12232,7 +12232,7 @@
     {
       "id": "bvc323",
       "word": "事業",
-      "reading": "",
+      "reading": "じぎょう",
       "vi": "Công tác, hoạt động kinh doanh",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -12244,7 +12244,7 @@
     {
       "id": "bvc324",
       "word": "活躍する",
-      "reading": "",
+      "reading": "かつやくする",
       "vi": "Cố gắng, nỗ lực một cách đáng nể",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -12256,7 +12256,7 @@
     {
       "id": "bvc325",
       "word": "勤続年数",
-      "reading": "",
+      "reading": "きんぞくねんすう",
       "vi": "số năm làm việc",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -12268,7 +12268,7 @@
     {
       "id": "bvc326",
       "word": "圧倒的",
-      "reading": "",
+      "reading": "あっとうてき",
       "vi": "một cách áp đảo; vượt trội; trầm trọng",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -12280,7 +12280,7 @@
     {
       "id": "bvc327",
       "word": "飛躍的",
-      "reading": "",
+      "reading": "ひやくてき",
       "vi": "Tính nhảy vọt, tính đột phá",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -12304,7 +12304,7 @@
     {
       "id": "bvc329",
       "word": "撤退",
-      "reading": "",
+      "reading": "てったい",
       "vi": "Sự rút lui; sự rút khỏi",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -12316,7 +12316,7 @@
     {
       "id": "bvc330",
       "word": "不可避",
-      "reading": "",
+      "reading": "ふかひ",
       "vi": "Việc không tránh khỏi",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -12328,7 +12328,7 @@
     {
       "id": "bvc331",
       "word": "不可逆",
-      "reading": "",
+      "reading": "ふかぎゃく",
       "vi": "Không thể đảo ngược tình thế",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -12340,7 +12340,7 @@
     {
       "id": "bvc332",
       "word": "話の持っていき方",
-      "reading": "",
+      "reading": "はなしのもっていきかた",
       "vi": "Cách mang đến bằng một câu chuyện",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -12352,7 +12352,7 @@
     {
       "id": "bvc333",
       "word": "失礼極まりない",
-      "reading": "",
+      "reading": "しつれいきわまりない",
       "vi": "Rất là thất lễ",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -12364,7 +12364,7 @@
     {
       "id": "bvc334",
       "word": "情勢",
-      "reading": "",
+      "reading": "じょうせい",
       "vi": "Tình thế, tình hình (quốc gia, khu vực)",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -12376,7 +12376,7 @@
     {
       "id": "bvc335",
       "word": "懸案",
-      "reading": "",
+      "reading": "けんあん",
       "vi": "Vấn đề chưa giải quyết được",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -12388,7 +12388,7 @@
     {
       "id": "bvc336",
       "word": "懸念",
-      "reading": "",
+      "reading": "けねん",
       "vi": "Lo ngại, lo lắng, quan ngại",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -12400,7 +12400,7 @@
     {
       "id": "bvc337",
       "word": "難色",
-      "reading": "",
+      "reading": "なんしょく",
       "vi": "Sự không tán thành, sự phản đối",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -12412,7 +12412,7 @@
     {
       "id": "bvc338",
       "word": "あおりを受ける",
-      "reading": "",
+      "reading": "あおりをうける",
       "vi": "Bị ảnh hưởng, thiệt hại (từ ngoại cảnh)",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -12424,7 +12424,7 @@
     {
       "id": "bvc339",
       "word": "先祖代々",
-      "reading": "",
+      "reading": "せんぞだいだい",
       "vi": "Thời tổ tiên",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -12436,7 +12436,7 @@
     {
       "id": "bvc340",
       "word": "余儀なくされる",
-      "reading": "",
+      "reading": "よぎなくされる",
       "vi": "Bị ép buộc phải làm, ko có lựa chọn khác",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -12448,7 +12448,7 @@
     {
       "id": "bvc341",
       "word": "間に入る",
-      "reading": "",
+      "reading": "あいだにはいる",
       "vi": "Môi giới, trung gian giới thiệu",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -12460,7 +12460,7 @@
     {
       "id": "bvc342",
       "word": "原案",
-      "reading": "",
+      "reading": "げんあん",
       "vi": "Bản nháp, bản thảo",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -12484,7 +12484,7 @@
     {
       "id": "bvc344",
       "word": "風当たり",
-      "reading": "",
+      "reading": "かざあたり",
       "vi": "Chịu áp lực, chỉ trích (trong công việc, từ những người khác...)",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -12496,7 +12496,7 @@
     {
       "id": "bvc345",
       "word": "風通し",
-      "reading": "",
+      "reading": "かぜとおし",
       "vi": "Giao tiếp hòa đồng, cởi mở",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -12508,7 +12508,7 @@
     {
       "id": "bvc346",
       "word": "風向き",
-      "reading": "",
+      "reading": "かざむき",
       "vi": "Tâm trạng, tình thần (công ty, cá nhân)",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -12532,7 +12532,7 @@
     {
       "id": "bvc348",
       "word": "たたき台",
-      "reading": "",
+      "reading": "たたきだい",
       "vi": "Kế hoạch ban đầu, bản nháp",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -12592,7 +12592,7 @@
     {
       "id": "bvc353",
       "word": "信念を曲げない",
-      "reading": "",
+      "reading": "しんねんをまげない",
       "vi": "Lòng tin không bị lung lay",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -12628,7 +12628,7 @@
     {
       "id": "bvc356",
       "word": "思索",
-      "reading": "",
+      "reading": "しさく",
       "vi": "Sự suy nghĩ, nghiền ngẫm",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -12640,7 +12640,7 @@
     {
       "id": "bvc357",
       "word": "絞り込む",
-      "reading": "",
+      "reading": "しぼりこむ",
       "vi": "Filter, chắc lọc lại",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -12652,7 +12652,7 @@
     {
       "id": "bvc358",
       "word": "落とし込む",
-      "reading": "",
+      "reading": "おとしこむ",
       "vi": "Hiện thực hóa, cụ thể hóa",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -12664,7 +12664,7 @@
     {
       "id": "bvc359",
       "word": "見過ごす",
-      "reading": "",
+      "reading": "みすごす",
       "vi": "Bỏ sót; xem còn sót; bỏ qua",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -12676,7 +12676,7 @@
     {
       "id": "bvc360",
       "word": "追及する",
-      "reading": "",
+      "reading": "ついきゅうする",
       "vi": "Truy cứu",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -12688,7 +12688,7 @@
     {
       "id": "bvc361",
       "word": "結論に至る",
-      "reading": "",
+      "reading": "けつろんにいたる",
       "vi": "Đi đến kết luận",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -12700,7 +12700,7 @@
     {
       "id": "bvc362",
       "word": "わざと負ける",
-      "reading": "",
+      "reading": "わざとまける",
       "vi": "Cố tình thua",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -12724,7 +12724,7 @@
     {
       "id": "bvc364",
       "word": "朝型",
-      "reading": "",
+      "reading": "あさがた",
       "vi": "Người dậy sớm làm việc",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -12736,7 +12736,7 @@
     {
       "id": "bvc365",
       "word": "特化した",
-      "reading": "",
+      "reading": "とっかした",
       "vi": "Chuyên môn hóa, chuyên dụng dành cho",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -12748,7 +12748,7 @@
     {
       "id": "bvc366",
       "word": "目を付ける",
-      "reading": "",
+      "reading": "めをつける",
       "vi": "Chú ý, cẩn thận",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -12760,7 +12760,7 @@
     {
       "id": "bvc367",
       "word": "目を配る",
-      "reading": "",
+      "reading": "めをくばる",
       "vi": "Nhìn xung quanh, để mắt tới",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -12772,7 +12772,7 @@
     {
       "id": "bvc368",
       "word": "引き上げる",
-      "reading": "",
+      "reading": "ひきあげる",
       "vi": "Nâng giá; đề bạt, tăng, nâng tỉ lệ",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -12784,7 +12784,7 @@
     {
       "id": "bvc369",
       "word": "合意に至る",
-      "reading": "",
+      "reading": "ごういにいたる",
       "vi": "Đạt được thỏa thuận",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -12796,7 +12796,7 @@
     {
       "id": "bvc370",
       "word": "話を通す",
-      "reading": "",
+      "reading": "はなしをとおす",
       "vi": "Xin phép, xác nhận",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -12808,7 +12808,7 @@
     {
       "id": "bvc371",
       "word": "話をつめる",
-      "reading": "",
+      "reading": "はなしをつめる",
       "vi": "Bàn luận, trao đổi kỹ trước khi quyết định",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -12832,7 +12832,7 @@
     {
       "id": "bvc373",
       "word": "不手際",
-      "reading": "",
+      "reading": "ふてぎわ",
       "vi": "Lỗi, sơ xuất",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -12844,7 +12844,7 @@
     {
       "id": "bvc374",
       "word": "不祥事",
-      "reading": "",
+      "reading": "ふしょうじ",
       "vi": "Scandal, bê bối",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -12856,7 +12856,7 @@
     {
       "id": "bvc375",
       "word": "非常識",
-      "reading": "",
+      "reading": "ひじょうしき",
       "vi": "Thiếu suy nghĩ, thiếu kiến thức cơ bản",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -12904,7 +12904,7 @@
     {
       "id": "bvc379",
       "word": "色を付ける",
-      "reading": "",
+      "reading": "いろをつける",
       "vi": "Giảm giá, đàm phán",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -12928,7 +12928,7 @@
     {
       "id": "bvc381",
       "word": "暇つぶし",
-      "reading": "",
+      "reading": "ひまつぶし",
       "vi": "Giết thời gian (làm việc gì đó vào time rảnh)",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -12952,7 +12952,7 @@
     {
       "id": "bvc383",
       "word": "お手隙",
-      "reading": "",
+      "reading": "おてすき",
       "vi": "Thời gian rảnh",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -12964,7 +12964,7 @@
     {
       "id": "bvc384",
       "word": "余暇活動",
-      "reading": "",
+      "reading": "よかかつどう",
       "vi": "hoạt động giải trí",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -12976,7 +12976,7 @@
     {
       "id": "bvc385",
       "word": "その折",
-      "reading": "",
+      "reading": "そのおり",
       "vi": "Tại thời điểm đó",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -12988,7 +12988,7 @@
     {
       "id": "bvc386",
       "word": "その際",
-      "reading": "",
+      "reading": "そのさい",
       "vi": "Tại thời điểm đó",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -13012,7 +13012,7 @@
     {
       "id": "bvc388",
       "word": "引取り",
-      "reading": "",
+      "reading": "ひきとり",
       "vi": "Tiếp quản",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -13024,7 +13024,7 @@
     {
       "id": "bvc389",
       "word": "乗り切る",
-      "reading": "",
+      "reading": "のりきる",
       "vi": "Vượt qua (trở ngại, khó khăn)",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -13060,7 +13060,7 @@
     {
       "id": "bvc392",
       "word": "努力を重ねて",
-      "reading": "",
+      "reading": "どりょくをかさねて",
       "vi": "nỗ lực không ngừng",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -13072,7 +13072,7 @@
     {
       "id": "bvc393",
       "word": "お控えください",
-      "reading": "",
+      "reading": "おひかえください",
       "vi": "Xin hãy kiềm chế (= đừng làm gì đó: しないでください。）",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -13084,7 +13084,7 @@
     {
       "id": "bvc394",
       "word": "抑制",
-      "reading": "",
+      "reading": "よくせい",
       "vi": "Sự kiềm chế; sự kìm nén; hạn chế",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -13096,7 +13096,7 @@
     {
       "id": "bvc395",
       "word": "一直線",
-      "reading": "",
+      "reading": "いっちょくせん",
       "vi": "Đường thẳng, thẳng hàng",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -13108,7 +13108,7 @@
     {
       "id": "bvc396",
       "word": "平行線",
-      "reading": "",
+      "reading": "へいこうせん",
       "vi": "Đường song song, không thể đạt thỏa thuận",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -13132,7 +13132,7 @@
     {
       "id": "bvc398",
       "word": "復唱",
-      "reading": "",
+      "reading": "ふくしょう",
       "vi": "sự lặp lại (xác nhận điều gì đó)",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -13156,7 +13156,7 @@
     {
       "id": "bvc400",
       "word": "ご勘弁ください",
-      "reading": "",
+      "reading": "ごかんべんください",
       "vi": "Hãy thứ lỗi cho tôi",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -13168,7 +13168,7 @@
     {
       "id": "bvc401",
       "word": "ご容赦ください",
-      "reading": "",
+      "reading": "ごようしゃください",
       "vi": "Hãy thứ lỗi cho tôi",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -13204,7 +13204,7 @@
     {
       "id": "bvc404",
       "word": "口を挟む",
-      "reading": "",
+      "reading": "くちをはさむ",
       "vi": "Nói chen ngang, nói chặn người khác",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -13216,7 +13216,7 @@
     {
       "id": "bvc405",
       "word": "手を借りる",
-      "reading": "",
+      "reading": "てをかりる",
       "vi": "Giúp 1 tay, giúp ai đó việc gì",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -13228,7 +13228,7 @@
     {
       "id": "bvc406",
       "word": "口を利く",
-      "reading": "",
+      "reading": "くちをきく",
       "vi": "Nói chuyện, hoà giải (nhờ có sự ảnh hưởng of ai đó)",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -13240,7 +13240,7 @@
     {
       "id": "bvc407",
       "word": "手を結ぶ",
-      "reading": "",
+      "reading": "てをむすぶ",
       "vi": "Hợp tác, ký kết hợp đồng...",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -13276,7 +13276,7 @@
     {
       "id": "bvc410",
       "word": "泣かされる",
-      "reading": "",
+      "reading": "なかされる",
       "vi": "Chịu đựng nhiều, bị làm cho phát khóc",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -13300,7 +13300,7 @@
     {
       "id": "bvc412",
       "word": "立地",
-      "reading": "",
+      "reading": "りっち",
       "vi": "Vị trí, chọn địa điểm",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -13312,7 +13312,7 @@
     {
       "id": "bvc413",
       "word": "確信",
-      "reading": "",
+      "reading": "かくしん",
       "vi": "Sự tin tưởng, tin rằng",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -13324,7 +13324,7 @@
     {
       "id": "bvc414",
       "word": "賜る",
-      "reading": "",
+      "reading": "たまわる",
       "vi": "Nhận (trang trọng của もらう、\nいただく）",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -13360,7 +13360,7 @@
     {
       "id": "bvc417",
       "word": "別紙",
-      "reading": "",
+      "reading": "べっし",
       "vi": "Phụ lục, ở trang khác",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -13384,7 +13384,7 @@
     {
       "id": "bvc419",
       "word": "前略",
-      "reading": "",
+      "reading": "ぜんりゃく",
       "vi": "kính gửi, dear sir\n(Đầu thư viết 前略 thì cuối thư kết thúc bằng 草々)",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -13396,7 +13396,7 @@
     {
       "id": "bvc420",
       "word": "草々",
-      "reading": "",
+      "reading": "そうそう",
       "vi": "trân trọng, best regards",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -13408,7 +13408,7 @@
     {
       "id": "bvc421",
       "word": "お尋ね",
-      "reading": "",
+      "reading": "おたずね",
       "vi": "Hỏi (kính ngữ của 聞く）",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -13420,7 +13420,7 @@
     {
       "id": "bvc422",
       "word": "特許権",
-      "reading": "",
+      "reading": "とっきょけん",
       "vi": "Quyền sáng chế, bản quyền",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -13432,7 +13432,7 @@
     {
       "id": "bvc423",
       "word": "実用新案権",
-      "reading": "",
+      "reading": "じつようしんあんけん",
       "vi": "Phát minh nhỏ nhưng có tính thực tiễn (ちょっとした発明）",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -13444,7 +13444,7 @@
     {
       "id": "bvc424",
       "word": "類似",
-      "reading": "",
+      "reading": "るいじ",
       "vi": "Sự tương tự; sự giống nhau",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -13456,7 +13456,7 @@
     {
       "id": "bvc425",
       "word": "製法",
-      "reading": "",
+      "reading": "せいほう",
       "vi": "Phương pháp sản xuất, công thức ( để tạo ra cái gì đó)",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -13468,7 +13468,7 @@
     {
       "id": "bvc426",
       "word": "侵害",
-      "reading": "",
+      "reading": "しんがい",
       "vi": "Sự xâm phạm, xâm hại lợi ích của 1 thứ gì đó",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -13480,7 +13480,7 @@
     {
       "id": "bvc427",
       "word": "卒業判断対象",
-      "reading": "",
+      "reading": "そつぎょうはんだんたいしょう",
       "vi": "diện xét tốt nghiệp",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -13504,7 +13504,7 @@
     {
       "id": "bvc429",
       "word": "措置",
-      "reading": "",
+      "reading": "そち",
       "vi": "Biện pháp",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -13516,7 +13516,7 @@
     {
       "id": "bvc430",
       "word": "回避策",
-      "reading": "",
+      "reading": "かいひさく",
       "vi": "Phương án phòng tránh",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -13528,7 +13528,7 @@
     {
       "id": "bvc431",
       "word": "明らかになる",
-      "reading": "",
+      "reading": "あきらかになる",
       "vi": "Trở nên rõ ràng, sáng tỏ",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -13540,7 +13540,7 @@
     {
       "id": "bvc432",
       "word": "万全状態",
-      "reading": "",
+      "reading": "ばんぜんじょうたい",
       "vi": "trạng thái tốt nhất, phong độ tốt nhất",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -13564,7 +13564,7 @@
     {
       "id": "bvc434",
       "word": "お申し越し",
-      "reading": "",
+      "reading": "おもうしこし",
       "vi": "Yêu cầu, request",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -13576,7 +13576,7 @@
     {
       "id": "bvc435",
       "word": "流通システム",
-      "reading": "",
+      "reading": "りゅうつうシステム",
       "vi": "hệ thống phân phối",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -13588,7 +13588,7 @@
     {
       "id": "bvc436",
       "word": "簡素化",
-      "reading": "",
+      "reading": "かんそか",
       "vi": "Sự đơn giản hoá, sự làm dễ hiểu",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -13624,7 +13624,7 @@
     {
       "id": "bvc439",
       "word": "専念する",
-      "reading": "",
+      "reading": "せんねんする",
       "vi": "say mê; miệt mài",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -13648,7 +13648,7 @@
     {
       "id": "bvc441",
       "word": "力が及ばない",
-      "reading": "",
+      "reading": "ちからがおよばない",
       "vi": "Thiếu năng lực, khả năng",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -13660,7 +13660,7 @@
     {
       "id": "bvc442",
       "word": "ご賢察",
-      "reading": "",
+      "reading": "ごけんさつ",
       "vi": "Xem xét, suy xét (kính ngữ)",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -13672,7 +13672,7 @@
     {
       "id": "bvc443",
       "word": "平素",
-      "reading": "",
+      "reading": "へいそ",
       "vi": "Từ trước đến nay (kính ngữ)",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -13684,7 +13684,7 @@
     {
       "id": "bvc444",
       "word": "貴信",
-      "reading": "",
+      "reading": "きしん",
       "vi": "Thư từ người khác gửi cho mình (kính ngữ)",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -13708,7 +13708,7 @@
     {
       "id": "bvc446",
       "word": "売れ行きがいい",
-      "reading": "",
+      "reading": "うれゆきがいい",
       "vi": "Bán đắt",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -13719,8 +13719,8 @@
     },
     {
       "id": "bvc447",
-      "word": "在後切れ",
-      "reading": "",
+      "word": "在庫切れ",
+      "reading": "ざいこぎれ",
       "vi": "Hết hàng (trong kho)",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -13732,7 +13732,7 @@
     {
       "id": "bvc448",
       "word": "割安",
-      "reading": "",
+      "reading": "わりやす",
       "vi": "Tiết kiệm",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -13744,7 +13744,7 @@
     {
       "id": "bvc449",
       "word": "丁重",
-      "reading": "",
+      "reading": "ていちょう",
       "vi": "Lịch sự",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -13756,7 +13756,7 @@
     {
       "id": "bvc450",
       "word": "お見舞状",
-      "reading": "",
+      "reading": "おみまいじょう",
       "vi": "Thiệp chúc mừng sức khỏe",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -13768,7 +13768,7 @@
     {
       "id": "bvc451",
       "word": "言葉に尽くせない",
-      "reading": "",
+      "reading": "ことばにつくせない",
       "vi": "Không thể mô trả bằng lời",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -13792,7 +13792,7 @@
     {
       "id": "bvc453",
       "word": "報道",
-      "reading": "",
+      "reading": "ほうどう",
       "vi": "Đưa tin, phát tin",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -13804,7 +13804,7 @@
     {
       "id": "bvc454",
       "word": "氾濫",
-      "reading": "",
+      "reading": "はんらん",
       "vi": "Tràn ngập, nước tràn bờ",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -13828,7 +13828,7 @@
     {
       "id": "bvc456",
       "word": "床下浸水",
-      "reading": "",
+      "reading": "ゆかしたしんすい",
       "vi": "Nhà bị ngập",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -13852,7 +13852,7 @@
     {
       "id": "bvc458",
       "word": "皆無",
-      "reading": "",
+      "reading": "かいむ",
       "vi": "Không có gì; vô nghĩa",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -13864,7 +13864,7 @@
     {
       "id": "bvc459",
       "word": "参上する",
-      "reading": "",
+      "reading": "さんじょうする",
       "vi": "Đến thăm, viếng thăm",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -13876,7 +13876,7 @@
     {
       "id": "bvc460",
       "word": "書面",
-      "reading": "",
+      "reading": "しょめん",
       "vi": "Tài liệu; giấy tờ; văn bản (=資料)",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -13888,7 +13888,7 @@
     {
       "id": "bvc461",
       "word": "計り知れない",
-      "reading": "",
+      "reading": "はかりしれない",
       "vi": "Khôn lường, ko thể đo lường, ko thể tưởng tượng đc",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -13924,7 +13924,7 @@
     {
       "id": "bvc464",
       "word": "分割払い",
-      "reading": "",
+      "reading": "ぶんかつばらい",
       "vi": "Trả góp",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -13936,7 +13936,7 @@
     {
       "id": "bvc465",
       "word": "去る",
-      "reading": "",
+      "reading": "さる",
       "vi": "Đi xa; rời xa",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -13960,7 +13960,7 @@
     {
       "id": "bvc467",
       "word": "並びに",
-      "reading": "",
+      "reading": "ならびに",
       "vi": "Và; đồng thời (both...and...)",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -13984,7 +13984,7 @@
     {
       "id": "bvc469",
       "word": "選任",
-      "reading": "",
+      "reading": "せんにん",
       "vi": "Sự bổ nhiệm",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -13996,7 +13996,7 @@
     {
       "id": "bvc470",
       "word": "就任",
-      "reading": "",
+      "reading": "しゅうにん",
       "vi": "sự nhậm chức",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -14008,7 +14008,7 @@
     {
       "id": "bvc471",
       "word": "微力",
-      "reading": "",
+      "reading": "びりょく",
       "vi": "Năng lực yếu kém",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -14020,7 +14020,7 @@
     {
       "id": "bvc472",
       "word": "最善を尽くす",
-      "reading": "",
+      "reading": "さいぜんをつくす",
       "vi": "Cố gắng hết mình (できるだけのことをする)",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -14032,7 +14032,7 @@
     {
       "id": "bvc473",
       "word": "専心",
-      "reading": "",
+      "reading": "せんしん",
       "vi": "Sự tập trung (=集中)",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -14068,7 +14068,7 @@
     {
       "id": "bvc476",
       "word": "略儀",
-      "reading": "",
+      "reading": "りゃくぎ",
       "vi": "Lược bớt trịnh trọng",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -14080,7 +14080,7 @@
     {
       "id": "bvc477",
       "word": "書中",
-      "reading": "",
+      "reading": "しょちゅう",
       "vi": "Nội dung bài viết, nội dung thư",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -14092,7 +14092,7 @@
     {
       "id": "bvc478",
       "word": "何卒",
-      "reading": "",
+      "reading": "なにとぞ",
       "vi": "Vui lòng (どうぞ=どうか)",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -14104,7 +14104,7 @@
     {
       "id": "bvc479",
       "word": "万障繰り合わせの上、ご臨席を賜りますようお願い申し上げます",
-      "reading": "",
+      "reading": "ばんしょうくりあわせのうえ、ごりんせきをたまわりますようおねがいもうしあげます",
       "vi": "Trân trọng kính mời bạn tham dự",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -14116,7 +14116,7 @@
     {
       "id": "bvc480",
       "word": "委任状",
-      "reading": "",
+      "reading": "いにんじょう",
       "vi": "Giấy ủy nhiệm, ủy quyền",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -14128,7 +14128,7 @@
     {
       "id": "bvc481",
       "word": "議案",
-      "reading": "",
+      "reading": "ぎあん",
       "vi": "Hóa đơn (bill)",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -14152,7 +14152,7 @@
     {
       "id": "bvc483",
       "word": "明示",
-      "reading": "",
+      "reading": "めいじ",
       "vi": "sự trình bày rõ ràng",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -14176,7 +14176,7 @@
     {
       "id": "bvc485",
       "word": "謹言",
-      "reading": "",
+      "reading": "きんげん",
       "vi": "best regards (dùng trong thư từ)",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -14212,7 +14212,7 @@
     {
       "id": "bvc488",
       "word": "難局",
-      "reading": "",
+      "reading": "なんきょく",
       "vi": "Tình trạng khó khăn",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -14224,7 +14224,7 @@
     {
       "id": "bvc489",
       "word": "精神生活",
-      "reading": "",
+      "reading": "せいしんせいかつ",
       "vi": "Đời sống tinh thần",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -14236,7 +14236,7 @@
     {
       "id": "bvc490",
       "word": "模範",
-      "reading": "",
+      "reading": "もはん",
       "vi": "Kiểu mẫu, sample",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -14272,7 +14272,7 @@
     {
       "id": "bvc493",
       "word": "手頃",
-      "reading": "",
+      "reading": "てごろ",
       "vi": "Vừa tầm,vừa phải",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -14284,7 +14284,7 @@
     {
       "id": "bvc494",
       "word": "引き合い",
-      "reading": "",
+      "reading": "ひきあい",
       "vi": "Yêu cầu liên quan đến giao dịch thương mại",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -14296,7 +14296,7 @@
     {
       "id": "bvc495",
       "word": "叶う",
-      "reading": "",
+      "reading": "かなう",
       "vi": "Trở thành hiện thực (= 実現する)",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -14308,7 +14308,7 @@
     {
       "id": "bvc496",
       "word": "折がございましたら",
-      "reading": "",
+      "reading": "おりがございましたら",
       "vi": "Nếu có cơ hội",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -14332,7 +14332,7 @@
     {
       "id": "bvc498",
       "word": "お得意様",
-      "reading": "",
+      "reading": "おとくいさま",
       "vi": "Khách hàng thân thiết",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -14344,7 +14344,7 @@
     {
       "id": "bvc499",
       "word": "取り揃える",
-      "reading": "",
+      "reading": "とりそろえる",
       "vi": "Trưng bày, đặt bán, đặt cùng nhau",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -14356,7 +14356,7 @@
     {
       "id": "bvc500",
       "word": "超特価",
-      "reading": "",
+      "reading": "ちょうとっか",
       "vi": "Giá siêu đặc biệt",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -14368,7 +14368,7 @@
     {
       "id": "bvc501",
       "word": "立ち寄り",
-      "reading": "",
+      "reading": "たちより",
       "vi": "Ghé qua",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -14404,7 +14404,7 @@
     {
       "id": "bvc504",
       "word": "空調",
-      "reading": "",
+      "reading": "くうちょう",
       "vi": "Điều hòa không khí",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -14416,7 +14416,7 @@
     {
       "id": "bvc505",
       "word": "非効率",
-      "reading": "",
+      "reading": "ひこうりつ",
       "vi": "Không hiệu quả, không có tác dụng",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -14428,7 +14428,7 @@
     {
       "id": "bvc506",
       "word": "老朽化",
-      "reading": "",
+      "reading": "ろうきゅうか",
       "vi": "Hư hỏng, xuống cấp, hao mòn",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -14440,7 +14440,7 @@
     {
       "id": "bvc507",
       "word": "資源ごみ",
-      "reading": "",
+      "reading": "しげんごみ",
       "vi": "Rác tái chế",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -14452,7 +14452,7 @@
     {
       "id": "bvc508",
       "word": "周知徹底",
-      "reading": "",
+      "reading": "しゅうちてってい",
       "vi": "Thông báo rộng rãi cho mọi người",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -14500,7 +14500,7 @@
     {
       "id": "bvc512",
       "word": "所感",
-      "reading": "",
+      "reading": "しょかん",
       "vi": "Cảm nhận",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -14524,7 +14524,7 @@
     {
       "id": "bvc514",
       "word": "重点を置く",
-      "reading": "",
+      "reading": "じゅうてんをおく",
       "vi": "Nhấn mạnh",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -14536,7 +14536,7 @@
     {
       "id": "bvc515",
       "word": "急務",
-      "reading": "",
+      "reading": "きゅうむ",
       "vi": "Công việc khẩn cấp, nhiệm vụ cấp bách",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -14548,7 +14548,7 @@
     {
       "id": "bvc516",
       "word": "各自",
-      "reading": "",
+      "reading": "かくじ",
       "vi": "Mỗi; mỗi cái riêng rẽ, mỗi cá nhân",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -14560,7 +14560,7 @@
     {
       "id": "bvc517",
       "word": "切り替え",
-      "reading": "",
+      "reading": "きりかえ",
       "vi": "chuyển đổi chuyển sang, switch",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -14584,7 +14584,7 @@
     {
       "id": "bvc519",
       "word": "助成金の交付",
-      "reading": "",
+      "reading": "じょせいきんのこうふ",
       "vi": "cấp tiền trợ cấp",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -14596,7 +14596,7 @@
     {
       "id": "bvc520",
       "word": "機構改革",
-      "reading": "",
+      "reading": "きこうかいかく",
       "vi": "Sự tổ chức lại, sự cải tổ lại",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -14608,7 +14608,7 @@
     {
       "id": "bvc521",
       "word": "販売促進課",
-      "reading": "",
+      "reading": "はんばいそくしんか",
       "vi": "Phòng xúc tiến thương mại",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -14632,7 +14632,7 @@
     {
       "id": "bvc523",
       "word": "潜在",
-      "reading": "",
+      "reading": "せんざい",
       "vi": "sự tiềm ẩn; tiềm năng",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -14644,7 +14644,7 @@
     {
       "id": "bvc524",
       "word": "新規市場開拓",
-      "reading": "",
+      "reading": "しんきしじょうかいたく",
       "vi": "khai thác thị trường mới",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -14656,7 +14656,7 @@
     {
       "id": "bvc525",
       "word": "取り計らい",
-      "reading": "",
+      "reading": "とりはからい",
       "vi": "Sự sắp đặt; sự sắp xếp",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -14680,7 +14680,7 @@
     {
       "id": "bvc527",
       "word": "気軽に",
-      "reading": "",
+      "reading": "きがるに",
       "vi": "Thoải mái ~, ko cần ngần ngại ~",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -14728,7 +14728,7 @@
     {
       "id": "bvc531",
       "word": "一任する",
-      "reading": "",
+      "reading": "いちにんする",
       "vi": "Uỷ thác; giao phó cho",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -14740,7 +14740,7 @@
     {
       "id": "bvc532",
       "word": "偏り考え",
-      "reading": "",
+      "reading": "かたよりかんがえ",
       "vi": "Suy nghĩ thiên vị",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -14752,7 +14752,7 @@
     {
       "id": "bvc533",
       "word": "内線",
-      "reading": "",
+      "reading": "ないせん",
       "vi": "Nội tuyến, cùng đường truyền (gọi điện thoại)",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -14764,7 +14764,7 @@
     {
       "id": "bvc534",
       "word": "平常勤務",
-      "reading": "",
+      "reading": "へいじょうきんむ",
       "vi": "Công việc thường ngày",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -14788,7 +14788,7 @@
     {
       "id": "bvc536",
       "word": "取りかかる",
-      "reading": "",
+      "reading": "とりかかる",
       "vi": "Khởi đầu",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -14812,7 +14812,7 @@
     {
       "id": "bvc538",
       "word": "先行組",
-      "reading": "",
+      "reading": "せんこうぐみ",
       "vi": "Nhóm dẫn đầu",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -14824,7 +14824,7 @@
     {
       "id": "bvc539",
       "word": "一進一退",
-      "reading": "",
+      "reading": "いっしんいったい",
       "vi": "Sự dao động; lúc tiến lúc lùi",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -14836,7 +14836,7 @@
     {
       "id": "bvc540",
       "word": "苦戦を強いられる",
-      "reading": "",
+      "reading": "くせんをしいられる",
       "vi": "Cạnh tranh khó khăn",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -14848,7 +14848,7 @@
     {
       "id": "bvc541",
       "word": "圧勝",
-      "reading": "",
+      "reading": "あっしょう",
       "vi": "Sự chiến thắng áp đảo",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -14860,7 +14860,7 @@
     {
       "id": "bvc542",
       "word": "職務記述書",
-      "reading": "",
+      "reading": "しょくむきじゅつしょ",
       "vi": "Mô tả công việc",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -14872,7 +14872,7 @@
     {
       "id": "bvc543",
       "word": "帰属する",
-      "reading": "",
+      "reading": "きぞくする",
       "vi": "Thuộc về, thuộc sở hữu về",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -14884,7 +14884,7 @@
     {
       "id": "bvc544",
       "word": "対価",
-      "reading": "",
+      "reading": "たいか",
       "vi": "Giá trị tương đương; tỉ lệ chia lợi nhuận",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -15016,7 +15016,7 @@
     {
       "id": "bvc555",
       "word": "承諾",
-      "reading": "",
+      "reading": "しょうだく",
       "vi": "Sự chấp nhận; đồng ý",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -15028,7 +15028,7 @@
     {
       "id": "bvc556",
       "word": "尽力",
-      "reading": "",
+      "reading": "じんりょく",
       "vi": "Sự tận lực, tận tình, dốc sức",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -15052,7 +15052,7 @@
     {
       "id": "bvc558",
       "word": "四角四面",
-      "reading": "",
+      "reading": "しかくしめん",
       "vi": "Nghiêm túc, đứng đắn cứng nhắc (cách nghĩ, thái độ)",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -15064,7 +15064,7 @@
     {
       "id": "bvc559",
       "word": "共同",
-      "reading": "",
+      "reading": "きょうどう",
       "vi": "Cộng đồng; sự liên hiệp, cộng tác",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -15076,7 +15076,7 @@
     {
       "id": "bvc560",
       "word": "共存",
-      "reading": "",
+      "reading": "きょうぞん",
       "vi": "Sự chung sống; sự cùng tồn tại",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -15088,7 +15088,7 @@
     {
       "id": "bvc561",
       "word": "乱暴",
-      "reading": "",
+      "reading": "らんぼう",
       "vi": "Vô lễ, thô lỗ",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -15100,7 +15100,7 @@
     {
       "id": "bvc562",
       "word": "親しき中にも礼儀あり",
-      "reading": "",
+      "reading": "したしきなかにもれいぎあり",
       "vi": "Dù là người thân thiết cũng phải đối xử lịch sự",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -15112,7 +15112,7 @@
     {
       "id": "bvc563",
       "word": "目を見張る",
-      "reading": "",
+      "reading": "めをみはる",
       "vi": "dương to mắt nhìn",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -15124,7 +15124,7 @@
     {
       "id": "bvc564",
       "word": "取り付く島もない",
-      "reading": "",
+      "reading": "とりつくしまもない",
       "vi": "Không có phương hướng, lạc lõng",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -15136,7 +15136,7 @@
     {
       "id": "bvc565",
       "word": "お差し使えないお差支えない範囲で",
-      "reading": "",
+      "reading": "おさしつかえないおさしつかえないはんいで",
       "vi": "Trong phạm vi cho phép (hỏi đối phương) tôi xin phép....",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -15148,7 +15148,7 @@
     {
       "id": "bvc566",
       "word": "意思疎通",
-      "reading": "",
+      "reading": "いしそつう",
       "vi": "Hiểu được ý của đối phương\n聞き手への意思疎通ができない",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -15160,7 +15160,7 @@
     {
       "id": "bvc567",
       "word": "併用",
-      "reading": "",
+      "reading": "へいよう",
       "vi": "Cùng sử dụng chung; sử dụng đồng thời",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -15220,7 +15220,7 @@
     {
       "id": "bvc572",
       "word": "限界",
-      "reading": "",
+      "reading": "げんかい",
       "vi": "giới hạn (của bản thân, năng lực, thể lực...)",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -15232,7 +15232,7 @@
     {
       "id": "bvc573",
       "word": "八方ふさがり",
-      "reading": "",
+      "reading": "はっぽうふさがり",
       "vi": "Không nghe lời người khác, không nghe ai ngăn cản",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -15244,7 +15244,7 @@
     {
       "id": "bvc574",
       "word": "要領を得ない",
-      "reading": "",
+      "reading": "ようりょうをえない",
       "vi": "Ko nắm được vấn để, ko hiểu nội dung",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -15280,7 +15280,7 @@
     {
       "id": "bvc577",
       "word": "見解",
-      "reading": "",
+      "reading": "けんかい",
       "vi": "Quan điểm, nhận định",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -15292,7 +15292,7 @@
     {
       "id": "bvc578",
       "word": "後進",
-      "reading": "",
+      "reading": "こうしん",
       "vi": "hậu bối; đàn em",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -15304,7 +15304,7 @@
     {
       "id": "bvc579",
       "word": "雇用契約期間",
-      "reading": "",
+      "reading": "こようけいやくきかん",
       "vi": "Thời hạn hợp đồng lao động",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -15316,7 +15316,7 @@
     {
       "id": "bvc580",
       "word": "差別化",
-      "reading": "",
+      "reading": "さべつか",
       "vi": "Khác biệt hoá",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -15328,7 +15328,7 @@
     {
       "id": "bvc581",
       "word": "時下",
-      "reading": "",
+      "reading": "じか",
       "vi": "hiện nay, tại thời điểm này",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -15340,7 +15340,7 @@
     {
       "id": "bvc582",
       "word": "支持を得る",
-      "reading": "",
+      "reading": "しじをえる",
       "vi": "nhận được sự hậu thuẫn",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -15352,7 +15352,7 @@
     {
       "id": "bvc583",
       "word": "産業医",
-      "reading": "",
+      "reading": "さんぎょうい",
       "vi": "Bác sĩ riêng của công ty",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -15364,7 +15364,7 @@
     {
       "id": "bvc584",
       "word": "実務",
-      "reading": "",
+      "reading": "じつむ",
       "vi": "Công việc thực tiễn",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -15376,7 +15376,7 @@
     {
       "id": "bvc585",
       "word": "自腹",
-      "reading": "",
+      "reading": "じばら",
       "vi": "Tự bỏ tiền túi",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -15388,7 +15388,7 @@
     {
       "id": "bvc586",
       "word": "資本金を集める",
-      "reading": "",
+      "reading": "しほんきんをあつめる",
       "vi": "Huy động vốn",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -15400,7 +15400,7 @@
     {
       "id": "bvc587",
       "word": "公正",
-      "reading": "",
+      "reading": "こうせい",
       "vi": "Sự công bằng; không thiên vị",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -15412,7 +15412,7 @@
     {
       "id": "bvc588",
       "word": "多機能",
-      "reading": "",
+      "reading": "たきのう",
       "vi": "Nhiều tính năng",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -15424,7 +15424,7 @@
     {
       "id": "bvc589",
       "word": "体裁",
-      "reading": "",
+      "reading": "ていさい",
       "vi": "Hình thức bên ngoài, thể diện",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -15436,7 +15436,7 @@
     {
       "id": "bvc590",
       "word": "開発期間の短縮",
-      "reading": "",
+      "reading": "かいはつきかんのたんしゅく",
       "vi": "Rút ngắn time phát triển",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -15448,7 +15448,7 @@
     {
       "id": "bvc591",
       "word": "監査役",
-      "reading": "",
+      "reading": "かんさやく",
       "vi": "Kiểm toán viên",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -15472,7 +15472,7 @@
     {
       "id": "bvc593",
       "word": "同席",
-      "reading": "",
+      "reading": "どうせき",
       "vi": "tham dự (chung)",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -15484,7 +15484,7 @@
     {
       "id": "bvc594",
       "word": "着席",
-      "reading": "",
+      "reading": "ちゃくせき",
       "vi": "Sự ngồi",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -15496,7 +15496,7 @@
     {
       "id": "bvc595",
       "word": "らちが明かない",
-      "reading": "",
+      "reading": "らちがあかない",
       "vi": "không rõ ràng, ko có kết thúc",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -15508,7 +15508,7 @@
     {
       "id": "bvc596",
       "word": "しのぎを削る",
-      "reading": "",
+      "reading": "しのぎをけずる",
       "vi": "cạnh tranh, nỗ lực đấu tranh",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -15532,7 +15532,7 @@
     {
       "id": "bvc598",
       "word": "気が置けない",
-      "reading": "",
+      "reading": "きがおけない",
       "vi": "Không cần phải câu nệ, không cần phải giữ ý",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -15544,7 +15544,7 @@
     {
       "id": "bvc599",
       "word": "気が引ける",
-      "reading": "",
+      "reading": "きがひける",
       "vi": "Cảm thấy bối rối, không được thoải mái",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -15556,7 +15556,7 @@
     {
       "id": "bvc600",
       "word": "契機",
-      "reading": "",
+      "reading": "けいき",
       "vi": "=きっかけ: nhân cơ hội",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -15568,7 +15568,7 @@
     {
       "id": "bvc601",
       "word": "拝受",
-      "reading": "",
+      "reading": "はいじゅ",
       "vi": "Nhận (khiêm nhường của: 受け取る)",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -15580,7 +15580,7 @@
     {
       "id": "bvc602",
       "word": "査収",
-      "reading": "",
+      "reading": "さしゅう",
       "vi": "Kiểm tra và nhận hàng",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -15592,7 +15592,7 @@
     {
       "id": "bvc603",
       "word": "誤解を招く",
-      "reading": "",
+      "reading": "ごかいをまねく",
       "vi": "Gây hiểu nhầm",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -16384,7 +16384,7 @@
     {
       "id": "bvc669",
       "word": "チェーン店",
-      "reading": "",
+      "reading": "チェーンてん",
       "vi": "Chain Store\nChuỗi cửa hàng",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -16672,7 +16672,7 @@
     {
       "id": "bvc693",
       "word": "預かり書",
-      "reading": "",
+      "reading": "あずかりしょ",
       "vi": "Temporary Receipt\nSổ lưu ký",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -16684,7 +16684,7 @@
     {
       "id": "bvc694",
       "word": "送り状",
-      "reading": "",
+      "reading": "おくりじょう",
       "vi": "Invoice\nHóa đơn",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -16696,7 +16696,7 @@
     {
       "id": "bvc695",
       "word": "勤務記録表",
-      "reading": "",
+      "reading": "きんむきろくひょう",
       "vi": "Timesheet, Work Record\nBản ghi chép ngày công",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -16708,7 +16708,7 @@
     {
       "id": "bvc696",
       "word": "決裁書",
-      "reading": "",
+      "reading": "けっさいしょ",
       "vi": "Approval Document\nVăn bản chấp thuận",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -16720,7 +16720,7 @@
     {
       "id": "bvc697",
       "word": "決算書",
-      "reading": "",
+      "reading": "けっさんしょ",
       "vi": "Statement Of Accounts\nSổ quyết toán",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -16744,7 +16744,7 @@
     {
       "id": "bvc699",
       "word": "出張届",
-      "reading": "",
+      "reading": "しゅっちょうとどけ",
       "vi": "Business Trip Request\nThông báo chuyến công tác",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -16756,7 +16756,7 @@
     {
       "id": "bvc700",
       "word": "申請書",
-      "reading": "",
+      "reading": "しんせいしょ",
       "vi": "Application Form, Written Application\nBản đăng kí, đơn ứng tuyển",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -16780,7 +16780,7 @@
     {
       "id": "bvc702",
       "word": "伝票",
-      "reading": "",
+      "reading": "でんぴょう",
       "vi": "Chit, Voucher\nPhiếu thu, giấy nợ (đưa cho khách biết số tiền cần thanh toán)",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -16792,7 +16792,7 @@
     {
       "id": "bvc703",
       "word": "明細書",
-      "reading": "",
+      "reading": "めいさいしょ",
       "vi": "Detailed Statement, Specification\nBản chi tiết hàng hoá, bảng lương",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -16804,7 +16804,7 @@
     {
       "id": "bvc704",
       "word": "売上原価",
-      "reading": "",
+      "reading": "うりあげげんか",
       "vi": "Cost Of Goods Sold\nGiá vốn hàng bán (Nguyên giá khi bán sản phẩm)",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -16816,7 +16816,7 @@
     {
       "id": "bvc705",
       "word": "売上総利益",
-      "reading": "",
+      "reading": "うりあげそうりえき",
       "vi": "Gross Income, Gross Margin\nLợi nhuận gộp",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -16828,7 +16828,7 @@
     {
       "id": "bvc706",
       "word": "販売及ぶ一般",
-      "reading": "",
+      "reading": "はんばいおよぶいっぱん",
       "vi": "Selling And General Administrative Expenses\nChi phí quản lý doanh nghiệp",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -16840,7 +16840,7 @@
     {
       "id": "bvc707",
       "word": "受取利息",
-      "reading": "",
+      "reading": "うけとりりそく",
       "vi": "Interest Revenue\nTiền lãi khi gửi tiết kiệm",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -16852,7 +16852,7 @@
     {
       "id": "bvc708",
       "word": "営業外費用",
-      "reading": "",
+      "reading": "えいぎょうがいひよう",
       "vi": "Nonoperating Expense\nChi phí từ những hoạt động khác (không liên quan đến hoạt động cốt lõi)",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -16864,7 +16864,7 @@
     {
       "id": "bvc709",
       "word": "支払利息",
-      "reading": "",
+      "reading": "しはらいりそく",
       "vi": "Interest Expense\nChi phí lãi vay, tiền lãi phải trả",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -16876,7 +16876,7 @@
     {
       "id": "bvc710",
       "word": "特別利益",
-      "reading": "",
+      "reading": "とくべつりえき",
       "vi": "Extraordinary Profit\nLợi nhuận bất thường (ngoài dự tính)",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -16888,7 +16888,7 @@
     {
       "id": "bvc711",
       "word": "特別損失",
-      "reading": "",
+      "reading": "とくべつそんしつ",
       "vi": "Extraordinary Loss\nChi phí bất thường (phát sinh ngoài dự tính)",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -16900,7 +16900,7 @@
     {
       "id": "bvc712",
       "word": "当期純利益",
-      "reading": "",
+      "reading": "とうきじゅんりえき",
       "vi": "Current Net Earnings\nThu nhập ròng hiện tại",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -16912,7 +16912,7 @@
     {
       "id": "bvc713",
       "word": "貸借対照表",
-      "reading": "",
+      "reading": "たいしゃくたいしょうひょう",
       "vi": "Balance Sheet\nBảng Cân Đối Kế Toán",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -16924,7 +16924,7 @@
     {
       "id": "bvc714",
       "word": "受取手形",
-      "reading": "",
+      "reading": "うけとりてがた",
       "vi": "Bills Receivable\nHóa đơn phải thu",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -16936,7 +16936,7 @@
     {
       "id": "bvc715",
       "word": "貸付金",
-      "reading": "",
+      "reading": "かしつけきん",
       "vi": "Loan (Receivable)\nTiền cho vay",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -16948,7 +16948,7 @@
     {
       "id": "bvc716",
       "word": "支払手形",
-      "reading": "",
+      "reading": "しはらいてがた",
       "vi": "Notes Payable\nPhiếu trả tiền",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -16996,7 +16996,7 @@
     {
       "id": "bvc720",
       "word": "足がかり",
-      "reading": "",
+      "reading": "あしがかり",
       "vi": "Bước chân",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -17008,7 +17008,7 @@
     {
       "id": "bvc721",
       "word": "足を運ぶ",
-      "reading": "",
+      "reading": "あしをはこぶ",
       "vi": "Cất công đến, đến tận nơi",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -17020,7 +17020,7 @@
     {
       "id": "bvc722",
       "word": "預かる",
-      "reading": "",
+      "reading": "あずかる",
       "vi": "Trông nom; canh giữ; chăm sóc",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -17032,7 +17032,7 @@
     {
       "id": "bvc723",
       "word": "頭打ち",
-      "reading": "",
+      "reading": "あたまうち",
       "vi": "Tăng cao (đạt đỉnh) trong đồ thị",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -17044,7 +17044,7 @@
     {
       "id": "bvc724",
       "word": "後押し",
-      "reading": "",
+      "reading": "あとおし",
       "vi": "Ủng hộ, hậu thuẫn",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -17068,7 +17068,7 @@
     {
       "id": "bvc726",
       "word": "一環",
-      "reading": "",
+      "reading": "いっかん",
       "vi": "1 phần trong...",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -17080,7 +17080,7 @@
     {
       "id": "bvc727",
       "word": "一体となる",
-      "reading": "",
+      "reading": "いったいとなる",
       "vi": "Để thống nhất",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -17116,7 +17116,7 @@
     {
       "id": "bvc730",
       "word": "今ひとつ・いまいち",
-      "reading": "",
+      "reading": "いまひとつ・いまいち",
       "vi": "Không hài lòng lắm, không tốt lắm",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -17128,7 +17128,7 @@
     {
       "id": "bvc731",
       "word": "追い風",
-      "reading": "",
+      "reading": "おいかぜ",
       "vi": "Thuận lợi; trôi chảy",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -17140,7 +17140,7 @@
     {
       "id": "bvc732",
       "word": "大台に乗る",
-      "reading": "",
+      "reading": "おおだいにのる",
       "vi": "Đạt cấp độ mới",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -17152,7 +17152,7 @@
     {
       "id": "bvc733",
       "word": "大詰め",
-      "reading": "",
+      "reading": "おおづめ",
       "vi": "Giai đoạn cuối, phần cuối",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -17164,7 +17164,7 @@
     {
       "id": "bvc734",
       "word": "（時間が）押す",
-      "reading": "",
+      "reading": "（じかんが）おす",
       "vi": "Chạy chậm so với lịch trình",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -17176,7 +17176,7 @@
     {
       "id": "bvc735",
       "word": "お手数ですが、お手数をかけますが",
-      "reading": "",
+      "reading": "おてすうですが、おてすうをかけますが",
       "vi": "Xin lỗi vì sự bất tiện/làm phiền nhưng...",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -17188,7 +17188,7 @@
     {
       "id": "bvc736",
       "word": "落としどころ",
-      "reading": "",
+      "reading": "おとしどころ",
       "vi": "Điểm chung, điểm thoả hiệp",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -17200,7 +17200,7 @@
     {
       "id": "bvc737",
       "word": "お任せる",
-      "reading": "",
+      "reading": "おまかせる",
       "vi": "Phó thác, để cho ai làm gì (người nghe làm)",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -17212,7 +17212,7 @@
     {
       "id": "bvc738",
       "word": "折り合いをつける",
-      "reading": "",
+      "reading": "おりあいをつける",
       "vi": "Đạt thỏa hiệp, thỏa thuận",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -17224,7 +17224,7 @@
     {
       "id": "bvc739",
       "word": "温度差",
-      "reading": "",
+      "reading": "おんどさ",
       "vi": "Sự chênh lệch về độ hăng hái, nhiệt tình",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -17236,7 +17236,7 @@
     {
       "id": "bvc740",
       "word": "顔を出す",
-      "reading": "",
+      "reading": "かおをだす",
       "vi": "Xuất hiện, tham gia, xuất đầu lộ diện",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -17260,7 +17260,7 @@
     {
       "id": "bvc742",
       "word": "架電",
-      "reading": "",
+      "reading": "かでん",
       "vi": "Gọi điện thoại",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -17272,7 +17272,7 @@
     {
       "id": "bvc743",
       "word": "兼ね合い",
-      "reading": "",
+      "reading": "かねあい",
       "vi": "Cân bằng",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -17296,7 +17296,7 @@
     {
       "id": "bvc745",
       "word": "気合を入れる",
-      "reading": "",
+      "reading": "きあいをいれる",
       "vi": "Cố gắng hết sức",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -17320,7 +17320,7 @@
     {
       "id": "bvc747",
       "word": "ぎりぎり、ぎりぎりの線",
-      "reading": "",
+      "reading": "ぎりぎり、ぎりぎりのせん",
       "vi": "Vừa đủ, vừa sát",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -17344,7 +17344,7 @@
     {
       "id": "bvc749",
       "word": "切りがいい",
-      "reading": "",
+      "reading": "きりがいい",
       "vi": "Đúng thời điểm, thời gian thích hợp",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -17368,7 +17368,7 @@
     {
       "id": "bvc751",
       "word": "気を引き締める",
-      "reading": "",
+      "reading": "きをひきしめる",
       "vi": "Tập trung tâm trí",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -17380,7 +17380,7 @@
     {
       "id": "bvc752",
       "word": "口ゴミ",
-      "reading": "",
+      "reading": "くちゴミ",
       "vi": "Truyền miệng",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -17452,7 +17452,7 @@
     {
       "id": "bvc758",
       "word": "先送りする",
-      "reading": "",
+      "reading": "さきおくりする",
       "vi": "Hoãn lại",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -17524,7 +17524,7 @@
     {
       "id": "bvc764",
       "word": "～次第",
-      "reading": "",
+      "reading": "～しだい",
       "vi": "Ngay lập tức, ngay sau khi～",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -17536,7 +17536,7 @@
     {
       "id": "bvc765",
       "word": "条件をのむ",
-      "reading": "",
+      "reading": "じょうけんをのむ",
       "vi": "Chấp nhận điều kiện",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -17596,7 +17596,7 @@
     {
       "id": "bvc770",
       "word": "その線で",
-      "reading": "",
+      "reading": "そのせんで",
       "vi": "Theo hướng đó (cách tiếp cận đó)",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -17608,7 +17608,7 @@
     {
       "id": "bvc771",
       "word": "抱き合わせ",
-      "reading": "",
+      "reading": "だきあわせ",
       "vi": "Bán kèm (bán theo set)",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -17620,7 +17620,7 @@
     {
       "id": "bvc772",
       "word": "立ち上げる",
-      "reading": "",
+      "reading": "たちあげる",
       "vi": "Thành lập, khởi động dự án",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -17632,7 +17632,7 @@
     {
       "id": "bvc773",
       "word": "立て直す",
-      "reading": "",
+      "reading": "たてなおす",
       "vi": "Cải cách; xây dựng lại",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -17644,7 +17644,7 @@
     {
       "id": "bvc774",
       "word": "妥当な線",
-      "reading": "",
+      "reading": "だとうなせん",
       "vi": "Hợp lý, có thể đạt được",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -17668,7 +17668,7 @@
     {
       "id": "bvc776",
       "word": "直行",
-      "reading": "",
+      "reading": "ちょっこう",
       "vi": "Đi thẳng một mạch đến (ko ghé qua đâu)",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -17692,7 +17692,7 @@
     {
       "id": "bvc778",
       "word": "手が空く",
-      "reading": "",
+      "reading": "てがあく",
       "vi": "Rảnh rỗi",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -17704,7 +17704,7 @@
     {
       "id": "bvc779",
       "word": "手が届く",
-      "reading": "",
+      "reading": "てがとどく",
       "vi": "Trong tầm tay (trong khả năng)",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -17716,7 +17716,7 @@
     {
       "id": "bvc780",
       "word": "手が離せない",
-      "reading": "",
+      "reading": "てがはなせない",
       "vi": "Đang làm dở tay (từ chối khi ai nhờ vả)",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -17728,7 +17728,7 @@
     {
       "id": "bvc781",
       "word": "適切に・適切な",
-      "reading": "",
+      "reading": "てきせつに・てきせつな",
       "vi": "Thích hợp; phù hợp",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -17740,7 +17740,7 @@
     {
       "id": "bvc782",
       "word": "適当に・適当な",
-      "reading": "",
+      "reading": "てきとうに・てきとうな",
       "vi": "Tương thích; phù hợp",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -17752,7 +17752,7 @@
     {
       "id": "bvc783",
       "word": "出払う",
-      "reading": "",
+      "reading": "ではらう",
       "vi": "Cho mọi người ra khỏi văn phòng",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -17764,7 +17764,7 @@
     {
       "id": "bvc784",
       "word": "手を打つ",
-      "reading": "",
+      "reading": "てをうつ",
       "vi": "Đưa ra biện pháp (ra tay xử lý)",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -17776,7 +17776,7 @@
     {
       "id": "bvc785",
       "word": "手を引く",
-      "reading": "",
+      "reading": "てをひく",
       "vi": "Buông tay, chấm dứt, từ bỏ (công việc, mối quan hệ)",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -17788,7 +17788,7 @@
     {
       "id": "bvc786",
       "word": "手を焼く",
-      "reading": "",
+      "reading": "てをやく",
       "vi": "Bó tay (ko biết phải làm gì)",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -17812,7 +17812,7 @@
     {
       "id": "bvc788",
       "word": "～煮詰まる",
-      "reading": "",
+      "reading": "～につまる",
       "vi": "Hết ý kiến, cạn ý tưởng",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -17824,7 +17824,7 @@
     {
       "id": "bvc789",
       "word": "～煮詰める",
-      "reading": "",
+      "reading": "～につめる",
       "vi": "Tiếp tục thảo luận, bàn bạc",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -17848,7 +17848,7 @@
     {
       "id": "bvc791",
       "word": "はしごが外される",
-      "reading": "",
+      "reading": "はしごがはずされる",
       "vi": "Trở nên cô lập",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -17896,7 +17896,7 @@
     {
       "id": "bvc795",
       "word": "はたを振る・旗振り",
-      "reading": "",
+      "reading": "はたをふる・はたふり",
       "vi": "Người cầm cờ; người lãnh đạo",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -17920,7 +17920,7 @@
     {
       "id": "bvc797",
       "word": "払い出す",
-      "reading": "",
+      "reading": "はらいだす",
       "vi": "Chi trả, thanh toán",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -17932,7 +17932,7 @@
     {
       "id": "bvc798",
       "word": "引き金になる・引き金を引く",
-      "reading": "",
+      "reading": "ひきがねになる・ひきがねをひく",
       "vi": "Kích hoạt (đã sẵn sàng)",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -17956,7 +17956,7 @@
     {
       "id": "bvc800",
       "word": "掘り起こす",
-      "reading": "",
+      "reading": "ほりおこす",
       "vi": "Để khám phá, đưa ra ánh sáng",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -18004,7 +18004,7 @@
     {
       "id": "bvc804",
       "word": "巻き返し",
-      "reading": "",
+      "reading": "まきかえし",
       "vi": "Bắt kịp",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -18016,7 +18016,7 @@
     {
       "id": "bvc805",
       "word": "間に合わせる",
-      "reading": "",
+      "reading": "まにあわせる",
       "vi": "Làm cho kịp, làm cho kịp thời",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -18052,7 +18052,7 @@
     {
       "id": "bvc808",
       "word": "見送る",
-      "reading": "",
+      "reading": "みおくる",
       "vi": "Hoãn ~ ( công trình, dự án)",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -18112,7 +18112,7 @@
     {
       "id": "bvc813",
       "word": "物別れに終わる",
-      "reading": "",
+      "reading": "ものわかれにおわる",
       "vi": "Kết thúc mà không đạt được thỏa thuận",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -18160,7 +18160,7 @@
     {
       "id": "bvc817",
       "word": "言わぬが花",
-      "reading": "",
+      "reading": "いわぬがはな",
       "vi": "Im lặng là vàng, không nói ra thì tốt",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -18172,7 +18172,7 @@
     {
       "id": "bvc818",
       "word": "クッション言葉",
-      "reading": "",
+      "reading": "クッションことば",
       "vi": "Từ mào đầu",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -18184,7 +18184,7 @@
     {
       "id": "bvc819",
       "word": "失念",
-      "reading": "",
+      "reading": "しつねん",
       "vi": "cách nói lịch sự của うっかり忘れた",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -18196,7 +18196,7 @@
     {
       "id": "bvc820",
       "word": "魂を揺さぶる:たましいをゆさぶる",
-      "reading": "",
+      "reading": "たましいをゆさぶる:たましいをゆさぶる",
       "vi": "khuấy động tinh thần.",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -18208,7 +18208,7 @@
     {
       "id": "bvc821",
       "word": "恋人とよりを戻す:",
-      "reading": "",
+      "reading": "こいびととよりをもどす:",
       "vi": "nối lại tình xưa.",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -18220,7 +18220,7 @@
     {
       "id": "bvc822",
       "word": "水泡に帰する:",
-      "reading": "",
+      "reading": "すいほうにきする:",
       "vi": "tan thành mây khói .",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -18232,7 +18232,7 @@
     {
       "id": "bvc823",
       "word": "念のため、対応内容につきまして復唱させていただきます。",
-      "reading": "",
+      "reading": "ねんのため、たいおうないようにつきましてふくしょうさせていただきます。",
       "vi": "(Để chắc chắn thì tôi xin phép được nhắc lại những nội dung cần đối ứng)",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -18244,7 +18244,7 @@
     {
       "id": "bvc824",
       "word": "外注売上",
-      "reading": "",
+      "reading": "がいちゅううりあげ",
       "vi": "doanh thu outsource",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -18256,7 +18256,7 @@
     {
       "id": "bvc825",
       "word": "APIを適用する",
-      "reading": "",
+      "reading": "APIをてきようする",
       "vi": "Ráp API",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
