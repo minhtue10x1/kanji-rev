@@ -30,6 +30,8 @@ kanji_users.db-wal
 BJT/
 ITPP/
 scripts/mazii_cache.json
+data/grammar_n2.json
+data/vocab_n2_enriched.json
 
 # Operating System & Editor artifacts
 .DS_Store
