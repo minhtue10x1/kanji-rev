@@ -244,7 +244,7 @@
         : fetch('/data/bjt-kanken-official.json?v=1').then(r => r.ok ? r.json() : null).then(d => { this.kankenData = d; return !!d; }).catch(() => false);
       const loadCbt5 = this.cbt5Data
         ? Promise.resolve(true)
-        : fetch('/data/bjt-cbt5.json?v=1').then(r => r.ok ? r.json() : null).then(d => { this.cbt5Data = d; return !!d; }).catch(() => false);
+        : fetch('/data/bjt-cbt5.json?v=2').then(r => r.ok ? r.json() : null).then(d => { this.cbt5Data = d; return !!d; }).catch(() => false);
       const [ok1, ok2] = await Promise.all([this.ws.ensureDataLoaded(), this.ws.ensureChoukaiLoaded(), loadKanken, loadCbt5]);
       if (!ok1 || !ok2) {
         body.innerHTML = '<div style="text-align:center; padding:2rem; color:var(--danger);">Không thể tải đủ dữ liệu đề thi BJT. Vui lòng thử lại.</div>';
