@@ -1806,6 +1806,11 @@
             <path
               d="M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 18 0v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3" />
           </svg><span>Nghe hiểu</span></button>
+        <button class="nav-btn bjt-nav-btn" data-bjtsub="mock"
+          onclick="app.bjtWorkspace.navigateSubView('mock')"><svg class="bjt-svg" viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="10" />
+            <polyline points="12 6 12 12 16 14" />
+          </svg><span>Thi thử CBT</span></button>
       </nav>
 
       <!-- Desktop Nav: Comtor / BrSE Handbook Workspace -->
@@ -2649,6 +2654,11 @@
         </div>
         <div id="bjt-choukai-body"></div>
       </div>
+
+      <!-- 6F. BJT Full CBT Mock Test Panel (模擬試験) -->
+      <div id="bjt-mock-panel" style="display:none;">
+        <div id="bjt-mock-body"></div>
+      </div>
     </section>
 
     <!-- 7. COMTOR / BRSE HANDBOOK WORKSPACE -->
@@ -3065,6 +3075,14 @@
         </svg></span>
       <span class="mobile-nav-label">Nghe hiểu</span>
     </button>
+    <button class="mobile-nav-item bjt-mobile-nav-item" data-bjtsub="mock"
+      onclick="app.bjtWorkspace.navigateSubView('mock')">
+      <span class="mobile-nav-icon"><svg class="bjt-svg bjt-svg-lg" viewBox="0 0 24 24">
+          <circle cx="12" cy="12" r="10" />
+          <polyline points="12 6 12 12 16 14" />
+        </svg></span>
+      <span class="mobile-nav-label">Thi thử</span>
+    </button>
   </nav>
 
   <!-- Mobile Bottom Navigation Bar: Comtor / BrSE Handbook Workspace -->
@@ -3385,7 +3403,8 @@
   <script src="/components/it-motion-polish.js?v=2"></script>
   <script src="/components/it-workspace.js?v=20"></script>
   <script src="/components/bjt-manga-polish.js?v=2"></script>
-  <script src="/components/bjt-workspace.js?v=20"></script>
+  <script src="/components/bjt-mock-exam.js?v=1"></script>
+  <script src="/components/bjt-workspace.js?v=21"></script>
   <script src="/components/brse-workspace.js?v=4"></script>
   <script src="/components/itpp-workspace.js?v=3"></script>
   <script src="/components/mimi-workspace.js?v=5"></script>

@@ -76,6 +76,7 @@
       this._audioEl = null;
       this.keigoFlash = null;
       this._timerInterval = null;
+      this.mockExam = global.BjtMockExam ? new global.BjtMockExam(this) : null;
     }
 
     getProgress() {
@@ -181,6 +182,7 @@
       this.subView = subView;
       this._stopTimer();
       this._stopAudio();
+      if (this.mockExam && subView !== 'mock') this.mockExam.stopAll();
       this.vocabStudy = null;
       this.emailSkim = null;
       if (this.app.currentView !== 'bjt') {
@@ -191,15 +193,22 @@
         btn.classList.toggle('active', btn.dataset.bjtsub === subView);
       });
 
-      const hashMap = { keigo: '#bjt', vocab: '#bjt/vocab', email: '#bjt/email', dokkai: '#bjt/dokkai', choukai: '#bjt/choukai' };
+      const hashMap = { keigo: '#bjt', vocab: '#bjt/vocab', email: '#bjt/email', dokkai: '#bjt/dokkai', choukai: '#bjt/choukai', mock: '#bjt/mock' };
       if (hashMap[subView] && window.location.hash !== hashMap[subView]) {
         history.replaceState(null, '', hashMap[subView]);
       }
 
-      ['bjt-keigo-panel', 'bjt-vocab-panel', 'bjt-email-panel', 'bjt-dokkai-panel', 'bjt-choukai-panel'].forEach(id => {
+      ['bjt-keigo-panel', 'bjt-vocab-panel', 'bjt-email-panel', 'bjt-dokkai-panel', 'bjt-choukai-panel', 'bjt-mock-panel'].forEach(id => {
         const el = document.getElementById(id);
         if (el) el.style.display = 'none';
       });
+
+      if (subView === 'mock') {
+        const mp = document.getElementById('bjt-mock-panel');
+        if (mp) mp.style.display = 'block';
+        if (this.mockExam) await this.mockExam.openHome();
+        return;
+      }
 
       if (subView === 'choukai') {
         document.getElementById('bjt-choukai-panel').style.display = 'block';
