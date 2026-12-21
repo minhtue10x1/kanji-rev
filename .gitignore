@@ -24,6 +24,8 @@ kanji_users.db-wal
 # Heavy Raw Textbook Source PDFs, Audio & Scraper Cache
 *.pdf
 *.mp3
+!assets/bjt-cbt5/*.mp3
+!public/assets/bjt-cbt5/*.mp3
 *.zip
 BJT/
 ITPP/
