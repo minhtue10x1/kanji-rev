@@ -249,15 +249,48 @@
       const body = document.getElementById('bjt-mock-body');
       if (!body) return;
       const hist = this._getHistory();
+      const bestByPreset = {};
+      hist.forEach(h => {
+        if (!h.preset) return;
+        if (!bestByPreset[h.preset] || h.score > bestByPreset[h.preset].score) {
+          bestByPreset[h.preset] = h;
+        }
+      });
+
+      const fixedExams = [
+        {
+          id: 'cbt1',
+          tag: 'ĐỀ CỐ ĐỊNH #1 · 80 CÂU · 105 PHÚT',
+          title: '📘 Đề chuẩn CBT #1 (MCBooks)',
+          sub: '第1部 聴解 25 câu (45p) · 第2部 聴読解 25 câu (30p) · 第3部 読解 30 câu (30p)'
+        },
+        {
+          id: 'cbt2',
+          tag: 'ĐỀ CỐ ĐỊNH #2 · 80 CÂU · 105 PHÚT',
+          title: '📕 Đề chuẩn CBT #2 (Quyển Đỏ 赤本)',
+          sub: '第1部 聴解 25 câu (45p) · 第2部 聴読解 25 câu (30p) · 第3部 読解 30 câu (30p)'
+        },
+        {
+          id: 'cbt3',
+          tag: 'ĐỀ CỐ ĐỊNH #3 · 80 CÂU · 105 PHÚT',
+          title: '📒 Đề chuẩn CBT #3 (Quyển Vàng · Tập A)',
+          sub: '第1部 聴解 25 câu (45p) · 第2部 聴読解 25 câu (30p) · 第3部 読解 30 câu (30p)'
+        },
+        {
+          id: 'cbt4',
+          tag: 'ĐỀ CỐ ĐỊNH #4 · 80 CÂU · 105 PHÚT',
+          title: '📙 Đề chuẩn CBT #4 (Quyển Vàng · Tập B)',
+          sub: '第1部 聴解 25 câu (45p) · 第2部 聴読解 25 câu (30p) · 第3部 読解 30 câu (30p)'
+        }
+      ];
 
       body.innerHTML = `
         <div class="it-hero" style="margin-bottom:1rem;">
           <span class="bjt-manga-ribbon" aria-hidden="true">模擬試験</span>
           <div>
-            <div class="it-hero-title">Phòng thi thử BJT CBT — 模擬試験 (0–800 điểm)</div>
+            <div class="it-hero-title">Phòng thi thử BJT CBT — 4 Đề Chuẩn (80 câu · 0–800 điểm)</div>
             <div class="it-hero-sub">
-              Mô phỏng sát phòng thi CBT chính thức (Kanken / Pearson VUE): đủ 3 phần <strong>第1部 聴解</strong> · <strong>第2部 聴読解</strong> · <strong>第3部 読解</strong>, chấm điểm quy đổi <strong>0–800 (J5 → J1+)</strong>.
-              <br><span style="font-size:0.78rem; opacity:0.88;">Lưu ý: Kỳ thi BJT CBT thật không công khai đề đã thi (過去問); phòng thi này tổng hợp 417 câu chuẩn 3 đầu sách luyện đề sát đề nhất (MCBooks · Quyển Đỏ · Quyển Vàng + 実力養成) kèm đủ Audio MP3 &amp; biểu đồ.</span>
+              4 đề cố định tách riêng hoàn toàn (<strong>320 câu không trùng lặp</strong>) theo đúng format thi thật CBT của Kanken / Pearson VUE: <strong>第1部 聴解 (25c · 45p)</strong> → <strong>第2部 聴読解 (25c · 30p)</strong> → <strong>第3部 読解 (30c · 30p)</strong>, chấm điểm quy đổi <strong>0–800 (J5 → J1+)</strong>.
             </div>
           </div>
         </div>
@@ -269,60 +302,35 @@
         </div>
 
         <div class="bm-grid">
-          <div class="bm-card">
-            <div>
-              <span class="bm-badge">CHUẨN CBT MỚI NHẤT · KANKEN</span>
-              <div style="font-size:1.1rem; font-weight:800; margin-top:0.45rem;">🎯 Đề chuẩn CBT 80 câu</div>
-              <div style="font-size:0.83rem; color:var(--text-muted); margin-top:0.3rem; line-height:1.55;">
-                Trộn ngẫu nhiên đúng cấu trúc đề thi CBT hiện hành từ 417 câu:<br>
-                • 第1部 聴解: <strong>25 câu</strong> (5+10+10 · 45 phút)<br>
-                • 第2部 聴読解: <strong>25 câu</strong> (15+10 · 30 phút)<br>
-                • 第3部 読解: <strong>30 câu</strong> (10+10+10 · 30 phút)
+          ${fixedExams.map(ex => {
+            const best = bestByPreset[ex.id];
+            const bestLv = best ? getBjtLevel(best.score) : null;
+            return `
+              <div class="bm-card">
+                <div>
+                  <div style="display:flex; justify-content:space-between; align-items:center; gap:0.4rem; flex-wrap:wrap;">
+                    <span class="bm-badge">${ex.tag}</span>
+                    ${best ? `<span style="font-family:var(--font-mono); font-size:0.76rem; font-weight:800; color:${bestLv.color};">${best.score}/800 (${bestLv.level})</span>` : `<span style="font-size:0.74rem; color:var(--text-muted);">Chưa thi</span>`}
+                  </div>
+                  <div style="font-size:1.06rem; font-weight:800; margin-top:0.45rem;">${ex.title}</div>
+                  <div style="font-size:0.81rem; color:var(--text-muted); margin-top:0.3rem; line-height:1.55;">${ex.sub}</div>
+                </div>
+                <button class="btn btn-primary" style="justify-content:center;" onclick="app.bjtWorkspace.mockExam.startExam('${ex.id}')">${best ? 'Thi lại đề này →' : 'Bắt đầu thi →'}</button>
               </div>
-            </div>
-            <button class="btn btn-primary" style="justify-content:center;" onclick="app.bjtWorkspace.mockExam.startExam('cbt80')">Bắt đầu thi CBT 80 câu →</button>
-          </div>
+            `;
+          }).join('')}
+        </div>
 
-          <div class="bm-card">
+        <div class="bm-box" style="padding:0.9rem 1.05rem; margin-bottom:1.1rem;">
+          <div style="display:flex; justify-content:space-between; align-items:center; gap:0.65rem; flex-wrap:wrap;">
             <div>
-              <span class="bm-badge">ĐỀ TRỌN BỘ 1 · 100 CÂU GỐC</span>
-              <div style="font-size:1.1rem; font-weight:800; margin-top:0.45rem;">📕 Đề Full MCBooks (100 câu)</div>
-              <div style="font-size:0.83rem; color:var(--text-muted); margin-top:0.3rem; line-height:1.55;">
-                Nguyên bộ đề đầy đủ theo đúng thứ tự sách MCBooks:<br>
-                • 第1部 聴解: <strong>35 câu</strong> (10+10+15 · 45 phút)<br>
-                • 第2部 聴読解: <strong>30 câu</strong> (15+15 · 30 phút)<br>
-                • 第3部 読解: <strong>35 câu</strong> (10+10+15 · 45 phút)
-              </div>
+              <strong style="font-size:0.92rem;">🎲 Chế độ trộn ngẫu nhiên (từ toàn kho 417 câu)</strong>
+              <div style="font-size:0.8rem; color:var(--text-muted); margin-top:0.15rem;">Sinh đề mới mỗi lần bấm để luyện phản xạ hoặc test nhanh buổi tối.</div>
             </div>
-            <button class="btn" style="justify-content:center;" onclick="app.bjtWorkspace.mockExam.startExam('mcbooks100')">Làm Đề Full MCBooks →</button>
-          </div>
-
-          <div class="bm-card">
-            <div>
-              <span class="bm-badge">ĐỀ TRỌN BỘ 2 · 100 CÂU GỐC</span>
-              <div style="font-size:1.1rem; font-weight:800; margin-top:0.45rem;">📗 Đề Full Quyển Đỏ 赤本 (100 câu)</div>
-              <div style="font-size:0.83rem; color:var(--text-muted); margin-top:0.3rem; line-height:1.55;">
-                Nguyên bộ đề chuẩn theo sách BJT Quyển Đỏ:<br>
-                • 第1部 聴解: <strong>35 câu</strong> (10+10+15 · 45 phút)<br>
-                • 第2部 聴読解: <strong>30 câu</strong> (15+15 · 30 phút)<br>
-                • 第3部 読解: <strong>35 câu</strong> (10+10+15 · 45 phút)
-              </div>
+            <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
+              <button class="btn btn-sm" onclick="app.bjtWorkspace.mockExam.startExam('cbt80')">🎯 Trộn CBT 80 câu (105p)</button>
+              <button class="btn btn-sm" onclick="app.bjtWorkspace.mockExam.startExam('mini40')">⚡ Rút gọn 40 câu (50p)</button>
             </div>
-            <button class="btn" style="justify-content:center;" onclick="app.bjtWorkspace.mockExam.startExam('redbook100')">Làm Đề Full Quyển Đỏ →</button>
-          </div>
-
-          <div class="bm-card">
-            <div>
-              <span class="bm-badge">LUYỆN NHANH · 50 PHÚT</span>
-              <div style="font-size:1.1rem; font-weight:800; margin-top:0.45rem;">⚡ Đề rút gọn CBT 40 câu</div>
-              <div style="font-size:0.83rem; color:var(--text-muted); margin-top:0.3rem; line-height:1.55;">
-                Tỉ lệ chuẩn CBT rút gọn nửa thời gian để test nhanh:<br>
-                • 第1部 聴解: <strong>12 câu</strong> (20 phút)<br>
-                • 第2部 聴読解: <strong>12 câu</strong> (15 phút)<br>
-                • 第3部 読解: <strong>16 câu</strong> (15 phút)
-              </div>
-            </div>
-            <button class="btn" style="justify-content:center;" onclick="app.bjtWorkspace.mockExam.startExam('mini40')">Làm Đề nhanh 40 câu →</button>
           </div>
         </div>
 
@@ -370,13 +378,36 @@
       let p1 = [], p2 = [], p3 = [];
       let t1 = 45 * 60, t2 = 30 * 60, t3 = 30 * 60;
 
-      if (preset === 'mcbooks100' || preset === 'redbook100') {
-        const src = preset === 'mcbooks100' ? 'mcbooks' : 'redbook';
-        title = preset === 'mcbooks100' ? 'Đề Full MCBooks (100 câu)' : 'Đề Full Quyển Đỏ 赤本 (100 câu)';
-        p1 = [...byC(src, 'p1_s1'), ...byC(src, 'p1_s2'), ...byC(src, 'p1_s3')];
-        p2 = [...byC(src, 'p2_s1'), ...byC(src, 'p2_s2')];
-        p3 = [...byD(src, 'vocab'), ...byD(src, 'expression'), ...byD(src, 'document')];
-        t1 = 45 * 60; t2 = 30 * 60; t3 = 45 * 60;
+      if (preset === 'cbt1') {
+        title = 'Đề chuẩn CBT #1 (MCBooks · 80 câu)';
+        p1 = [...byC('mcbooks', 'p1_s1').slice(0, 5), ...byC('mcbooks', 'p1_s2').slice(0, 8), ...byC('mcbooks', 'p1_s3').slice(0, 12)];
+        p2 = [...byC('mcbooks', 'p2_s1').slice(0, 13), ...byC('mcbooks', 'p2_s2').slice(0, 12)];
+        p3 = [...byD('mcbooks', 'vocab').slice(0, 10), ...byD('mcbooks', 'expression').slice(0, 10), ...byD('mcbooks', 'document').slice(0, 10)];
+        t1 = 45 * 60; t2 = 30 * 60; t3 = 30 * 60;
+      } else if (preset === 'cbt2') {
+        title = 'Đề chuẩn CBT #2 (Quyển Đỏ · 80 câu)';
+        p1 = [...byC('redbook', 'p1_s1').slice(0, 5), ...byC('redbook', 'p1_s2').slice(0, 8), ...byC('redbook', 'p1_s3').slice(0, 12)];
+        p2 = [...byC('redbook', 'p2_s1').slice(0, 13), ...byC('redbook', 'p2_s2').slice(0, 12)];
+        p3 = [...byD('redbook', 'vocab').slice(0, 10), ...byD('redbook', 'expression').slice(0, 10), ...byD('redbook', 'document').slice(0, 10)];
+        t1 = 45 * 60; t2 = 30 * 60; t3 = 30 * 60;
+      } else if (preset === 'cbt3') {
+        title = 'Đề chuẩn CBT #3 (Quyển Vàng A · 80 câu)';
+        p1 = [...byC('yellowbook', 'p1_s1').slice(0, 5), ...byC('yellowbook', 'p1_s2').slice(0, 8), ...byC('yellowbook', 'p1_s3').slice(0, 12)];
+        p2 = [...byC('yellowbook', 'p2_s1').slice(0, 13), ...byC('yellowbook', 'p2_s2').slice(0, 12)];
+        p3 = [...byD('jitsuryoku', 'vocab').slice(0, 10), ...byD('jitsuryoku', 'expression').slice(0, 10), ...byD('jitsuryoku', 'document').slice(0, 10)];
+        t1 = 45 * 60; t2 = 30 * 60; t3 = 30 * 60;
+      } else if (preset === 'cbt4') {
+        title = 'Đề chuẩn CBT #4 (Quyển Vàng B · 80 câu)';
+        p1 = [
+          ...byC('yellowbook', 'p1_s1').slice(5, 10),
+          ...byC('yellowbook', 'p1_s2').slice(8, 12),
+          ...byC('mcbooks', 'p1_s2').slice(8, 10),
+          ...byC('redbook', 'p1_s2').slice(8, 10),
+          ...byC('yellowbook', 'p1_s3').slice(12, 24)
+        ];
+        p2 = [...byC('yellowbook', 'p2_s1').slice(13, 26), ...byC('yellowbook', 'p2_s2').slice(12, 24)];
+        p3 = [...byD('jitsuryoku', 'vocab').slice(10, 20), ...byD('jitsuryoku', 'expression').slice(10, 20), ...byD('jitsuryoku', 'document').slice(10, 20)];
+        t1 = 45 * 60; t2 = 30 * 60; t3 = 30 * 60;
       } else if (preset === 'mini40') {
         title = 'Đề rút gọn CBT (40 câu)';
         p1 = [...pickN(byC(null, 'p1_s1'), 3), ...pickN(byC(null, 'p1_s2'), 4), ...pickN(byC(null, 'p1_s3'), 5)];
@@ -625,6 +656,7 @@
       const now = new Date();
       const dateStr = `${String(now.getDate()).padStart(2, '0')}/${String(now.getMonth() + 1).padStart(2, '0')}/${now.getFullYear()} ${String(now.getHours()).padStart(2, '0')}:${String(now.getMinutes()).padStart(2, '0')}`;
       this._saveHistory({
+        preset: ex.preset,
         title: ex.title,
         date: dateStr,
         score,
