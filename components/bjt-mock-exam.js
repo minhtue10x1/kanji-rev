@@ -102,9 +102,15 @@
         margin-bottom: 0.9rem; max-height: 360px; overflow-y: auto;
       }
       .bm-img {
-        display: block; max-width: 100%; max-height: 340px; margin: 0.65rem auto;
+        display: block; max-width: 100%; max-height: 380px; margin: 0.65rem auto;
         border-radius: 8px; border: 1.5px solid var(--border); cursor: zoom-in; background: #fff;
       }
+      .bm-yt-wrap {
+        position: relative; width: 100%; max-width: 640px; aspect-ratio: 16 / 9;
+        margin: 0.65rem auto 0.9rem; border-radius: 10px; overflow: hidden;
+        border: 2px solid var(--manga-ink, #16161A); background: #000;
+      }
+      .bm-yt-wrap iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
       .bm-audio-bar {
         display: flex; align-items: center; gap: 0.75rem; flex-wrap: wrap;
         padding: 0.7rem 0.9rem; border-radius: 10px; border: 1.5px solid rgba(15,118,110,0.4);
@@ -173,6 +179,7 @@
     constructor(bjtWorkspace) {
       this.ws = bjtWorkspace;
       this.strictMode = true; // true = 1-play CBT lock, false = practice replay
+      this.kankenData = null;
       this.exam = null;
       this.timerId = null;
       this.audioEl = null;
@@ -230,8 +237,11 @@
         this.render();
         return;
       }
-      body.innerHTML = '<div style="text-align:center; padding:2.5rem; color:var(--text-muted);">Đang tải ngân hàng đề thi thử BJT (417 câu)...</div>';
-      const [ok1, ok2] = await Promise.all([this.ws.ensureDataLoaded(), this.ws.ensureChoukaiLoaded()]);
+      body.innerHTML = '<div style="text-align:center; padding:2.5rem; color:var(--text-muted);">Đang tải ngân hàng đề thi thử BJT (441 câu)...</div>';
+      const loadKanken = this.kankenData
+        ? Promise.resolve(true)
+        : fetch('/data/bjt-kanken-official.json?v=1').then(r => r.ok ? r.json() : null).then(d => { this.kankenData = d; return !!d; }).catch(() => false);
+      const [ok1, ok2] = await Promise.all([this.ws.ensureDataLoaded(), this.ws.ensureChoukaiLoaded(), loadKanken]);
       if (!ok1 || !ok2) {
         body.innerHTML = '<div style="text-align:center; padding:2rem; color:var(--danger);">Không thể tải đủ dữ liệu đề thi BJT. Vui lòng thử lại.</div>';
         return;
@@ -300,6 +310,28 @@
           <button class="it-pill-btn ${this.strictMode ? 'active' : ''}" onclick="app.bjtWorkspace.mockExam.setStrictMode(true)">🔒 Chuẩn CBT thật (1 lượt nghe duy nhất)</button>
           <button class="it-pill-btn ${!this.strictMode ? 'active' : ''}" onclick="app.bjtWorkspace.mockExam.setStrictMode(false)">🔓 Chế độ luyện tập (nghe lại tự do)</button>
         </div>
+
+        ${this.kankenData && Array.isArray(this.kankenData.questions) && this.kankenData.questions.length ? (() => {
+          const kb = bestByPreset['kanken24'];
+          const klv = kb ? getBjtLevel(kb.score) : null;
+          return `
+            <div class="bm-box" style="border-color:#0F766E; background:linear-gradient(135deg, rgba(15,118,110,0.08), var(--surface, #fff)); margin-bottom:1rem;">
+              <div style="display:flex; justify-content:space-between; align-items:center; gap:0.85rem; flex-wrap:wrap;">
+                <div style="flex:1; min-width:240px;">
+                  <div style="display:flex; align-items:center; gap:0.5rem; flex-wrap:wrap;">
+                    <span class="bm-badge" style="background:#0F766E; color:#fff; border-color:#0F766E;">🏛️ MỚI 100% · CHÍNH THỨC KANKEN</span>
+                    ${kb ? `<span style="font-family:var(--font-mono); font-size:0.78rem; font-weight:800; color:${klv.color};">${kb.score}/800 (${klv.level})</span>` : `<span style="font-size:0.76rem; color:var(--text-muted);">Chưa thi</span>`}
+                  </div>
+                  <div style="font-size:1.08rem; font-weight:800; margin-top:0.35rem;">🏛️ Đề mẫu chính thức BJT Kanken (24 câu · 45 phút)</div>
+                  <div style="font-size:0.82rem; color:var(--text-muted); margin-top:0.2rem; line-height:1.5;">
+                    Trích trực tiếp từ trang chủ <strong>kanken.or.jp/bjt</strong> (hoàn toàn mới, không trùng 417 câu cũ): <strong>第1部 聴解 8 câu</strong> (video CBT thật) · <strong>第2部 聴読解 8 câu</strong> (video CBT thật) · <strong>第3部 読解 8 câu</strong> (màn hình CBT thật) kèm giải thích chính thức dịch tiếng Việt.
+                  </div>
+                </div>
+                <button class="btn btn-primary" onclick="app.bjtWorkspace.mockExam.startExam('kanken24')">${kb ? 'Thi lại Đề Kanken →' : 'Làm Đề Kanken (24 câu) →'}</button>
+              </div>
+            </div>
+          `;
+        })() : ''}
 
         <div class="bm-grid">
           ${fixedExams.map(ex => {
@@ -378,7 +410,14 @@
       let p1 = [], p2 = [], p3 = [];
       let t1 = 45 * 60, t2 = 30 * 60, t3 = 30 * 60;
 
-      if (preset === 'cbt1') {
+      if (preset === 'kanken24') {
+        const kq = (this.kankenData && this.kankenData.questions) || [];
+        title = 'Đề mẫu chính thức Kanken (24 câu)';
+        p1 = kq.filter(q => q.part === 1);
+        p2 = kq.filter(q => q.part === 2);
+        p3 = kq.filter(q => q.part === 3);
+        t1 = 15 * 60; t2 = 15 * 60; t3 = 15 * 60;
+      } else if (preset === 'cbt1') {
         title = 'Đề chuẩn CBT #1 (MCBooks · 80 câu)';
         p1 = [...byC('mcbooks', 'p1_s1').slice(0, 5), ...byC('mcbooks', 'p1_s2').slice(0, 8), ...byC('mcbooks', 'p1_s3').slice(0, 12)];
         p2 = [...byC('mcbooks', 'p2_s1').slice(0, 13), ...byC('mcbooks', 'p2_s2').slice(0, 12)];
@@ -743,6 +782,12 @@
             <span class="bm-badge">${esc(q.sectionLabel || part.labelJp)}</span>
           </div>
 
+          ${q.youtubeUrl ? `
+            <div class="bm-yt-wrap">
+              <iframe src="${esc(q.youtubeUrl)}" title="BJT Official Sample Video" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            </div>
+          ` : ''}
+
           ${q.audioUrl ? `
             <div class="bm-audio-bar">
               <button class="btn btn-sm btn-primary" id="bm-audio-btn" ${this.strictMode && playCount >= 1 ? 'disabled' : ''} onclick="app.bjtWorkspace.mockExam.playCurrentAudio()">
@@ -870,16 +915,23 @@
               <div style="display:flex; justify-content:space-between; align-items:center; gap:0.5rem; flex-wrap:wrap; margin-bottom:0.45rem;">
                 <span class="bm-badge">${esc(item.part.labelJp)} · Câu ${item.qIdx + 1}</span>
                 <div style="display:flex; align-items:center; gap:0.45rem;">
-                  ${q.audioUrl ? `<button class="btn btn-sm" onclick="app.bjtWorkspace.mockExam.playReviewAudio('${esc(q.audioUrl)}')">🔊 Nghe lại</button>` : ''}
+                  ${q.youtubeUrl ? `
+            <div class="bm-yt-wrap">
+              <iframe src="${esc(q.youtubeUrl)}" title="BJT Official Sample Video" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            </div>
+          ` : ''}
+
+          ${q.audioUrl ? `<button class="btn btn-sm" onclick="app.bjtWorkspace.mockExam.playReviewAudio('${esc(q.audioUrl)}')">🔊 Nghe lại</button>` : ''}
                   <strong style="font-size:0.84rem; color:${item.ok ? '#16A34A' : '#DC2626'};">${item.ok ? '✓ Đúng' : '✕ Sai'}</strong>
                 </div>
               </div>
+              ${q.youtubeUrl ? `<details style="margin-bottom:0.45rem;"><summary style="cursor:pointer; font-size:0.82rem; font-weight:700; color:var(--accent);">🎬 Xem lại Video CBT chính thức</summary><div class="bm-yt-wrap" style="margin-top:0.4rem;"><iframe src="${esc(q.youtubeUrl)}" title="BJT Official Sample Video" allowfullscreen></iframe></div></details>` : ''}
               ${q.imageUrl ? `<img class="bm-img" style="max-height:220px;" src="${esc(q.imageUrl)}" alt="Minh họa" onclick="app.bjtWorkspace.mockExam.zoomImage('${esc(q.imageUrl)}')">` : ''}
               ${q.passageJa ? `<details style="margin-bottom:0.45rem;"><summary style="cursor:pointer; font-size:0.82rem; font-weight:700; color:var(--accent);">Xem đoạn văn / tài liệu</summary><div class="bm-passage" style="margin-top:0.35rem; max-height:220px;">${esc(q.passageJa)}</div></details>` : ''}
               <div style="font-family:var(--font-jp); font-weight:700; font-size:0.95rem; margin-bottom:0.35rem;">${esc(q.questionJa)}</div>
               <div style="font-size:0.84rem; margin-bottom:0.4rem;">
                 <span>Bạn chọn: <strong style="color:${item.ok ? '#16A34A' : '#DC2626'};">${esc(pickedStr)}</strong></span>
-                ${!item.ok ? ` · <span>Đáp án đúng: <strong style="color:#16A34A;">${esc(ansStr)}</strong></span>` : ''}
+                ${!item.ok ? ` · <span>Đáp án đúng: <strong style="color:#16A34A;">${esc(q.answerLabelJa || ansStr)}</strong></span>` : (q.answerLabelJa ? ` · <span style="color:var(--text-muted);">${esc(q.answerLabelJa)}</span>` : '')}
               </div>
               ${q.explanationVi ? `<div style="font-size:0.84rem; color:var(--text-muted); line-height:1.6; border-top:1px dashed var(--border); padding-top:0.45rem;">${esc(q.explanationVi)}</div>` : ''}
               ${q.scriptJa ? `<details style="margin-top:0.45rem;"><summary style="cursor:pointer; font-size:0.82rem; font-weight:700; color:var(--accent);">📜 Xem Script tiếng Nhật</summary><div style="font-family:var(--font-jp); font-size:0.84rem; white-space:pre-wrap; line-height:1.7; margin-top:0.35rem; padding:0.65rem; border-radius:8px; background:var(--bg-soft, rgba(0,0,0,0.03));">${esc(q.scriptJa)}</div></details>` : ''}
