@@ -180,6 +180,7 @@
       this.ws = bjtWorkspace;
       this.strictMode = true; // true = 1-play CBT lock, false = practice replay
       this.kankenData = null;
+      this.cbt5Data = null;
       this.exam = null;
       this.timerId = null;
       this.audioEl = null;
@@ -237,11 +238,14 @@
         this.render();
         return;
       }
-      body.innerHTML = '<div style="text-align:center; padding:2.5rem; color:var(--text-muted);">Đang tải ngân hàng đề thi thử BJT (441 câu)...</div>';
+      body.innerHTML = '<div style="text-align:center; padding:2.5rem; color:var(--text-muted);">Đang tải ngân hàng đề thi thử BJT (521 câu)...</div>';
       const loadKanken = this.kankenData
         ? Promise.resolve(true)
         : fetch('/data/bjt-kanken-official.json?v=1').then(r => r.ok ? r.json() : null).then(d => { this.kankenData = d; return !!d; }).catch(() => false);
-      const [ok1, ok2] = await Promise.all([this.ws.ensureDataLoaded(), this.ws.ensureChoukaiLoaded(), loadKanken]);
+      const loadCbt5 = this.cbt5Data
+        ? Promise.resolve(true)
+        : fetch('/data/bjt-cbt5.json?v=1').then(r => r.ok ? r.json() : null).then(d => { this.cbt5Data = d; return !!d; }).catch(() => false);
+      const [ok1, ok2] = await Promise.all([this.ws.ensureDataLoaded(), this.ws.ensureChoukaiLoaded(), loadKanken, loadCbt5]);
       if (!ok1 || !ok2) {
         body.innerHTML = '<div style="text-align:center; padding:2rem; color:var(--danger);">Không thể tải đủ dữ liệu đề thi BJT. Vui lòng thử lại.</div>';
         return;
@@ -293,6 +297,14 @@
           sub: '第1部 聴解 25 câu (45p) · 第2部 聴読解 25 câu (30p) · 第3部 読解 30 câu (30p)'
         }
       ];
+      if (this.cbt5Data && Array.isArray(this.cbt5Data.questions) && this.cbt5Data.questions.length === 80) {
+        fixedExams.unshift({
+          id: 'cbt5',
+          tag: '🆕 MỚI 100% · 80 CÂU · 105 PHÚT · AUDIO NEURAL',
+          title: '🌟 Đề chuẩn CBT #5 (Biên soạn mới · J2–J1+)',
+          sub: '80 câu mới hoàn toàn không trùng sách cũ · Audio hội thoại Nam/Nữ Neural · 第1部 25c (45p) · 第2部 25c (30p) · 第3部 30c (30p)'
+        });
+      }
 
       body.innerHTML = `
         <div class="it-hero" style="margin-bottom:1rem;">
@@ -417,6 +429,13 @@
         p2 = kq.filter(q => q.part === 2);
         p3 = kq.filter(q => q.part === 3);
         t1 = 15 * 60; t2 = 15 * 60; t3 = 15 * 60;
+      } else if (preset === 'cbt5') {
+        const q5 = (this.cbt5Data && this.cbt5Data.questions) || [];
+        title = 'Đề chuẩn CBT #5 (Biên soạn mới · 80 câu)';
+        p1 = q5.filter(q => q.part === 1);
+        p2 = q5.filter(q => q.part === 2);
+        p3 = q5.filter(q => q.part === 3);
+        t1 = 45 * 60; t2 = 30 * 60; t3 = 30 * 60;
       } else if (preset === 'cbt1') {
         title = 'Đề chuẩn CBT #1 (MCBooks · 80 câu)';
         p1 = [...byC('mcbooks', 'p1_s1').slice(0, 5), ...byC('mcbooks', 'p1_s2').slice(0, 8), ...byC('mcbooks', 'p1_s3').slice(0, 12)];
