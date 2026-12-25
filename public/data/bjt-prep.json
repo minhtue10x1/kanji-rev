@@ -5854,6 +5854,1241 @@
       ],
       "answerIndex": 2,
       "explanationVi": "Đáp án đúng là 3 (8万円: 8 man yên). Đối chiếu từng điều khoản trong quy định: ① Theo Điều 2, đối tượng được hưởng là nhân viên làm việc từ 6 tháng trở lên → cả nữ (7 tháng) và nam (8 năm) đều đủ điều kiện. ② Theo Điều 4: Nhân viên nữ dưới 1 năm được 1 man yên; nhân viên nam từ 5 năm trở lên được 7 man yên. ③ Điều 4 ghi rõ: 「両者が社員の場合は、おのおのに支給する」 (Nếu cả hai đều là nhân viên công ty thì chi trả cho MỖI NGƯỜI). Vậy tổng cộng hai người nhận được 1 + 7 = 8 man yên."
+    },
+    {
+      "id": "q4_p3_01",
+      "number": 1,
+      "part": 3,
+      "section": "vocab",
+      "sectionLabel": "第3部 Sec.1 語彙・文法問題",
+      "source": "kanken_q4",
+      "sourceLabel": "Đề Chính Thức Kanken #1",
+      "passageJa": "",
+      "questionJa": "当初、この条件に対し、先方は難色を＿＿＿＿が、交渉の結果、契約にこぎつけた。",
+      "options": [
+        "発した",
+        "出した",
+        "付けた",
+        "示した"
+      ],
+      "answerIndex": 3,
+      "explanationVi": "Câu hỏi về cụm từ quán dụng. Câu văn diễn đạt rằng ban đầu đối tác tỏ thái độ không đồng tình trước điều kiện này, nhưng nhờ đàm phán cuối cùng cũng ký được hợp đồng. Cụm cố định là 「難色を示す」 (tỏ vẻ miễn cưỡng, không tán thành). Vì vậy đáp án đúng là 4 「示した」. 「発する」 và 「出す」 tuy có nét nghĩa gần nhưng không đi cùng 「難色」; 「付ける」 cũng không dùng trong cụm này."
+    },
+    {
+      "id": "q4_p3_02",
+      "number": 2,
+      "part": 3,
+      "section": "vocab",
+      "sectionLabel": "第3部 Sec.1 語彙・文法問題",
+      "source": "kanken_q4",
+      "sourceLabel": "Đề Chính Thức Kanken #1",
+      "passageJa": "",
+      "questionJa": "もう少し早く対策を立てていたら、販売数の前年割れは＿＿＿＿できただろう。",
+      "options": [
+        "逃避",
+        "回避",
+        "退避",
+        "忌避"
+      ],
+      "answerIndex": 1,
+      "explanationVi": "Câu hỏi phân biệt từ đồng nghĩa mang nghĩa 'tránh'. Ngữ cảnh nói rằng nếu lập đối sách sớm hơn thì đã có thể tránh để doanh số bán hàng giảm dưới mức năm trước (không để sự việc xấu xảy ra). 1 「逃避」 là trốn tránh thực tại/sự việc; 2 「回避」 là né tránh để sự cố/tình huống xấu không xảy ra (phù hợp nhất); 3 「退避」 là lùi lại, sơ tán tránh nguy hiểm tại một địa điểm; 4 「忌避」 là ghét bỏ, né tránh. Đáp án đúng là 2 「回避」."
+    },
+    {
+      "id": "q4_p3_03",
+      "number": 3,
+      "part": 3,
+      "section": "vocab",
+      "sectionLabel": "第3部 Sec.1 語彙・文法問題",
+      "source": "kanken_q4",
+      "sourceLabel": "Đề Chính Thức Kanken #1",
+      "passageJa": "",
+      "questionJa": "転勤して一か月たちましたが、＿＿＿＿海外暮らしは初めてなもので、四苦八苦しております。",
+      "options": [
+        "なにやら",
+        "なにかと",
+        "なにとぞ",
+        "なにぶん"
+      ],
+      "answerIndex": 3,
+      "explanationVi": "Câu hỏi chọn phó từ phù hợp ngữ cảnh. 1 「なにやら」 nghĩa là 'không rõ cái gì / có vẻ gì đó' nên không hợp. 2 「なにかと」 nghĩa là 'đủ thứ chuyện / chuyện này chuyện kia' cũng không thông nghĩa với vế sau. 3 「なにとぞ」 nghĩa là 'xin vui lòng / tha thiết nhờ cậy', không hợp. 4 「なにぶん」 ngoài nghĩa giống 「なにとぞ」 còn có nghĩa là 'dù sao thì / bởi vì (lần đầu, mới bắt đầu...)' (như 「なにぶん初心者なので」), rất khớp với 「なにぶん海外暮らしは初めてなもので」. Đáp án đúng là 4 「なにぶん」."
+    },
+    {
+      "id": "q4_p3_04",
+      "number": 4,
+      "part": 3,
+      "section": "vocab",
+      "sectionLabel": "第3部 Sec.1 語彙・文法問題",
+      "source": "kanken_q4",
+      "sourceLabel": "Đề Chính Thức Kanken #1",
+      "passageJa": "",
+      "questionJa": "社員の能力を＿＿＿＿、適材適所の配置を考えたい。",
+      "options": [
+        "見極め",
+        "見限り",
+        "見切り",
+        "見通し"
+      ],
+      "answerIndex": 0,
+      "explanationVi": "Câu hỏi chọn động từ phù hợp. 「適材適所」 nghĩa là bố trí đúng người đúng việc theo năng lực và tố chất. Để làm được điều đó cần đánh giá kỹ lưỡng năng lực nhân viên. 1 「見極める」 nghĩa là nhìn nhận, xác định thấu đáo, chính xác — hoàn toàn phù hợp. 2 「見限る」 là từ bỏ vì thấy không còn triển vọng; 3 「見切る」 là cắt đứt quan hệ / bỏ cuộc; 4 「見通す」 là dự đoán trước tương lai (như 「将来を見通す」), không dùng với 「能力」. Đáp án đúng là 1 「見極め」."
+    },
+    {
+      "id": "q4_p3_05",
+      "number": 5,
+      "part": 3,
+      "section": "vocab",
+      "sectionLabel": "第3部 Sec.1 語彙・文法問題",
+      "source": "kanken_q4",
+      "sourceLabel": "Đề Chính Thức Kanken #1",
+      "passageJa": "",
+      "questionJa": "開発に力を注ぎ、ようやく商品化にこぎつけた＿＿＿＿、この商品は売れない。",
+      "options": [
+        "わりには",
+        "からには",
+        "からこそ",
+        "ことから"
+      ],
+      "answerIndex": 0,
+      "explanationVi": "Câu hỏi về biểu hiện nối vế câu. Vế trước nói đã dốc sức phát triển và cuối cùng cũng thương mại hóa được, theo lẽ thường sẽ kỳ vọng bán chạy; nhưng vế sau lại là 'sản phẩm này không bán được' (trái với dự đoán). 1 「わりには」 diễn tả kết quả trái ngược với mức độ/dự đoán ở vế trước — hoàn toàn khớp. 2 「からには」 (một khi đã... thì đương nhiên...), 3 「からこそ」 (chính vì... nên...), và 4 「ことから」 (từ nguyên nhân/lý do đó nên...) đều không nối được với vế nghịch lý 「売れない」. Đáp án đúng là 1 「わりには」."
+    },
+    {
+      "id": "q4_p3_06",
+      "number": 6,
+      "part": 3,
+      "section": "vocab",
+      "sectionLabel": "第3部 Sec.1 語彙・文法問題",
+      "source": "kanken_q4",
+      "sourceLabel": "Đề Chính Thức Kanken #1",
+      "passageJa": "",
+      "questionJa": "製品が良くない＿＿＿＿、今回は予算的に難しいので購入を見送りたい。",
+      "options": [
+        "ということはないので",
+        "といったところで",
+        "ということではないが",
+        "といったために"
+      ],
+      "answerIndex": 2,
+      "explanationVi": "Câu văn có ý chính là 'lần này do khó khăn về ngân sách nên muốn hoãn việc mua hàng'. 3 「ということではないが」 tạo thành 'không phải là sản phẩm không tốt, nhưng lần này do ngân sách khó khăn nên muốn hoãn mua' — rất tự nhiên và logic. 1 「ということはないので」 (vì sản phẩm không tệ nên... hoãn mua) bị vô nghĩa; 2 「といったところで」 (dù cho sản phẩm có không tốt thì...) mâu thuẫn với vế sau; 4 「といったために」 khiến hai lý do chồng chéo thiếu tự nhiên. Đáp án đúng là 3 「ということではないが」."
+    },
+    {
+      "id": "q4_p3_07",
+      "number": 7,
+      "part": 3,
+      "section": "vocab",
+      "sectionLabel": "第3部 Sec.1 語彙・文法問題",
+      "source": "kanken_q4",
+      "sourceLabel": "Đề Chính Thức Kanken #1",
+      "passageJa": "",
+      "questionJa": "A：今度の出張申請について、うまく通るよう部長に話をしておいたよ。\nB：＿＿＿＿ありがとうございます。必ず良い結果を持って帰ります。",
+      "options": [
+        "ご忠告",
+        "ご発言",
+        "ご配慮",
+        "ご注意"
+      ],
+      "answerIndex": 2,
+      "explanationVi": "A nói đã nói chuyện trước với trưởng phòng để đơn xin đi công tác của B được duyệt thuận lợi. B cảm ơn sự quan tâm, chu đáo mà A đã dành cho mình. 1 「忠告」 là lời khuyên răn chỉ ra khuyết điểm; 2 「発言」 là lời phát biểu; 3 「配慮」 là sự quan tâm, lo lắng, thu xếp chu đáo cho người khác (kèm tiền tố kính ngữ 「ご」); 4 「注意」 là lời nhắc nhở, cảnh báo. Do đó đáp án đúng là 3 「ご配慮」."
+    },
+    {
+      "id": "q4_p3_08",
+      "number": 8,
+      "part": 3,
+      "section": "vocab",
+      "sectionLabel": "第3部 Sec.1 語彙・文法問題",
+      "source": "kanken_q4",
+      "sourceLabel": "Đề Chính Thức Kanken #1",
+      "passageJa": "",
+      "questionJa": "主力企画の担当になったが、私には、やや＿＿＿＿が重いと感じる。",
+      "options": [
+        "荷",
+        "口",
+        "腰",
+        "尻"
+      ],
+      "answerIndex": 0,
+      "explanationVi": "Câu hỏi về thành ngữ quán dụng với 「重い」. Người nói được giao phụ trách dự án chủ lực và cảm thấy trách nhiệm/gánh nặng hơi quá sức so với năng lực bản thân. 1 「荷が重い」 nghĩa là gánh nặng, trách nhiệm quá lớn so với sức mình — khớp hoàn toàn. 2 「口が重い」 là ít nói; 3 「腰が重い」 và 4 「尻が重い」 đều nghĩa là chậm chạp, ngại bắt tay vào hành động, không phù hợp ngữ cảnh. Đáp án đúng là 1 「荷」."
+    },
+    {
+      "id": "q4_p3_09",
+      "number": 9,
+      "part": 3,
+      "section": "vocab",
+      "sectionLabel": "第3部 Sec.1 語彙・文法問題",
+      "source": "kanken_q4",
+      "sourceLabel": "Đề Chính Thức Kanken #1",
+      "passageJa": "",
+      "questionJa": "最近の製品の売れ行きは、市場が冷え込んでいるせいか、＿＿＿＿だ。",
+      "options": [
+        "すっきり",
+        "あっさり",
+        "きっかり",
+        "さっぱり"
+      ],
+      "answerIndex": 3,
+      "explanationVi": "Câu hỏi về từ tượng hình/tượng thái. Cụm 「市場が冷え込んでいるせいか」 (có lẽ do thị trường đang trầm lắng) cho thấy tình hình tiêu thụ sản phẩm không tốt. 1 「すっきり」 (sảng khoái, gọn gàng) và 2 「あっさり」 (nhẹ nhàng, không ngấy/không rườm rà) không dùng cho tình huống tiêu cực; 3 「きっかり」 (đúng vừa khít số lượng/thời gian) không liên quan. 4 「さっぱり」 ngoài nghĩa thanh thoát còn có nghĩa là 'hoàn toàn không tốt / ế ẩm, chẳng ra sao' (「売れ行きがさっぱりだ」). Đáp án đúng là 4 「さっぱり」."
+    },
+    {
+      "id": "q4_p3_10",
+      "number": 10,
+      "part": 3,
+      "section": "vocab",
+      "sectionLabel": "第3部 Sec.1 語彙・文法問題",
+      "source": "kanken_q4",
+      "sourceLabel": "Đề Chính Thức Kanken #1",
+      "passageJa": "",
+      "questionJa": "商品はまだ残っているが、大幅な値引きをして＿＿＿＿、売る気はない。",
+      "options": [
+        "まで",
+        "さえ",
+        "でも",
+        "こそ"
+      ],
+      "answerIndex": 0,
+      "explanationVi": "Câu hỏi chọn trợ từ nối mệnh đề. Ngữ cảnh: hàng vẫn còn tồn nhưng không có ý định phải giảm giá mạnh đến mức đó để bán. 1 「〜てまで」 diễn tả mức độ cực đoan ('đến mức làm việc X cũng không muốn...'), ghép thành 「大幅な値引きをしてまで、売る気はない」 rất tự nhiên. 2 「さえ」 (đến cả... cũng không) gây mâu thuẫn logic với 「売る気はない」 (nếu dùng 「さえ」 thì vế sau phải là 「売れなかった」); 3 「でも」 (dù có... đi nữa) phải đi với vế khẳng định 「売りたい」; 4 「こそ」 nhấn mạnh nguyên nhân cũng phải đi với 「売れる」. Đáp án đúng là 1 「まで」."
+    },
+    {
+      "id": "q4_p3_11",
+      "number": 11,
+      "part": 3,
+      "section": "expression",
+      "sectionLabel": "第3部 Sec.2 表現読解問題",
+      "source": "kanken_q4",
+      "sourceLabel": "Đề Chính Thức Kanken #1",
+      "passageJa": "",
+      "questionJa": "A：遠いところ、わざわざお越しくださいまして、ありがとうございました。今、お茶をお持ちします。\nB：どうぞ、＿＿＿＿。",
+      "options": [
+        "ご遠慮なく",
+        "ご心配なく",
+        "お構いなく",
+        "お見逃しなく"
+      ],
+      "answerIndex": 2,
+      "explanationVi": "Tình huống nhân viên công ty đón khách đến thăm và định mang trà ra mời. Câu đáp cố định khi khách muốn bảo chủ nhà không cần bận tâm tiếp đãi là 「どうぞ、お構いなく」 (Xin đừng bận tâm / Xin cứ tự nhiên, đừng khách sáo). 1 「ご遠慮なく」 (xin đừng ngại) là lời nói với người nhận sự tiếp đãi chứ không nói ngược lại; 2 「ご心配なく」 (xin đừng lo lắng) không đúng sắc thái (phải là 「お気遣いなく」 mới đúng); 4 「お見逃しなく」 (xin đừng bỏ lỡ) vô nghĩa trong ngữ cảnh này. Đáp án đúng là 3 「お構いなく」."
+    },
+    {
+      "id": "q4_p3_12",
+      "number": 12,
+      "part": 3,
+      "section": "expression",
+      "sectionLabel": "第3部 Sec.2 表現読解問題",
+      "source": "kanken_q4",
+      "sourceLabel": "Đề Chính Thức Kanken #1",
+      "passageJa": "",
+      "questionJa": "A：はじめまして。BMラジオの田中と申します。\nB：あなたが田中さんですね。おうわさはかねがね＿＿＿＿。",
+      "options": [
+        "伺ってまいります",
+        "伺っております",
+        "伺っていただきます",
+        "伺います"
+      ],
+      "answerIndex": 1,
+      "explanationVi": "Tình huống lần đầu gặp mặt, B nói xã giao đề cao A: 'Tôi đã nghe danh anh từ lâu rồi' (「かねがね」 = từ trước tới nay luôn). 「伺う」 là khiêm nhường ngữ của 「聞く」. Để diễn tả trạng thái đã và đang nghe từ trước đến giờ, dùng 「聞いております」 -> khiêm nhường ngữ là 2 「伺っております」. 1 「伺ってまいります」 (nghe rồi đến/từ nay sẽ nghe), 3 「伺っていただきます」 (được anh nghe giúp), 4 「伺います」 (sẽ nghe) đều sai về thì và nghĩa. Đáp án đúng là 2 「伺っております」."
+    },
+    {
+      "id": "q4_p3_13",
+      "number": 13,
+      "part": 3,
+      "section": "expression",
+      "sectionLabel": "第3部 Sec.2 表現読解問題",
+      "source": "kanken_q4",
+      "sourceLabel": "Đề Chính Thức Kanken #1",
+      "passageJa": "",
+      "questionJa": "＿＿＿＿、こちらにお名前をご記入いただけますでしょうか。",
+      "options": [
+        "嫌でなければ",
+        "差し支えなければ",
+        "残念ですが",
+        "せっかくですが"
+      ],
+      "answerIndex": 1,
+      "explanationVi": "Câu hỏi về từ đệm (クッション言葉) mở đầu câu nhờ vả rất lịch sự (「ご記入いただけますでしょうか」). 2 「差し支えなければ」 (nếu không có gì bất tiện/trở ngại) là cách nói gián tiếp, tôn trọng để đối phương dễ từ chối nếu cần, rất phù hợp với câu nhờ lịch sự. 1 「嫌でなければ」 (nếu không ghét) mang sắc thái ép buộc, thất lễ và không cân xứng với mức độ kính ngữ vế sau; 3 「残念ですが」 và 4 「せっかくですが」 đều là từ đệm dùng khi từ chối. Đáp án đúng là 2 「差し支えなければ」."
+    },
+    {
+      "id": "q4_p3_14",
+      "number": 14,
+      "part": 3,
+      "section": "expression",
+      "sectionLabel": "第3部 Sec.2 表現読解問題",
+      "source": "kanken_q4",
+      "sourceLabel": "Đề Chính Thức Kanken #1",
+      "passageJa": "",
+      "questionJa": "先日は資料をお送りくださりありがとうございました。\n＿＿＿＿、資料を追加でもう1部お送りくださいますようお願いいたします。",
+      "options": [
+        "お手数をおかけいたしますが",
+        "ご足労をおかけいたしますが",
+        "せっかくでございますが",
+        "お気の毒でございますが"
+      ],
+      "answerIndex": 0,
+      "explanationVi": "Người nói cảm ơn đối phương đã gửi tài liệu và nhờ gửi thêm 1 bản nữa. Cần chọn từ đệm xin lỗi vì làm phiền công sức, thời gian của đối phương. 1 「お手数をおかけいたしますが」 (Xin lỗi làm phiền anh/chị tốn công) là chính xác nhất. 2 「ご足労をおかけいたしますが」 chỉ dùng khi đối phương phải cất công đi lại trực tiếp; 3 「せっかくでございますが」 dùng khi từ chối thiện ý; 4 「お気の毒でございますが」 dùng để bày tỏ sự thương cảm. Đáp án đúng là 1 「お手数をおかけいたしますが」."
+    },
+    {
+      "id": "q4_p3_15",
+      "number": 15,
+      "part": 3,
+      "section": "expression",
+      "sectionLabel": "第3部 Sec.2 表現読解問題",
+      "source": "kanken_q4",
+      "sourceLabel": "Đề Chính Thức Kanken #1",
+      "passageJa": "",
+      "questionJa": "A：折り返し、お電話をいただきたいのですが、連絡先は03-××××-1234までお願いします。\nB：かしこまりました。確認のため、＿＿＿＿。",
+      "options": [
+        "言い返します",
+        "繰り返し復唱いたします",
+        "復唱いたします",
+        "再度お伝えします"
+      ],
+      "answerIndex": 2,
+      "explanationVi": "Tình huống nghe điện thoại và đọc lại số điện thoại đối phương vừa cung cấp để xác nhận không bị nhầm lẫn. Câu nói chuẩn mực trong kinh doanh là 3 「復唱いたします」 (Tôi xin đọc lại để xác nhận). 1 「言い返します」 thường mang nghĩa 'cãi lại'; 2 「繰り返し復唱いたします」 bị lặp nghĩa vì 「復唱」 bản thân đã có nghĩa là lặp lại lời người khác; 4 「再度お伝えします」 dùng khi truyền đạt lại thông tin từ phía mình nói ra. Đáp án đúng là 3 「復唱いたします」."
+    },
+    {
+      "id": "q4_p3_16",
+      "number": 16,
+      "part": 3,
+      "section": "expression",
+      "sectionLabel": "第3部 Sec.2 表現読解問題",
+      "source": "kanken_q4",
+      "sourceLabel": "Đề Chính Thức Kanken #1",
+      "passageJa": "",
+      "questionJa": "本日はご講演いただきありがとうございました。\nただいまお車を＿＿＿＿ので、少々お待ちください。",
+      "options": [
+        "呼ばれました",
+        "呼んでさしあげました",
+        "お呼びしました",
+        "お呼びになりました"
+      ],
+      "answerIndex": 2,
+      "explanationVi": "Người phụ trách phía ban tổ chức cảm ơn diễn giả và báo rằng mình vừa gọi xe cho diễn giả. Hành động 'gọi xe' là của phía người nói nên phải dùng khiêm nhường ngữ. 3 「お呼びしました」 (お＋Vます＋する) là khiêm nhường ngữ chuẩn xác. 1 「呼ばれました」 và 4 「お呼びになりました」 là tôn kính ngữ nên sai; 2 「呼んでさしあげました」 tuy có 「さしあげる」 nhưng khi nói trực tiếp với cấp trên/khách sẽ mang sắc thái ban ơn, thất lễ. Đáp án đúng là 3 「お呼びしました」."
+    },
+    {
+      "id": "q4_p3_17",
+      "number": 17,
+      "part": 3,
+      "section": "expression",
+      "sectionLabel": "第3部 Sec.2 表現読解問題",
+      "source": "kanken_q4",
+      "sourceLabel": "Đề Chính Thức Kanken #1",
+      "passageJa": "",
+      "questionJa": "私、これから外出いたしますので、よろしければそのお手紙も＿＿＿＿。",
+      "options": [
+        "お出しになりますか",
+        "お出しいたしませんか",
+        "出してきてもいいですか",
+        "出してまいりましょうか"
+      ],
+      "answerIndex": 3,
+      "explanationVi": "Người nói (cấp dưới, dùng 「外出いたします」) ngỏ ý nhân tiện ra ngoài sẽ mang thư của cấp trên đi gửi bưu điện giúp. Cần dùng khiêm nhường ngữ kết hợp dạng đề nghị 「〜ましょうか」. 4 「出してまいりましょうか」 (「まいる」 là khiêm nhường ngữ của 「行く／来る」) phù hợp hoàn hảo. 1 「お出しになりますか」 là tôn kính ngữ (hỏi xem đối phương có gửi không); 2 「お出しいたしませんか」 là dạng rủ rê nên không dùng cho hành động của bản thân; 3 「出してきてもいいですか」 bị trùng lặp ý xin phép với 「よろしければ」 và thiếu kính ngữ. Đáp án đúng là 4 「出してまいりましょうか」."
+    },
+    {
+      "id": "q4_p3_18",
+      "number": 18,
+      "part": 3,
+      "section": "expression",
+      "sectionLabel": "第3部 Sec.2 表現読解問題",
+      "source": "kanken_q4",
+      "sourceLabel": "Đề Chính Thức Kanken #1",
+      "passageJa": "",
+      "questionJa": "これが、常務ご自身で＿＿＿＿資料です。",
+      "options": [
+        "お集めになられた",
+        "お集めされた",
+        "集めてくださった",
+        "集めてくださらられた"
+      ],
+      "answerIndex": 2,
+      "explanationVi": "Hành động 'thu thập tài liệu' do Giám đốc điều hành (常務 — người bề trên) thực hiện, nên cần dùng tôn kính ngữ đúng chuẩn. 3 「集めてくださった」 là dạng tôn kính ngữ đúng của 「集めてくれた」. 1 「お集めになられた」 (お〜になる + れる) và 4 「集めてくださらられた」 (くださる + れる) đều mắc lỗi kính ngữ kép (二重敬語), không nên dùng. 2 「お集めされた」 trộn lẫn khiêm nhường ngữ (お〜する) với tôn kính ngữ (れる) nên sai ngữ pháp. Đáp án đúng là 3 「集めてくださった」."
+    },
+    {
+      "id": "q4_p3_19",
+      "number": 19,
+      "part": 3,
+      "section": "expression",
+      "sectionLabel": "第3部 Sec.2 表現読解問題",
+      "source": "kanken_q4",
+      "sourceLabel": "Đề Chính Thức Kanken #1",
+      "passageJa": "",
+      "questionJa": "A：赤字続きなので、このような手当などを廃止してはどうだろうか。\nB：＿＿＿＿ことはわかりますが、やはり、従業員にも生活というものがありますから、そこは慎重に考えたいと思います。",
+      "options": [
+        "申される",
+        "おっしゃる",
+        "おっしゃられる",
+        "申し上げる"
+      ],
+      "answerIndex": 1,
+      "explanationVi": "Cuộc hội thoại giữa cấp trên (A) và cấp dưới (B). B cần dùng tôn kính ngữ của 「言う」 để chỉ điều cấp trên vừa nói. 2 「おっしゃる」 là tôn kính ngữ chuẩn và ngắn gọn nhất của 「言う」. 1 「申される」 kết hợp khiêm nhường ngữ 「申す」 với trợ động từ tôn kính 「れる」 là sai; 3 「おっしゃられる」 là kính ngữ kép (二重敬語) không được khuyến khích; 4 「申し上げる」 là khiêm nhường ngữ nên không dùng cho hành động của cấp trên. Đáp án đúng là 2 「おっしゃる」."
+    },
+    {
+      "id": "q4_p3_20",
+      "number": 20,
+      "part": 3,
+      "section": "expression",
+      "sectionLabel": "第3部 Sec.2 表現読解問題",
+      "source": "kanken_q4",
+      "sourceLabel": "Đề Chính Thức Kanken #1",
+      "passageJa": "",
+      "questionJa": "このたびは、＿＿＿＿の創立記念パーティーにお招きくださりありがとうございました。",
+      "options": [
+        "弊社",
+        "弊社様",
+        "御社",
+        "御社様"
+      ],
+      "answerIndex": 2,
+      "explanationVi": "Câu hỏi về cách xưng hô tên công ty. Cụm 「お招きくださり」 cho thấy đây là tiệc kỷ niệm thành lập của công ty đối tác, nên phải dùng cách gọi công ty đối phương (「御社」), loại 1 「弊社」 và 2 「弊社様」 (vốn chỉ công ty mình). Bản thân chữ 「御」 trong 「御社」 đã mang ý kính trọng, nên không thêm 「様」 vào sau (tương tự không nói 「〇〇社長様」). Do đó 4 「御社様」 không phù hợp, đáp án đúng là 3 「御社」."
+    },
+    {
+      "id": "q4_p3_21",
+      "number": 21,
+      "part": 3,
+      "section": "document",
+      "sectionLabel": "第3部 Sec.3 総合読解問題",
+      "source": "kanken_q4",
+      "sourceLabel": "Đề Chính Thức Kanken #1",
+      "passageJa": "送信者：経理部　山田一郎\n日　時：20XX年3月9日（金）10:30\n受信者：営業部　高橋弘\n件　名：2月分の出張精算書の件\n\n営業部　高橋様\n\nお疲れ様です。\n経理部　山田です。\n\n標題の件、提出期限が2月28日（水）までとなっておりますが、\n2月8日から9日の東京出張分と2月16日の京都出張分が\nまだ提出されていません。\n恐れ入りますが、事務処理ができませんので、\n領収書を添付の上、至急、ご提出くださいますよう、お願いいたします。\n\n経理部　山田一郎\n\n内線 1234\nichiroyamada@xxx.ne.jp",
+      "questionJa": "経理部の人からメールが届きました。\n経理部の人は何をしてほしいと言っていますか。",
+      "options": [
+        "領収書を書くこと",
+        "出張の事務処理をすること",
+        "出張精算書を出すこと",
+        "出張精算書を訂正すること"
+      ],
+      "answerIndex": 2,
+      "explanationVi": "Người gửi là Yamada (Phòng Kế toán), tiêu đề email là về 'Giấy quyết toán công tác phí tháng 2' (2月分の出張精算書の件). Trong nội dung email ghi rõ hai đợt công tác tháng 2 vẫn chưa được nộp, nên yêu cầu 'đính kèm hóa đơn và nộp gấp' (領収書を添付の上、至急、ご提出くださいますよう、お願いいたします). Do đó đáp án đúng là 3 (Nộp giấy quyết toán công tác phí). Đáp án 1 sai vì hóa đơn chỉ cần đính kèm chứ không phải viết; 2 là việc của phòng kế toán; 4 không hề đề cập đến việc chỉnh sửa."
+    },
+    {
+      "id": "q4_p3_22",
+      "number": 22,
+      "part": 3,
+      "section": "document",
+      "sectionLabel": "第3部 Sec.3 総合読解問題",
+      "source": "kanken_q4",
+      "sourceLabel": "Đề Chính Thức Kanken #1",
+      "passageJa": "20XX年1月12日\n\nHARUFURU\n森田 良子 様\n\n拝復　貴店ご繁栄のこととお喜び申し上げます。平素は格別のご愛顧をいただき、ありがとうございます。\nさて、1月10日付でいただいたご注文の品は、予想外の売れ行きで現在品切れとなっております。メーカーに問い合わせたところ、ただ今、生産が追いつかない状況とのことです。せっかくご注文をいただいたのですが、納入期日のお約束ができない状態になっております。\nつきましては、後日商品の入荷があり次第、改めて当社からご連絡いたしたく、誠に恐縮ですが、今回はご了承のほどお願い申し上げます。\n敬具\n\nインテリア3D\n営業部　中井 裕美",
+      "questionJa": "次のような手紙が届きました。\nこの手紙の用件は何ですか。",
+      "options": [
+        "注文を受け付けたということ",
+        "注文分をただちには届けられないということ",
+        "注文分をキャンセルしてほしいということ",
+        "注文内容を変更してほしいということ"
+      ],
+      "answerIndex": 1,
+      "explanationVi": "Trong thư thương mại, phần nội dung chính bắt đầu sau 「さて」 và kết luận bắt đầu sau 「つきましては」. Thư nêu rằng mặt hàng đặt ngày 10/1 hiện đang hết hàng, nhà sản xuất không kịp sản xuất nên không thể cam kết đúng kỳ hạn giao hàng, khi nào hàng về sẽ liên lạc lại và mong đối tác thông cảm. Vậy mục đích chính là thông báo 2 'không thể giao ngay số hàng đã đặt'. Đáp án 1 sai; 3 sai vì không yêu cầu hủy đơn mà sẽ liên lạc lại khi có hàng; 4 không hề nhắc tới việc đổi nội dung đơn hàng."
+    },
+    {
+      "id": "q4_p3_23",
+      "number": 23,
+      "part": 3,
+      "section": "document",
+      "sectionLabel": "第3部 Sec.3 総合読解問題",
+      "source": "kanken_q4",
+      "sourceLabel": "Đề Chính Thức Kanken #1",
+      "passageJa": "送 信 者：株式会社マツダ　総務部　伊藤　花\n送信日時：20XX年5月10日　10：30\n宛　　先：ハイテック研究所　所長　田山　次郎\n件　　名：研修講師のお願い\n\nハイテック研究所\n所長　田山　次郎　様\n\nいつもお世話になっております。\n株式会社マツダ　総務部　伊藤　花です。\n早速ですが、例年お願いしております、技術部社員向けの研修講師について本年もお願いいたしたくご連絡いたしました。\n社内行事との関係上、以下の日程で予定しております。先生のご都合をお聞かせいただき、調整を行いたいと考えております。勝手ながら、10日以内に日程等についてお返事いただけるとありがたく存じます。\n毎年、先生のご講演は好評であり、本年迎えました新部員も楽しみにしております。\nご繁忙の折、恐縮ですが、どうかお引き受けいただきますよう、よろしくお願いいたします。\n\n日　　時　　20XX年6月20日（火）　午後1時から3時\n講演内容　　会社の業績と技術の向上（仮題）\n謝　　金　　30,000円（交通費別途）\n\n株式会社マツダ　総務部　伊藤　花",
+      "questionJa": "次のようなメールが届きました。\n講師の承諾について、いつまでに連絡が欲しいと書いてありますか。",
+      "options": [
+        "5月20日",
+        "5月30日",
+        "6月20日",
+        "6月30日"
+      ],
+      "answerIndex": 0,
+      "explanationVi": "Email yêu cầu phản hồi về lịch trình trong vòng 10 ngày (「10日以内に日程等についてお返事いただけるとありがたく存じます」). Xem phần đầu email thấy ngày gửi là 10/5 (「送信日時：20XX年5月10日 10：30」). Tính từ 10/5 trong vòng 10 ngày là đến ngày 20/5. Vì vậy đáp án đúng là 1 「5月20日」. 3 「6月20日」 chỉ là ngày dự kiến tổ chức buổi giảng, còn 2 và 4 không có căn cứ."
+    },
+    {
+      "id": "q4_p3_24",
+      "number": 24,
+      "part": 3,
+      "section": "document",
+      "sectionLabel": "第3部 Sec.3 総合読解問題",
+      "source": "kanken_q4",
+      "sourceLabel": "Đề Chính Thức Kanken #1",
+      "passageJa": "20XX年5月1日\n\n株式会社アオバ\n大阪支店　総務部\n田中　三郎　様\n\n京都商事株式会社\n総務部　山田　京子\n\n貴社工場見学のお願い\n\n拝啓\n　初夏の候、平素は格別のお引き立てを賜り厚く御礼申し上げます。\n　さて、弊社もこの4月に新入社員を10名受け入れ、入社当日より研修を行ってまいりました。この研修の総括として、実際の現場見学を実施したいと存じます。\n　つきましては、貴社の京都工場を見学させていただきたく、取り急ぎ書面にてお願いを送付いたします。\n　ご繁忙の折、勝手申し上げますが、下記の期間に実施いたしたく、趣旨をご理解いただき、何卒、ご協力よろしくお願いいたします。\n　なお、日程が確定しましたら、打合せにお伺いさせていただく予定です。\n　ご不明な点等ございましたら、山田（TEL　×××－×××－××××）まで、ご連絡くださいますようお願い申し上げます。\n敬具\n\n記\n\n希望日　20XX年6月1日～25日のうち、火・水・木の半日\n見学者　弊社新入社員10名および引率として総務部山田\n以上",
+      "questionJa": "取引先から、次のような文書が届きました。\n何人で、どこの工場を見学したいと言っていますか。",
+      "options": [
+        "10人で、京都商事株式会社京都工場",
+        "11人で、京都商事株式会社京都工場",
+        "10人で、株式会社アオバ京都工場",
+        "11人で、株式会社アオバ京都工場"
+      ],
+      "answerIndex": 3,
+      "explanationVi": "Cần xác định 2 thông tin: số người và nhà máy nào. Ở phần 「記」 mục 「見学者」 ghi rõ: 10 nhân viên mới của công ty gửi thư (京都商事株式会社) cộng thêm 1 người dẫn đoàn là Yamada phòng Tổng vụ -> tổng cộng 11 người. Về địa điểm: trong thư ghi 「貴社の京都工場を見学させていただきたく」 (muốn tham quan nhà máy Kyoto của Quý công ty), mà người nhận thư (貴社) là Công ty cổ phần Aoba (株式会社アオバ). Vậy đáp án đúng là 4 「11人で、株式会社アオバ京都工場」."
+    },
+    {
+      "id": "q4_p3_25",
+      "number": 25,
+      "part": 3,
+      "section": "document",
+      "sectionLabel": "第3部 Sec.3 総合読解問題",
+      "source": "kanken_q4",
+      "sourceLabel": "Đề Chính Thức Kanken #1",
+      "passageJa": "20XX年4月8日\n\nナカモト産業\n総務部長　白川太郎　様\n\nコバヤシ精機\n営業部長　山崎次郎\n\n拝復\n　貴社ますますご盛栄のこととお慶び申し上げます。平素はお引き立てを賜り、厚く御礼申し上げます。\n　さて、弊社の納入品について一律3％値下げしてほしいという貴社のご要望につきまして、早速検討し、ご希望に沿えないかと努力をいたしました。\n　しかし、諸経費、特に最近の原油高に伴い輸送費が値上がりしております。弊社といたしましては、現行の価格での取引続行をお願いしたく存じます。どうぞよろしくお願い申し上げます。\n敬具",
+      "questionJa": "取引先から、次のような文書が届きました。\nどうしたいと言っていますか。",
+      "options": [
+        "価格を上げたい",
+        "価格を下げたい",
+        "価格を変えたくない",
+        "取引をやめたい"
+      ],
+      "answerIndex": 2,
+      "explanationVi": "Thư trả lời của đối tác (コバヤシ精機) về yêu cầu giảm giá đồng loạt 3% cho hàng hóa cung cấp. Dù đã cân nhắc nhưng do các chi phí, đặc biệt là chi phí vận chuyển tăng vì giá dầu thô tăng, đối tác đề nghị tiếp tục giao dịch với mức giá hiện hành (「現行の価格での取引続行をお願いしたく存じます」). Nghĩa là họ không muốn thay đổi giá. Đáp án đúng là 3 「価格を変えたくない」."
+    },
+    {
+      "id": "q4_p3_26",
+      "number": 26,
+      "part": 3,
+      "section": "document",
+      "sectionLabel": "第3部 Sec.3 総合読解問題",
+      "source": "kanken_q4",
+      "sourceLabel": "Đề Chính Thức Kanken #1",
+      "passageJa": "20××年3月31日\n記録者　田中\n\n議事録\n\n1、日時　20××年3月28日（火）14：00～16：00\n2、場所　第2会議室\n3、出席者　山下課長、佐藤、木村、山本、田中\n4、議題　クレーム対応について\n5、決定事項\n　問題解決のために、スタッフがマニュアルを熟知して対応できるようになることが必要だと考えられる。そのために次のことを行う。\n・過去のクレーム内容を分析、集計して、それをもとに対応マニュアルを作成する。\n・スタッフにマニュアル内容を周知する。\n・スタッフにクレーム対応の研修会を定期的に行う。\n6、資料　先月のクレーム情報とその対応一覧\n7、次回予定　20××年4月27日（木）14：00～16：00",
+      "questionJa": "次の文書は、ある会議の議事録です。\nこの会議のあと、まず何をすると言っていますか。",
+      "options": [
+        "スタッフにマニュアルを熟知させる",
+        "クレーム内容の分析・集約を行う",
+        "クレーム対応のマニュアルを作成する",
+        "スタッフの研修会を開催する"
+      ],
+      "answerIndex": 1,
+      "explanationVi": "Biên bản cuộc họp có mục 「5、決定事項」 nêu trình tự các việc sẽ thực hiện để giải quyết vấn đề xử lý khiếu nại: (1) Phân tích, tổng hợp nội dung các khiếu nại trong quá khứ -> (2) Dựa trên đó tạo sổ tay hướng dẫn xử lý -> (3) Phổ biến nội dung sổ tay cho nhân viên -> (4) Tổ chức tập huấn định kỳ cho nhân viên. Như vậy việc phải làm đầu tiên (まず何をする) là phân tích và tổng hợp nội dung khiếu nại. Đáp án đúng là 2 「クレーム内容の分析・集約を行う」."
+    },
+    {
+      "id": "q4_p3_27",
+      "number": 27,
+      "part": 3,
+      "section": "document",
+      "sectionLabel": "第3部 Sec.3 総合読解問題",
+      "source": "kanken_q4",
+      "sourceLabel": "Đề Chính Thức Kanken #1",
+      "passageJa": "20XX年4月1日\n販売店各位\nTKD株式会社\n家電製品事業部\n\n拝啓　時下ますますご発展のこととお慶び申し上げます。平素より当社製品の販売に格別なご尽力を賜り、厚く御礼申し上げます。\n　さて、今年も夏物商品の販売シーズンを迎えます。昨年ご好評いただきました冷風機には、さらに洗練されたデザインと新たな機能を加えた商品を取り揃えました。\n　つきましては、皆様にご高覧いただき、本年度の販売および仕入れのご参考に供したく、下記のとおり展示内覧会を開催いたします。ご多用のところとは存じますが、万障お繰り合わせの上ご来場賜りますようご案内申し上げます。\n敬具\n\n記\n日　時　：　20XX年4月20日（水）　10:00～16:00\n場　所　：　グランドホテルプラザ　10階　鳳凰の間\n※なお、ご来場いただける場合は、同封いたしました「参加申込書」に必要事項をご記入の上、4月15日までにファックスにてお送りください。お問い合わせはメールまたは電話でお願いいたします。\n以上\n\nTEL／03-XXXX-5678\nFAX／03-XXXX-5679\nEmail／yamada@xxx.co.jp\n担当：山田",
+      "questionJa": "取引先から、次のような文書が届きました。\n内覧会に参加するためには、どうしますか。",
+      "options": [
+        "電話で申し込む",
+        "FAXで申し込む",
+        "メールで申し込む",
+        "直接会場で申し込む"
+      ],
+      "answerIndex": 1,
+      "explanationVi": "Thư mời tham dự buổi triển lãm giới thiệu sản phẩm (展示内覧会). Ở dòng lưu ý cuối phần 「記」 ghi rõ: nếu tham dự, vui lòng điền thông tin cần thiết vào 'Đơn đăng ký tham gia' gửi kèm và gửi qua FAX trước ngày 15/4 (「4月15日までにファックスにてお送りください」). Do đó đáp án đúng là 2 「FAXで申し込む」. 1 (điện thoại) và 3 (email) chỉ dùng khi có thắc mắc cần liên hệ (お問い合わせ); 4 không được nhắc đến trong văn bản."
+    },
+    {
+      "id": "q4_p3_28",
+      "number": 28,
+      "part": 3,
+      "section": "document",
+      "sectionLabel": "第3部 Sec.3 総合読解問題",
+      "source": "kanken_q4",
+      "sourceLabel": "Đề Chính Thức Kanken #1",
+      "passageJa": "前略\n　今朝ほど、貴社にお伺いしましたところ、田中様が怪我をして入院されたと聞いて、たいへん驚きました。幸い手術は成功したとのこと、ひとまずは安心いたしましたが、その後のお加減はいかがでしょうか。\n　お聞きしたところによると、突然の事故だったとのことで、その時の恐怖をお察しすることもできません。どうぞ、今は完治に向けてご療養に努められ、一日も早くご回復なさいますよう、心よりお祈り申し上げます。\n　本来は、お見舞いにお伺いすべきところですが、静かに養生なさるのが大切と思いまして失礼いたしました。別便にて心ばかりのお見舞いの品をお送りいたしましたので、どうぞお納めください。\n　取り急ぎ、書中をもちましてお見舞い申し上げます。\n草々\n\n二〇XX年十月十一日\nABC商事株式会社\n営業部長　山田　政美\n\n田中商事株式会社\n田中　良太　様",
+      "questionJa": "取引先から次のような手紙がきました。\n手紙の趣旨は何ですか。",
+      "options": [
+        "入院したことの知らせ",
+        "手術成功の祝い",
+        "入院に対する見舞い",
+        "品物を送った連絡"
+      ],
+      "answerIndex": 2,
+      "explanationVi": "Thư bắt đầu bằng 「前略」 (lược bỏ lời chào mùa vụ — thường dùng trong thư thăm hỏi gấp) và gửi đến ông Tanaka người đang bị thương phải nhập viện. Nội dung hỏi thăm sức khỏe sau phẫu thuật, cầu chúc sớm bình phục và kết bằng 「取り急ぎ、書中をもちましてお見舞い申し上げます」 (Gấp gáp gửi lời thăm hỏi qua thư). Vì vậy mục đích chính là 3 「入院に対する見舞い」 (Thăm hỏi việc nhập viện). 1 hoàn toàn sai; 2 chỉ nhắc thoáng qua sự yên tâm khi nghe tin phẫu thuật thành công; 4 việc gửi quà thăm bệnh chỉ là chi tiết phụ, không phải mục đích chính của bức thư."
+    },
+    {
+      "id": "q4_p3_29",
+      "number": 29,
+      "part": 3,
+      "section": "document",
+      "sectionLabel": "第3部 Sec.3 総合読解問題",
+      "source": "kanken_q4",
+      "sourceLabel": "Đề Chính Thức Kanken #1",
+      "passageJa": "To　従業員各位（一斉送信）\nFrom　総務\nSubject　内部情報の取り扱いについて\n\n従業員各位\n\nお疲れ様です。\n総務部森田です。\n\n標題の件に関して、わが社の内部情報が漏えいするというミスがありました。\n以後、以下の点に注意し、改善を図ってください。\n\n①机の上に書類を放置したまま、席を立たない。\n　席を立つときは、書類を机にしまって施錠するように心がける。\n\n②外回りに出るとき、社外秘の書類を持っていかない。\n　どうしても持ち出す場合は、取り扱いに留意する。\n\n③USBメモリなどでデータを持ち出さない。\n　データを社外に持ち出すことはいかなる理由があっても禁じる。\n\n④機密情報を扱う社員は主任以上であり、外部委託社員に任せてはいけない。\n　どうしても任せなければならない場合は、総務部に相談すること。\n\n以上、再度周知徹底をお願いします。",
+      "questionJa": "次のようなメールが届きました。\nこの会社が最も厳しく制限していることは何ですか。",
+      "options": [
+        "机の上に書類を置いたまま、席を立つこと",
+        "外出先に、社外秘の書類を持ち出すこと",
+        "電子データを社外に持ち出すこと",
+        "機密情報の扱いを外部委託社員に任せること"
+      ],
+      "answerIndex": 2,
+      "explanationVi": "Email liệt kê 4 quy định về bảo mật thông tin nội bộ với mức độ nghiêm ngặt khác nhau: ① chỉ là cố gắng lưu ý (心がける); ② nếu bất đắc dĩ phải mang ra ngoài thì chú ý cách xử lý (どうしても持ち出す場合は〜); ④ nếu bất đắc dĩ phải giao cho nhân viên thuê ngoài thì trao đổi với phòng Tổng vụ (どうしても任せなければならない場合は〜). Riêng mục ③ về mang dữ liệu điện tử ra ngoài bằng USB... ghi rõ 'nghiêm cấm vì bất kỳ lý do nào' (いかなる理由があっても禁じる) — không có ngoại lệ và nghiêm ngặt nhất. Vậy đáp án đúng là 3 「電子データを社外に持ち出すこと」."
+    },
+    {
+      "id": "q4_p3_30",
+      "number": 30,
+      "part": 3,
+      "section": "document",
+      "sectionLabel": "第3部 Sec.3 総合読解問題",
+      "source": "kanken_q4",
+      "sourceLabel": "Đề Chính Thức Kanken #1",
+      "passageJa": "20××年8月1日\n\n株式会社サノマ\n営業部長　田中　誠　様\n\nヤマダ商事株式会社\n営業部長　加藤　聡\n\nオフィス家具　価格改定のお願い\n\n拝啓　貴社益々ご清栄のこととお喜び申し上げます。毎度格別のご愛顧をいただき、厚く御礼申し上げます。\n　さて、当社では、数年前より原材料、人件費が高騰する中、生産拠点を人件費の安い国へ移すなどの企業努力により、価格を据え置きにしてきました。\n　しかし最近、海上運賃の値上がりが相次いでおり、当社といたしましても不本意ながら価格改定を実施することとなりました。\n　つきましては、誠に勝手ではございますが、来る9月1日から別紙のとおり卸価格を改定させていただきたく存じます。\n　何卒事情をご賢察いただきご協力のほどよろしくお願い申し上げます。\n敬具",
+      "questionJa": "取引先から、次のような文書が届きました。\n価格改定の理由は何だと言っていますか。",
+      "options": [
+        "原材料が値上がりしたため",
+        "人件費が高騰したため",
+        "生産拠点が変わったため",
+        "輸送費用が増大したため"
+      ],
+      "answerIndex": 3,
+      "explanationVi": "Thư thông báo điều chỉnh giá đồ nội thất văn phòng. Đoạn 「さて」 nêu rằng dù giá nguyên vật liệu (1) và chi phí nhân công (2) tăng từ vài năm trước, công ty đã nỗ lực chuyển cơ sở sản xuất sang nước có nhân công rẻ (3) để giữ nguyên giá. Tuy nhiên gần đây cước vận tải biển liên tiếp tăng (「海上運賃の値上がりが相次いでおり」), buộc công ty phải điều chỉnh giá. Do đó lý do trực tiếp của đợt điều chỉnh giá này là 4 「輸送費用が増大したため」 (Do chi phí vận chuyển tăng cao)."
+    },
+    {
+      "id": "q6_p3_01",
+      "number": 1,
+      "part": 3,
+      "section": "vocab",
+      "sectionLabel": "第3部 Sec.1 語彙・表現",
+      "source": "kanken_q6",
+      "sourceLabel": "Đề Chính Thức Kanken #2",
+      "passageJa": "",
+      "questionJa": "本日はわざわざおこしいただいて＿＿＿＿です。",
+      "options": [
+        "感心",
+        "恐縮",
+        "ご足労",
+        "お疲れ"
+      ],
+      "answerIndex": 1,
+      "explanationVi": "Đáp án đúng là 2 (恐縮 - kyōshuku). 「恐縮」 mang nghĩa vô cùng áy náy, ngại ngùng và cũng được dùng để bày tỏ lòng biết ơn sâu sắc. Trong câu này, người nói thể hiện sự trân trọng và biết ơn vì đối phương đã cất công đến thăm."
+    },
+    {
+      "id": "q6_p3_02",
+      "number": 2,
+      "part": 3,
+      "section": "vocab",
+      "sectionLabel": "第3部 Sec.1 語彙・表現",
+      "source": "kanken_q6",
+      "sourceLabel": "Đề Chính Thức Kanken #2",
+      "passageJa": "",
+      "questionJa": "すみません、その商品は今、底を＿＿＿＿しまっており、来年にならないと……。",
+      "options": [
+        "みて",
+        "削って",
+        "残して",
+        "ついて"
+      ],
+      "answerIndex": 3,
+      "explanationVi": "Đáp án đúng là 4 (ついて). Cụm thành ngữ 「底を突く」(soko o tsuku) có nghĩa là chạm đáy, cạn kiệt nguồn hàng hoặc đồ dự trữ. Các động từ ở các đáp án khác không đi với 「底を」."
+    },
+    {
+      "id": "q6_p3_03",
+      "number": 3,
+      "part": 3,
+      "section": "vocab",
+      "sectionLabel": "第3部 Sec.1 語彙・表現",
+      "source": "kanken_q6",
+      "sourceLabel": "Đề Chính Thức Kanken #2",
+      "passageJa": "",
+      "questionJa": "納品は数量にも＿＿＿＿ますが、10ケースでしたら明日にでもお届けできますが。",
+      "options": [
+        "なり",
+        "より",
+        "つき",
+        "ちがい"
+      ],
+      "answerIndex": 1,
+      "explanationVi": "Đáp án đúng là 2 (より). Vì vế sau tiếp nối bằng 「10ケースでしたら……」(nếu là 10 thùng thì...), nên cần dùng mẫu 「による」 mang nghĩa 'tùy thuộc vào số lượng' (数量にもよりますが……)."
+    },
+    {
+      "id": "q6_p3_04",
+      "number": 4,
+      "part": 3,
+      "section": "vocab",
+      "sectionLabel": "第3部 Sec.1 語彙・表現",
+      "source": "kanken_q6",
+      "sourceLabel": "Đề Chính Thức Kanken #2",
+      "passageJa": "",
+      "questionJa": "どんなに売り上げを伸ばしても、顧客の信頼を得なければ＿＿＿＿です。",
+      "options": [
+        "あれまで",
+        "それまで",
+        "それこそ",
+        "このまま"
+      ],
+      "answerIndex": 1,
+      "explanationVi": "Đáp án đúng là 2 (それまで). 「それまでです」 mang nghĩa 'thế là chấm hết / coi như xong'. Các lựa chọn 1, 3, 4 có hình thức gần giống nhưng không dùng trong ngữ cảnh này."
+    },
+    {
+      "id": "q6_p3_05",
+      "number": 5,
+      "part": 3,
+      "section": "vocab",
+      "sectionLabel": "第3部 Sec.1 語彙・表現",
+      "source": "kanken_q6",
+      "sourceLabel": "Đề Chính Thức Kanken #2",
+      "passageJa": "",
+      "questionJa": "鈴木さんは社内の評判も＿＿＿＿ながら社外でも大変な人気者だ。",
+      "options": [
+        "よいこと",
+        "さること",
+        "あること",
+        "よること"
+      ],
+      "answerIndex": 1,
+      "explanationVi": "Đáp án đúng là 2 (さること). 「さること」 nghĩa là 'điều hiển nhiên, không cần phải nói'. Cấu trúc 「社内の……もさることながら」 có nghĩa là 'danh tiếng trong công ty thì khỏi phải bàn rồi, mà bên ngoài công ty cũng...'."
+    },
+    {
+      "id": "q6_p3_06",
+      "number": 6,
+      "part": 3,
+      "section": "vocab",
+      "sectionLabel": "第3部 Sec.1 語彙・表現",
+      "source": "kanken_q6",
+      "sourceLabel": "Đề Chính Thức Kanken #2",
+      "passageJa": "",
+      "questionJa": "君の能力を＿＿＿＿すれば、どこの部署でもやっていけると思う。",
+      "options": [
+        "もって",
+        "さいて",
+        "とって",
+        "おいて"
+      ],
+      "answerIndex": 0,
+      "explanationVi": "Đáp án đúng là 1 (もって). 「もって」 biểu thị phương tiện/cách thức, vì vậy 「能力をもってすれば」 có nghĩa là 'nếu vận dụng năng lực của cậu thì...'."
+    },
+    {
+      "id": "q6_p3_07",
+      "number": 7,
+      "part": 3,
+      "section": "vocab",
+      "sectionLabel": "第3部 Sec.1 語彙・表現",
+      "source": "kanken_q6",
+      "sourceLabel": "Đề Chính Thức Kanken #2",
+      "passageJa": "",
+      "questionJa": "当社はこうした消費者の声を＿＿＿＿、この製品を開発、完成させました。",
+      "options": [
+        "あげて",
+        "こたえ",
+        "もとに",
+        "よって"
+      ],
+      "answerIndex": 2,
+      "explanationVi": "Đáp án đúng là 3 (もとに). Chữ 「声」 ở đây mang nghĩa là 'ý kiến, phản hồi', do đó 「声をもとに」 có nghĩa là 'dựa trên ý kiến của người tiêu dùng'."
+    },
+    {
+      "id": "q6_p3_08",
+      "number": 8,
+      "part": 3,
+      "section": "vocab",
+      "sectionLabel": "第3部 Sec.1 語彙・表現",
+      "source": "kanken_q6",
+      "sourceLabel": "Đề Chính Thức Kanken #2",
+      "passageJa": "",
+      "questionJa": "この商品は当店の最高級品でございますので、必ずやお気に＿＿＿＿と自信をもってお勧めできます。",
+      "options": [
+        "なられる",
+        "めす",
+        "さわられる",
+        "なる"
+      ],
+      "answerIndex": 1,
+      "explanationVi": "Đáp án đúng là 2 (めす). Cách nói tôn kính của 「気に入る」 (ưng ý, thích) là 「お気にめす」 (お気に召す)."
+    },
+    {
+      "id": "q6_p3_09",
+      "number": 9,
+      "part": 3,
+      "section": "vocab",
+      "sectionLabel": "第3部 Sec.1 語彙・表現",
+      "source": "kanken_q6",
+      "sourceLabel": "Đề Chính Thức Kanken #2",
+      "passageJa": "",
+      "questionJa": "他社さまの製品と比べて＿＿＿＿ば、弊社の製品の性能がいかに優れているか、おわかりになると存じます。",
+      "options": [
+        "くれれ",
+        "あげれ",
+        "いただけれ",
+        "やれ"
+      ],
+      "answerIndex": 2,
+      "explanationVi": "Đáp án đúng là 3 (いただけれ). Chủ thể thực hiện hành động 「比べる」 (so sánh) là khách hàng (người nghe), nên người nói cần dùng cách diễn đạt lịch sự khiêm nhường là 「比べていただければ」."
+    },
+    {
+      "id": "q6_p3_10",
+      "number": 10,
+      "part": 3,
+      "section": "vocab",
+      "sectionLabel": "第3部 Sec.1 語彙・表現",
+      "source": "kanken_q6",
+      "sourceLabel": "Đề Chính Thức Kanken #2",
+      "passageJa": "",
+      "questionJa": "誰だ、コピー機の上に社外秘の書類を＿＿＿＿にしたのは。",
+      "options": [
+        "おきながら",
+        "おきっぱなし",
+        "おいておく",
+        "おくなり"
+      ],
+      "answerIndex": 1,
+      "explanationVi": "Đáp án đúng là 2 (おきっぱなし). Vì câu mang nghĩa 'để nguyên ở đó không dọn đi' (おいたままにした) nên dùng 「おきっぱなし」. Hậu tố 「〜っぱなし」 diễn tả việc làm xong rồi bỏ mặc đó, để tình trạng đó kéo dài."
+    },
+    {
+      "id": "q6_p3_11",
+      "number": 11,
+      "part": 3,
+      "section": "expression",
+      "sectionLabel": "第3部 Sec.2 表現読解",
+      "source": "kanken_q6",
+      "sourceLabel": "Đề Chính Thức Kanken #2",
+      "passageJa": "",
+      "questionJa": "A：ようこそいらっしゃいました。早速ですが弊社の営業部長の＿＿＿＿を紹介させていただきます。\nB：はい。",
+      "options": [
+        "小川さん",
+        "小川",
+        "小川氏",
+        "小川部長さん"
+      ],
+      "answerIndex": 1,
+      "explanationVi": "Đáp án đúng là 2 (小川). Khi nói chuyện với người ngoài công ty, kể cả khi nhắc đến trưởng phòng hay giám đốc công ty mình, đều chỉ gọi họ/tên trần không kèm kính ngữ 「さん」 hay 「氏」."
+    },
+    {
+      "id": "q6_p3_12",
+      "number": 12,
+      "part": 3,
+      "section": "expression",
+      "sectionLabel": "第3部 Sec.2 表現読解",
+      "source": "kanken_q6",
+      "sourceLabel": "Đề Chính Thức Kanken #2",
+      "passageJa": "",
+      "questionJa": "A：山田さん、武蔵野商事の加藤様から内線1番にお電話が＿＿＿＿。\nB：1番ですね。ありがとう。",
+      "options": [
+        "あります",
+        "かけています",
+        "入っています",
+        "きています"
+      ],
+      "answerIndex": 2,
+      "explanationVi": "Đáp án đúng là 3 (入っています). Khi thông báo cho ai đó biết có cuộc gọi đến (ở máy lẻ), trong tiếng Nhật thương mại dùng cách nói cố định 「電話が入っている」."
+    },
+    {
+      "id": "q6_p3_13",
+      "number": 13,
+      "part": 3,
+      "section": "expression",
+      "sectionLabel": "第3部 Sec.2 表現読解",
+      "source": "kanken_q6",
+      "sourceLabel": "Đề Chính Thức Kanken #2",
+      "passageJa": "",
+      "questionJa": "A：もしもし、東京の加藤です。いつものを300箱、即納でお願いします。\nB：失礼ですが、何番に＿＿＿＿か、こちら武蔵野小学校ですが。",
+      "options": [
+        "かけます",
+        "おかけです",
+        "かけません",
+        "おかけします"
+      ],
+      "answerIndex": 1,
+      "explanationVi": "Đáp án đúng là 2 (おかけです). Khi nghe điện thoại từ người không quen biết cần dùng cách nói lịch sự/tôn kính. Mẫu 「お……です」 là dạng lịch sự của động từ, tương tự như 「お読みです」「お聞きです」."
+    },
+    {
+      "id": "q6_p3_14",
+      "number": 14,
+      "part": 3,
+      "section": "expression",
+      "sectionLabel": "第3部 Sec.2 表現読解",
+      "source": "kanken_q6",
+      "sourceLabel": "Đề Chính Thức Kanken #2",
+      "passageJa": "",
+      "questionJa": "A：もしもし、MG銀行の高田ですが、融資係の山田様はいらっしゃいますか。\nB：ただ今＿＿＿＿。おさしつかえなければご用件を承りますが。",
+      "options": [
+        "いません",
+        "席を外しております",
+        "出かけました",
+        "食事をしています"
+      ],
+      "answerIndex": 1,
+      "explanationVi": "Đáp án đúng là 2 (席を外しております). Trong môi trường kinh doanh, khi người cần gặp vắng mặt tại chỗ ngồi, người ta dùng cách nói thông dụng 「席を外している」, đồng thời đổi 「いる」 thành dạng lịch sự khiêm nhường 「おる」 để thành 「席を外しております」."
+    },
+    {
+      "id": "q6_p3_15",
+      "number": 15,
+      "part": 3,
+      "section": "expression",
+      "sectionLabel": "第3部 Sec.2 表現読解",
+      "source": "kanken_q6",
+      "sourceLabel": "Đề Chính Thức Kanken #2",
+      "passageJa": "",
+      "questionJa": "A：お宅の新商品、なかなかよさそうね。\nB：おかげさまで大変便利というお言葉をたくさん＿＿＿＿。",
+      "options": [
+        "いただいています",
+        "くれております",
+        "さしあげております",
+        "ございます"
+      ],
+      "answerIndex": 0,
+      "explanationVi": "Đáp án đúng là 1 (いただいています). Vì đang nói về việc phía mình nhận được lời khen từ khách hàng, nên cần dùng khiêm nhường ngữ 「いただく」."
+    },
+    {
+      "id": "q6_p3_16",
+      "number": 16,
+      "part": 3,
+      "section": "expression",
+      "sectionLabel": "第3部 Sec.2 表現読解",
+      "source": "kanken_q6",
+      "sourceLabel": "Đề Chính Thức Kanken #2",
+      "passageJa": "",
+      "questionJa": "A：いつも大変お世話になっております。今晩、よろしかったら、お食事でも＿＿＿＿。\nB：それは、それは。",
+      "options": [
+        "めしあがりますか",
+        "めしあがりましょうか",
+        "いただきますか",
+        "いかがですか"
+      ],
+      "answerIndex": 3,
+      "explanationVi": "Đáp án đúng là 4 (いかがですか). Khi mời đối phương một cách lịch sự, người ta thường dùng mẫu hỏi ý đối phương là 「……でもいかがですか」."
+    },
+    {
+      "id": "q6_p3_17",
+      "number": 17,
+      "part": 3,
+      "section": "expression",
+      "sectionLabel": "第3部 Sec.2 表現読解",
+      "source": "kanken_q6",
+      "sourceLabel": "Đề Chính Thức Kanken #2",
+      "passageJa": "",
+      "questionJa": "A：両方とも同じようにみえますが。\nB：こちらの商品は昨年のモデルですので10％ほどお安く＿＿＿＿。",
+      "options": [
+        "してください",
+        "なっております",
+        "しておいてください",
+        "させております"
+      ],
+      "answerIndex": 1,
+      "explanationVi": "Đáp án đúng là 2 (なっております). Để diễn tả một trạng thái đã được thiết lập (giá đã được giảm), ta dùng 「なっている」, và chuyển 「いる」 thành 「おる」 để trang trọng hơn thành 「なっております」."
+    },
+    {
+      "id": "q6_p3_18",
+      "number": 18,
+      "part": 3,
+      "section": "expression",
+      "sectionLabel": "第3部 Sec.2 表現読解",
+      "source": "kanken_q6",
+      "sourceLabel": "Đề Chính Thức Kanken #2",
+      "passageJa": "",
+      "questionJa": "A：こんな製品売れるかな。\nB：いえいえ、私どもは、こうしたどこにでもありそうなものこそ、消費者の心を＿＿＿＿と考えております。",
+      "options": [
+        "まどわす",
+        "ゆらす",
+        "ためす",
+        "うごかす"
+      ],
+      "answerIndex": 3,
+      "explanationVi": "Đáp án đúng là 4 (うごかす). Trong trường hợp này, cụm 「心を動かす」 mang nghĩa 'lay động lòng người tiêu dùng', khiến họ nảy sinh mong muốn mua hàng."
+    },
+    {
+      "id": "q6_p3_19",
+      "number": 19,
+      "part": 3,
+      "section": "expression",
+      "sectionLabel": "第3部 Sec.2 表現読解",
+      "source": "kanken_q6",
+      "sourceLabel": "Đề Chính Thức Kanken #2",
+      "passageJa": "",
+      "questionJa": "A：議案3については以上で了解しましたので、次をお願いします。\nB：申し訳ないんですが、時間がないので最後の案件は次回検討するという＿＿＿＿。",
+      "options": [
+        "つもりにしてください",
+        "ことにさせてください",
+        "はずにしてください",
+        "べきにしてください"
+      ],
+      "answerIndex": 1,
+      "explanationVi": "Đáp án đúng là 2 (ことにさせてください). Mẫu 「ことにさせてください」 được dùng để xin phép đối phương chấp thuận cho một phương án/quyết định mà phía mình đề xuất."
+    },
+    {
+      "id": "q6_p3_20",
+      "number": 20,
+      "part": 3,
+      "section": "expression",
+      "sectionLabel": "第3部 Sec.2 表現読解",
+      "source": "kanken_q6",
+      "sourceLabel": "Đề Chính Thức Kanken #2",
+      "passageJa": "",
+      "questionJa": "A：鈴木さん、今、これ、郵便局に行って出してきてくれないか。急ぎなんだよ。\nB：はい、それなら速達で出して＿＿＿＿。",
+      "options": [
+        "いただきます",
+        "まいります",
+        "くださいます",
+        "もらいます"
+      ],
+      "answerIndex": 1,
+      "explanationVi": "Đáp án đúng là 2 (まいります). Khi tỏ lòng kính trọng với cấp trên/đối phương, ta chuyển hành động của bản thân 「くる」 (trong 「出してくる」) sang khiêm nhường ngữ 「まいる」 thành 「出してまいります」."
+    },
+    {
+      "id": "q6_p3_21",
+      "number": 21,
+      "part": 3,
+      "section": "document",
+      "sectionLabel": "第3部 Sec.3 総合読解",
+      "source": "kanken_q6",
+      "sourceLabel": "Đề Chính Thức Kanken #2",
+      "passageJa": "○○○○年○月○日\nMG商事株式会社\n代表取締役山田様\n鈴木 太郎\n\n拝啓\n　時下ますますご清栄のこととお慶び申し上げます。\n　先日はご多忙中私のために貴重なお時間を割いていただきまして誠にありがとうございました。\n　面接でお話いたしましたとおり、今まで成果をあげた経験を生かして貴社の発展に貢献したいと思っております。また貴社のMGモデルを活用しながら業務の改善などに取り組み、ご期待に添えるように頑張ります。\n　なにとぞよろしくご高配賜りますようお願い申し上げます。\n　末筆ながら貴社のさらなるご発展を祈念しております。\n敬具",
+      "questionJa": "次の手紙を受け取りました。\nこの手紙を出した人の目的は何ですか。",
+      "options": [
+        "新任の挨拶状",
+        "採用面接の礼状",
+        "採用の礼状",
+        "退職の挨拶状"
+      ],
+      "answerIndex": 1,
+      "explanationVi": "Đáp án đúng là 2 (採用面接の礼状 - Thư cảm ơn sau buổi phỏng vấn tuyển dụng). Từ dòng 2–3 của nội dung 「お時間を割いていただきまして……ありがとうございました」 cho thấy đây là thư cảm ơn, và từ cụm 「時間を割く」 cùng 「面接で……」 có thể suy ra đây là thư cảm ơn cho buổi phỏng vấn tuyển dụng."
+    },
+    {
+      "id": "q6_p3_22",
+      "number": 22,
+      "part": 3,
+      "section": "document",
+      "sectionLabel": "第3部 Sec.3 総合読解",
+      "source": "kanken_q6",
+      "sourceLabel": "Đề Chính Thức Kanken #2",
+      "passageJa": "……\n　委嘱期間は2008年4月1日から2009年3月31日までとする。ただし有効期間満了30日前までに口頭または書面でこの契約の改定を申し出ない場合には、同一条件をもって自動的にさらに1年延長するものとし、以後この例にならうものとする。……",
+      "questionJa": "次の文章は雇用契約書の一部です。\n2009年4月以降も同じ条件で契約を続けたい場合はどうするのが適切ですか。",
+      "options": [
+        "口頭による継続手続きをする。",
+        "書面による継続手続きをする。",
+        "口頭と書面による継続手続きをする。",
+        "継続手続きは何もしない。"
+      ],
+      "answerIndex": 3,
+      "explanationVi": "Đáp án đúng là 4 (継続手続きは何もしない - Không cần làm thủ tục gia hạn gì cả). Cụm 「同じ条件で契約を続ける」 trong câu hỏi tương ứng với việc gia hạn hợp đồng. Trong hợp đồng từ dòng 3 có ghi 「申し出ない場合には……1年延長するものとし……」 (nếu không đề xuất sửa đổi thì tự động gia hạn thêm 1 năm với cùng điều kiện), nên đáp án là 4."
+    },
+    {
+      "id": "q6_p3_23",
+      "number": 23,
+      "part": 3,
+      "section": "document",
+      "sectionLabel": "第3部 Sec.3 総合読解",
+      "source": "kanken_q6",
+      "sourceLabel": "Đề Chính Thức Kanken #2",
+      "passageJa": "○○○○年○月○日\n武蔵野物産\n営業部長 山田一郎様\n\nタカホリ東京支社\n営業部長 田中次郎\n\n　拝啓 時下ますますご清栄のこととお慶び申し上げます。\n　先日は私どもの商品説明会に貴重なお時間を割いてご出席いただきありがとうございました。\n　当日ご要望がありましたカタログはただいま増刷中でございます。来月にはお手元に届けさせていただきますので少々お待ちくださいませ。\n　なおご参考までに仕様書を同封いたしました。ご査収くださいませ。\n　まずは取り急ぎ要件にて。\n敬具",
+      "questionJa": "次のような文書が届きました。\n一番重要な用件は何ですか。",
+      "options": [
+        "商品説明会のお礼",
+        "カタログの作成",
+        "カタログの発送",
+        "仕様書の検討依頼"
+      ],
+      "answerIndex": 2,
+      "explanationVi": "Đáp án đúng là 3 (カタログの発送 - Việc gửi catalogue). Cần chú ý cụm 「一番重要」 trong câu hỏi. Câu 1 là lời chào hỏi, câu 2 là lời cảm ơn, câu 3 mới là nội dung công việc chính (thông báo tháng sau sẽ gửi catalogue đang in thêm). Câu 4 mở đầu bằng 「なお」 nên chỉ là phần bổ sung thêm cho câu trước."
+    },
+    {
+      "id": "q6_p3_24",
+      "number": 24,
+      "part": 3,
+      "section": "document",
+      "sectionLabel": "第3部 Sec.3 総合読解",
+      "source": "kanken_q6",
+      "sourceLabel": "Đề Chính Thức Kanken #2",
+      "passageJa": "通達元：人事部\n件名：業績目標設定の件\n\n下記の要領にて目標を設定し、業績目標シートをご提出ください。\n\n記\n\n提出期限　○○年○月○日\n作成要領　1）職務内容に基づき、果たすべき今期の目標を設定する。\n　　　　　2）目標達成のため職務に優先順位をつけ、高いものを3つ、個条書きにする。\n　　　　　3）その目標をいつまでにどのレベルまでどの方法で達成するか記入する。\n　　　　　4）職務の難易度について上司とすりあわせを実施し、達成基準を明確にする。\n　　　　　5）新たに発生する課題のうち、優先度・重要度が高いものは今期中に目標として追加、変更をする。",
+      "questionJa": "次の社内通知が届きました。\n業績目標シート作成のためにしなければならないことは何ですか。",
+      "options": [
+        "目標達成のための職務を全て個条書きにする。",
+        "設定した目標の達成時期、達成方法について具体的に記す。",
+        "目標設定後、難易度については上司の決定に委ねる。",
+        "期中に生じた課題は次期の目標として設定する。"
+      ],
+      "answerIndex": 1,
+      "explanationVi": "Đáp án đúng là 2. Lựa chọn 1 sai ở chữ 「全て」 vì mục 2) chỉ yêu cầu liệt kê 3 mục có độ ưu tiên cao nhất. Lựa chọn 2 diễn đạt lại đúng nội dung mục 3) (ghi rõ đến khi nào, đạt mức nào và bằng phương pháp nào). Lựa chọn 3 sai vì mục 4) yêu cầu trao đổi thống nhất (すりあわせ) với cấp trên chứ không phó mặc cho cấp trên quyết định. Lựa chọn 4 mâu thuẫn với mục 5) (bổ sung/thay đổi ngay trong kỳ này)."
+    },
+    {
+      "id": "q6_p3_25",
+      "number": 25,
+      "part": 3,
+      "section": "document",
+      "sectionLabel": "第3部 Sec.3 総合読解",
+      "source": "kanken_q6",
+      "sourceLabel": "Đề Chính Thức Kanken #2",
+      "passageJa": "○月○日\nシステム管理課\n○○○○\n各位\n\nお知らせ\nシステム機能保全のため以下の日程で社内のパソコン全てのメンテナンスを行いますので、よろしくお願いいたします。\n\n日時　○月○○日　17時から22時（予定）\n留意点\n①上記の時間は社内のパソコンを全て使用しないでください。\n②ご自分のパソコンをLANに接続することも禁止です。\n③作業の都合上、パソコンの電源は切らないでください。\n④パソコン内に保存されているものは消える可能性がありますのでご留意ください。\n⑤作業の終了はお知らせしません。再起動できれば使用可能です。",
+      "questionJa": "社内のシステム管理課からきた通知文です。\n社員は何をしなければなりませんか。",
+      "options": [
+        "電源を切っておく。",
+        "LANにつないでおく。",
+        "ノートパソコンを使う。",
+        "必要なファイルはバックアップをとっておく。"
+      ],
+      "answerIndex": 3,
+      "explanationVi": "Đáp án đúng là 4 (必要なファイルはバックアップをとっておく - Sao lưu các tệp cần thiết). Theo mục ③ thì không được tắt nguồn (loại 1); theo mục ② thì cấm kết nối LAN (loại 2); theo mục ① thì không được dùng toàn bộ máy tính công ty (loại 3, hơn nữa dù là laptop cá nhân cũng không có nhắc tới và không phải 'việc bắt buộc phải làm'). Từ mục ④ cảnh báo dữ liệu lưu trong máy có khả năng bị mất, nên nhân viên phải sao lưu dữ liệu (đáp án 4)."
+    },
+    {
+      "id": "q6_p3_26",
+      "number": 26,
+      "part": 3,
+      "section": "document",
+      "sectionLabel": "第3部 Sec.3 総合読解",
+      "source": "kanken_q6",
+      "sourceLabel": "Đề Chính Thức Kanken #2",
+      "passageJa": "印刷業者の公募について\n\n　当社はカタログを一新するため新しく以下の要領で印刷業者を決定いたします。カタログの様式、枚数は現在のものと同じ、体裁も大体同じです。カタログは当社ホームページに掲載されていますのでご参照下さい。\n1、納期：○月○日10時\n2、応募用紙は当社ホームページからダウンロードして印刷し、記入して書留でお送りください。メールでの受付はいたしません。\n3、書類選考のあと必要があれば来社していただきご説明願うことがあります。\n4、応募用紙を郵送でご希望の方はその旨以下宛ご連絡ください。\n\n連絡先　タカホリ電器　入札課山田\nTEL○○○○-XXXX",
+      "questionJa": "カタログの印刷の入札をするので次の文書を出しました。\n印刷業者は何をすれば入札に応募できますか。",
+      "options": [
+        "応募用紙を取り寄せる。",
+        "来社して説明する。",
+        "ホームページから応募する。",
+        "応募書類を郵送する。"
+      ],
+      "answerIndex": 3,
+      "explanationVi": "Đáp án đúng là 4 (応募書類を郵送する - Gửi hồ sơ ứng tuyển qua đường bưu điện). Câu hỏi hỏi cách để nộp hồ sơ dự thầu; ở mục 2 ghi rõ 「記入して書留でお送りください」 (điền và gửi qua thư bảo đảm), do đó 4 đúng. Đơn dự tuyển có thể tải từ trang web nên 1 không bắt buộc; việc đến công ty giải thích ở mục 3 là 'sau vòng xét duyệt hồ sơ' nên loại 2; không nộp qua web/email mà phải gửi bưu điện nên loại 3."
+    },
+    {
+      "id": "q6_p3_27",
+      "number": 27,
+      "part": 3,
+      "section": "document",
+      "sectionLabel": "第3部 Sec.3 総合読解",
+      "source": "kanken_q6",
+      "sourceLabel": "Đề Chính Thức Kanken #2",
+      "passageJa": "……飛行機を軽くして飛ばせば、もっと速くもっとたくさんの人を運べます。\n軽くて強い、それでいて環境にもやさしい、もちろん耐久性は抜群、この特性をもつのがわが社のMGファイバーです。これを飛行機の主翼などの構造部材に使用することにより軽量化を実現いたしました。燃費効率がアップするため省エネで地球にやさしくできるのです。MGファイバーはそのほかさまざまな機器や土木建築などで高い評価を得ています。新しい価値を生み出すことで社会に貢献する。これが仕事です。飛行機のダイエット、健全な地球にしたいですね……。",
+      "questionJa": "業界紙に掲載された広告文の一部です。\nどういう製品の広告ですか。",
+      "options": [
+        "ダイエット製品",
+        "軽量素材",
+        "飛行機部品",
+        "耐久衣服繊維"
+      ],
+      "answerIndex": 1,
+      "explanationVi": "Đáp án đúng là 2 (軽量素材 - Vật liệu nhẹ). Cụm 「軽量化を実現」 ở dòng 5 cho thấy vật liệu MG Fiber giúp giảm trọng lượng máy bay (và còn được dùng trong nhiều thiết bị, xây dựng dân dụng khác), nên đây là quảng cáo cho vật liệu nhẹ (đáp án 2), không chỉ riêng linh kiện máy bay (loại 3). Không để bị đánh lừa bởi các từ 「ダイエット」 hay 「ファイバー」 mà chọn 1 hoặc 4."
+    },
+    {
+      "id": "q6_p3_28",
+      "number": 28,
+      "part": 3,
+      "section": "document",
+      "sectionLabel": "第3部 Sec.3 総合読解",
+      "source": "kanken_q6",
+      "sourceLabel": "Đề Chính Thức Kanken #2",
+      "passageJa": "当社は携帯電話を介して提供する画像つまりコンテンツの企画から製作、販売を行っています。携帯電話をもっている人をキャリアと呼びますが、キャリアにはコンテンツを月額315円で提供しています。当社が提供する主力のコンテンツは「占い」です。「占い」の顧客は、一般的に可処分所得が高い20歳から34歳の女性層で、他のカテゴリーと比べ利用継続性が高い傾向にあります。従ってこのコンテンツは当社の安定した収益基盤を支える顧客層を保持しておりまして、このコンテンツの課金対象総数は90万人にのぼっています。",
+      "questionJa": "ある会社のパンフレットに次の文が載っていました。\nこの文の主旨は何ですか。",
+      "options": [
+        "携帯電話は20歳から34歳の女性層が最も多くもっている。",
+        "キャリアは全員が「占い」コンテンツを利用している。",
+        "「占い」コンテンツ利用者は継続的に利益をもたらす。",
+        "携帯電話のキャリアは約90万人である。"
+      ],
+      "answerIndex": 2,
+      "explanationVi": "Đáp án đúng là 3 (「占い」コンテンツ利用者は継続的に利益をもたらす). Lựa chọn 1 sai vì đoạn văn chỉ nói nhóm phụ nữ 20–34 tuổi là khách hàng của nội dung bói toán, không nói họ là nhóm sở hữu điện thoại nhiều nhất. Lựa chọn 2 sai vì không phải toàn bộ người dùng điện thoại đều dùng nội dung bói toán. Lựa chọn 4 sai vì 900.000 người là số người trả phí cho nội dung bói toán chứ không phải tổng số người dùng điện thoại. Từ câu 「利用継続性が高い」 và 「安定した収益基盤を支える」 suy ra đáp án 3 là đúng."
+    },
+    {
+      "id": "q6_p3_29",
+      "number": 29,
+      "part": 3,
+      "section": "document",
+      "sectionLabel": "第3部 Sec.3 総合読解",
+      "source": "kanken_q6",
+      "sourceLabel": "Đề Chính Thức Kanken #2",
+      "passageJa": "MG商事株式会社\n営業部長加藤一郎様\n\n武蔵野物産株式会社\n業務部長 山田太郎\n\n拝啓\n　貴社ますますご隆盛のこととお慶び申し上げます。\n　さて、弊社が貴社に発注しておりましたSS機器は、昨日弊社に無事納入されました。ただし輸送業者である西東京運輸株式会社より、上記輸送代金100万円を運賃着払いということで弊社に請求がありました。しかしこの機器の輸送費は元払いの契約となっており、その旨日本運輸株式会社には伝えました。同社より連絡があろうかと存じますが何卒よろしくご処理方お願い申し上げます。\n　なお、参考までに貴社との契約書の写しを同封してお送りいたします。\n敬具",
+      "questionJa": "武蔵野物産株式会社から次のような手紙が届きました。\n輸送代金を払うのは、どこですか。",
+      "options": [
+        "武蔵野物産株式会社",
+        "MG商事株式会社",
+        "西東京運輸株式会社",
+        "加藤一郎部長"
+      ],
+      "answerIndex": 1,
+      "explanationVi": "Đáp án đúng là 2 (MG商事株式会社). Cụm 「この機器の輸送費は元払いの契約……」 cho biết chi phí vận chuyển do bên bán chịu (trả trước). Bên bán thiết bị ở đây là công ty MG商事株式会社 nên đáp án là 2. Dù trên thư có ghi tên cá nhân trưởng phòng加藤一郎 nhưng người chi trả là công ty chứ không phải cá nhân (loại 4); 1 là bên mua (người viết thư), 3 là đơn vị vận chuyển nên đều sai."
+    },
+    {
+      "id": "q6_p3_30",
+      "number": 30,
+      "part": 3,
+      "section": "document",
+      "sectionLabel": "第3部 Sec.3 総合読解",
+      "source": "kanken_q6",
+      "sourceLabel": "Đề Chính Thức Kanken #2",
+      "passageJa": "　製菓会社大手4社の決算予想が発表された。記録的な暖冬で各社とも売り上げは当初の計画を下回った。\n　「すずむら製菓」は出店数を上回る不採算店の閉鎖を行ったが、主力商品である“しるこ”や“ぜんざい”の売り上げが落ち込み、上場以来初の2桁の減益となる見通しである。\n\n| | 全店売り上げ高 | 連結経常損益 | 期末店舗数 |\n| --- | --- | --- | --- |\n| A社 | 23,600 (6) | 1,670 (9) | 10,390 (6) |\n| B社 | 9,457 (3) | 2,340 (3) | 5,364 (▲3) |\n| C社 | 7,954 (0) | 1,500 (▲14) | 6,242 (0) |\n| D社 | 2,348 (2) | 840 (▲20) | 1,432 (▲3) |\n\n単位：百万円　カッコ内は前年比増減率（単位％）　▲はマイナス",
+      "questionJa": "次の記事が雑誌に掲載されています。\n表のどれが「すずむら製菓」ですか。",
+      "options": [
+        "A社",
+        "B社",
+        "C社",
+        "D社"
+      ],
+      "answerIndex": 3,
+      "explanationVi": "Đáp án đúng là 4 (D社). Từ chi tiết 「出店数を上回る不採算店の閉鎖」 (đóng cửa nhiều cửa hàng thua lỗ hơn số mở mới) suy ra số lượng cửa hàng cuối kỳ phải giảm (có dấu ▲), chỉ còn B社 và D社. Tiếp theo, từ chi tiết 「2桁の減益」 (lợi nhuận giảm 2 chữ số) suy ra cột 連結経常損益 cũng phải có dấu ▲ với mức giảm từ 10% trở lên. Chỉ có D社 thỏa mãn cả hai (▲20 và ▲3), nên chọn 4."
+    },
+    {
+      "id": "q6_p3_31",
+      "number": 31,
+      "part": 3,
+      "section": "document",
+      "sectionLabel": "第3部 Sec.3 総合読解",
+      "source": "kanken_q6",
+      "sourceLabel": "Đề Chính Thức Kanken #2",
+      "passageJa": "　タカホリ電器は日本家庭用「食器洗い機スーパーⅡ」を売り出す。現在売れ行き好評な「スーパーⅠ」の第2弾。「スーパーⅠ」と同じ収納容積を維持しながら機器外型の大きさと重量を縮減した。水の排出パワーを上げたため洗い終わるまでの時間が3分縮まった。要する水量も電気代も従来のものと変わらないという。価格も据え置いた。……",
+      "questionJa": "タカホリ電器の新製品についての文の一部です。\n現在売っている製品と違うことは何ですか。",
+      "options": [
+        "機器の内体積",
+        "機器の重さ",
+        "使用電気量",
+        "機器の値段"
+      ],
+      "answerIndex": 1,
+      "explanationVi": "Đáp án đúng là 2 (機器の重さ - Trọng lượng của máy). Bài viết nêu rõ 「同じ収納容積を維持」 (giữ nguyên dung tích chứa bên trong) nên loại 1. Cụm 「機器外型の大きさと重量を縮減した」 (giảm kích thước bên ngoài và trọng lượng) cho thấy đáp án 2 đúng. Câu 「電気代も従来のものと変わらない」 loại 3, và 「価格も据え置いた」 (giữ nguyên giá) loại 4."
+    },
+    {
+      "id": "q6_p3_32",
+      "number": 32,
+      "part": 3,
+      "section": "document",
+      "sectionLabel": "第3部 Sec.3 総合読解",
+      "source": "kanken_q6",
+      "sourceLabel": "Đề Chính Thức Kanken #2",
+      "passageJa": "株式会社武蔵野商事\n営業部長 鈴木一郎 殿\n\n　拝啓　貴社ますますご清栄のこととお慶び申し上げます、\n　9月の協議会では、お取引品目の拡大について弊社の要望をお聞き入れ下さり、まことにありがとうございました。今後とも何卒よろしくお引き立てくださいますようお願い申し上げます。\n　さて、来月の協議会においては以下のことを討議いたしたく、何卒お含みおきいただきますようお願い申し上げます。\n　まず、貴社に弊社のIT関連機器を導入するにあたりまして、以前ご提示いたしました条件よりお安くご案内できるようになりましたのでご了承いただけると存じます。またご指摘の製品の仕様の表示について改善させていただきましたのでご報告いたします。そして弊社の新しい製品開発について現段階での状況を発表させていただきます。この製品につきましては、弊社といたしましては、貴社との連携を重視して提案させていただくものですので、席上にて貴社の詳細なるお考えを承りたく存じます。\n　以上、弊社の予定を述べさせていただきましたが、貴社の方からの協議事項やご提案などがございましたら、事前にお知らせいただければ幸甚でございます。\n\n敬具\n株式会社タカホリ電器\n事業部長 高野 裕之",
+      "questionJa": "取引先からメールで次のような文書が届きました。\n取引先が今度の協議会で一番重視していることは何ですか。",
+      "options": [
+        "IT機器の納入価格の変更",
+        "仕様の表示を改正",
+        "新製品について話し合い",
+        "協議事項の提示"
+      ],
+      "answerIndex": 2,
+      "explanationVi": "Đáp án đúng là 3 (新製品について話し合い - Thảo luận về sản phẩm mới). Việc giảm giá ở 1 và cải thiện hiển thị thông số kỹ thuật ở 2 chỉ là báo cáo kết quả cho các vấn đề từ cuộc họp trước. Lựa chọn 4 nằm ở đoạn cuối dưới dạng giả định 「……ございましたら」 nên không phải trọng tâm. Lựa chọn 3 nằm ở phần người gửi nêu rõ lý do đề xuất và nhấn mạnh sự hợp tác (「貴社との連携を重視して提案させていただくものですので、席上にて貴社の詳細なるお考えを承りたく存じます」), do đó là nội dung quan trọng nhất."
+    },
+    {
+      "id": "q6_p3_33",
+      "number": 33,
+      "part": 3,
+      "section": "document",
+      "sectionLabel": "第3部 Sec.3 総合読解",
+      "source": "kanken_q6",
+      "sourceLabel": "Đề Chính Thức Kanken #2",
+      "passageJa": "納品書\nNo.123456\n○○○○年○月○日\nMG商事株式会社御中\n\n金　105,000円\nパソコンFVⅡ型1台\n\n内訳\n価格　100,000円\n消費税（5％）　5,000円\n\n（株）タカホリ電器\n東京都○区○町1-1",
+      "questionJa": "次の書類がオフィスの机上にありました。\nこの書類からわかることは何ですか。",
+      "options": [
+        "タカホリ電器が100,000円のパソコンを買った。",
+        "タカホリ電器が105,000円のパソコン代金を払った。",
+        "MG商事が100,000円のパソコンを買った。",
+        "MG商事が105,000円のパソコン代金をもらった。"
+      ],
+      "answerIndex": 2,
+      "explanationVi": "Đáp án đúng là 3 (MG商事が100,000円のパソコンを買った - Công ty MG Shoji đã mua một chiếc máy tính giá 100.000 yên). Đây là phiếu giao hàng (納品書) do công ty タカホリ電器 xuất gửi tới khách hàng là MG商事株式会社, nên bên mua là MG商事. Phần chi tiết (内訳) ghi giá máy là 100.000 yên (cộng 5.000 yên thuế tiêu dùng thành 105.000 yên), do đó đáp án 3 chính xác."
+    },
+    {
+      "id": "q6_p3_34",
+      "number": 34,
+      "part": 3,
+      "section": "document",
+      "sectionLabel": "第3部 Sec.3 総合読解",
+      "source": "kanken_q6",
+      "sourceLabel": "Đề Chính Thức Kanken #2",
+      "passageJa": "　1916年から1世紀近くに及ぶ歩みの中で、私ども○○社は、あらゆる生命体に欠かせない「水」にかかわる仕事を通じて社会に貢献することを企業理念に掲げ、管工機材業界における事業活動を推進してまいりました。そして現在、当社はメーカー機能と商社機能を併せ持った強固なビジネスモデルを創造し、さらには自前の全国販売・物流ネットワーク網を構築することで、業界トップのディーラーとしての地位を築き上げております。……",
+      "questionJa": "次はある会社の案内書に社長が書いた文です。\nこの会社は何の会社ですか。",
+      "options": [
+        "生命体に必要な水を創る会社",
+        "管工機材を製造販売する会社",
+        "ビジネスモデルを創造する会社",
+        "物流ネットワークを創る会社"
+      ],
+      "answerIndex": 1,
+      "explanationVi": "Đáp án đúng là 2 (管工機材を製造販売する会社 - Công ty sản xuất và kinh doanh thiết bị vật tư ống nước). Dòng 3 nêu rõ 「管工機材業界における事業活動」 (hoạt động kinh doanh trong ngành thiết bị đường ống). Ngoài ra, các cụm 「メーカー機能」 (chức năng nhà sản xuất), 「商社機能」 (chức năng công ty thương mại) và 「全国販売・物流ネットワーク」 cho thấy công ty vừa sản xuất vừa phân phối bán hàng, nên đáp án là 2."
+    },
+    {
+      "id": "q6_p3_35",
+      "number": 35,
+      "part": 3,
+      "section": "document",
+      "sectionLabel": "第3部 Sec.3 総合読解",
+      "source": "kanken_q6",
+      "sourceLabel": "Đề Chính Thức Kanken #2",
+      "passageJa": "第2回商品開発会議\n\n日時　○月○日、○時から○時○分\n場所　第3会議室\n出席者　小林、金、鈴木、山田\n\n小林：開発のポイントはデザインより価格と多機能\n山田：価格は当然。多機能にすると故障がふえるから消費者の評価は得られない\n鈴木：山田に賛成、耐久性は当社商品の売り、つまり故障は敵（全員賛同）\n山田：デザインはどこにでも合う方が売れるから今のままでよい\n金　：今の時代は省エネ商品にすべき。デザインは当社の売りではない\n鈴木：多機能にすると消費電力が増えるうえ、商品価格も上がる\n小林：価格に消費者は敏感\n\n参考：「省エネ商品」とはエネルギー消費を節約するようにできている商品",
+      "questionJa": "次は商品開発についての会議中に書いたメモで、全発言を要約して書いたものです。\n商品開発でもっとも重要視することは低価格と何ですか。",
+      "options": [
+        "多機能",
+        "デザイン",
+        "耐久性",
+        "省エネ"
+      ],
+      "answerIndex": 2,
+      "explanationVi": "Đáp án đúng là 3 (耐久性 - Độ bền). Câu hỏi hỏi điều được coi trọng nhất trong phát triển sản phẩm (dưới góc độ chung của công ty, không phải ý kiến cá nhân hay ý kiến bị phản đối). Chú ý phát biểu thứ 3 của ông Suzuki có ghi chú 「（全員賛同）」 (tất cả mọi người đều đồng tình) với nội dung 「耐久性は当社商品の売り」 (độ bền là điểm mạnh của sản phẩm công ty), vì vậy đáp án đúng là 3."
     }
   ],
   "businessVocab": [

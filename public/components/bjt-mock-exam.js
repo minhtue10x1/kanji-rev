@@ -180,6 +180,8 @@
       this.ws = bjtWorkspace;
       this.strictMode = true; // true = 1-play CBT lock, false = practice replay
       this.kankenData = null;
+      this.kankenQ4Data = null;
+      this.kankenQ6Data = null;
       this.cbt5Data = null;
       this.exam = null;
       this.timerId = null;
@@ -238,14 +240,20 @@
         this.render();
         return;
       }
-      body.innerHTML = '<div style="text-align:center; padding:2.5rem; color:var(--text-muted);">Đang tải ngân hàng đề thi thử BJT (521 câu)...</div>';
+      body.innerHTML = '<div style="text-align:center; padding:2.5rem; color:var(--text-muted);">Đang tải ngân hàng đề thi thử BJT (701 câu)...</div>';
       const loadKanken = this.kankenData
         ? Promise.resolve(true)
         : fetch('/data/bjt-kanken-official.json?v=1').then(r => r.ok ? r.json() : null).then(d => { this.kankenData = d; return !!d; }).catch(() => false);
+      const loadQ4 = this.kankenQ4Data
+        ? Promise.resolve(true)
+        : fetch('/data/bjt-kanken-q4.json?v=1').then(r => r.ok ? r.json() : null).then(d => { this.kankenQ4Data = d; return !!d; }).catch(() => false);
+      const loadQ6 = this.kankenQ6Data
+        ? Promise.resolve(true)
+        : fetch('/data/bjt-kanken-q6.json?v=1').then(r => r.ok ? r.json() : null).then(d => { this.kankenQ6Data = d; return !!d; }).catch(() => false);
       const loadCbt5 = this.cbt5Data
         ? Promise.resolve(true)
         : fetch('/data/bjt-cbt5.json?v=2').then(r => r.ok ? r.json() : null).then(d => { this.cbt5Data = d; return !!d; }).catch(() => false);
-      const [ok1, ok2] = await Promise.all([this.ws.ensureDataLoaded(), this.ws.ensureChoukaiLoaded(), loadKanken, loadCbt5]);
+      const [ok1, ok2] = await Promise.all([this.ws.ensureDataLoaded(), this.ws.ensureChoukaiLoaded(), loadKanken, loadQ4, loadQ6, loadCbt5]);
       if (!ok1 || !ok2) {
         body.innerHTML = '<div style="text-align:center; padding:2rem; color:var(--danger);">Không thể tải đủ dữ liệu đề thi BJT. Vui lòng thử lại.</div>';
         return;
@@ -300,9 +308,25 @@
       if (this.cbt5Data && Array.isArray(this.cbt5Data.questions) && this.cbt5Data.questions.length === 80) {
         fixedExams.unshift({
           id: 'cbt5',
-          tag: '🆕 MỚI 100% · 80 CÂU · 105 PHÚT · AUDIO NEURAL',
+          tag: 'BIÊN SOẠN MỚI · 80 CÂU · 105 PHÚT · AUDIO NEURAL',
           title: '🌟 Đề chuẩn CBT #5 (Biên soạn mới · J2–J1+)',
-          sub: '80 câu mới hoàn toàn không trùng sách cũ · Audio hội thoại Nam/Nữ Neural · 第1部 25c (45p) · 第2部 25c (30p) · 第3部 30c (30p)'
+          sub: '80 câu mới · Audio hội thoại Nam/Nữ Neural · 第1部 25c (45p) · 第2部 25c (30p) · 第3部 30c (30p)'
+        });
+      }
+      if (this.kankenQ6Data && Array.isArray(this.kankenQ6Data.questions) && this.kankenQ6Data.questions.length === 100) {
+        fixedExams.unshift({
+          id: 'kanken_q6',
+          tag: '🏛️ CHÍNH THỨC KANKEN #2 · 100 CÂU · AUDIO CD GỐC',
+          title: '🏛️ Đề Chính Thức Kanken #2 (100 câu gốc)',
+          sub: 'BJT公式模擬テスト＆ガイド bản 100 câu · CD gốc · 第1部 35c (45p) · 第2部 30c (30p) · 第3部 35c (45p)'
+        });
+      }
+      if (this.kankenQ4Data && Array.isArray(this.kankenQ4Data.questions) && this.kankenQ4Data.questions.length === 80) {
+        fixedExams.unshift({
+          id: 'kanken_q4',
+          tag: '🏛️ CHÍNH THỨC KANKEN #1 · 80 CÂU CBT · AUDIO CD GỐC',
+          title: '🏆 Đề Chính Thức Kanken #1 (Bản CBT 80 câu)',
+          sub: 'BJT公式模擬テスト＆ガイド bản CBT mới nhất · CD gốc · 第1部 25c (45p) · 第2部 25c (30p) · 第3部 30c (30p)'
         });
       }
 
@@ -429,6 +453,20 @@
         p2 = kq.filter(q => q.part === 2);
         p3 = kq.filter(q => q.part === 3);
         t1 = 15 * 60; t2 = 15 * 60; t3 = 15 * 60;
+      } else if (preset === 'kanken_q4') {
+        const q4 = (this.kankenQ4Data && this.kankenQ4Data.questions) || [];
+        title = 'Đề Chính Thức Kanken #1 (Bản CBT 80 câu)';
+        p1 = q4.filter(q => q.part === 1);
+        p2 = q4.filter(q => q.part === 2);
+        p3 = q4.filter(q => q.part === 3);
+        t1 = 45 * 60; t2 = 30 * 60; t3 = 30 * 60;
+      } else if (preset === 'kanken_q6') {
+        const q6 = (this.kankenQ6Data && this.kankenQ6Data.questions) || [];
+        title = 'Đề Chính Thức Kanken #2 (100 câu gốc)';
+        p1 = q6.filter(q => q.part === 1);
+        p2 = q6.filter(q => q.part === 2);
+        p3 = q6.filter(q => q.part === 3);
+        t1 = 45 * 60; t2 = 30 * 60; t3 = 45 * 60;
       } else if (preset === 'cbt5') {
         const q5 = (this.cbt5Data && this.cbt5Data.questions) || [];
         title = 'Đề chuẩn CBT #5 (Biên soạn mới · 80 câu)';

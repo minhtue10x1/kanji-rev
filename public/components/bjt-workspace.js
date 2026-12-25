@@ -129,7 +129,7 @@
         target.innerHTML = '<div style="color:var(--text-muted); padding:2rem; text-align:center;">Đang tải dữ liệu BJT Prep...</div>';
       }
       try {
-        const res = await fetch('/data/bjt-prep.json?v=7');
+        const res = await fetch('/data/bjt-prep.json?v=8');
         if (!res.ok) throw new Error('HTTP ' + res.status);
         this.data = await res.json();
         return true;
@@ -148,7 +148,7 @@
         target.innerHTML = '<div style="color:var(--text-muted); padding:2rem; text-align:center;">Đang tải dữ liệu Nghe hiểu BJT...</div>';
       }
       try {
-        const res = await fetch('/data/bjt-choukai.json?v=3');
+        const res = await fetch('/data/bjt-choukai.json?v=4');
         if (!res.ok) throw new Error('HTTP ' + res.status);
         this.choukaiData = await res.json();
         return true;
