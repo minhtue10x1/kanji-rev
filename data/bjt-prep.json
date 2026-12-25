@@ -880,6 +880,105 @@
       "teineigo": "お酒 / お料理 / ご祝儀",
       "exampleJa": "弊社からのご案内をお読みいただき、貴社の今後のご検討にお役立ていただけますと幸いです。",
       "exampleVi": "Rất mong quý công ty đọc tài liệu hướng dẫn từ công ty chúng tôi và ứng dụng vào việc cân nhắc sắp tới ạ."
+    },
+    {
+      "id": "k81",
+      "plain": "店",
+      "reading": "みせ",
+      "vi": "Cửa hàng, tiệm",
+      "sonkeigo": "貴店（きてん）",
+      "kenjougo": "弊店（へいてん）",
+      "teineigo": "お店",
+      "exampleJa": "貴店のますますのご発展をお祈り申し上げます。",
+      "exampleVi": "Kính chúc quý cửa hàng ngày càng phát triển."
+    },
+    {
+      "id": "k82",
+      "plain": "銀行",
+      "reading": "ぎんこう",
+      "vi": "Ngân hàng",
+      "sonkeigo": "貴行（きこう）",
+      "kenjougo": "弊行（へいこう）",
+      "teineigo": "銀行",
+      "exampleJa": "平素は弊行をご利用いただき、誠にありがとうございます。",
+      "exampleVi": "Xin chân thành cảm ơn quý khách luôn tin dùng dịch vụ của ngân hàng chúng tôi."
+    },
+    {
+      "id": "k83",
+      "plain": "学校",
+      "reading": "がっこう",
+      "vi": "Trường học",
+      "sonkeigo": "貴校（きこう）",
+      "kenjougo": "弊校（へいこう）",
+      "teineigo": "学校",
+      "exampleJa": "貴校の教育方針に深く感銘を受けました。",
+      "exampleVi": "Tôi vô cùng ấn tượng với phương châm giáo dục của quý trường."
+    },
+    {
+      "id": "k84",
+      "plain": "新聞",
+      "reading": "しんぶん",
+      "vi": "Báo chí (tờ báo)",
+      "sonkeigo": "貴紙（きし）",
+      "kenjougo": "弊紙（へいし）、小紙（しょうし）",
+      "teineigo": "新聞",
+      "exampleJa": "貴紙に弊社の新製品を取り上げていただき、厚く御礼申し上げます。",
+      "exampleVi": "Xin trân trọng cảm ơn quý báo đã đưa tin về sản phẩm mới của công ty chúng tôi."
+    },
+    {
+      "id": "k85",
+      "plain": "雑誌",
+      "reading": "ざっし",
+      "vi": "Tạp chí",
+      "sonkeigo": "貴誌（きし）",
+      "kenjougo": "弊誌（へいし）、小誌（しょうし）",
+      "teineigo": "雑誌",
+      "exampleJa": "弊誌次号の特集につきまして、ぜひ取材をお願いしたく存じます。",
+      "exampleVi": "Về chuyên mục số tới của tạp chí chúng tôi, rất mong được quý vị nhận lời phỏng vấn."
+    },
+    {
+      "id": "k86",
+      "plain": "地位",
+      "reading": "ちい",
+      "vi": "Vị trí, chức vụ",
+      "sonkeigo": "貴職（きしょく）",
+      "kenjougo": "小職（しょうしょく）",
+      "teineigo": "役職・立場",
+      "exampleJa": "貴職におかれましては、ますますご清栄のこととお慶び申し上げます。",
+      "exampleVi": "Kính chúc quý vị ngày càng thành đạt và hưng thịnh."
+    },
+    {
+      "id": "k87",
+      "plain": "家",
+      "reading": "いえ",
+      "vi": "Nhà, tư gia",
+      "sonkeigo": "御宅（おんたく）",
+      "kenjougo": "拙宅（せったく）",
+      "teineigo": "お宅・自宅",
+      "exampleJa": "お近くにお越しの際は、ぜひ拙宅にもお立ち寄りください。",
+      "exampleVi": "Khi nào có dịp ghé gần đây, kính mời anh/chị ghé thăm tư gia của tôi."
+    },
+    {
+      "id": "k88",
+      "plain": "会社",
+      "reading": "かいしゃ",
+      "vi": "Công ty",
+      "sonkeigo": "貴社（きしゃ）、御社（おんしゃ）",
+      "kenjougo": "弊社（へいしゃ）",
+      "teineigo": "会社",
+      "exampleJa": "御社との協業を弊社一同、心より楽しみにしております。",
+      "exampleVi": "Toàn thể công ty chúng tôi rất mong chờ sự hợp tác với quý công ty."
+    },
+    {
+      "id": "k89",
+      "plain": "買う",
+      "reading": "かう",
+      "vi": "Mua, chọn mua",
+      "sonkeigo": "お買いになる、お求めになる",
+      "kenjougo": "買わせていただく",
+      "teineigo": "買います",
+      "exampleJa": "先日お求めになった商品の使い心地はいかがでしょうか。",
+      "exampleVi": "Sản phẩm quý khách đã chọn mua hôm trước dùng có hài lòng không ạ?"
     }
   ],
   "keigoSituations": [
@@ -1841,6 +1940,406 @@
         ],
         "answerIndex": 3,
         "explanationVi": "Đáp án đúng là 4: Khéo léo xin xác nhận cách viết chữ Hán (漢字の表記) là cách hỏi lại rất lịch sự, giúp đối phương nhắc lại tên mà không bị mất lòng như việc nói thẳng đã quên. Câu 1 nói thẳng 「忘れてしまいました」 rất thất lễ; câu 2 dùng sai 「拝見いたします」 và 「お書きになれますか」; câu 3 dùng lỗi 「お名前を頂戴」."
+      }
+    },
+    {
+      "id": "s49",
+      "titleJa": "名刺の同時交換（右手・左手・差し出す高さ）",
+      "titleVi": "Trao đổi danh thiếp đồng thời (tay phải, tay trái & độ cao)",
+      "badJa": "座ったまま左手で名刺を差し出し、相手より高い位置から渡しながら、右手の親指と人差し指で相手の名刺の真ん中をつまんで受け取る。",
+      "goodJa": "立ち上がって相手のそばへ行き、相手から読める向きで右手に自分の名刺を持って相手より低い位置から差し出し、同時に左手で相手の名刺を丁寧に受け取る。",
+      "vi": "Đứng dậy bước đến gần đối tác, cầm danh thiếp bằng tay phải (quay chiều chữ để đối tác đọc được) đưa ở vị trí thấp hơn đối tác, đồng thời dùng tay trái đỡ lấy danh thiếp của đối tác một cách trang trọng.",
+      "tipVi": "Theo 「しごとの日本語 ビジネスマナー編」 Unit 11 (名刺・同時交換): Danh thiếp luôn phải lấy từ hộp đựng danh thiếp ở túi áo vest (không rút từ túi quần sau). Khi trao đồng thời, tay phải đưa danh thiếp mình, tay trái nhận danh thiếp đối tác, sau đó đặt tay phải sang đỡ bằng hai tay. Nếu đối tác đứng, tuyệt đối phải đứng lên và không đưa qua bàn khi có thể bước lại gần.",
+      "quiz": {
+        "questionJa": "取引先と名刺を同時に交換するとき、正しい所作はどれですか。",
+        "options": [
+          "右手で自分の名刺を相手より低い位置から差し出し、左手で相手の名刺を受け取る",
+          "左手で自分の名刺を差し出し、右手の指先で相手の名刺の真ん中をつまんで受け取る",
+          "座ったままテーブル越しに両手で自分の名刺を差し出す",
+          "ズボンの後ろポケットから名刺入れを取り出し、相手より高い位置から渡す"
+        ],
+        "answerIndex": 0,
+        "explanationVi": "Khi trao đổi danh thiếp đồng thời, tay phải cầm danh thiếp của mình đưa thấp hơn đối tác để thể hiện sự tôn trọng, còn tay trái đỡ nhận danh thiếp của đối tác rồi nhanh chóng chuyển sang cầm hai tay."
+      }
+    },
+    {
+      "id": "s50",
+      "titleJa": "名刺の受け取り方・置き方・漢字の読み方確認",
+      "titleVi": "Cách nhận, đặt danh thiếp trên bàn và xác nhận tên khó đọc",
+      "badJa": "片手で受け取った名刺をすぐポケットにしまい、読み方が分からない相手の漢字を勝手に推測して呼ぶ。",
+      "goodJa": "両手で「頂戴いたします」と受け取り、打ち合わせ中は机の上の名刺入れの上に並べて置き、読めない漢字があればその場で丁寧に尋ねる。",
+      "vi": "Nhận bằng hai tay kèm câu 「頂戴いたします」, trong lúc họp xếp gọn trên hộp danh thiếp trên bàn; nếu không rõ cách đọc chữ Hán trong tên đối tác thì lịch sự hỏi lại ngay.",
+      "tipVi": "Theo 「しごとの日本語 ビジネスマナー編」 Unit 11 (名刺をもらった後): Nhớ nhầm hoặc gọi sai tên đối tác là điều thất lễ nhất. Nếu nghe chưa rõ hoặc không đọc được Kanji trên danh thiếp, đừng ngại hỏi thẳng một cách lịch sự ngay lúc nhận. Khi nhận nhiều danh thiếp trong cuộc họp, hãy xếp theo đúng thứ tự chỗ ngồi trên bàn để tiện đối chiếu.",
+      "quiz": {
+        "questionJa": "名刺を受け取った相手の漢字の読み方が分からない場合、どのように対応するのが最も適切ですか。",
+        "options": [
+          "聞き直すのは失礼なので、推測した読み方でそのまま呼ぶ",
+          "その場では名前を呼ばずに済ませ、会議後に自分で調べる",
+          "名刺を受け取ったその場で、失礼のないように読み方を本人に確認する",
+          "名刺の余白に相手の前で直接メモを書き込む"
+        ],
+        "answerIndex": 2,
+        "explanationVi": "Gọi sai tên đối tác là thất lễ nhất. Theo Unit 11, việc lịch sự xác nhận lại cách đọc tên ngay lúc nhận danh thiếp là hoàn toàn đúng phép lịch sự."
+      }
+    },
+    {
+      "id": "s51",
+      "titleJa": "来客の案内（歩く位置とドアの開け方）",
+      "titleVi": "Dẫn khách vào phòng họp (vị trí bước đi & cách mở cửa)",
+      "badJa": "お客様の真横や真前を早足で歩き、押して開けるドアも自分が外に立ったまま開けて先に入ってもらう。",
+      "goodJa": "お客様の斜め前を相手の歩調に合わせて歩き、押して開けるドアの場合は自分が先に入ってドアを押さえながらお客様を招き入れる。",
+      "vi": "Đi chếch phía trước khách theo tốc độ bước chân của khách; với cửa đẩy vào trong thì chủ động vào trước giữ cửa để cửa không đập vào khách, rồi mời khách vào.",
+      "tipVi": "Theo 「しごとの日本語 ビジネスマナー編」 Unit 12 (接客・部屋への案内): Đi ngay chính diện trước mặt sẽ cản tầm nhìn, còn đi song song ngang hàng dễ bị hiểu là ngang vai phải lứa. Vị trí chuẩn là đi chếch phía trước (斜め前). Khi chỉ hướng ghế ngồi, dùng cả bàn tay mở (không trỏ ngón tay) và tránh quay lưng về phía khách.",
+      "quiz": {
+        "questionJa": "来客を会議室へ案内する際、歩く位置と内開きドアの開け方として正しいものはどれですか。",
+        "options": [
+          "お客様の真後ろを歩き、ドアはお客様に先に開けてもらう",
+          "お客様の真横を並んで歩き、世間話をしながら案内する",
+          "お客様の真前を早足で歩き、人差し指で席の位置を示す",
+          "お客様の斜め前を歩調を合わせて歩き、内開きドアは自分が先に入ってドアを押さえる"
+        ],
+        "answerIndex": 3,
+        "explanationVi": "Vị trí chuẩn khi dẫn khách là đi chếch phía trước (斜め前) theo nhịp bước của khách. Với cửa đẩy vào trong (押して開けるドア / 内開き), ta vào trước giữ cửa để khách đi qua an toàn."
+      }
+    },
+    {
+      "id": "s52",
+      "titleJa": "日本茶の出し方（茶托・お盆・出す順番）",
+      "titleVi": "Quy tắc mời trà Nhật cho khách (đĩa lót, khay & thứ tự phục vụ)",
+      "badJa": "最初から茶碗を茶たくに載せて運び、片手でお盆を持ったまま社内の人から順番にお茶を出す。",
+      "goodJa": "お盆の上では茶碗と茶たくを別々にして運び、テーブルの端にお盆を置いてから茶たくに載せ、上座に座っているお客様から順番に出す。",
+      "vi": "Đặt tách trà và đĩa lót tách riêng trên khay khi bưng, đặt khay xuống cạnh bàn rồi mới ghép tách lên đĩa lót, và phục vụ lần lượt từ người ngồi ở vị trí thượng tọa (上座).",
+      "tipVi": "Theo 「しごとの日本語 ビジネスマナー編」 Unit 12 (お茶の出し方): Không đặt tách lên đĩa lót sẵn khi di chuyển để tránh nước trà tràn làm ướt đĩa. Hạn chế tối đa việc một tay bưng khay một tay đặt trà; hãy đặt khay xuống bàn trống hoặc mép bàn, dùng hai tay dâng từ bên phải/phía sau khách, ưu tiên người có chức vụ cao nhất ở 上座 trước.",
+      "quiz": {
+        "questionJa": "応接室でお客様に日本茶をお出しするとき、正しいマナーはどれですか。",
+        "options": [
+          "お盆を左手に持ったまま、右手で社内の部長から順番に出す",
+          "茶碗と茶たくを別々に運び、直前に茶たくに載せて上座のお客様から出す",
+          "最初から茶たくに載せて運び、ドアに一番近い人から順番に出す",
+          "お客様の前で急須から直接注ぎ、黙ってテーブルの中央に置く"
+        ],
+        "answerIndex": 1,
+        "explanationVi": "Theo Unit 12, tách trà và đĩa lót (茶たく) để riêng trên khay cho đến sát lúc đặt xuống mới ghép lại, và luôn mời từ khách ngồi ở thượng tọa (上座) trước."
+      }
+    },
+    {
+      "id": "s53",
+      "titleJa": "取引先訪問時のマナー（コート・着席・出されたお茶）",
+      "titleVi": "Nghi thức khi đến thăm đối tác (áo khoác, chỗ ngồi & trà được mời)",
+      "badJa": "コートを着たまま受付へ行き、応接室に通されたら言われる前にすぐソファへ座って、出されたお茶を無言で飲む。",
+      "goodJa": "コートは受付に行く前に脱いで腕に掛け、応接室では「こちらでお掛けください」と勧められてから着席し、お茶は「失礼します」と一言添えていただく。",
+      "vi": "Cởi áo khoác vắt lên tay trước khi vào quầy lễ tân, trong phòng tiếp khách đợi được mời mới ngồi, và nói 「失礼します」 trước khi uống trà được mời.",
+      "tipVi": "Theo 「しごとの日本語 ビジネスマナー編」 Unit 12 (訪問): Tuyệt đối không hút thuốc dù phòng có gạt tàn; điện thoại chuyển chế độ im lặng và không nghe cuộc gọi riêng tại công ty đối tác trừ việc khẩn cấp. Sau buổi gặp, gửi email cảm ơn trong ngày hoặc chậm nhất là hôm sau.",
+      "quiz": {
+        "questionJa": "取引先を訪問したときの行動として、最も適切なものはどれですか。",
+        "options": [
+          "寒い日はコートを着たまま受付で名乗り、応接室に入ってから脱ぐ",
+          "応接室に通されたら、相手が来る前に上座のソファに座って待つ",
+          "受付に行く前にコートを脱ぎ、着席を勧められてから座り、お茶は一言添えていただく",
+          "灰皿が置いてあれば、相手が来るまでの間に一服しても構わない"
+        ],
+        "answerIndex": 2,
+        "explanationVi": "Cần cởi áo khoác trước khi đến quầy lễ tân (tránh mang bụi/lạnh vào phòng), chỉ ngồi sau khi được mời, và nói 「失礼します」 khi dùng trà."
+      }
+    },
+    {
+      "id": "s54",
+      "titleJa": "接待・会食での食事マナー（茶碗・箸使い・所作）",
+      "titleVi": "Phép lịch sự trên bàn ăn tiếp khách (cầm bát, dùng đũa & tác phong)",
+      "badJa": "ご飯やみそ汁のお椀をテーブルに置いたまま食べ、取りにくい料理をお箸で突き刺しながら、口を開けて音を立てて噛む。",
+      "goodJa": "ご飯やみそ汁のお椀は手に持って食べ、料理をお箸で突き刺さず、咀嚼音や貧乏ゆすりなど周囲を不快にする動作を避ける。",
+      "vi": "Bưng bát cơm và bát súp miso lên tay khi ăn, không dùng đũa xiên thức ăn, tránh nhai phát tiếng hoặc rung chân gây khó chịu cho người ngồi cùng.",
+      "tipVi": "Theo 「しごとの日本語 ビジネスマナー編」 Unit 13 (接待・会食): Ở Nhật, bưng bát cơm/súp miso lên tay là phép lịch sự cơ bản (khác với đĩa phẳng để trên bàn). Xiên thức ăn bằng đũa (刺し箸), nhai chóp chép (くちゃくちゃ), rung đùi (貧乏ゆすり) hay ợ hơi trước mặt khách đều bị đánh giá rất kém.",
+      "quiz": {
+        "questionJa": "取引先との会食の席で、日本のビジネスマナーとして避けるべき行動はどれですか。",
+        "options": [
+          "ご飯茶碗やみそ汁のお椀を手に持って食べる",
+          "平らなお皿はテーブルに置いたまま料理を取る",
+          "口を閉じて静かに噛み、姿勢よく食事をする",
+          "取りにくいおかずをフォーク代わりにお箸で突き刺して取る"
+        ],
+        "answerIndex": 3,
+        "explanationVi": "Dùng đũa xiên thức ăn (刺し箸) là điều cấm kỵ trên bàn ăn Nhật Bản. Bưng bát cơm/súp và để đĩa phẳng trên bàn đều là phép lịch sự đúng."
+      }
+    },
+    {
+      "id": "s55",
+      "titleJa": "お酒の席のマナー（お酌・乾杯・断り方）",
+      "titleVi": "Nghi thức tiệc rượu tiếp khách (rót rượu, nâng ly & cách từ chối)",
+      "badJa": "片手でビール瓶を持ってグラスいっぱいまで勢いよく注ぎ、お酒を勧められたら「私はお酒を飲みません」とそっけなく断る。",
+      "goodJa": "ビール瓶はラベルを上にして両手で持ち、相手がグラスを持ったら泡が溢れないようゆっくり注ぐ。飲めないときは「お酒が弱いので…」と柔らかく伝える。",
+      "vi": "Cầm chai bia bằng hai tay với mặt nhãn hướng lên trên, đợi đối phương nâng ly rồi rót từ từ tránh tràn bọt; nếu không uống được thì từ chối mềm mỏng bằng 「お酒が弱いので…」.",
+      "tipVi": "Theo 「しごとの日本語 ビジネスマナー編」 Unit 13 (お酒の席で): Khi hô 「乾杯！」 ở Nhật không bắt buộc uống cạn ly, chỉ cần nhấp một ngụm là đủ. Khi cấp trên/khách rót mời dù không uống nhiều, vẫn nên cảm ơn rồi nhấp môi cho phải phép, và tuyệt đối không uống quá chén hay đi làm muộn hôm sau.",
+      "quiz": {
+        "questionJa": "接待や会食でお酒を勧めるとき・断るときのマナーとして正しいものはどれですか。",
+        "options": [
+          "ビール瓶はラベルを上にして両手で持ち、相手がグラスを持ったらゆっくり注ぐ",
+          "乾杯の合図では、グラスの中身を必ず一気に飲み干さなければならない",
+          "ビール瓶は片手で持ち、相手のグラスに黙ってどんどん注ぐ",
+          "お酒が飲めないときは「飲みたくありません」とはっきり断り、グラスに一切口をつけない"
+        ],
+        "answerIndex": 0,
+        "explanationVi": "Khi rót bia cho đối tác/cấp trên, luôn cầm chai bằng hai tay, hướng nhãn (ラベル) lên trên và rót chậm khi đối phương đã nâng ly để tránh tràn bọt."
+      }
+    },
+    {
+      "id": "s56",
+      "titleJa": "タクシー・列車の席次（上座・下座）",
+      "titleVi": "Thứ tự chỗ ngồi trên taxi và tàu hỏa (thượng tọa / hạ tọa)",
+      "badJa": "上司や取引先と4人でタクシーに乗るとき、自分が後部座席の運転手後ろに座り、お客様に助手席へ乗ってもらう。",
+      "goodJa": "タクシーでは運転手の真後ろを上座として最も目上の人に勧め、自分は支払いと道案内のしやすい助手席に座る。列車では進行方向向きの窓際が最上座となる。",
+      "vi": "Trên taxi, ghế ngay sau tài xế là thượng tọa (an toàn nhất) dành cho người quan trọng nhất, còn bản thân ngồi ghế phụ cạnh tài xế để dễ chỉ đường và thanh toán. Trên tàu hỏa, ghế sát cửa sổ hướng theo chiều tàu chạy là vị trí thượng tọa nhất.",
+      "tipVi": "Theo 「しごとの日本語 ビジネスマナー編」 Unit 14 (席次・タクシー・列車): Thứ tự taxi 4 khách: 1 (sau tài xế) -> 2 (sau ghế phụ) -> 3 (giữa hàng sau) -> 4 (ghế phụ). Tuy nhiên, người có vị trí cao hơn có thể có sở thích riêng (như thích ngồi thoáng ở ghế trước), nên vẫn có thể hỏi khéo ý khách.",
+      "quiz": {
+        "questionJa": "上司や取引先と4人でタクシーに乗るとき、最も目上の人の席（上座）と、自分が座るべき席（下座）の組み合わせはどれですか。",
+        "options": [
+          "上座は助手席、下座は後部座席の真ん中",
+          "上座は運転手の真後ろ、下座は助手席",
+          "上座は後部座席の真ん中、下座は運転手の真後ろ",
+          "上座は助手席の後ろ、下座は後部座席の運転手側"
+        ],
+        "answerIndex": 1,
+        "explanationVi": "Trên taxi, vị trí ngay sau tài xế (運転手の真後ろ) là nơi an toàn nhất nên là thượng tọa (上座); ghế phụ bên cạnh tài xế (助手席) tiện chỉ đường và trả tiền nên là hạ tọa (下座)."
+      }
+    },
+    {
+      "id": "s57",
+      "titleJa": "応接室・会議室（議長あり）の席次ルール",
+      "titleVi": "Quy tắc chỗ ngồi trong phòng tiếp khách và phòng họp có chủ tọa",
+      "badJa": "議長がいる会議室で入口に近い席へ上司を通し、応接室では景色が見える窓側ではなくドア側の椅子へお客様を案内する。",
+      "goodJa": "応接室では入口から最も遠い奥の席を上座とし、議長がいる会議室では議長の隣かつ入口から遠い席を上座として案内する。",
+      "vi": "Trong phòng tiếp khách, chỗ xa cửa ra vào nhất là thượng tọa; trong phòng họp có chủ tọa (議長), chỗ ngồi ngay cạnh chủ tọa và xa cửa ra vào nhất là vị trí thượng tọa.",
+      "tipVi": "Theo 「しごとの日本語 ビジネスマナー編」 Unit 14 (席次・応接室・会議室): Nguyên tắc chung của phòng ốc Nhật Bản là 「入口から遠い＝上座」, 「入口に近い＝下座」. Với bàn họp chữ U hoặc bàn dài có 議長 ở đầu bàn, số 1 luôn là ghế sát 議長 ở phía xa cửa nhất, sau đó xếp xen kẽ dần về phía cửa.",
+      "quiz": {
+        "questionJa": "議長が中央奥に座る会議室で、議長以外で最も上座にあたる席はどこですか。",
+        "options": [
+          "入口に一番近い手前の席",
+          "議長から最も遠い反対側の端の席",
+          "議長の隣で、入口から遠い側の席",
+          "議長の隣で、入口に近い側の席"
+        ],
+        "answerIndex": 2,
+        "explanationVi": "Theo Unit 14, trong phòng họp có chủ tọa (議長), vị trí thượng tọa cao nhất sau chủ tọa là ghế ngay bên cạnh chủ tọa và ở phía xa cửa ra vào nhất."
+      }
+    },
+    {
+      "id": "s58",
+      "titleJa": "エレベーターの乗り降りと立ち位置のマナー",
+      "titleVi": "Nghi thức lên xuống và vị trí đứng trong thang máy cùng khách",
+      "badJa": "列を抜かして先にエレベーターへ乗り込み、奥の角に立ったまま自分の階だけボタンを押して、到着したらお客様より先に降りる。",
+      "goodJa": "並んだ順を守って操作盤の前に立ち、上司やお客様に「何階ですか」と尋ねてボタンを押し、降りるときは「開」ボタンを押したままお客様を先に案内する。",
+      "vi": "Xếp hàng đúng thứ tự, đứng trước bảng điều khiển (hạ tọa), hỏi tầng của khách/cấp trên để bấm giúp, và giữ nút mở cửa để khách bước ra trước.",
+      "tipVi": "Theo 「しごとの日本語 ビジネスマナー編」 Unit 4 & Unit 14 (エレベーター): Trong thang máy, vị trí sau cùng bên trong là thượng tọa (上座), vị trí trước bảng nút bấm (操作盤の前) là hạ tọa (下座) dành cho người chủ nhà/cấp dưới. Không chen lấn, và khi cần đi qua người khác để ra ngoài thì nói 「すみません」.",
+      "quiz": {
+        "questionJa": "お客様や上司と一緒にエレベーターに乗るとき、自分の立ち位置と振る舞いとして正しいものはどれですか。",
+        "options": [
+          "左奥の隅に立ち、静かにして邪魔にならないようにする",
+          "ドアの真ん前に立ち、到着したら誰よりも先に降りる",
+          "並んでいる人の横をすり抜けて先に乗り、自分の階だけボタンを押す",
+          "操作盤の前に立ち、階数ボタンを押して降りる際もお客様を先にご案内する"
+        ],
+        "answerIndex": 3,
+        "explanationVi": "Người tiếp đón/cấp dưới đứng ở vị trí trước bảng điều khiển (操作盤の前) để bấm tầng và giữ nút mở cửa cho khách/cấp trên ra trước."
+      }
+    },
+    {
+      "id": "s59",
+      "titleJa": "ドアのノックと入退室のマナー",
+      "titleVi": "Gõ cửa và phép lịch sự khi ra vào phòng họp / phòng sếp",
+      "badJa": "ドアを強く4回連続で叩いて入り、用事が終わったら室内の人に背を向けたまま大きな音を立ててドアを閉めて出ていく。",
+      "goodJa": "人差し指の第2関節辺りで軽く2〜3回ノックし、退室時は必ず室内側を振り返って「失礼しました」と挨拶してから静かにドアを閉める。",
+      "vi": "Gõ nhẹ 2–3 lần bằng đốt thứ hai ngón trỏ với nhịp vừa phải; khi rời phòng luôn quay mặt lại cúi chào 「失礼しました」 rồi đóng cửa thật nhẹ tay.",
+      "tipVi": "Theo 「しごとの日本語 ビジネスマナー編」 Unit 4 (入室・退室): Gõ nhanh 4 lần trở lên khiến người bên trong cảm thấy bị thúc giục, thiếu lịch sự (chỉ dùng khi khẩn cấp). Nếu gõ 2–3 lần chưa có hồi đáp, gõ lại nhẹ nhàng kèm lời gọi 「失礼します」. Khi rời đi, tuyệt đối không quay lưng đóng sầm cửa.",
+      "quiz": {
+        "questionJa": "上司の部屋や会議室に出入りする際のマナーとして、正しいものはどれですか。",
+        "options": [
+          "中の人に聞こえるよう、速い速度で4回以上強くノックする",
+          "軽く2〜3回やさしくノックし、退室時は振り返って「失礼しました」と言って静かに閉める",
+          "ノックせずにドアを少し開けて中を確認してから入る",
+          "退室時は時間を節約するため、背を向けたまま素早くドアを閉める"
+        ],
+        "answerIndex": 1,
+        "explanationVi": "Theo Unit 4, gõ cửa chuẩn là gõ nhẹ nhàng 2–3 lần (khoảng 2 nhịp/giây), và khi ra khỏi phòng luôn quay lại chào 「失礼しました」 rồi đóng cửa không gây tiếng động mạnh."
+      }
+    },
+    {
+      "id": "s60",
+      "titleJa": "勤務中・電車内での携帯電話マナー",
+      "titleVi": "Phép lịch sự dùng điện thoại di động nơi công sở và trên tàu",
+      "badJa": "仕事中に私用の携帯電話を机の上に置きっぱなしにし、通勤電車の中で電話が鳴ったらそのまま小声で長電話を続ける。",
+      "goodJa": "仕事中は音を消して机の引き出しやカバンにしまい、電車内でやむを得ず着信があった場合は「今、電車の中なので後でかけ直します」と短く伝えて切る。",
+      "vi": "Tắt chuông và cất điện thoại cá nhân vào ngăn kéo/túi xách khi làm việc; nếu có cuộc gọi khẩn trên tàu thì chỉ nói ngắn gọn đang trên tàu sẽ gọi lại rồi cúp máy ngay.",
+      "tipVi": "Theo 「しごとの日本語 ビジネスマナー編」 Unit 8 (携帯電話のマナー): Đặt điện thoại cá nhân trên bàn làm việc hoặc cầm sẵn trên tay để cảm nhận rung đều gây ấn tượng thiếu tập trung. Trên tàu điện Nhật Bản, tuyệt đối không nói chuyện điện thoại dài dù nói nhỏ tiếng.",
+      "quiz": {
+        "questionJa": "電車内で携帯電話が鳴ってしまったとき、および勤務中の携帯の保管方法として正しいものはどれですか。",
+        "options": [
+          "電車内では「今、電車の中なので後でかけ直します」と伝えて切り、勤務中は音を消して引き出し等にしまう",
+          "電車内では小声で用件が終わるまで話し、勤務中はすぐ出られるよう机に置く",
+          "電車内でも仕事の電話なら普通に話し、勤務中はバイブ設定にして手に握っておく",
+          "電車内では通話せず大音量でメッセージ通知を鳴らし、勤務中は机の真ん中に置く"
+        ],
+        "answerIndex": 0,
+        "explanationVi": "Theo Unit 8, khi điện thoại đổ chuông trên tàu cần báo ngắn gọn sẽ gọi lại rồi cúp máy; trong giờ làm việc thì tắt tiếng và cất gọn trong ngăn kéo hoặc túi xách."
+      }
+    },
+    {
+      "id": "s61",
+      "titleJa": "電話応対の基本（3コール以内・外線と内線の違い）",
+      "titleVi": "Nguyên tắc nghe điện thoại công sở (3 hồi chuông, máy ngoài vs nội bộ)",
+      "badJa": "電話が鳴っても他の人が出るのを待って10コール後に取り、内線電話なのに「おはようございます、ABC産業でございます」と会社名を名乗る。",
+      "goodJa": "電話は3コール以内に明るく出て、外線では会社名と部署名を名乗り、内線電話では会社名を省いて部署名や課名を名乗る。",
+      "vi": "Nhấc máy trong vòng 3 hồi chuông với giọng rõ ràng; máy ngoài (外線) xưng tên công ty và bộ phận, còn máy nội bộ (内線) bỏ tên công ty và xưng tên phòng/ban.",
+      "tipVi": "Theo 「しごとの日本語 ビジネスマナー編」 Unit 15 (電話応対): Nếu lỡ để chuông reo quá 3 hồi, câu đầu tiên phải kèm 「お待たせいたしました」. Máy nội bộ không cần xưng tên công ty, nhưng cũng không được trả lời kiểu ở nhà như 「はい」 hay 「もしもし」; hãy nói 「はい、営業部です」 hoặc 「人事課でございます」.",
+      "quiz": {
+        "questionJa": "会社の電話を受けるときの対応として、正しいものはどれですか。",
+        "options": [
+          "日本語に自信がないときは、誰か他の社員が出るまで待ってから取る",
+          "内線電話には必ず会社名から名乗り、外線電話には「もしもし」と出る",
+          "3コール以内に出て、外線では会社名を名乗り、内線では部署名や課名を名乗る",
+          "長く待たせてしまった場合でも、余計な挨拶は省いてすぐ用件を聞く"
+        ],
+        "answerIndex": 2,
+        "explanationVi": "Nguyên tắc vàng trong Unit 15 là bắt máy trong 3 hồi chuông; máy ngoài (外線) xưng tên công ty (+ bộ phận), còn máy nội bộ (内線) chỉ cần xưng tên bộ phận/nhóm."
+      }
+    },
+    {
+      "id": "s62",
+      "titleJa": "電話の伝言メモの取り方と置き方",
+      "titleVi": "Cách ghi giấy nhắn điện thoại (伝言メモ) và đặt bàn",
+      "badJa": "相手の漢字や名前が聞き取れなかったのに聞き直さず、電話番号も控えないまま口頭だけで後で伝えようとする。",
+      "goodJa": "日時・相手の社名と氏名（漢字が分からなければカタカナ可）・電話番号・用件・自分の名前を簡潔にメモし、担当者の机の目立つ位置に置く。",
+      "vi": "Ghi ngắn gọn ngày giờ, tên công ty & người gọi (có thể ghi Katakana nếu không rõ Kanji), số điện thoại, nội dung chính và tên người nhận cuộc gọi, rồi đặt ở vị trí dễ thấy trên bàn người nhận.",
+      "tipVi": "Theo 「しごとの日本語 ビジネスマナー編」 Unit 15 (メモの取り方): Khi nhận lời nhắn qua điện thoại, cuối cuộc gọi luôn xưng tên mình (「わたくし、〇〇と申します」) để đối tác yên tâm. Dù không nghe rõ tên người gọi, tối thiểu nhất định phải hỏi và ghi lại số điện thoại liên hệ.",
+      "quiz": {
+        "questionJa": "不在の同僚宛てに電話があり伝言メモを残すとき、正しい対応はどれですか。",
+        "options": [
+          "相手の会社名の漢字が分からないときは、空欄のままにしておく",
+          "メモは他の人に見られないよう、同僚の引き出しの奥にしまっておく",
+          "細かい内容は記憶しておき、同僚が戻ってから口頭だけで伝える",
+          "名前が聞き取れなくても、最低限電話番号は確認し、日時・用件・受信者名を書いて机の目立つ位置に置く"
+        ],
+        "answerIndex": 3,
+        "explanationVi": "Theo Unit 15, không rõ chữ Hán có thể ghi Hiragana/Katakana, bắt buộc ghi rõ ngày giờ, số điện thoại, nội dung, tên người nhận tin và đặt ở chỗ dễ thấy trên bàn."
+      }
+    },
+    {
+      "id": "s63",
+      "titleJa": "ビジネスメールのCC・BCC・転送マナー",
+      "titleVi": "Quy tắc CC, BCC và chuyển tiếp (転送) trong email công việc",
+      "badJa": "宛先の人に知られたくない相手をCCに入れ、メールを転送するときも理由を何も書かず本文の一部を勝手に書き換えて送る。",
+      "goodJa": "宛先にコピー送信を知られたくない場合はBCCを使い、メールを転送する際は本文を改変せず、一番上に転送する理由を一言添える。",
+      "vi": "Dùng BCC khi không muốn người nhận chính biết bản sao được gửi cho ai; khi chuyển tiếp (Fw) email, giữ nguyên nội dung gốc và viết ngắn gọn lý do chuyển tiếp ở ngay đầu thư.",
+      "tipVi": "Theo 「しごとの日本語 ビジネスマナー編」 Unit 16 (ビジネスEメール): Khi trích dẫn (引用) để trả lời, chỉ trích dẫn phần cần thiết (không trích toàn bộ email dài) và giữ nguyên văn gốc. Khi đính kèm tệp, luôn báo trong nội dung thư, kiểm tra dung lượng và định dạng tệp phía đối tác mở được.",
+      "quiz": {
+        "questionJa": "ビジネスメールのBCCの使い方と転送時のマナーとして、正しいものはどれですか。",
+        "options": [
+          "コピーを送ることを宛先に知られたくないときはBCCを使い、転送時は一番上に転送理由を添えて元本文は変えない",
+          "すべての業務メールは上司にBCCで送り、転送時は分かりやすくするため元本文を自由に書き換える",
+          "宛先にコピー送信を知ってほしいときにBCCを使い、転送理由は何も書かずにそのまま送る",
+          "返信時に引用する場合は、必ず相手のメールを全文そのまま残さなければならない"
+        ],
+        "answerIndex": 0,
+        "explanationVi": "BCC dùng khi cần ẩn địa chỉ người nhận bản sao với người nhận chính; khi chuyển tiếp (転送), luôn ghi lý do ở trên cùng và tuyệt đối không tự ý sửa nội dung email gốc."
+      }
+    },
+    {
+      "id": "s64",
+      "titleJa": "上司から指示を受けるときの態度とメモの準備",
+      "titleVi": "Thái độ chuẩn khi nhận chỉ thị từ cấp trên (dừng tay & mang sổ bút)",
+      "badJa": "上司に呼ばれても作業を続けながら「あ、はーい」と返事をし、上司が自分の席まで来ても顔だけ振り返って手ぶらで話を聞く。",
+      "goodJa": "上司に呼ばれたらすぐ作業の手を止めてメモとペンを持って駆けつけ、上司が自席に来た場合は体を向けて（必要に応じて立ち上がり）丁寧に指示を聞く。",
+      "vi": "Khi sếp gọi, lập tức dừng việc đang làm, mang theo sổ ghi chép và bút đến ngay; nếu sếp đến tận bàn mình thì xoay người đối diện (hoặc đứng dậy) để lắng nghe cẩn thận.",
+      "tipVi": "Theo 「しごとの日本語 ビジネスマナー編」 Unit 17 (指示を受ける): Phản hồi kiểu 「あ、はーい」 hay chỉ ngoái cổ lại nói 「はい？」 khi mắt vẫn dán vào màn hình máy tính bị coi là thiếu tôn trọng. Chuẩn bị sẵn sổ tay và bút trước khi nghe chỉ thị là thói quen cốt lõi của nhân viên văn phòng Nhật.",
+      "quiz": {
+        "questionJa": "仕事中に上司から呼ばれたり、自席まで指示に来られたりしたときの対応として正しいものはどれですか。",
+        "options": [
+          "手が離せないときは作業を続けながら「はーい」と返事だけする",
+          "作業の手を止めてメモとペンを持って行き、自席に来られたときは体ごと上司に向けて聞く",
+          "記憶力に自信があれば、メモを持たずに手ぶらで上司の席へ行く",
+          "自席に上司が来てもパソコン画面を見たまま、顔だけ少し振り返って聞く"
+        ],
+        "answerIndex": 1,
+        "explanationVi": "Theo Unit 17, dù bận đến đâu cũng cần tạm dừng tay, mang theo sổ bút khi được gọi, và xoay hẳn người đối diện (tốt hơn nữa là đứng lên) khi cấp trên đến bàn mình."
+      }
+    },
+    {
+      "id": "s65",
+      "titleJa": "指示の確認・質問のタイミング・復唱のしかた",
+      "titleVi": "Cách đặt câu hỏi, xác nhận thời hạn và nhắc lại (復唱) chỉ thị",
+      "badJa": "上司が説明している途中で何度も割り込んで質問し、期限が「明日の午後までに」と曖昧なまま確認せずに作業を始める。",
+      "goodJa": "上司の説明をメモを取りながら最後まで聞き、その後にまとめて質問して、期限・優先順位・数字・固有名詞を確認したうえで最後に内容を復唱する。",
+      "vi": "Ghi chép và lắng nghe cấp trên nói hết rồi mới hỏi gộp một lượt; xác nhận rõ thời hạn cụ thể, mức độ ưu tiên, con số và tên riêng, cuối cùng nhắc lại (復唱) toàn bộ nội dung để chốt.",
+      "tipVi": "Theo 「しごとの日本語 ビジネスマナー編」 Unit 17 (確認・質問する): Đừng ngắt lời giữa chừng vì ý bạn định hỏi có thể sếp sắp giải thích ở câu sau. Với cụm từ dễ hiểu nhầm như 「明日の午後までに」(13h hay 17h?), phải hỏi giờ cụ thể, hỏi rõ việc mới có ưu tiên hơn việc đang làm không, rồi 復唱 lại để tránh sai sót.",
+      "quiz": {
+        "questionJa": "上司から新しい仕事の指示を受けたとき、ミスを防ぐ確認手順として最も適切なものはどれですか。",
+        "options": [
+          "疑問が浮かんだ瞬間に上司の話を遮ってその都度質問する",
+          "「明日の午後までに」と言われたら、確認せず自分の都合のよい夕方5時を期限にする",
+          "何度も質問すると能力が低いと思われるので、曖昧なまま自分で判断して進める",
+          "最後までメモを取りながら聞いた後に、期限・優先順位・数字等を確認し、最後に内容を復唱する"
+        ],
+        "answerIndex": 3,
+        "explanationVi": "Theo Unit 17, 5 bước vàng khi nhận chỉ thị là: nghe hết rồi mới hỏi, xác nhận thời hạn chi tiết, hỏi thứ tự ưu tiên, kiểm tra số liệu/tên riêng, và nhắc lại (復唱) lần cuối."
+      }
+    },
+    {
+      "id": "s66",
+      "titleJa": "報告の基本（上司の都合・結論から・悪いことから先に）",
+      "titleVi": "Nguyên tắc báo cáo chuẩn Nhật (kết luận trước & tin xấu báo trước)",
+      "badJa": "上司の都合も確認せずいきなり話し始め、経過を最初からダラダラ説明したあげく、トラブルなどの悪いニュースを最後に回す。",
+      "goodJa": "「今、お時間よろしいでしょうか」と上司の都合を尋ねてから、結論を先に簡潔に述べ、複数の報告事項がある場合は悪いニュースから先に報告する。",
+      "vi": "Hỏi xem sếp có tiện nghe lúc này không, trình bày kết luận trước rồi mới giải thích lý do/diễn biến, và nếu có nhiều đầu việc thì luôn báo cáo tin xấu/sự cố trước tiên.",
+      "tipVi": "Theo 「しごとの日本語 ビジネスマナー編」 Unit 18 (報告・連絡・相談): Tin xấu hoặc sai sót càng để muộn càng khó xử lý kịp thời, nên văn hóa doanh nghiệp Nhật đặc biệt đề cao việc báo cáo 「悪いことから先に」 (bad news first) và 「結論から先に」 (conclusion first).",
+      "quiz": {
+        "questionJa": "上司に業務の報告をするときの進め方として、最も適切なものはどれですか。",
+        "options": [
+          "良いニュースから先に話して場を和ませ、悪いニュースは一番最後に伝える",
+          "時系列に沿って最初の経緯から細かく話し、結論は最後にまとめる",
+          "上司の都合を確認したうえで結論から先に話し、悪いニュースほど最優先で報告する",
+          "忙しい上司に気を使って、トラブルが完全に解決するまで一切報告しない"
+        ],
+        "answerIndex": 2,
+        "explanationVi": "Theo Unit 18, báo cáo chuẩn gồm: xin phép thời gian của cấp trên, nói kết luận trước (結論から先に), và ưu tiên báo tin xấu/sự cố trước để kịp thời ứng phó."
+      }
+    },
+    {
+      "id": "s67",
+      "titleJa": "遅刻・欠勤・直行直帰の連絡マナー",
+      "titleVi": "Quy tắc báo đi muộn, nghỉ làm và đi thẳng / về thẳng (直行・直帰)",
+      "badJa": "寝坊して始業時間を過ぎてから家族や親しい同僚に頼んで上司へ伝えてもらい、言い訳を長々と説明する。",
+      "goodJa": "遅刻や欠勤が分かった時点で始業・約束の10分前までに必ず本人が直接上司へ電話し、「遅刻すること」と「到着予定時刻」を簡潔に伝える。",
+      "vi": "Khi biết sẽ đi muộn hoặc nghỉ, chậm nhất 10 phút trước giờ làm/giờ hẹn phải tự mình gọi trực tiếp cho cấp trên, báo ngắn gọn việc đi muộn và thời gian dự kiến có mặt.",
+      "tipVi": "Theo 「しごとの日本語 ビジネスマナー編」 Unit 18 (連絡): Tuyệt đối không nhờ đồng nghiệp hay người nhà báo hộ, và không kể lể dài dòng chuyện ngủ quên hay dậy lúc mấy giờ. Khi đi thẳng tới khách hàng (直行), về thẳng từ chỗ khách hàng (直帰), hoặc ra ngoài ngắn như đi ngân hàng, đều phải báo trước kèm giờ dự kiến quay lại.",
+      "quiz": {
+        "questionJa": "出社時間に遅刻しそうなとき、会社への連絡方法として正しいものはどれですか。",
+        "options": [
+          "始業の10分前くらいまでに本人が直接上司へ連絡し、遅刻する旨と到着予定を簡潔に伝える",
+          "始業時間が過ぎてから、なぜ寝坊したのか理由を詳しく上司に説明する",
+          "急いでいるので家族に頼んで会社の同僚へ代わりに電話してもらう",
+          "取引先からそのまま帰宅する直帰の場合、勤務時間を過ぎていれば会社への連絡は不要である"
+        ],
+        "answerIndex": 0,
+        "explanationVi": "Theo Unit 18, việc báo muộn phải do chính bản thân liên hệ trực tiếp với người có trách nhiệm trước khoảng 10 phút, nội dung ngắn gọn đúng trọng tâm (trễ bao lâu/mấy giờ đến)."
+      }
+    },
+    {
+      "id": "s68",
+      "titleJa": "社内の上司への態度・ランチの割り勘・役職の呼び方",
+      "titleVi": "Ứng xử với cấp trên nội bộ, chia tiền ăn trưa & gọi chức danh",
+      "badJa": "親しくなった上司になれなれしく話し途中で話を遮り、毎日の部署ランチは毎回上司や先輩が払ってくれるものと期待する。",
+      "goodJa": "親しくなっても上司には敬語や丁寧語を保って最後まで話を聞き、毎日のランチ代は各自で支払い、役職者には「〇〇部長」など正しい役職名を付けて呼ぶ。",
+      "vi": "Dù thân thiết vẫn giữ lễ độ, không cắt lời cấp trên; bữa trưa hàng ngày cùng phòng ban thì tự trả phần mình (割り勘), và gọi đúng chức danh như 「〇〇部長」「〇〇課長」.",
+      "tipVi": "Theo 「しごとの日本語 ビジネスマナー編」 Unit 19 & Unit 20 (社内コミュニケーション・役職名一覧): Trong công ty Nhật, tôn trọng người lớn tuổi/cấp trên là văn hóa cốt lõi; tránh vay mượn tiền bạc với đồng nghiệp/sếp. Thứ tự chức danh truyền thống từ cao xuống thấp: 会長 → 社長 → 副社長 → 専務 → 常務 (đến đây là 役員) → 部長 → 次長 → 課長 → 係長.",
+      "quiz": {
+        "questionJa": "日本の会社内でのコミュニケーションや慣習として、正しいものはどれですか。",
+        "options": [
+          "上司と親しくなったら、距離を縮めるためになれなれしい言葉遣いに切り替える",
+          "部署の仲間と毎日行くランチ代は、原則として各自が自分で支払う",
+          "上司が話している途中でも、思いついたことがあればすぐ遮って発言する",
+          "日本の伝統的な会社では、部長のすぐ上が社長であり、課長より係長のほうが上位である"
+        ],
+        "answerIndex": 1,
+        "explanationVi": "Theo Unit 19–20, ăn trưa hàng ngày cùng đồng nghiệp/cấp trên tại Nhật theo nguyên tắc tự trả phần mình (各自で支払う); cấp bậc đúng là 社長 > 専務/常務 > 部長 > 次長 > 課長 > 係長."
       }
     }
   ],
@@ -2811,6 +3310,574 @@
         "「文字化け（もじばけ）していて読むことができませんでした」: Thuật ngữ chuẩn chỉ lỗi hiển thị ký tự (thường xảy ra giữa các hệ thống mail Nhật hoặc chữ kanji cũ).",
         "「添付していただいたファイルを開くことができませんでした」: Báo lỗi file đính kèm không mở được một cách khách quan, không đổ lỗi cho người gửi.",
         "「〜に転送（てんそう）してもよろしいでしょうか」: Phép lịch sự quan trọng trong văn hóa công sở Nhật: luôn xin phép người gửi trước khi forward email của họ cho người thứ ba."
+      ]
+    },
+    {
+      "id": "em66",
+      "category": "external",
+      "categoryLabel": "社外 (Đối ngoại)",
+      "titleVi": "Yêu cầu gửi catalog sản phẩm (メール書き方 1-1)",
+      "subjectJa": "2008年度カタログ送付のお願い",
+      "subjectVi": "Đề nghị gửi catalog sản phẩm năm 2008",
+      "bodyJa": "ABC株式会社の王と申します。\nいつもお世話になっております。\n\n弊社で取り扱いさせていただいている御社の製品シリーズですが、お客様にも大変好評をいただいております。\nつきましては、来年度も引き続き取り扱いさせていただきたく、お手数ですが2008年度の御社の製品カタログ一式を今月中にお送りいただけませんでしょうか。\n\nお忙しいところ恐縮ですが、よろしくお願いいたします。",
+      "bodyVi": "Tôi là Vương thuộc Công ty Cổ phần ABC.\nCảm ơn Quý công ty đã luôn hỗ trợ chúng tôi.\n\nDòng sản phẩm của Quý công ty mà chúng tôi đang phân phối hiện đang nhận được phản hồi rất tích cực từ khách hàng.\nVì vậy, chúng tôi mong muốn tiếp tục phân phối trong năm tới, rất mong Quý công ty vui lòng gửi trọn bộ catalog sản phẩm năm 2008 trong tháng này.\n\nXin lỗi vì đã làm phiền lúc Quý công ty đang bận rộn, rất mong nhận được sự hỗ trợ.",
+      "keigoNotes": [
+        "いつもお世話になっております：Lời chào mở đầu dành cho đối tác đã từng giao dịch dù chỉ một lần, nên đặt ngay sau khi xưng tên.",
+        "つきましては：Từ nối trang trọng dẫn sang đề nghị/kết quả từ nội dung vừa trình bày (tương đương 「ついては」).",
+        "今月中にお送りいただけませんでしょうか：Khi nhờ vả cần nêu rõ thời hạn cụ thể nhưng vẫn giữ khoảng thời gian hợp lý để không gây thất lễ.",
+        "お忙しいところ恐縮ですが：Câu đệm (クッションワード) bày tỏ sự áy náy khi làm phiền đối phương (có thể thay bằng 「恐れ入りますが」「ご迷惑をお掛けしますが」).",
+        "Biến thể (見積もり・商品見本の依頼)：Dùng 「下記の内訳でお見積もりをいただきたく存じます。／記 ... 以上」 khi liệt kê chi tiết báo giá, và 「それらも併せてお願い申し上げます」 khi muốn nhờ gửi kèm thêm tài liệu."
+      ]
+    },
+    {
+      "id": "em67",
+      "category": "external",
+      "categoryLabel": "社外 (Đối ngoại)",
+      "titleVi": "Đề nghị gia hạn thời hạn giao hàng (メール書き方 1-2)",
+      "subjectJa": "「BF-300」納期延期のお願い",
+      "subjectVi": "Đề nghị gia hạn thời hạn giao hàng sản phẩm \"BF-300\"",
+      "bodyJa": "アカサタナ商会 大野様\n\nいつも大変お世話になっております。\nまた、日ごろより弊社の「BF-300」をご注文いただきありがとうございます。\nさて、先週いただいていたご注文についてですが、恐れ入りますが、今納期を1週間ほど延ばしていただけませんでしょうか。\n実は、生産ラインに先週トラブルが発生し、現在はもう復旧いたしましたが、当初の納期に間に合わせるには難しい状況です。\nご迷惑をお掛けして申し訳ございませんが、どうぞよろしくお願いいたします。\n\n□□部品 村田",
+      "bodyVi": "Kính gửi anh/chị Ono, Công ty Thương mại Akasatana,\n\nCảm ơn Quý công ty đã luôn nhiệt tình hỗ trợ chúng tôi.\nXin chân thành cảm ơn Quý công ty đã thường xuyên đặt mua sản phẩm \"BF-300\" của chúng tôi.\nVề đơn hàng Quý công ty đã đặt tuần trước, thật ngại quá nhưng Quý công ty có thể cho phép chúng tôi gia hạn thời gian giao hàng thêm khoảng 1 tuần được không ạ?\nThực ra tuần trước dây chuyền sản xuất gặp sự cố, hiện tại đã khắc phục xong nhưng tình hình rất khó kịp tiến độ giao hàng ban đầu.\nChúng tôi vô cùng xin lỗi vì đã gây phiền hà và rất mong nhận được sự thông cảm của Quý công ty.\n\nMurata - Công ty Linh kiện □□",
+      "keigoNotes": [
+        "日ごろより〜ご注文いただきありがとうございます：Khi gửi email có nội dung bất lợi cho đối phương, nên thêm lời cảm ơn về sự hợp tác thường ngày để thể hiện sự chu đáo.",
+        "恐れ入りますが：Câu đệm bắt buộc đặt trước yêu cầu gây bất tiện như hoãn giao hàng (tương đương 「大変恐縮ですが」).",
+        "〜していただけませんでしょうか：Lịch sự và mềm mỏng hơn 「〜していただけますでしょうか」, thể hiện sự tôn trọng khả năng đối phương có thể từ chối.",
+        "実は、〜：Trình bày rõ lý do cụ thể ngay sau 「実は」 để đối phương dễ hiểu và thông cảm.",
+        "Biến thể (送金延期・会議日程変更)：Dùng 「大変申し上げにくいのですが」「間違いなく送金いたします」 (hứa chắc chắn) hoặc 「誠に勝手ながら、〜変更していただきたく、よろしくお願い申し上げます」."
+      ]
+    },
+    {
+      "id": "em68",
+      "category": "external",
+      "categoryLabel": "社外 (Đối ngoại)",
+      "titleVi": "Nhắc nhở gửi tài liệu (メール書き方 1-3)",
+      "subjectJa": "品番「U-□□」資料送付のお願い（再送）",
+      "subjectVi": "Đề nghị gửi tài liệu mã sản phẩm \"U-□□\" (Gửi lại)",
+      "bodyJa": "森本様\n\nいつもお世話になっております。\n\n先日お願いしておりました「U-□□」資料の送付についてですが、その後どのようになりましたでしょうか。\n本日10時現在、まだこちらで受け取りを確認できておりません。\nお手数ですが、ご確認のうえご連絡いただけますようお願いいたします。\nなお、こちらも少々業務に支障をきたしておりますので、できれば今週末必着で送付願えますでしょうか。どうぞよろしくお願いいたします。（後略）",
+      "bodyVi": "Kính gửi anh/chị Morimoto,\n\nCảm ơn anh/chị đã luôn hỗ trợ chúng tôi.\n\nVề việc gửi tài liệu mã \"U-□□\" mà tôi đã đề nghị hôm trước, không biết hiện tại tình hình ra sao rồi ạ?\nTính đến 10 giờ hôm nay, phía chúng tôi vẫn chưa xác nhận đã nhận được tài liệu.\nPhiền anh/chị vui lòng kiểm tra lại và liên hệ với chúng tôi.\nNgoài ra, việc này cũng đang phần nào ảnh hưởng đến công việc của chúng tôi, nên nếu có thể rất mong anh/chị gửi đến chậm nhất vào cuối tuần này. Xin chân thành cảm ơn. (Lược phần sau)",
+      "keigoNotes": [
+        "（再送）：Khi gửi lại email lần thứ hai với cùng tiêu đề, thêm 「（再送）」 vào cuối tiêu đề để đối phương nhận ra ngay.",
+        "本日10時現在：Nêu rõ mốc thời gian xác nhận (như 「本日現在」「本日〜時現在」) để rõ ràng và tránh hiểu nhầm nếu đối phương vừa gửi xong.",
+        "〜に支障をきたす / 必着：「〜に支障をきたす」 nghĩa là gây trở ngại cho công việc; 「必着」 nhấn mạnh tài liệu bắt buộc phải đến tay chậm nhất vào thời hạn đó.",
+        "Biến thể (見積もり・送金遅延の催促)：Dùng 「その後いかがでしょうか」「至急／大至急ご連絡いただけますよう」「申し上げにくいことですが、お約束の期日を過ぎても、いまだ確認できておりません」「何か事情がおありかもしれませんが」."
+      ]
+    },
+    {
+      "id": "em69",
+      "category": "external",
+      "categoryLabel": "社外 (Đối ngoại)",
+      "titleVi": "Hỏi thăm tình hình tồn kho (メール書き方 2-1)",
+      "subjectJa": "「A-□□」在庫についての問い合わせ",
+      "subjectVi": "Hỏi thăm về tình hình tồn kho sản phẩm \"A-□□\"",
+      "bodyJa": "□□機械 三井様\n\n（株）ABC電器の木村です。\nいつも大変お世話になっております。\n\n早速ですが、「A-□□」の在庫についてお問い合わせいたします。\nつきましては至急100ケース追加注文したいのですが、在庫はございますでしょうか。\n\n急なお願いで大変恐縮ですが、折り返しご回答よろしくお願いいたします。",
+      "bodyVi": "Kính gửi anh/chị Mitsui, Công ty Cơ khí □□,\n\nTôi là Kimura thuộc Công ty Cổ phần Điện khí ABC.\nCảm ơn Quý công ty đã luôn nhiệt tình hỗ trợ chúng tôi.\n\nXin phép đi thẳng vào vấn đề, tôi muốn hỏi thăm về tình hình tồn kho của sản phẩm \"A-□□\".\nChúng tôi muốn đặt bổ sung gấp 100 thùng, không biết Quý công ty hiện có sẵn hàng trong kho không ạ?\n\nThật ngại vì yêu cầu đột xuất, rất mong sớm nhận được phản hồi ngay từ Quý công ty.",
+      "keigoNotes": [
+        "（株）：Cách viết tắt của 「株式会社」 chỉ được phép dùng cho tên công ty mình; khi viết tên công ty đối tác bắt buộc viết đầy đủ 「株式会社」 để tránh thất lễ.",
+        "〜についてお問い合わせいたします：Mẫu câu hỏi thăm tiêu chuẩn dùng được cho mọi nội dung (trong văn viết thương mại còn hay dùng 「ご照会いたします」 đi kèm 「貴社」).",
+        "折り返しご回答よろしくお願いいたします：「折り返し」 nghĩa là phản hồi ngay lập tức sau khi nhận được yêu cầu.",
+        "Biến thể (納品時期・商品価格の問い合わせ)：Dùng 「貴社製品〜の納期についてご照会いたします」「念のためもう一度確認させていただきます」."
+      ]
+    },
+    {
+      "id": "em70",
+      "category": "external",
+      "categoryLabel": "社外 (Đối ngoại)",
+      "titleVi": "Hỏi thăm về hàng hóa chưa đến nơi (メール書き方 2-2)",
+      "subjectJa": "8月4日注文分についての問い合わせ",
+      "subjectVi": "Hỏi thăm về đơn đặt hàng ngày 4 tháng 8",
+      "bodyJa": "□□食品 野中様\n\nいつもお世話になっております。\n\nさて、先日8月4日付で注文させていただいた下記の商品が、まだ届いておりません。\n当初の予定では、納期は9月1日になっていたと思われます。\nお手数ですが至急お調べのうえ、9月15日までにご回答くださるようお願いいたします。\n\n記\n1. BZ-□□□ 3,000ケース\n2. AZ-□□□ 2,000ケース （後略）",
+      "bodyVi": "Kính gửi anh/chị Nonaka, Công ty Thực phẩm □□,\n\nCảm ơn Quý công ty đã luôn hỗ trợ chúng tôi.\n\nVề các mặt hàng dưới đây mà chúng tôi đã đặt vào ngày 4 tháng 8 vừa qua, hiện tại hàng vẫn chưa đến nơi.\nTheo kế hoạch ban đầu, thời hạn giao hàng dự kiến là ngày 1 tháng 9.\nPhiền Quý công ty vui lòng kiểm tra gấp và phản hồi cho chúng tôi trước ngày 15 tháng 9.\n\nChi tiết:\n1. BZ-□□□: 3.000 thùng\n2. AZ-□□□: 2.000 thùng (Lược phần sau)",
+      "keigoNotes": [
+        "8月4日付：Khi hỏi về đơn hàng, cần ghi rõ ngày đặt bằng cụm 「○月○日付」.",
+        "下記 / 記：Khi có nhiều mặt hàng cần liệt kê, viết 「下記」 trong thân bài rồi gạch đầu dòng rõ ràng bên dưới chữ 「記」.",
+        "当初の予定では〜と思われます：「当初」 trang trọng hơn 「最初」; dùng 「〜と思われます」 thay cho 「〜と思います」 giúp câu nói mềm mỏng, tránh quy chụp lỗi trực tiếp cho đối phương.",
+        "Biến thể (送金未着・メール未着の問い合わせ)：Dùng 「何かの手違いとは思いますが、早急にご調査の上、ご一報くださいますよう」「その後どうなりましたでしょうか」「いま一度確認させていただきたく」."
+      ]
+    },
+    {
+      "id": "em71",
+      "category": "external",
+      "categoryLabel": "社外 (Đối ngoại)",
+      "titleVi": "Xác nhận lỗi sai chính tả, ghi nhầm trong tài liệu (メール書き方 3-1)",
+      "subjectJa": "講演会パンフレット原稿についての確認",
+      "subjectVi": "Xác nhận về bản thảo tờ rơi buổi diễn thuyết",
+      "bodyJa": "□□株式会社広報部 多田様\n\nいつもお世話になっております。\n\n早速ですが、先日いただいた講演会のパンフレット原稿の記載内容についていくつか確認させていただきたい点がございます。\n講演者氏名が「本村」様になっておりますが、講演されるのは確か「木村」様ではなかったでしょうか。また、講演会開始時刻が午後1時とありますが、午後1時半開始とお聞きしていたように思います。\nこちらの認識違いかもしれませんが、念のためお伺いいたします。\n（後略）",
+      "bodyVi": "Kính gửi anh/chị Tada, Phòng Truyền thông Công ty Cổ phần □□,\n\nCảm ơn anh/chị đã luôn hỗ trợ chúng tôi.\n\nXin phép đi thẳng vào vấn đề, tôi có một vài điểm muốn xác nhận lại về nội dung bản thảo tờ rơi buổi diễn thuyết mà anh/chị đã gửi hôm trước.\nTên diễn giả đang ghi là \"Motomura\", nhưng theo tôi nhớ người diễn thuyết là ông/bà \"Kimura\" phải không ạ? Ngoài ra, giờ bắt đầu đang ghi là 1 giờ chiều, nhưng hình như trước đây tôi có nghe nói là bắt đầu lúc 1 giờ 30 chiều.\nCó thể là do phía tôi hiểu nhầm, nhưng tôi xin hỏi lại cho chắc chắn.\n(Lược phần sau)",
+      "keigoNotes": [
+        "いくつか確認させていただきたい点がございます：Thêm 「いくつか」 khi có nhiều hơn một điểm cần xác nhận.",
+        "〜ではなかったでしょうか / 〜とお聞きしていたように思います：Cách diễn đạt gián tiếp dựa theo trí nhớ của mình, tránh phủ định trực diện đối phương (không nên nói thẳng 「〜と聞きました」).",
+        "こちらの認識違いかもしれませんが：Câu đệm khiêm tốn giả định có thể do phía mình hiểu nhầm, giúp email không mang sắc thái bắt lỗi đối phương.",
+        "Biến thể (専門用語・読めないFAX文字の確認)：Nên tự tra trước khi hỏi (「こちらの車種リストにはなかったので」); khi không rõ lỗi do bên nào thì nhận nhẹ về phía mình (「こちらのファクス機の調子が悪かったのか」) và chỉ hỏi đúng phần cần thiết (「その部分だけで結構ですので」)."
+      ]
+    },
+    {
+      "id": "em72",
+      "category": "external",
+      "categoryLabel": "社外 (Đối ngoại)",
+      "titleVi": "Xác nhận điểm chưa rõ trong thông báo (メール書き方 3-2)",
+      "subjectJa": "明日の待ち合わせ場所について",
+      "subjectVi": "Về địa điểm hẹn gặp ngày mai",
+      "bodyJa": "□□商事 鈴木様\n\nいつもお世話になっております。\n\n明日ご一緒させていただく大阪出張についてなのですが、待ち合わせ場所について改めて確認させていただきたい点がございます。\n朝7時半に東京駅の新幹線改札でということでしたが、どの辺りで待てばいいでしょうか。東京駅に不案内なもので、細かいことまでお聞きして申し訳ございません。\n（後略）",
+      "bodyVi": "Kính gửi anh/chị Suzuki, Công ty Thương mại □□,\n\nCảm ơn anh/chị đã luôn hỗ trợ chúng tôi.\n\nVề chuyến công tác Osaka ngày mai mà tôi sẽ đi cùng anh/chị, tôi muốn xác nhận lại một chút về địa điểm hẹn gặp.\nTrước đó chúng ta hẹn lúc 7 giờ 30 sáng tại cổng soát vé Shinkansen ga Tokyo, nhưng không biết tôi nên đợi ở khu vực nào thì tiện ạ? Vì tôi không rành ga Tokyo lắm, xin lỗi đã hỏi đến cả chi tiết nhỏ như vậy.\n(Lược phần sau)",
+      "keigoNotes": [
+        "改めて確認させていただきたい：Thêm 「改めて」 khi hỏi lại để đối phương không nghĩ rằng mình đã quên lời họ nói.",
+        "〜ということでしたが：Nhắc lại nội dung đã nghe trước đó làm cơ sở trước khi đặt câu hỏi bổ sung.",
+        "不案内なもので / 細かいことまでお聞きして申し訳ございません：「不案内」 nghĩa là không rành (đường sá, địa điểm); xin lỗi khi hỏi chi tiết nhỏ thể hiện sự tinh tế với đối phương.",
+        "Biến thể (ドレスコード・面会時間の確認)：Dùng 「参考までにお聞かせいただけるとうれしいです／幸いです」, 「明後日」(văn viết của あさって), 「以前お伺いしていたとおり」 và 「何かございましたらご一報ください」."
+      ]
+    },
+    {
+      "id": "em73",
+      "category": "external",
+      "categoryLabel": "社外 (Đối ngoại)",
+      "titleVi": "Xác nhận phương thức thanh toán (メール書き方 3-3)",
+      "subjectJa": "支払い方法についての確認",
+      "subjectVi": "Xác nhận về phương thức thanh toán",
+      "bodyJa": "□□コンサルティング経理部 前田様\n\nいつもお世話になりありがとうございます。\n\n以前一度お聞きしたと思いますが、間違いがあるといけませんので、改めてお支払い方法について教えていただけますでしょうか。\n申し訳ありませんが、こちらの経理処理の都合上、できましたら12月10日までにお知らせいただければと思います。\n\nどうぞよろしくお願いいたします。\n\n□□システム 滝沢",
+      "bodyVi": "Kính gửi anh/chị Maeda, Phòng Kế toán Công ty Tư vấn □□,\n\nCảm ơn Quý công ty đã luôn hỗ trợ chúng tôi.\n\nTôi nhớ trước đây đã từng hỏi một lần, nhưng để tránh xảy ra sai sót, anh/chị có thể vui lòng cho tôi biết lại về phương thức thanh toán được không ạ?\nXin lỗi vì làm phiền, nhưng do yêu cầu xử lý kế toán của bên tôi, nếu có thể rất mong anh/chị phản hồi trước ngày 10 tháng 12.\n\nXin chân thành cảm ơn.\n\nTakizawa - Công ty Hệ thống □□",
+      "keigoNotes": [
+        "以前一度お聞きしたと思いますが：Thể hiện trước rằng mình nhớ đã từng hỏi một lần để tránh tạo cảm giác lơ đễnh.",
+        "間違いがあるといけませんので：Cụm từ lịch sự rất hay dùng khi cần hỏi lại cùng một việc lần thứ hai.",
+        "こちらの経理処理の都合上、できましたら12月10日までに：Giải thích rõ lý do đặt ra thời hạn giúp đối phương dễ thông cảm; 「できましたら」 có thể thay bằng 「できれば」.",
+        "Biến thể (納品先・発送方法の確認)：Dùng 「確認させていただきたい点がございます」「一部不明な点がありますので」(chỉ không rõ một phần chứ không phải toàn bộ) và 「〜していただくことは可能でしょうか」."
+      ]
+    },
+    {
+      "id": "em74",
+      "category": "external",
+      "categoryLabel": "社外 (Đối ngoại)",
+      "titleVi": "Trả lời về tình hình tồn kho (メール書き方 4-1)",
+      "subjectJa": "「BT-□□」在庫状況について",
+      "subjectVi": "Về tình hình tồn kho sản phẩm \"BT-□□\"",
+      "bodyJa": "株式会社○○ 野中様\n\n先日はご注文ありがとうございます。\nお問い合わせいただいた在庫状況について、ご回答申し上げます。\n工場からの連絡によると、本日現在200台でしたらすぐにご用意できるとのことです。\nですので、最短では、明後日の水曜日に工場発、今週金曜日には納品可能です。\n\nよろしくご検討いただけますよう、お願い申し上げます。\n\n高木",
+      "bodyVi": "Kính gửi anh/chị Nonaka, Công ty Cổ phần ○○,\n\nCảm ơn Quý công ty đã đặt hàng hôm trước.\nTôi xin phép phản hồi về tình hình tồn kho mà Quý công ty đã hỏi thăm.\nTheo thông tin từ nhà máy, tính đến hôm nay chúng tôi có thể chuẩn bị ngay 200 máy.\nDo đó, sớm nhất là thứ Tư ngày kia hàng sẽ xuất xưởng và có thể giao tới Quý công ty vào thứ Sáu tuần này.\n\nRất mong Quý công ty xem xét.\n\nTakagi",
+      "keigoNotes": [
+        "〜について、ご回答申し上げます：Cụm từ chuẩn mực đặt trước nội dung trả lời để email rõ ràng, trang trọng.",
+        "〜とのことです：Dùng khi truyền đạt lại câu trả lời nghe được từ người hoặc bộ phận khác (nhà máy).",
+        "最短では〜：Khi đoán đối phương đang cần gấp, chủ động đưa ra phương án giao nhanh nhất sẽ tạo thiện cảm lớn.",
+        "よろしくご検討いただけますよう、お願い申し上げます：Câu kết phổ biến khi chờ đối phương xem xét và đưa ra quyết định cuối cùng.",
+        "Biến thể (価格・納期の回答)：Ghi rõ mốc thời điểm (「現時点で」) để tránh rắc rối khi giá thay đổi, dùng 「その旨ご了承ください」「以下のとおりです」(kèm gạch đầu dòng) và 「以上、取り急ぎご回答申し上げます」."
+      ]
+    },
+    {
+      "id": "em75",
+      "category": "external",
+      "categoryLabel": "社外 (Đối ngoại)",
+      "titleVi": "Trả lời thắc mắc về hàng chưa đến (メール書き方 4-2)",
+      "subjectJa": "一部商品の未着について",
+      "subjectVi": "Về việc một phần hàng hóa chưa đến nơi",
+      "bodyJa": "○○株式会社 中川様\n\nいつも大変お世話になりありがとうございます。\n\n先日のメールでご指摘いただいた一部商品の未着についてですが、早速調査いたしましたところ、弊社から配送会社への連絡ミスによるものと判明いたしました。\nこちらの不手際で商品の到着が遅れまして大変申し訳ございません。\n\nメールで大変恐縮ではございますが、お詫びかたがたご回答申し上げます。\n\n武田",
+      "bodyVi": "Kính gửi anh/chị Nakagawa, Công ty Cổ phần ○○,\n\nCảm ơn Quý công ty đã luôn nhiệt tình hỗ trợ chúng tôi.\n\nVề việc một phần hàng hóa chưa đến nơi như anh/chị đã phản ánh qua email hôm trước, chúng tôi đã lập tức kiểm tra và xác định nguyên nhân là do sai sót trong quá trình liên lạc từ phía chúng tôi đến đơn vị vận chuyển.\nChúng tôi thành thật xin lỗi vì sơ suất của mình đã làm chậm trễ việc giao hàng.\n\nThật thất lễ khi chỉ trao đổi qua email, nhưng tôi xin gửi lời xin lỗi kèm theo phản hồi này.\n\nTakeda",
+      "keigoNotes": [
+        "早速調査いたしましたところ：Thêm 「早速」 để thể hiện thái độ tiếp nhận và xử lý ngay lập tức.",
+        "〜によるものと判明いたしました：Cụm từ trang trọng nêu nguyên nhân mới được làm rõ sau quá trình điều tra.",
+        "こちらの不手際で：Câu đệm nhận trách nhiệm khi phía mình có dù chỉ một phần sơ suất.",
+        "お詫びかたがたご回答申し上げます：「〜かたがた〜」 nghĩa là \"vừa làm A kiêm luôn B\" (vừa xin lỗi vừa trả lời).",
+        "Biến thể (送金未着・メール未着への回答)：Dùng 「事前にご連絡すべきところを、大変申し訳ありませんでした」, 「〜てしまっていたようです」(diễn đạt sự cố ngoài ý muốn) và chủ động xử lý xong trước khi trả lời (「早速メールを再送させていただきました」)."
+      ]
+    },
+    {
+      "id": "em76",
+      "category": "external",
+      "categoryLabel": "社外 (Đối ngoại)",
+      "titleVi": "Thông báo đã gửi tài liệu (メール書き方 5-1)",
+      "subjectJa": "資料送付のお知らせ",
+      "subjectVi": "Thông báo đã gửi tài liệu",
+      "bodyJa": "システム商事 後藤様\n\nいつも大変お世話になっております。\nABC株式会社 田中です。\n\n先日ご依頼の資料一式を本日○○便で発送いたしましたので、よろしくご査収ください。\n来週半ばにはそちらにお届けできるかと思います。\n何かご不明な点がありましたら、いつでもお問い合わせください。\n\n今後ともどうぞよろしくお願いいたします。",
+      "bodyVi": "Kính gửi anh/chị Goto, Công ty Thương mại System,\n\nCảm ơn Quý công ty đã luôn nhiệt tình hỗ trợ chúng tôi.\nTôi là Tanaka thuộc Công ty Cổ phần ABC.\n\nHôm nay tôi đã gửi trọn bộ tài liệu Quý công ty yêu cầu hôm trước qua dịch vụ chuyển phát ○○, rất mong Quý công ty kiểm tra và nhận giúp.\nDự kiến khoảng giữa tuần sau tài liệu sẽ tới nơi.\nNếu có bất kỳ điểm nào chưa rõ, xin vui lòng liên hệ với chúng tôi bất cứ lúc nào.\n\nRất mong tiếp tục nhận được sự hợp tác của Quý công ty.",
+      "keigoNotes": [
+        "〜のお知らせ：Mẫu tiêu đề phổ biến nhất cho email thông báo đối ngoại.",
+        "本日○○便で発送いたしました：Khi gửi bưu kiện nên ghi rõ đơn vị vận chuyển cho chu đáo; trong văn viết bắt buộc dùng 「本日」 thay vì 「今日」.",
+        "よろしくご査収ください：Câu cố định khi đề nghị đối phương kiểm tra kỹ và tiếp nhận tài liệu/hàng hóa (cũng dùng 「ご査収のほどよろしくお願い申し上げます」).",
+        "何かご不明な点がありましたら、いつでもお問い合わせください：Thêm vào cuối email để đối phương cảm thấy thoải mái khi cần hỏi thêm.",
+        "Biến thể (商品出荷・送金の通知)：Ghi rõ 「いつ注文の、何を、いくつ」 hoặc 「いつ、どこに送金したか」 (「昨日4月15日付でご指定口座に送金いたしました」) và kết bằng 「ご確認よろしくお願いいたします」."
+      ]
+    },
+    {
+      "id": "em77",
+      "category": "external",
+      "categoryLabel": "社外 (Đối ngoại)",
+      "titleVi": "Thông báo tăng giá sản phẩm (メール書き方 5-2)",
+      "subjectJa": "「SR800」商品価格変更のお知らせ",
+      "subjectVi": "Thông báo thay đổi giá sản phẩm \"SR800\"",
+      "bodyJa": "○○電機株式会社 村上様\n\nいつもお取引いただきありがとうございます。\n\nさて、このたび弊社商品「SR800」の価格を変更することとなりました。\n今月末をもちまして現在の価格は終了となり、来月より1台につき5,800円の値上げをさせていただきます。\n最近の原油価格の高騰で、弊社の努力だけでは対応しきれなくなった次第です。\n何とぞご理解いただきたく、ご了承ください。\n\n（株）□□部品 井上",
+      "bodyVi": "Kính gửi anh/chị Murakami, Công ty Cổ phần Điện cơ ○○,\n\nXin chân thành cảm ơn Quý công ty đã luôn hợp tác giao dịch cùng chúng tôi.\n\nNay chúng tôi xin thông báo về việc điều chỉnh giá bán sản phẩm \"SR800\" của công ty.\nMức giá hiện tại sẽ kết thúc vào cuối tháng này, và kể từ tháng sau chúng tôi xin phép tăng giá thêm 5.800 yên mỗi máy.\nDo giá dầu thô gần đây tăng vọt, nỗ lực nội bộ của công ty chúng tôi không còn đủ để bù đắp chi phí nên buộc phải đưa ra quyết định này.\nRất mong Quý công ty hiểu và thông cảm.\n\nInoue - Công ty Cổ phần Linh kiện □□",
+      "keigoNotes": [
+        "商品価格変更のお知らせ：Khi thông báo tin không vui như tăng giá, tránh viết thẳng 「値上げ」 vào tiêu đề mà dùng từ trung tính như 「価格変更」.",
+        "〜をもちまして / 〜より：「（日付）をもちまして」 biểu thị mốc kết thúc (đến khi nào), còn 「（日付）より」 biểu thị mốc bắt đầu áp dụng (từ khi nào).",
+        "〜次第です：Cách diễn đạt trang trọng dùng để giải thích nguyên nhân, bối cảnh dẫn đến sự việc.",
+        "Biến thể (納期延期の通知)：Dùng 「約1週間遅れでお届けできる見込みです」 (dự kiến), 「〜ことにより」 (nguyên nhân), 「先ほどようやく復旧した次第です」 và 「〜たうえに、〜」(khi có 2 điều bất lợi cùng lúc)."
+      ]
+    },
+    {
+      "id": "em78",
+      "category": "external",
+      "categoryLabel": "社外 (Đối ngoại)",
+      "titleVi": "Thông báo lịch nghỉ lễ (メール書き方 5-3)",
+      "subjectJa": "今年の旧正月休暇の日程について",
+      "subjectVi": "Về lịch nghỉ Tết Nguyên đán năm nay",
+      "bodyJa": "○○コンピュータ・ジャパン 大西様\n\nいつもお世話になっております。\n\nさて、中国支社の今年の旧正月休暇の日程が決まりましたのでお知らせいたします。\n今年は2月6日が旧正月の元日に当たりますので、2月6日〜12日まで中国国内各支社はお休みをいただくことになりました。\n\n休暇中はご迷惑をお掛けいたしますが、何とぞご了承くださいますようよろしくお願い申し上げます。\n\n王",
+      "bodyVi": "Kính gửi anh/chị Onishi, Công ty Máy tính ○○ Nhật Bản,\n\nCảm ơn Quý công ty đã luôn hỗ trợ chúng tôi.\n\nLịch nghỉ Tết Nguyên đán năm nay của chi nhánh Trung Quốc đã được chốt, nên tôi xin gửi thông báo tới Quý công ty.\nNăm nay mùng 1 Tết Nguyên đán rơi vào ngày 6 tháng 2, vì vậy các chi nhánh tại Trung Quốc sẽ nghỉ lễ từ ngày 6 đến hết ngày 12 tháng 2.\n\nTrong thời gian nghỉ lễ có thể sẽ gây bất tiện cho Quý công ty, rất mong nhận được sự thông cảm.\n\nVương",
+      "keigoNotes": [
+        "〜のでお知らせいたします：Câu cố định rất hữu dụng khi gửi email thông báo.",
+        "〜に当たる：Nghĩa là rơi vào / ứng với (ngày lễ, mùng 1 Tết).",
+        "お休みをいただくことになりました：Lịch sự và mềm mỏng hơn nhiều so với cách nói thẳng 「休みます」.",
+        "何とぞご了承くださいますようよろしくお願い申し上げます：Cách diễn đạt trang trọng khi xin sự chấp thuận, thông cảm của đối phương.",
+        "Biến thể (祝日・就業時間変更の通知)：Dùng 「〜についてご連絡いたします」「何かとご不便をお掛けしますが」 và kết nhanh với đối tác thân quen bằng 「取り急ぎ、就業時間変更のお知らせまで」."
+      ]
+    },
+    {
+      "id": "em79",
+      "category": "external",
+      "categoryLabel": "社外 (Đối ngoại)",
+      "titleVi": "Thư mời tham dự triển lãm (メール書き方 6-1)",
+      "subjectJa": "展示会のご案内",
+      "subjectVi": "Thư mời tham dự triển lãm",
+      "bodyJa": "東京□□販売株式会社 中野様\n\n○○株式会社 広報部 加藤と申します。\n\n平素は弊社とお取引いただきありがとうございます。\nさて、今年も春の展示会を下記のとおり開催することとなりました。\nお忙しいところ恐れ入りますが、何とぞお越しくださいますようお願い申し上げます。\n\n（記省略）",
+      "bodyVi": "Kính gửi anh/chị Nakano, Công ty Cổ phần Thương mại Tokyo □□,\n\nTôi là Kato, Phòng Truyền thông Công ty Cổ phần ○○.\n\nXin chân thành cảm ơn Quý công ty đã luôn đồng hành giao dịch cùng chúng tôi.\nNăm nay chúng tôi sẽ tổ chức triển lãm mùa xuân theo thông tin chi tiết dưới đây.\nBiết rằng Quý công ty rất bận rộn nhưng rất mong nhận được sự hiện diện của anh/chị.\n\n(Lược phần chi tiết)",
+      "keigoNotes": [
+        "〜のご案内：Tiêu đề chuẩn cho email thông báo/mời tham dự — luôn nhớ có kính ngữ 「ご」.",
+        "平素は〜：「平素」 nghĩa là thường ngày, là cách nói đặc biệt trang trọng trong email thương mại (trang trọng hơn 「いつも」「普段」).",
+        "開催することとなりました / 何とぞ：「開催することとなりました」 trịnh trọng hơn 「開催します」; 「何とぞ」 là dạng lịch sự của 「どうか」.",
+        "Biến thể (就職説明会・新商品発表の案内)：Dùng 「実施いたします」「その旨学生の皆様にお知らせ願います」 (nhờ chuyển tiếp thông báo), 「発売に先立ち」 và 「皆様お誘い合わせの上、お気軽にご来場ください」."
+      ]
+    },
+    {
+      "id": "em80",
+      "category": "external",
+      "categoryLabel": "社外 (Đối ngoại)",
+      "titleVi": "Thông báo khóa đào tạo sản phẩm mới (メール書き方 6-2)",
+      "subjectJa": "新商品研修会のご案内",
+      "subjectVi": "Thông báo tổ chức buổi đào tạo sản phẩm mới",
+      "bodyJa": "□□商事購買部 上田様\n\n○○株式会社 営業部 藤岡と申します。\nいつもお世話になりありがとうございます。\n\nさて、今年も新商品に関する研修会を下記のとおり行います。\n皆様お忙しいとは思いますが、ぜひご参加いただけますようお願いいたします。\nなお、準備などの都合もございますので、3月10日までに出欠のお返事をいただけますよう、よろしくお願いいたします。\nそれでは、皆様のご参加をお待ちしております。\n\n（記省略）",
+      "bodyVi": "Kính gửi anh/chị Ueda, Phòng Thu mua Công ty Thương mại □□,\n\nTôi là Fujioka, Phòng Kinh doanh Công ty Cổ phần ○○.\nCảm ơn Quý công ty đã luôn hỗ trợ chúng tôi.\n\nNăm nay chúng tôi cũng sẽ tổ chức buổi đào tạo về sản phẩm mới theo lịch trình dưới đây.\nBiết rằng mọi người đều rất bận rộn, nhưng rất mong anh/chị sắp xếp thời gian tham dự.\nNgoài ra, để thuận tiện cho công tác chuẩn bị, xin vui lòng phản hồi việc tham dự hay vắng mặt trước ngày 10 tháng 3.\nChúng tôi rất mong được đón tiếp sự tham dự của tất cả quý vị.\n\n(Lược phần chi tiết)",
+      "keigoNotes": [
+        "下記のとおり：Các thông tin chi tiết như ngày giờ, địa điểm cần được gạch đầu dòng trình bày dưới chữ 「記」.",
+        "皆様お忙しいとは思いますが、ぜひご参加いただけますよう：Đừng quên câu quan tâm đến lịch trình bận rộn của đối phương khi gửi lời mời.",
+        "準備などの都合もございますので、3月10日までに出欠のお返事を：Luôn ghi rõ hạn xác nhận tham dự/vắng mặt và kèm lý do để thể hiện sự chu đáo.",
+        "それでは、皆様のご参加をお待ちしております：Kết thúc thư mời bằng một lời chào đón lần nữa sẽ tạo ấn tượng thân thiện, chuyên nghiệp.",
+        "Biến thể (記念講演会・大きい会議の案内)：Dùng 「ぜひご参加ください」(với nội bộ hoặc đối tác quen), 「奮ってご参加ください」(hãy hăng hái tham gia) và 「参加ご希望の方は〜までメールにてご連絡ください」."
+      ]
+    },
+    {
+      "id": "em81",
+      "category": "external",
+      "categoryLabel": "社外 (Đối ngoại)",
+      "titleVi": "Xác nhận đã nhận hàng hóa / tài liệu (メール書き方 7-1)",
+      "subjectJa": "追加注文分の納品について",
+      "subjectVi": "Về việc giao hàng của đơn đặt bổ sung",
+      "bodyJa": "○○食品 販売3課 矢野様\n\nいつもお世話になっております。\n\n1月15日付でこちらが追加注文していた商品ですが、本日確かに到着しました。\n突然の追加注文だったにもかかわらず、ご対応くださいましてありがとうございました。\n今後ともどうぞよろしくお願い申し上げます。\n\n西田",
+      "bodyVi": "Kính gửi anh/chị Yano, Phòng Bán hàng 3 Công ty Thực phẩm ○○,\n\nCảm ơn Quý công ty đã luôn hỗ trợ chúng tôi.\n\nSố hàng chúng tôi đặt bổ sung vào ngày 15 tháng 1 hôm nay đã chắc chắn được giao đến nơi.\nMặc dù là đơn đặt thêm đột xuất, xin chân thành cảm ơn anh/chị đã nhiệt tình hỗ trợ xử lý.\nRất mong tiếp tục nhận được sự hợp tác của Quý công ty trong thời gian tới.\n\nNishida",
+      "keigoNotes": [
+        "確かに到着しました：Thêm 「確かに」 hoặc 「間違いなく」 trước động từ nhận/đến để tạo cảm giác chắc chắn, rõ ràng.",
+        "突然の追加注文だったにもかかわらず、ご対応くださいまして：Khi được đối phương hỗ trợ xử lý tình huống đột xuất/đặc biệt, nên cảm ơn cụ thể hành động đó.",
+        "今後ともどうぞよろしくお願い申し上げます：Dù việc nhận hàng lần này đã hoàn tất, vẫn nên kết bằng lời chúc hợp tác lâu dài.",
+        "Biến thể (資料受領・送金受領)：Dùng 「本日間違いなく頂きました」「本日確かに受け取りました」; nếu có việc cần làm sau khi nhận thì báo luôn cho đối phương yên tâm (「こちらで人数分コピーしておきますので、ご安心ください」)."
+      ]
+    },
+    {
+      "id": "em82",
+      "category": "external",
+      "categoryLabel": "社外 (Đối ngoại)",
+      "titleVi": "Chấp thuận gia hạn thời hạn giao hàng (メール書き方 8-1)",
+      "subjectJa": "「GT-500」納期延期について",
+      "subjectVi": "Về việc gia hạn thời hạn giao hàng \"GT-500\"",
+      "bodyJa": "□□商事 夏川様\n\nいつもお世話になっております。\n\n先日お申し出のあった「GT-500」45台の納期延期の件ですが、貴社にもやむを得ない事情がおありとのことですので、今回につきましては了解いたしました。\n\n次回からはこのようなことがないように、よろしくお願いいたします。\n\n□□（株） 谷川",
+      "bodyVi": "Kính gửi anh/chị Natsukawa, Công ty Thương mại □□,\n\nCảm ơn Quý công ty đã luôn hỗ trợ chúng tôi.\n\nVề đề nghị gia hạn giao hàng 45 máy \"GT-500\" hôm trước, vì phía Quý công ty cũng có hoàn cảnh bất khả kháng nên riêng lần này chúng tôi xin đồng ý.\n\nTừ lần sau trở đi, rất mong Quý công ty lưu ý để không xảy ra tình trạng tương tự.\n\nTanigawa - Công ty Cổ phần □□",
+      "keigoNotes": [
+        "やむを得ない事情：Hoàn cảnh bất khả kháng, không còn lựa chọn nào khác.",
+        "今回につきましては了解いたしました：Nhấn mạnh chỉ chấp thuận riêng lần này (không phải tiền lệ cho các lần sau); có thể dùng 「今回に限り」.",
+        "次回からはこのようなことがないように：Nhắc lại rõ ràng ở cuối thư rằng lần sau sẽ không thể chấp nhận tương tự.",
+        "Biến thể (納金延期・価格値上げの承諾)：Dùng 「社内で検討しましたところ」 (cho thấy đã bàn bạc kỹ), 「今月末まででしたら〜承れることになりました」(chấp thuận có điều kiện) và 「ほかならぬ貴社の申し出ですので、今回限り了承いたしました」."
+      ]
+    },
+    {
+      "id": "em83",
+      "category": "external",
+      "categoryLabel": "社外 (Đối ngoại)",
+      "titleVi": "Chấp thuận yêu cầu tham quan nhà máy (メール書き方 8-2)",
+      "subjectJa": "弊社工場見学について",
+      "subjectVi": "Về việc tham quan nhà máy của chúng tôi",
+      "bodyJa": "□□株式会社 人事部 三井様\n\n□□食品広報部、竹中と申します。\nこのたびは、弊社の工場見学にお申し込みいただきありがとうございます。\nよろこんでお引き受けいたします。見学していただくことで貴社のお役に立てれば幸いです。\n見学は2時間ほどでほとんどすべての工程を見ていただけると思います。\nなお、一部お見せできない工程もございますが、その旨ご了承ください。\n\n詳細はまた追ってこちらからご連絡させていただきます。\nどうぞよろしくお願いいたします。",
+      "bodyVi": "Kính gửi anh/chị Mitsui, Phòng Nhân sự Công ty Cổ phần □□,\n\nTôi là Takenaka, Phòng Truyền thông Công ty Thực phẩm □□.\nXin chân thành cảm ơn Quý công ty đã đăng ký tham quan nhà máy của chúng tôi.\nChúng tôi rất vui lòng đón tiếp. Nếu chuyến tham quan có thể giúp ích cho Quý công ty thì đó là niềm vinh hạnh của chúng tôi.\nThời gian tham quan kéo dài khoảng 2 tiếng và Quý công ty sẽ có thể xem gần như toàn bộ quy trình sản xuất.\nTuy nhiên, có một số công đoạn không thể công khai, rất mong Quý công ty thông cảm.\n\nChúng tôi sẽ sớm liên hệ lại với thông tin chi tiết.\nXin chân thành cảm ơn.",
+      "keigoNotes": [
+        "弊社工場見学について：Khi đồng ý yêu cầu của đối tác, tuyệt đối KHÔNG viết 「〜の承諾」 vào tiêu đề vì tạo cảm giác trịch thượng, thất lễ.",
+        "お申し込みいただきありがとうございます：Mở đầu bằng lời cảm ơn vì đối phương đã quan tâm và gửi đề nghị.",
+        "よろこんでお引き受けいたします / 貴社のお役に立てれば幸いです：Thể hiện sự vui vẻ tiếp nhận kèm thái độ khiêm nhường mong mang lại giá trị cho đối phương.",
+        "Biến thể (アンケート調査・会議の司会進行役の承諾)：Dùng 「喜んでご協力させていただきます」「お受けいたします」「至らないところもあるかと思いますが、皆さんのご期待に沿うことができれば幸いです」."
+      ]
+    },
+    {
+      "id": "em84",
+      "category": "greeting",
+      "categoryLabel": "挨拶 (Chào hỏi)",
+      "titleVi": "Cảm ơn đã gửi tài liệu (メール書き方 9-1)",
+      "subjectJa": "資料送付について",
+      "subjectVi": "Về việc gửi tài liệu",
+      "bodyJa": "□□商事 内田様\n\nいつもお世話になっております。\n先日お願いしておりました資料ですが、先ほど受け取りました。\n突然の申し出にもかかわらず、早速お送りいただき誠にありがとうございました。\n資料を拝見したところ、こちらが参考になりそうな部分に付箋までつけてくださっていて、大変感激いたしました。\nお忙しいところお心づかいを頂き、心より感謝申し上げます。\n今後とも何とぞよろしくお願いいたします。\n\n（株）□□ソリューション 渡辺",
+      "bodyVi": "Kính gửi anh/chị Uchida, Công ty Thương mại □□,\n\nCảm ơn Quý công ty đã luôn hỗ trợ chúng tôi.\nTài liệu tôi nhờ hôm trước vừa mới đến tay tôi xong.\nDù là đề nghị đột xuất nhưng anh/chị đã gửi ngay lập tức, tôi xin chân thành cảm ơn.\nKhi xem tài liệu, thấy anh/chị còn cẩn thận dán cả giấy nhớ vào những phần hữu ích cho chúng tôi, tôi thực sự vô cùng cảm kích.\nXin gửi lời cảm ơn sâu sắc nhất trước sự chu đáo của anh/chị giữa lúc bận rộn.\nRất mong tiếp tục nhận được sự hỗ trợ của anh/chị.\n\nWatanabe - Công ty Cổ phần □□ Solution",
+      "keigoNotes": [
+        "早速お送りいただき：Thêm 「早速」 khi đối phương phản hồi, hỗ trợ nhanh chóng.",
+        "誠にありがとうございました：Cách cảm ơn tiêu chuẩn, trang trọng và phổ biến nhất trong văn viết thương mại.",
+        "大変感激いたしました：Dùng 「感激」 để truyền đạt sự xúc động trước hành động chu đáo đặc biệt của đối phương.",
+        "心より感謝申し上げます：Lời cảm ơn cực kỳ trang trọng (chủ yếu dùng cho đối ngoại, ít dùng trong email nội bộ).",
+        "Biến thể (見積もり・カタログ／商品見本のお礼)：Dùng 「このたびの見積もりの件」「おかげさまで」「わざわざ商品見本を送っていただき」「とても感謝しております」."
+      ]
+    },
+    {
+      "id": "em85",
+      "category": "greeting",
+      "categoryLabel": "挨拶 (Chào hỏi)",
+      "titleVi": "Cảm ơn đã đặt hàng (メール書き方 9-2)",
+      "subjectJa": "ご注文ありがとうございます",
+      "subjectVi": "Cảm ơn Quý khách đã đặt hàng",
+      "bodyJa": "□□販売 中田様\n\n株式会社□□ 黒田と申します。\n\nこのたびは弊社商品をご注文いただき、誠にありがとうございます。\n商品の在庫もございましたので、24時間以内に発送させていただける予定です。\n何か商品についてご不明な点などございましたら、私黒田までいつでもお問い合わせください。\n今後ともどうぞよろしくお願い申し上げます。\n\nまずは取り急ぎご注文のお礼まで。",
+      "bodyVi": "Kính gửi anh/chị Nakata, Công ty Thương mại □□,\n\nTôi là Kuroda thuộc Công ty Cổ phần □□.\n\nXin chân thành cảm ơn Quý công ty đã đặt mua sản phẩm của chúng tôi lần này.\nHiện hàng đã có sẵn trong kho nên dự kiến chúng tôi sẽ tiến hành gửi hàng trong vòng 24 giờ tới.\nNếu có bất kỳ thắc mắc nào về sản phẩm, xin vui lòng liên hệ trực tiếp với tôi (Kuroda) bất cứ lúc nào.\nRất mong tiếp tục nhận được sự ủng hộ của Quý công ty.\n\nTrước hết tôi xin gửi lời cảm ơn nhanh về đơn đặt hàng này.",
+      "keigoNotes": [
+        "ご注文ありがとうございます：Với email cảm ơn, tiêu đề dùng 「〜ありがとうございます」 sẽ truyền tải tấm lòng tốt hơn 「〜のお礼」.",
+        "このたびは〜誠にありがとうございます：Nguyên tắc cơ bản của email cảm ơn là mở đầu ngay bằng lời cảm ơn.",
+        "まずは取り急ぎご注文のお礼まで：Câu kết quen thuộc khi gửi email cảm ơn nhanh ngay sau khi nhận được đơn hàng.",
+        "Biến thể (面会・プレゼン直後のお礼)：Dùng 「本日はお忙しいところ、わざわざお時間をいただきありがとうございました」「大変参考になりました」「プレゼン後に頂いたご意見を取り入れ、再度ご提案・ご案内させていただきたいと思います」."
+      ]
+    },
+    {
+      "id": "em86",
+      "category": "apology",
+      "categoryLabel": "お詫び (Xin lỗi)",
+      "titleVi": "Xin lỗi ghi nhầm đơn đặt hàng (メール書き方 10-1)",
+      "subjectJa": "10月21日付送付の発注書内容の訂正",
+      "subjectVi": "Đính chính nội dung đơn đặt hàng gửi ngày 21 tháng 10",
+      "bodyJa": "遠藤様\n\nいつも大変お世話になっております。\n10月21日付で、昨日送付いたしました、AX□□シリーズの発注書につきまして、品番を1個所、書き間違えていたことがわかりました。\n\n「AX□□-1990」は、「AX□□-1980」の誤りでした。\n\nこちらの不注意で、ご迷惑をお掛けいたしまして申し訳ございません。\n本日、改めて正しい内容の発注書を送付いたしますので、お手数ですが、誤りのあるものは破棄していただけますでしょうか。\n何とぞよろしくお願い申し上げます。\n\nAB□□商事　王",
+      "bodyVi": "Kính gửi anh/chị Endo,\n\nCảm ơn anh/chị đã luôn hỗ trợ chúng tôi.\nVề đơn đặt hàng dòng sản phẩm AX□□ đề ngày 21 tháng 10 mà tôi đã gửi hôm qua, chúng tôi phát hiện có 1 chỗ bị ghi nhầm mã sản phẩm.\n\n「AX□□-1990」 là ghi nhầm, chính xác phải là 「AX□□-1980」.\n\nDo sự sơ suất của chúng tôi nên đã gây phiền hà cho anh/chị, chúng tôi vô cùng xin lỗi.\nHôm nay tôi sẽ gửi lại đơn đặt hàng với nội dung chính xác, nên rất phiền anh/chị hủy giúp bản có sai sót kia được không ạ?\nRất mong nhận được sự thông cảm và hỗ trợ của anh/chị.\n\nCông ty thương mại AB□□ — Vương",
+      "keigoNotes": [
+        "「〜付（づけ）」: gắn sau ngày tháng để chỉ ngày lập văn bản (VD: 10月21日付で).",
+        "「〜につきまして」: cách nói trang trọng của 「〜について」 (về việc...).",
+        "「こちらの不注意で、ご迷惑をお掛けいたしまして申し訳ございません」: khi mắc lỗi không biện minh mà xin lỗi thành khẩn (biến thể: こちらのミスで / 不手際で / 勘違いで).",
+        "「本日、改めて正しい内容の発注書を送付いたしますので…」: khi có sai sót luôn nêu rõ phương án xử lý; trong email xin lỗi cũng thường kèm quyết tâm không tái phạm (VD: 今後は、その都度、確認することを怠らないようにいたします / 以後、十分注意いたします)."
+      ]
+    },
+    {
+      "id": "em87",
+      "category": "apology",
+      "categoryLabel": "お詫び (Xin lỗi)",
+      "titleVi": "Xin lỗi trễ hạn giao hàng (メール書き方 10-2)",
+      "subjectJa": "エアコンSH□□-650の納期遅れについて",
+      "subjectVi": "Về việc chậm tiến độ giao máy điều hòa SH□□-650",
+      "bodyJa": "□□電器営業部　佐藤〇〇様\n\n株式会社□□電工販売部　伊藤です。\n平素は格別のご高配を賜り、厚く御礼申し上げます。\nさて、ご注文いただいた「エアコンSH□□-650」につきまして、ご注文の15台中、4台が、在庫不足のためご指定の日に納品できない状態になっております。\n貴社にご迷惑をお掛けする結果になり、大変申し訳ございません。\n残りの4台の納品日につきましては、入荷の見通しが立ち次第ご連絡申し上げます。\n本日までご連絡が遅くなり、申し訳ございませんでした。\nまずは取り急ぎ、お詫びとご連絡を申し上げます。",
+      "bodyVi": "Kính gửi anh/chị Sato 〇〇 — Phòng Kinh doanh, Điện khí □□,\n\nTôi là Ito thuộc Phòng Bán hàng, Công ty Cổ phần Điện công □□.\nXin chân thành cảm ơn Quý công ty đã luôn dành sự quan tâm và ưu ái đặc biệt cho chúng tôi.\nVề đơn hàng 「Máy điều hòa SH□□-650」 mà Quý công ty đã đặt, trong số 15 chiếc đặt mua, hiện có 4 chiếc do thiếu hàng tồn kho nên chưa thể giao đúng vào ngày Quý công ty chỉ định.\nChúng tôi vô cùng xin lỗi vì đã dẫn đến kết quả gây phiền hà cho Quý công ty.\nVề ngày giao 4 chiếc còn lại, ngay khi nắm được lịch nhập hàng, chúng tôi sẽ lập tức liên hệ thông báo.\nChúng tôi cũng rất xin lỗi vì đến hôm nay mới liên hệ chậm trễ như vậy.\nTrước hết, tôi xin vội gửi lời xin lỗi và thông báo này tới Quý công ty.",
+      "keigoNotes": [
+        "「平素は格別のご高配を賜り、厚く御礼申し上げます」: lời chào đầu thư cực kỳ trang trọng, dùng khi nội dung gây phiền hà cho đối phương.",
+        "「納品できない状態になっております」: tránh nói trực tiếp 「納品できません」 mà diễn đạt mềm mỏng hơn bằng 「〜状態になっております」.",
+        "「貴社にご迷惑をお掛けする結果になり、大変申し訳ございません」: câu mở đầu quen thuộc trước lời xin lỗi (biến thể: 貴社には多大なご迷惑をお掛けし).",
+        "「Vます形＋次第」 & 「見通しが立つ（つく）」: 「〜次第」 nghĩa là ngay khi có việc gì đó; 「見通しが立つ」 là dự đoán/nắm được tình hình sắp tới (VD: 入荷の見通しが立ち次第ご連絡申し上げます)."
+      ]
+    },
+    {
+      "id": "em88",
+      "category": "apology",
+      "categoryLabel": "お詫び (Xin lỗi)",
+      "titleVi": "Xin lỗi lẫn sản phẩm lỗi trong lô hàng (メール書き方 10-3)",
+      "subjectJa": "11月2日納品TR□□-SSの不良品混在について",
+      "subjectVi": "Về việc lẫn hàng lỗi trong lô hàng TR□□-SS giao ngày 2 tháng 11",
+      "bodyJa": "株式会社YG□営業部　横田〇〇様\n\n平素は格別のご高配を賜り、厚く御礼申し上げます。\n11月2日納品のTR□□-SSに不良品が混在していたとのご連絡を受け、大変申し訳なく、心よりお詫び申し上げます。\n不良品1個につきましては、本日、代替品をお送りいたしました。\nご検収のほどよろしくお願いいたします。\n今後はこのようなことが二度と起こらぬよう、品質管理のチェック体制を強化し、十分注意してまいりますので、今回のことは何とぞご容赦いただきますよう、お願い申し上げます。\nメールにて恐縮ではございますが、まずはお詫びとご連絡まで。\n\n東洋□□株式会社営業部　吉田〇〇",
+      "bodyVi": "Kính gửi anh/chị Yokota 〇〇 — Phòng Kinh doanh, Công ty Cổ phần YG□,\n\nXin chân thành cảm ơn Quý công ty đã luôn dành sự quan tâm và ưu ái đặc biệt cho chúng tôi.\nNhận được thông báo rằng lô hàng TR□□-SS giao ngày 2 tháng 11 có lẫn sản phẩm lỗi, chúng tôi cảm thấy vô cùng có lỗi và xin gửi lời xin lỗi từ tận đáy lòng.\nĐối với 1 sản phẩm lỗi đó, hôm nay chúng tôi đã gửi sản phẩm thay thế.\nKính mong Quý công ty kiểm tra và nhận hàng giúp.\nĐể sự việc như thế này không bao giờ tái diễn, chúng tôi sẽ tăng cường quy trình kiểm tra quản lý chất lượng và hết sức lưu ý, vì vậy rất mong Quý công ty lượng thứ cho sự cố lần này.\nThật thất lễ khi liên hệ qua email, nhưng trước hết tôi xin gửi lời xin lỗi và thông báo này.\n\nPhòng Kinh doanh, Công ty Cổ phần Toyo □□ — Yoshida 〇〇",
+      "keigoNotes": [
+        "Ghi đầy đủ tên công ty, bộ phận và họ tên người nhận (横田〇〇様) thay vì chỉ ghi họ để thể hiện sự trang trọng tối đa khi xin lỗi.",
+        "「〜とのご連絡を受け」: cách trích dẫn lời đối phương trong văn viết (biến thể: 〜とのこと / 〜とのご指摘).",
+        "「ご検収のほどよろしくお願いいたします」: 「検収（けんしゅう）」 nghĩa là kiểm tra kỹ hàng hóa rồi mới nhận (còn gọi là 「査収」).",
+        "「今回のことは何とぞご容赦いただきますよう、お願い申し上げます」: cuối thư xin lỗi thường có câu mong đối phương tha thứ (biến thể: 今回の件はどうぞお許しください / ご勘弁いただきますよう)."
+      ]
+    },
+    {
+      "id": "em89",
+      "category": "external",
+      "categoryLabel": "社外 (Đối ngoại)",
+      "titleVi": "Từ chối đăng ký tham gia chiến dịch khuyến mãi (メール書き方 11-1)",
+      "subjectJa": "全自動洗濯機New□□　キャンペーンの件",
+      "subjectVi": "Về chiến dịch máy giặt tự động hoàn toàn New□□",
+      "bodyJa": "吉本〇〇様\n\n平素は弊社製品をご愛顧いただき厚く御礼申し上げます。\nまた、この度は「New□□お客様モニターキャンペーン」にお申し込みいただき、ありがとうございました。\n\nしかし、当キャンペーンへのお申し込み期限は先月末までとなっており、今回のお申し込みは、残念ながら受け付けできかねます。\nあしからずご容赦くださいませ。\n\n取り急ぎ、ご連絡いたします。\n\nS□□YA電器株式会社　山本〇〇",
+      "bodyVi": "Kính gửi Quý khách Yoshimoto 〇〇,\n\nXin chân thành cảm ơn Quý khách đã luôn tin dùng sản phẩm của công ty chúng tôi.\nĐồng thời, chúng tôi cũng xin cảm ơn Quý khách đã đăng ký tham gia 「Chiến dịch trải nghiệm khách hàng New□□」 lần này.\n\nTuy nhiên, thời hạn đăng ký của chiến dịch này đã kết thúc vào cuối tháng trước, nên rất tiếc chúng tôi không thể tiếp nhận đơn đăng ký lần này của Quý khách.\nRất mong Quý khách thông cảm và lượng thứ.\n\nXin vội thông báo đến Quý khách.\n\nCông ty Cổ phần Điện khí S□□YA — Yamamoto 〇〇",
+      "keigoNotes": [
+        "「平素は弊社製品をご愛顧いただき厚く御礼申し上げます」: 「愛顧（あいこ）」 là sự ủng hộ/tin dùng, cụm chào cảm ơn khách hàng rất hay dùng.",
+        "「残念ながら受け付けできかねます」: tránh nói thẳng 「受け付けできません」 gây thất lễ; dùng 「Vます形＋かねる」 (muốn đáp ứng nhưng vì hoàn cảnh nên không thể) kết hợp từ đệm 「残念ながら」.",
+        "「あしからずご容赦くださいませ」: cụm cố định hàm ý không có ác ý, mong đối phương thông cảm vì bất khả kháng (biến thể: あしからずご了承いただきますよう、お願い申し上げます).",
+        "Biến thể từ chối mềm mỏng: 「あいにく在庫切れの状態となっております」 (tránh nói thẳng hết hàng), 「誠に心苦しいのですが、今回のお申し入れはお受けできかねます」 (dùng từ đệm 心苦しいのですが / 申し訳ないのですが)."
+      ]
+    },
+    {
+      "id": "em90",
+      "category": "external",
+      "categoryLabel": "社外 (Đối ngoại)",
+      "titleVi": "Từ chối đề nghị hợp tác kinh doanh mới (メール書き方 11-2)",
+      "subjectJa": "新規取引ご辞退の件",
+      "subjectVi": "Về việc xin phép từ chối đề nghị giao dịch mới",
+      "bodyJa": "□□商事　田川〇〇様\n\n貴社ますますご清栄のこととお喜び申し上げます。\n株式会社ヤスダ□□　営業部の渡辺〇〇と申します。\nこの度は、弊社との新規取引のお申し入れを頂き、誠にありがとうございます。\n大変ありがたいお話なのですが、誠に不本意ながらご辞退させていただきます。\n弊社製品につきましては大量生産が難しく、現在のところ新規のお取り引きを開始する予定はございません。\n何とぞ事情をお察しいただき、ご了承くださいますようお願い申し上げます。\nメールで恐縮ですが、取り急ぎお詫びかたがたご返事まで。",
+      "bodyVi": "Kính gửi anh/chị Tagawa 〇〇 — Công ty thương mại □□,\n\nXin chúc mừng Quý công ty ngày càng phát triển thịnh vượng.\nTôi là Watanabe 〇〇 thuộc Phòng Kinh doanh, Công ty Cổ phần Yasuda □□.\nXin chân thành cảm ơn Quý công ty lần này đã gửi lời đề nghị hợp tác giao dịch mới với công ty chúng tôi.\nĐây là một đề nghị vô cùng đáng quý, nhưng dù rất lấy làm tiếc, chúng tôi xin phép được từ chối.\nĐối với sản phẩm của công ty chúng tôi, việc sản xuất hàng loạt hiện rất khó khăn, nên trước mắt chúng tôi chưa có kế hoạch mở thêm giao dịch mới.\nRất mong Quý công ty thấu hiểu hoàn cảnh và thông cảm cho chúng tôi.\nThật thất lễ khi hồi âm qua email, nhưng trước hết tôi xin vội gửi lời xin lỗi kèm thư phản hồi này.",
+      "keigoNotes": [
+        "「貴社ますますご清栄のこととお喜び申し上げます」: lời chào mở đầu đặc biệt trang trọng dành cho đối tác mới.",
+        "「大変ありがたいお話なのですが、誠に不本意ながらご辞退させていただきます」: dùng nhiều cách nói uyển chuyển (「ありがたいお話」「不本意ながら」「ご辞退させていただく」) thay vì nói thẳng không nhận.",
+        "「弊社製品につきましては大量生産が難しく…」: khi từ chối luôn nêu rõ lý do hợp lý để đối phương dễ chấp nhận.",
+        "「何とぞ事情をお察しいただき」 & 「お詫びかたがたご返事まで」: 「事情を察する」 (hoặc 「事情をお酌み取りいただく」) nghĩa là thông cảm cho hoàn cảnh; 「〜かたがた○○まで」 dùng khi kết hợp 2 mục đích (vừa xin lỗi vừa hồi âm)."
+      ]
+    },
+    {
+      "id": "em91",
+      "category": "external",
+      "categoryLabel": "社外 (Đối ngoại)",
+      "titleVi": "Chuyển tiếp yêu cầu đến người phụ trách chính (メール書き方 12-1)",
+      "subjectJa": "就職□□フェア08　担当者の件",
+      "subjectVi": "Về người phụ trách sự kiện Hội chợ Việc làm □□ 08",
+      "bodyJa": "遠藤様\n（CC：企画部佐々木）\n\nいつも大変お世話になっております。\n弊社主催予定の「就職□□フェア08」について、ご関心をお持ちいただきありがとうございます。\n今回、企画部の佐々木が窓口になっておりますので、お問い合わせいただいたメールを転送しておきました。\n追って佐々木より直接ご連絡をさせていただきますので、どうぞよろしくお願いいたします。\n取り急ぎご連絡まで。\n\n株式会社　AB□□人材　吉田",
+      "bodyVi": "Kính gửi anh/chị Endo,\n(CC: Sasaki — Phòng Kế hoạch)\n\nCảm ơn anh/chị đã luôn hỗ trợ chúng tôi.\nXin cảm ơn anh/chị đã quan tâm đến sự kiện 「Hội chợ Việc làm □□ 08」 do công ty chúng tôi dự kiến tổ chức.\nLần này, anh/chị Sasaki thuộc Phòng Kế hoạch là đầu mối phụ trách, nên tôi đã chuyển tiếp email hỏi đáp của anh/chị cho Sasaki rồi ạ.\nSắp tới, Sasaki sẽ trực tiếp liên hệ lại với anh/chị, rất mong anh/chị thông cảm chờ đợi.\nXin vội thông báo đến anh/chị.\n\nCông ty Cổ phần Nhân lực AB□□ — Yoshida",
+      "keigoNotes": [
+        "「企画部の佐々木が窓口になっております」: 「窓口（まどぐち）」 chỉ người/bộ phận đầu mối tiếp nhận các liên hệ từ bên ngoài.",
+        "「メールを転送しておきました」: dùng 「〜ておきました」 vì đã thực hiện việc chuyển tiếp trước rồi mới báo lại cho khách hàng.",
+        "「追って佐々木より直接ご連絡をさせていただきます」: 「追って（おって）」 nghĩa là sau đây ít lâu/sớm thôi (biến thể: 後ほど / 後日), lịch sự và có trách nhiệm hơn 「いつか」 hay 「そのうち」.",
+        "Biến thể khi chuyển tiếp nội bộ (社内): 「以下のようなお問い合わせがありましたので転送いたします。対応をよろしくお願いいたします。」 — nhờ đồng nghiệp xử lý dùng 「対応」 thay vì nói thẳng 「返信してください」."
+      ]
+    },
+    {
+      "id": "em92",
+      "category": "internal",
+      "categoryLabel": "社内 (Nội bộ)",
+      "titleVi": "Thông báo nội bộ về bảo trì hệ thống IT (メール書き方 13-1)",
+      "subjectJa": "ITメンテナンス実施（10/2）のお知らせ",
+      "subjectVi": "Thông báo thực hiện bảo trì hệ thống IT (ngày 2/10)",
+      "bodyJa": "社員の皆様へ\n\nサーバーのメンテナンスを、以下の日程で実施します。\n\n日時：10月2日（火）20：00〜23：00\n\nこの間、社内からはインターネットに繋げなくなりますのでご注意ください。\nご協力のほど、よろしくお願いいたします。\n\nITサポート部　川辺",
+      "bodyVi": "Kính gửi toàn thể nhân viên,\n\nChúng tôi sẽ tiến hành bảo trì máy chủ theo lịch trình dưới đây.\n\nThời gian: Thứ Ba, ngày 2 tháng 10, từ 20:00 đến 23:00\n\nTrong khoảng thời gian này, mạng nội bộ công ty sẽ không thể kết nối Internet, xin mọi người lưu ý.\nRất mong nhận được sự hợp tác của mọi người.\n\nBộ phận Hỗ trợ IT — Kawabe",
+      "keigoNotes": [
+        "「以下の日程で実施します」: cụm tiêu chuẩn để thông báo lịch trình sự kiện/bảo trì (biến thể: 行います / 下記の期間行います).",
+        "「この間（かん）」: đọc là 「このかん」 chỉ khung thời gian thực hiện (phân biệt với 「このあいだ」 nghĩa là dạo gần đây).",
+        "「ご協力のほど、よろしくお願いいたします」: khi thông báo việc gây bất tiện cho nhân viên, không chỉ báo suông mà nên thêm một câu kêu gọi sự hợp tác (hoặc 「ご不便をお掛けいたしますが、ご理解・ご協力のほど…」) để tạo thiện cảm.",
+        "Lưu ý từ nối 「なお」 (biến thể): dùng khi bổ sung thông tin phụ, nhưng chỉ nên dùng 1 lần trong toàn bộ email."
+      ]
+    },
+    {
+      "id": "em93",
+      "category": "internal",
+      "categoryLabel": "社内 (Nội bộ)",
+      "titleVi": "Thông báo nội bộ về hạn nộp hồ sơ/khảo sát (メール書き方 13-2)",
+      "subjectJa": "来年度の異動希望調査の提出期限について",
+      "subjectVi": "Về hạn nộp phiếu khảo sát nguyện vọng luân chuyển năm tới",
+      "bodyJa": "社員各位\n\nお疲れさまです。\n本日、机上に配布いたしました来年度の「社内異動希望調査票」の提出期限は11月20日となっております。\n\n調査票は、人事部の田上の机上にある回収箱に入れてください。\n大切な調査ですので、期限日までに忘れずに提出するよう、お願いいたします。\n\nなお、記入方法などの質問は、担当の田上までお気軽にお尋ねください。\n\n人事部　田上清美　内線：2△△6",
+      "bodyVi": "Kính gửi toàn thể nhân viên,\n\nChào mọi người (Otsukaresama desu).\nHạn nộp 「Phiếu khảo sát nguyện vọng luân chuyển nội bộ」 cho năm tài chính tới mà tôi đã phát trên bàn làm việc hôm nay là ngày 20 tháng 11.\n\nXin vui lòng bỏ phiếu khảo sát vào hộp thu đặt trên bàn của Tagami tại Phòng Nhân sự.\nVì đây là cuộc khảo sát quan trọng, xin mọi người lưu ý nộp đầy đủ trước hạn chót.\n\nNgoài ra, nếu có thắc mắc về cách điền phiếu, xin cứ thoải mái hỏi người phụ trách là Tagami.\n\nPhòng Nhân sự — Tagami Kiyomi — Máy lẻ: 2△△6",
+      "keigoNotes": [
+        "「社員各位（かくい）」: kính ngữ gửi đồng loạt nhiều người; bản thân 「各位」 đã mang kính ngữ nên KHÔNG viết 「各位様」 hay 「各位殿」 (lỗi kính ngữ kép).",
+        "「お疲れさまです」: lời chào mở đầu tiêu chuẩn trong email nội bộ.",
+        "「提出期限は11月20日となっております」: cách nói lịch sự, mềm mại hơn thay vì nói cụt 「11月20日です」.",
+        "「期限日までに忘れずに提出するよう、お願いいたします」: kết hợp 「〜よう、お願いいたします」 khi muốn yêu cầu lịch sự thay vì chỉ 「提出してください」 (biến thể trang trọng hơn: 「期限厳守にてよろしくお願いします」)."
+      ]
+    },
+    {
+      "id": "em94",
+      "category": "internal",
+      "categoryLabel": "社内 (Nội bộ)",
+      "titleVi": "Thư mời nội bộ tham dự tiệc Tân niên (メール書き方 14-1)",
+      "subjectJa": "新年会のご案内",
+      "subjectVi": "Thông báo mời tham dự tiệc Tân niên",
+      "bodyJa": "社員の皆様\n\nお疲れさまです。\n本年も残すところ後わずかとなりました。\n年明け恒例の新年会を、下記のとおりに催します。\n新しい年を迎えて気持ちも晴れ晴れと、楽しいひと時を過ごしましょう。\n皆様ぜひご参加ください。\nなお、準備の都合上、出欠を12月20日までに、幹事の山田までご返信ください。\nどうぞよろしくお願いします。\n\n記（後略）",
+      "bodyVi": "Kính gửi toàn thể nhân viên,\n\nChào mọi người.\nNăm nay cũng chỉ còn lại ít ngày nữa là khép lại.\nChúng tôi sẽ tổ chức bữa tiệc Tân niên thường niên đầu năm mới theo thông tin dưới đây.\nHãy cùng đón chào năm mới với tâm trạng thật phấn khởi và tận hưởng khoảng thời gian vui vẻ bên nhau.\nRất mong mọi người nhiệt tình tham dự.\nNgoài ra, để thuận tiện cho công tác chuẩn bị, xin vui lòng phản hồi tình trạng tham dự (có/không) trước ngày 20 tháng 12 cho trưởng ban tổ chức là Yamada.\nXin cảm ơn và mong nhận được sự phối hợp của mọi người.\n\nNội dung chi tiết (lược phần sau)",
+      "keigoNotes": [
+        "「社員の皆様」: với sự kiện vui vẻ như tiệc Tân niên, dùng 「社員の皆様」 sẽ mềm mại và thân thiện hơn là 「社員各位」 (quá cứng nhắc).",
+        "「年明け恒例の新年会を、下記のとおりに催します」: 「恒例の〜」 chỉ sự kiện thường niên; 「催す（もよおす）」 là cách nói trang nhã của 「行う／開催する」.",
+        "「新しい年を迎えて気持ちも晴れ晴れと、楽しいひと時を過ごしましょう」: khi thông báo tiệc/du lịch công ty, nên thêm câu khích lệ hào hứng để mọi người muốn tham gia.",
+        "「準備の都合上、出欠を12月20日までに…」: khi yêu cầu phản hồi đúng hạn, nêu kèm lý do (vì công tác chuẩn bị) sẽ thuyết phục và dễ nhận được hồi âm hơn."
+      ]
+    },
+    {
+      "id": "em95",
+      "category": "internal",
+      "categoryLabel": "社内 (Nội bộ)",
+      "titleVi": "Thông báo nội bộ về cuộc họp định kỳ (メール書き方 14-2)",
+      "subjectJa": "10月定例営業部会の案内",
+      "subjectVi": "Thông báo cuộc họp định kỳ tháng 10 của phòng Kinh doanh",
+      "bodyJa": "営業部員各位\n\nお疲れさまです。\n下記のとおり、10月の定例部会を行います。\n\n日時：10月〇日（〇）　10：00〜11：30\n場所：第3会議室\n議題：第3四半期の報告、今月の目標\n会議資料：添付ファイル（07.3Q.ppt）\n\n出席のほど、よろしくお願いいたします。",
+      "bodyVi": "Kính gửi toàn thể nhân viên Phòng Kinh doanh,\n\nChào mọi người.\nChúng ta sẽ tổ chức cuộc họp phòng định kỳ tháng 10 theo thông tin dưới đây.\n\nThời gian: Ngày 〇 tháng 10 (Thứ 〇) 10:00〜11:30\nĐịa điểm: Phòng họp số 3\nNội dung nghị sự: Báo cáo Quý 3, mục tiêu tháng này\nTài liệu họp: Tệp đính kèm (07.3Q.ppt)\n\nRất mong mọi người tham dự đầy đủ.",
+      "keigoNotes": [
+        "Với cuộc họp định kỳ mà các bên liên quan đã nắm rõ, email nội bộ có thể viết ngắn gọn, súc tích nhưng tuyệt đối không được thiếu: 日時 (ngày giờ), 場所 (địa điểm), 議題 (chương trình nghị sự).",
+        "「会議資料：添付ファイル（07.3Q.ppt）」: khi có tệp đính kèm, nên ghi rõ tên file để người nhận yên tâm không bị nhầm với file đáng ngờ/virus.",
+        "「出席のほど、よろしくお願いいたします」: khi người tham dự rất bận và muốn nhấn mạnh mong họ thu xếp thời gian, có thể dùng 「万障お繰り合わせの上（ご出席ください）」.",
+        "Biến thể điều chỉnh lịch họp: nêu ngắn gọn lý do đổi lịch (VD: 佐々木課長が出張で不在のため) và dùng từ đệm 「恐れ入りますが、本日中に…ご返信くださいますよう、お願いします」."
+      ]
+    },
+    {
+      "id": "em96",
+      "category": "internal",
+      "categoryLabel": "社内 (Nội bộ)",
+      "titleVi": "Báo cáo nội bộ sau chuyến công tác (メール書き方 15-1)",
+      "subjectJa": "10月3日、4日の大阪出張の詳細報告",
+      "subjectVi": "Báo cáo chi tiết chuyến công tác Osaka ngày 3 và 4 tháng 10",
+      "bodyJa": "山田課長\n\nお疲れさまです。\n\n10月3日、4日の大阪出張について、所定の用紙での報告書はすでに提出済みですが、\n詳細な内容および関係資料を添付してお送りします。\nご確認をよろしくお願いいたします。\n\n里中",
+      "bodyVi": "Kính gửi Trưởng phòng Yamada,\n\nEm chào anh/chị.\n\nVề chuyến công tác Osaka ngày 3 và 4 tháng 10, em đã nộp báo cáo theo mẫu quy định rồi,\nnhưng em xin đính kèm gửi thêm nội dung chi tiết cùng các tài liệu liên quan.\nMong anh/chị xem xét và xác nhận giúp em ạ.\n\nSatonaka",
+      "keigoNotes": [
+        "「所定の用紙」: biểu mẫu quy định sẵn của công ty (nhiều công ty chuẩn hóa mẫu báo cáo công tác).",
+        "「詳細な内容および関係資料」: dùng liên từ 「および」 thay cho 「と」 khi liệt kê các hạng mục tạo sắc thái trang trọng, chuyên nghiệp hơn trong văn phong kinh doanh.",
+        "「ご確認をよろしくお願いいたします」: ngay cả khi gửi cấp trên, email báo cáo nội bộ vẫn nên giữ văn phong ngắn gọn, rõ ràng.",
+        "Biến thể báo cáo kết quả sự kiện: dùng mẫu 「〜の結果について、下記のとおり報告いたします」 kết hợp 「記」 và 「以上」 (trong email đều căn trái), có thể thêm mục 「気付き（所感）」 và 「備考」."
+      ]
+    },
+    {
+      "id": "em97",
+      "category": "internal",
+      "categoryLabel": "社内 (Nội bộ)",
+      "titleVi": "Gửi biên bản cuộc họp (メール書き方 15-2)",
+      "subjectJa": "「製品展示会08」第2回ミーティング議事録",
+      "subjectVi": "Biên bản cuộc họp lần 2 về \"Triển lãm Sản phẩm 08\"",
+      "bodyJa": "関係者各位\n\nお世話になっております。\n\n標題の件について、議事録を添付しましたのでご確認ください（「第2回会議議事録」）。\n\n議事録についてご不明な点や、内容の間違いなどがありましたら、杉本までご連絡ください。\n\nなお、第3回ミーティングは、4月25日13時より、本社第1会議室にて行います。\n\n以上、どうぞよろしくお願いいたします。\n\n東京□□株式会社\n営業部　杉本",
+      "bodyVi": "Kính gửi các bên liên quan,\n\nCảm ơn anh/chị đã luôn hỗ trợ.\n\nVề vấn đề nêu ở tiêu đề, tôi xin đính kèm biên bản cuộc họp, mong mọi người kiểm tra giúp (「Biên bản cuộc họp lần 2」).\n\nNếu có điểm nào chưa rõ hoặc sai sót về nội dung trong biên bản, xin vui lòng liên hệ với Sugimoto.\n\nNgoài ra, cuộc họp lần thứ 3 sẽ được tổ chức từ 13:00 ngày 25 tháng 4 tại Phòng họp số 1, Trụ sở chính.\n\nXin cảm ơn và mong nhận được sự hợp tác của mọi người.\n\nCông ty Cổ phần Tokyo □□\nPhòng Kinh doanh — Sugimoto",
+      "keigoNotes": [
+        "「関係者各位」: cách xưng hô tiện lợi khi người tham gia đến từ nhiều phòng ban hoặc công ty khác nhau.",
+        "「標題の件について」: cụm cực kỳ thông dụng chỉ nội dung đã nêu ở dòng tiêu đề (件名), giúp tránh phải lặp lại tiêu đề dài lần nữa.",
+        "「議事録を添付しましたのでご確認ください」: cách thông báo tiêu chuẩn khi đính kèm file chi tiết.",
+        "「なお、第3回ミーティングは…」: dùng 「なお」 để bổ sung thông tin và nhắc lại lịch cuộc họp kế tiếp ngay khi gửi biên bản để tránh mọi người quên lịch."
+      ]
+    },
+    {
+      "id": "em98",
+      "category": "internal",
+      "categoryLabel": "社内 (Nội bộ)",
+      "titleVi": "Đơn nội bộ đăng ký mượn trang thiết bị (メール書き方 16-1)",
+      "subjectJa": "9/26研修会用備品の借用申請",
+      "subjectVi": "Đăng ký mượn thiết bị cho buổi tập huấn ngày 26/9",
+      "bodyJa": "総務部　高橋様\n\nお疲れさまです。\n研修会で使う備品を貸し出していただけますでしょうか。\n詳細は以下のとおりです。\n日時：9月26日（〇）8：30〜17：30\n場所：第1会議室\n目的：営業研修会に使用するため\n必要な備品：プロジェクター、ホワイトボード、ネームプレート\n責任者：営業部　鈴木隆（内線98□□）\n研修会自体は10：00に始まりますので、備品は当日朝から受け取りに伺います。どうぞよろしくお願いいたします。\n\n鈴木",
+      "bodyVi": "Kính gửi anh/chị Takahashi — Phòng Hành chính Tổng vụ,\n\nChào anh/chị.\nAnh/chị có thể cho chúng tôi mượn trang thiết bị dùng cho buổi tập huấn được không ạ?\nThông tin chi tiết như sau:\nThời gian: Ngày 26 tháng 9 (Thứ 〇) 8:30〜17:30\nĐịa điểm: Phòng họp số 1\nMục đích: Sử dụng cho buổi tập huấn kinh doanh\nThiết bị cần mượn: Máy chiếu, bảng trắng, bảng tên\nNgười chịu trách nhiệm: Phòng Kinh doanh — Suzuki Takashi (Máy lẻ 98□□)\nBản thân buổi tập huấn bắt đầu lúc 10:00, nên chúng tôi sẽ sang nhận thiết bị từ sáng cùng ngày. Rất mong nhận được sự hỗ trợ của anh/chị.\n\nSuzuki",
+      "keigoNotes": [
+        "「備品を貸し出していただけますでしょうか」: vì là email nội bộ nên viết ngắn gọn, không cần dùng cách nói quá trịnh trọng như 「借用させていただきたい」.",
+        "Liệt kê gạch đầu dòng (箇条書き) các thông tin cần thiết (日時・場所・目的・必要な備品・責任者) giúp bộ phận quản lý dễ xem và duyệt nhanh.",
+        "「責任者：営業部　鈴木隆（内線98□□）」: luôn ghi rõ tên người chịu trách nhiệm và thông tin liên lạc (số máy lẻ).",
+        "Biến thể xin mượn phòng họp / xe công ty: 「1時間ほど使わせていただけないでしょうか」 — dùng 「ほど」 lịch sự hơn 「ぐらい」 trong môi trường công sở, và nêu cụ thể thời gian/số người."
+      ]
+    },
+    {
+      "id": "em99",
+      "category": "greeting",
+      "categoryLabel": "挨拶 (Chào hỏi)",
+      "titleVi": "Chào hỏi khi mới nhận nhiệm vụ phụ trách (メール書き方 17-1)",
+      "subjectJa": "着任のご挨拶",
+      "subjectVi": "Lời chào nhân dịp nhận nhiệm vụ mới",
+      "bodyJa": "株式会社富士□□　販売部長　安田〇〇様\n\n平素は格別のご高配を賜り、厚く御礼申し上げます。\n阿蘇□□　高村〇〇と申します。\n\nこのたび、6月1日付けで営業1課に配属になりました。\n今後は、遠藤の後任として貴社を担当させていただきます。\n何とぞご指導・ご鞭撻のほど、よろしくお願い申し上げます。\nメールにて恐縮ですが、まずはご挨拶まで。\n\n高村",
+      "bodyVi": "Kính gửi ông/bà Yasuda 〇〇 — Trưởng phòng Bán hàng, Công ty Cổ phần Fuji □□,\n\nXin chân thành cảm ơn Quý công ty đã luôn dành sự quan tâm và ưu ái đặc biệt cho chúng tôi.\nTôi tên là Takamura 〇〇 thuộc công ty Aso □□.\n\nLần này, từ ngày 1 tháng 6, tôi đã được phân công về Phòng Kinh doanh 1.\nTừ nay về sau, tôi sẽ đảm nhận phụ trách Quý công ty với tư cách là người kế nhiệm của Endo.\nKính mong nhận được sự chỉ bảo và dìu dắt của ông/bà.\nThật thất lễ khi gửi lời qua email, nhưng trước hết tôi xin gửi lời chào ra mắt này.\n\nTakamura",
+      "keigoNotes": [
+        "「阿蘇□□　高村〇〇と申します」: vì là thư chào hỏi nhận chức với người lần đầu liên hệ nên phải xưng tên ngay ở đầu nội dung thư.",
+        "「このたび、6月1日付けで営業1課に配属になりました」: cách thông báo nhận nhiệm vụ mới chuẩn mực (biến thể: 〇月より販売部から企画部へ異動いたしました / 3月28日付けで退職することになりました).",
+        "「今後は、遠藤の後任として貴社を担当させていただきます」: nêu rõ mình là người kế nhiệm (後任) ai để đối tác dễ nắm bắt.",
+        "「何とぞご指導・ご鞭撻のほど、よろしくお願い申し上げます」: câu kết kinh điển (「鞭撻（べんたつ）」 nghĩa là đốc thúc, khích lệ) trong thư chào hỏi nhận chức."
+      ]
+    },
+    {
+      "id": "em100",
+      "category": "greeting",
+      "categoryLabel": "挨拶 (Chào hỏi)",
+      "titleVi": "Hồi âm thư chào hỏi nhận chức / chuyển công tác (メール書き方 17-2)",
+      "subjectJa": "Re：異動のご挨拶",
+      "subjectVi": "Re: Lời chào nhân dịp chuyển công tác",
+      "bodyJa": "高橋様\n\nいつも大変お世話になっております。\n株式会社□□□営業部で関東エリアの担当をしております、田川です。\n\n前任の横山様には、大変お世話になりました。\n今後とも、こちらこそどうぞよろしくお願い申し上げます。\n\n取り急ぎご挨拶まで。\n\n田川",
+      "bodyVi": "Kính gửi anh/chị Takahashi,\n\nCảm ơn anh/chị đã luôn hỗ trợ chúng tôi.\nTôi là Tagawa, phụ trách khu vực Kanto thuộc Phòng Kinh doanh, Công ty Cổ phần □□□.\n\nTôi đã nhận được rất nhiều sự giúp đỡ từ người tiền nhiệm là anh/chị Yokoyama.\nTừ nay về sau, chính tôi mới là người rất mong tiếp tục nhận được sự giúp đỡ của anh/chị.\n\nXin vội gửi lời chào đáp lễ.\n\nTagawa",
+      "keigoNotes": [
+        "「株式会社□□□営業部で関東エリアの担当をしております、田川です」: tự giới thiệu rõ bộ phận và khu vực phụ trách (エリア = khu vực/địa bàn), có thể viết gọn thành 「□□□営業部関東エリア担当の田川です」.",
+        "「前任の横山様には、大変お世話になりました」: bày tỏ lời cảm ơn tới người tiền nhiệm (前任) của đối phương là phép lịch sự rất tinh tế.",
+        "「こちらこそどうぞよろしくお願い申し上げます」: cụm trả lời chuẩn mực nhất khi đối phương đã nói 「よろしくお願いいたします」.",
+        "Biến thể hồi âm thư nghỉ việc: 「今まで未熟な私を何かにつけご指導くださり、心より感謝しております。今後も、山田様が新たな分野で、ますますご活躍なさるようお祈りしております。」"
       ]
     }
   ],
