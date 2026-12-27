@@ -5209,9 +5209,13 @@
 
         this.updateStudyProgress(s.currentIndex, s.queue.length);
 
-        // Reset flip
+        // Reset flip & scroll position (both inner card faces and page scroll)
         const cardEl = document.getElementById('active-card');
         cardEl.classList.remove('flipped');
+        cardEl.querySelectorAll('.card-face').forEach(face => { face.scrollTop = 0; });
+        if (window.scrollY > 60) {
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
 
         // Populate front
         document.getElementById('card-chapter-tag').textContent = `${kanjiObj.chapter}章 ${kanjiObj.chapterName} · ${kanjiObj.section}`;
