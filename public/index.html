@@ -825,6 +825,51 @@
       text-align: right;
     }
 
+    /* Flashcard Prev/Flip/Next Navigation Row */
+    .fc-nav-row {
+      display: grid;
+      grid-template-columns: 1fr auto 1fr;
+      gap: 0.55rem;
+      margin-bottom: 0.65rem;
+    }
+
+    .fc-nav-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.35rem;
+      min-height: 42px;
+      padding: 0.5rem 0.85rem;
+      border-radius: var(--radius);
+      border: 1.5px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-size: 0.86rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .fc-nav-btn:hover:not(:disabled) {
+      border-color: var(--text);
+      transform: translateY(-1px);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .fc-nav-btn:disabled {
+      opacity: 0.38;
+      cursor: not-allowed;
+      transform: none;
+      box-shadow: none;
+    }
+
+    .fc-nav-btn.fc-nav-flip {
+      min-width: 112px;
+      background: var(--bg-soft, rgba(0, 0, 0, 0.03));
+      font-family: var(--font-mono);
+      font-size: 0.8rem;
+    }
+
     /* Study Controls (Clean Buttons - No confusing numbers) */
     .study-controls {
       display: grid;
@@ -1464,38 +1509,69 @@
       }
 
       .flashcard-wrapper {
-        margin-bottom: 1rem !important;
+        margin-bottom: 0.75rem !important;
       }
 
       .flashcard {
-        min-height: min(440px, 58vh) !important;
+        min-height: min(370px, 50dvh) !important;
       }
 
       .card-face {
-        padding: 1.25rem 1rem !important;
+        padding: 1rem 0.9rem !important;
         border-radius: 12px !important;
       }
 
       .kanji-display {
-        font-size: 4.8rem !important;
-        margin-bottom: 0.75rem !important;
+        font-size: 4.4rem !important;
+        margin-bottom: 0.6rem !important;
       }
 
       .flip-hint {
-        font-size: 0.75rem !important;
-        bottom: 0.85rem !important;
+        font-size: 0.72rem !important;
+        bottom: 0.7rem !important;
       }
 
       .kanji-header-back {
-        margin-bottom: 0.75rem !important;
+        margin-bottom: 0.6rem !important;
+        gap: 0.45rem !important;
       }
 
       .kanji-back-char {
-        font-size: 2.2rem !important;
+        font-size: 2.15rem !important;
       }
 
       .kanji-back-meaning {
-        font-size: 1.05rem !important;
+        font-size: 0.98rem !important;
+      }
+
+      .example-row {
+        gap: 0.4rem !important;
+        flex-wrap: wrap !important;
+      }
+
+      .example-meaning {
+        font-size: 0.8rem !important;
+      }
+
+      #study-flashcard-mode {
+        padding-bottom: 1rem !important;
+      }
+
+      .fc-nav-row {
+        gap: 0.45rem !important;
+        margin-bottom: 0.55rem !important;
+      }
+
+      .fc-nav-btn {
+        min-height: 44px !important;
+        padding: 0.45rem 0.55rem !important;
+        font-size: 0.82rem !important;
+        border-radius: 10px !important;
+      }
+
+      .fc-nav-btn.fc-nav-flip {
+        min-width: 96px !important;
+        font-size: 0.76rem !important;
       }
 
       .card-srs-status-box {
@@ -1530,17 +1606,18 @@
       /* Study Controls - Thumb-friendly buttons side by side */
       .study-controls {
         grid-template-columns: 1fr 1fr !important;
-        gap: 0.65rem !important;
+        gap: 0.55rem !important;
+        margin-bottom: 0.5rem !important;
       }
 
       .btn-study-action {
-        padding: 0.85rem 0.5rem !important;
-        min-height: 56px !important;
+        padding: 0.72rem 0.5rem !important;
+        min-height: 50px !important;
         border-radius: 10px !important;
       }
 
       .action-main-text {
-        font-size: 0.9rem !important;
+        font-size: 0.86rem !important;
       }
 
       .action-sub-text {
@@ -2162,20 +2239,28 @@
             </div>
           </div>
 
+          <!-- Direct Card Navigation (Prev / Flip / Next without changing SRS) -->
+          <div class="fc-nav-row">
+            <button type="button" class="fc-nav-btn" id="fc-btn-prev" onclick="app.navigateFlashcard(-1)">◀ Thẻ trước</button>
+            <button type="button" class="fc-nav-btn fc-nav-flip" id="fc-btn-flip" onclick="app.flipCard()">↻ Lật <span id="fc-nav-pos">1/1</span></button>
+            <button type="button" class="fc-nav-btn" id="fc-btn-next" onclick="app.navigateFlashcard(1)">Thẻ tiếp ▶</button>
+          </div>
+
           <!-- Controls for Flashcard SRS (No confusing 1/2 labels) -->
           <div class="study-controls">
             <button class="btn-study-action again" onclick="app.answerCard(false)">
-              <span class="action-main-text">← Chưa thuộc / Học lại</span>
-              <span class="action-sub-text">lặp lại sớm trong buổi này (Phím mũi tên trái)</span>
+              <span class="action-main-text">✕ Chưa thuộc</span>
+              <span class="action-sub-text">lặp lại sớm trong buổi này (←)</span>
             </button>
             <button class="btn-study-action good" onclick="app.answerCard(true)">
-              <span class="action-main-text">Đã nhớ / Tiếp tục →</span>
-              <span class="action-sub-text">tăng chu kỳ giãn cách (Phím mũi tên phải)</span>
+              <span class="action-main-text">✓ Đã nhớ</span>
+              <span class="action-sub-text">tăng chu kỳ giãn cách (→)</span>
             </button>
           </div>
 
           <div class="keyboard-shortcuts-bar">
             <span><span class="kbd">Space</span> Lật thẻ</span>
+            <span><span class="kbd">[</span> / <span class="kbd">]</span> Trước / Tiếp</span>
             <span><span class="kbd">←</span> Chưa thuộc</span>
             <span><span class="kbd">→</span> Đã nhớ</span>
             <span><span class="kbd">B</span> Đánh dấu</span>
@@ -5264,6 +5349,37 @@
         const bmBtn = document.getElementById('btn-toggle-bookmark');
         bmBtn.textContent = isBm ? '★ Đã đánh dấu' : '🔖 Đánh dấu';
         bmBtn.style.color = isBm ? 'var(--accent)' : 'inherit';
+
+        // Update Prev / Next flashcard navigation buttons
+        const prevBtn = document.getElementById('fc-btn-prev');
+        const nextBtn = document.getElementById('fc-btn-next');
+        const posEl = document.getElementById('fc-nav-pos');
+        if (posEl) posEl.textContent = `${s.currentIndex + 1}/${s.queue.length}`;
+        if (prevBtn) prevBtn.disabled = s.currentIndex <= 0;
+        if (nextBtn) nextBtn.disabled = s.currentIndex >= s.queue.length - 1;
+      }
+
+      navigateFlashcard(delta) {
+        if (this._cardSwiping) return;
+        const s = this.db.session;
+        if (!s || !s.active || s.mode !== 'flashcard') return;
+        const targetIdx = s.currentIndex + delta;
+        if (targetIdx < 0 || targetIdx >= s.queue.length) return;
+        s.currentIndex = targetIdx;
+        this.saveLocal();
+
+        const cardEl = document.getElementById('active-card');
+        if (cardEl) {
+          this._cardSwiping = true;
+          cardEl.classList.add(delta > 0 ? 'swipe-left' : 'swipe-right');
+          setTimeout(() => {
+            cardEl.classList.remove('swipe-right', 'swipe-left');
+            this._cardSwiping = false;
+            this.loadFlashcardStep();
+          }, 180);
+        } else {
+          this.loadFlashcardStep();
+        }
       }
 
       flipCard() {
@@ -6125,6 +6241,12 @@
                 // Arrow Right = Đã thuộc / Tiếp tục
                 e.preventDefault();
                 this.answerCard(true);
+              } else if (e.key === '[' || e.key.toLowerCase() === 'p') {
+                e.preventDefault();
+                this.navigateFlashcard(-1);
+              } else if (e.key === ']' || e.key.toLowerCase() === 'n') {
+                e.preventDefault();
+                this.navigateFlashcard(1);
               } else if (e.key.toLowerCase() === 'b') {
                 this.toggleCurrentBookmark();
               } else if (e.key.toLowerCase() === 'r') {
