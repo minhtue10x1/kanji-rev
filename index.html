@@ -3491,6 +3491,7 @@
 
   <!-- Load Static Kanji Dataset & Standalone Workspace Components -->
   <script src="kanji-data.js"></script>
+  <script src="/components/kanji-xref-vocab.js?v=1"></script>
   <script src="/components/it-motion-polish.js?v=2"></script>
   <script src="/components/it-workspace.js?v=20"></script>
   <script src="/components/bjt-manga-polish.js?v=2"></script>
@@ -5323,25 +5324,27 @@
         document.getElementById('back-srs-reps').textContent = `${cardRecord.repetitions || 0} lần (Đúng: ${cardRecord.correctCount || 0})`;
         document.getElementById('back-srs-interval').textContent = `${cardRecord.intervalDays || 1} ngày`;
 
-        // Render examples with robust key fallbacks (word/w, reading/r, meaning/m)
+        // Render examples with robust key fallbacks (word/w, reading/r, meaning/m) + interactive Kanji hover/jump
         const exListEl = document.getElementById('back-examples-list');
         const examples = kanjiObj.examples || [];
+        const moreBtnHtml = window.kanjiXref ? kanjiXref.renderMoreButtonHtml(kanjiObj.kanji, examples) : '';
         if (examples.length === 0) {
-          exListEl.innerHTML = '<div style="color:var(--text-muted);font-size:0.85rem;padding:0.5rem 0;">Chưa có ví dụ mẫu</div>';
+          exListEl.innerHTML = '<div style="color:var(--text-muted);font-size:0.85rem;padding:0.5rem 0;">Chưa có ví dụ mẫu</div>' + moreBtnHtml;
         } else {
           exListEl.innerHTML = examples.map(ex => {
             const word = ex.word || ex.w || '';
             const reading = ex.reading || ex.r || '';
             const meaning = ex.meaning || ex.m || '';
+            const wordHtml = window.kanjiXref ? kanjiXref.annotateText(word, kanjiObj.kanji) : word;
             return `
               <div class="example-row">
                 <span class="example-word">
-                  <ruby>${word}<rt>${reading}</rt></ruby>
+                  <ruby>${wordHtml}<rt>${reading}</rt></ruby>
                 </span>
                 <span class="example-meaning">${meaning}</span>
               </div>
             `;
-          }).join('');
+          }).join('') + moreBtnHtml;
         }
 
         // Bookmark button state
@@ -6035,6 +6038,11 @@
       inspectKanji(id) {
         const k = this.kanjiList.find(item => item.id === id);
         if (!k) return;
+        if (window.kanjiXref) {
+          kanjiXref.clearTrail();
+          kanjiXref.openKanjiCardModal({ obj: k, level: this.currentLevel });
+          return;
+        }
 
         const cardRecord = this.db.cards[String(id)] || { status: 'new' };
         const isBm = (this.db.bookmarks || []).includes(id);
@@ -6116,6 +6124,7 @@
 
       closeKanjiModal() {
         document.getElementById('kanji-modal').classList.remove('active');
+        if (window.kanjiXref) kanjiXref.clearTrail();
         this.syncModalScrollLock();
       }
 
