@@ -10910,7 +10910,7 @@
     {
       "id": "bvc1",
       "word": "赤字補填",
-      "reading": "～ほてん",
+      "reading": "あかじほてん",
       "vi": "Bù vào phần lỗ",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -10982,7 +10982,7 @@
     {
       "id": "bvc7",
       "word": "契約締結",
-      "reading": "～ていけつ",
+      "reading": "けいやくていけつ",
       "vi": "Kí kết hợp đồng",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -11882,7 +11882,7 @@
     {
       "id": "bvc82",
       "word": "電話を寄越す",
-      "reading": "よこす",
+      "reading": "でんわをよこす",
       "vi": "gọi điện đến",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -12866,7 +12866,7 @@
     {
       "id": "bvc164",
       "word": "給湯マシン",
-      "reading": "きゅうとう~",
+      "reading": "きゅうとうマシン",
       "vi": "Máy cung cấp nước nóng",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -14222,7 +14222,7 @@
     {
       "id": "bvc277",
       "word": "その旨",
-      "reading": "～むね",
+      "reading": "そのむね",
       "vi": "Nội dung đó, chuyện đó",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -15146,7 +15146,7 @@
     {
       "id": "bvc354",
       "word": "協働",
-      "reading": "する",
+      "reading": "きょうどう",
       "vi": "Sự hợp tác",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -15158,7 +15158,7 @@
     {
       "id": "bvc355",
       "word": "模索",
-      "reading": "する",
+      "reading": "もさく",
       "vi": "Tìm kiếm, thăm dò",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -15482,7 +15482,7 @@
     {
       "id": "bvc382",
       "word": "手間を省く",
-      "reading": "~はぶく",
+      "reading": "てまをはぶく",
       "vi": "tiết kiệm công sức",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -15542,7 +15542,7 @@
     {
       "id": "bvc387",
       "word": "その節",
-      "reading": "～せつ",
+      "reading": "そのせつ",
       "vi": "Tại thời điểm đó",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -15578,7 +15578,7 @@
     {
       "id": "bvc390",
       "word": "配慮",
-      "reading": "する",
+      "reading": "はいりょ",
       "vi": "Sự quan tâm; sự chăm sóc",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -15914,7 +15914,7 @@
     {
       "id": "bvc418",
       "word": "導入",
-      "reading": "する",
+      "reading": "どうにゅう",
       "vi": "Giới thiệu",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -16790,7 +16790,7 @@
     {
       "id": "bvc491",
       "word": "心ばかりの品",
-      "reading": "~しな",
+      "reading": "こころばかりのしな",
       "vi": "Món quà nhỏ (thiệp chúc, quà bé nhỏ)",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -16802,7 +16802,7 @@
     {
       "id": "bvc492",
       "word": "ご笑納ください",
-      "reading": "しょうのう",
+      "reading": "ごしょうのうください",
       "vi": "Xin hãy nhận món quà nhỏ bé này",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -17030,7 +17030,7 @@
     {
       "id": "bvc511",
       "word": "普及",
-      "reading": "する",
+      "reading": "ふきゅう",
       "vi": "Sự phổ biến, phổ cập",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -18062,7 +18062,7 @@
     {
       "id": "bvc597",
       "word": "白紙に戻す",
-      "reading": "はくし～",
+      "reading": "はくしにもどす",
       "vi": "làm lại từ đầu",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -19502,7 +19502,7 @@
     {
       "id": "bvc717",
       "word": "間に立つ",
-      "reading": "あいだ～",
+      "reading": "あいだにたつ",
       "vi": "đứng giữa, trung gian",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -19934,7 +19934,7 @@
     {
       "id": "bvc753",
       "word": "下駄をはかせる",
-      "reading": "げた～",
+      "reading": "げたをはかせる",
       "vi": "Đẩy giá, thổi giá",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -20114,7 +20114,7 @@
     {
       "id": "bvc768",
       "word": "全とっかえ",
-      "reading": "する",
+      "reading": "ぜんとっかえ",
       "vi": "Thay thế hoàn toàn",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -20737,8 +20737,8 @@
     },
     {
       "id": "bvc820",
-      "word": "魂を揺さぶる:たましいをゆさぶる",
-      "reading": "たましいをゆさぶる:たましいをゆさぶる",
+      "word": "魂を揺さぶる",
+      "reading": "たましいをゆさぶる",
       "vi": "khuấy động tinh thần.",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -20749,8 +20749,8 @@
     },
     {
       "id": "bvc821",
-      "word": "恋人とよりを戻す:",
-      "reading": "こいびととよりをもどす:",
+      "word": "恋人とよりを戻す",
+      "reading": "こいびととよりをもどす",
       "vi": "nối lại tình xưa.",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
@@ -20761,8 +20761,8 @@
     },
     {
       "id": "bvc822",
-      "word": "水泡に帰する:",
-      "reading": "すいほうにきする:",
+      "word": "水泡に帰する",
+      "reading": "すいほうにきする",
       "vi": "tan thành mây khói .",
       "category": "comtor_bjt",
       "categoryLabel": "Mở rộng BJT (Comtor-BrSE)",
